@@ -1,16 +1,23 @@
 {
   "schemaVersion": 1,
-  "visibility": "public",
-  "note": "Programa referencial del operador, no confirmación de reservas ni horarios personales. Fechas privadas omitidas.",
+  "note": "Programa de referencia · horarios locales · fechas y vuelos sujetos a documentación definitiva. Categoría Clásico-Vi inferida por tarifa.",
   "days": [
     {
       "id": "dia-01",
       "day": 1,
-      "date": null,
-      "city": "Salida internacional",
-      "summary": "Traslado aéreo sugerido; reserva no verificada.",
+      "date": "2026-12-20",
+      "city": "Guatemala – Bogotá – Londres",
+      "country": "Guatemala / Colombia",
+      "summary": "Guatemala – Bogotá – Londres",
+      "timeline": [
+        "14:00 — Salida Guatemala, AV35 (referencia)",
+        "18:20 — Llegada Bogotá",
+        "Escala 5 h 05 min",
+        "23:25 — Salida hacia Londres, AV120 (referencia)"
+      ],
       "status": "propuesto",
       "sourceIds": [
+        "travel-update",
         "tour-pdf"
       ],
       "sourcePage": 1,
@@ -19,16 +26,27 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [
+        "a01"
+      ],
+      "alerts": [
+        "Números de vuelo provisionales; pendientes boletos."
+      ]
     },
     {
       "id": "dia-02",
       "day": 2,
-      "date": null,
+      "date": "2026-12-21",
       "city": "Londres",
-      "summary": "Llegada y traslado al alojamiento.",
-      "status": "verificado",
+      "country": "Reino Unido",
+      "summary": "Londres",
+      "timeline": [
+        "14:35 — Llegada prevista a Londres",
+        "Traslado al hotel; horario y alojamiento pendientes"
+      ],
+      "status": "propuesto",
       "sourceIds": [
+        "travel-update",
         "tour-pdf"
       ],
       "sourcePage": 2,
@@ -37,15 +55,29 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [
+        "a02"
+      ],
+      "alerts": [
+        "Hotel y aeropuerto exacto pendientes de documentación."
+      ]
     },
     {
       "id": "dia-03",
       "day": 3,
-      "date": null,
-      "city": "Londres",
-      "summary": "Panorámica: South Kensington, Westminster y Buckingham. Opcionales: Museo Británico y Covent Garden; Londres nocturna.",
-      "status": "verificado",
+      "date": "2026-12-22",
+      "city": "Londres panorámico",
+      "country": "Reino Unido",
+      "summary": "Londres panorámico",
+      "timeline": [
+        "Desayuno",
+        "South Kensington y Knightsbridge: Royal Albert Hall, Albert Memorial, Natural History Museum, Victoria and Albert Museum, Harrods, Hyde Park",
+        "Chelsea, Belgravia, Mayfair, Piccadilly Circus, Trafalgar Square, Downing Street",
+        "Westminster: abadía, Parlamento, Big Ben; Buckingham Palace",
+        "Opcional: Museo Británico, Covent Garden, Soho, Leicester Square y Piccadilly Circus",
+        "Incluida Clásico-Vi: Londres nocturna"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -55,15 +87,27 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [
+        "a03"
+      ],
+      "alerts": [
+        "Panorámica no garantiza bajadas en todos los puntos."
+      ]
     },
     {
       "id": "dia-04",
       "day": 4,
-      "date": null,
-      "city": "Londres",
-      "summary": "Día libre; excursión opcional Oxford y Windsor.",
-      "status": "verificado",
+      "date": "2026-12-23",
+      "city": "Oxford y Windsor",
+      "country": "Reino Unido",
+      "summary": "Oxford y Windsor",
+      "timeline": [
+        "Desayuno",
+        "Incluida Clásico-Vi: Oxford — Puente de los Suspiros, Saint Mary, Cornmarket y High Street",
+        "Windsor — centro histórico y exterior del castillo",
+        "Regreso y alojamiento"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -73,15 +117,24 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [],
+      "alerts": []
     },
     {
       "id": "dia-05",
       "day": 5,
-      "date": null,
+      "date": "2026-12-24",
       "city": "Londres – Brujas",
-      "summary": "Cruce del canal; tarde libre. Opcional: canales de Brujas. Alternativa de alojamiento en Bruselas.",
-      "status": "verificado",
+      "country": "Reino Unido / Francia / Bélgica",
+      "summary": "Londres – Brujas",
+      "timeline": [
+        "Desayuno",
+        "Folkestone – Calais por shuttle (35 min de travesía); alternativa Dover – Calais en ferry",
+        "Flandes y Brujas; tarde libre",
+        "Opcional: Plaza Mayor, Santa Sangre, Plaza Buró y paseo por canales",
+        "Alojamiento en Brujas o Bruselas"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -91,15 +144,28 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [
+        "a05"
+      ],
+      "alerts": [
+        "Cruce y alojamiento alternativos según operador."
+      ]
     },
     {
       "id": "dia-06",
       "day": 6,
-      "date": null,
+      "date": "2026-12-25",
       "city": "Brujas – Bruselas – La Haya – Ámsterdam",
-      "summary": "Panorámica de Bruselas y tiempo libre en La Haya.",
-      "status": "verificado",
+      "country": "Bélgica / Países Bajos",
+      "summary": "Brujas – Bruselas – La Haya – Ámsterdam",
+      "timeline": [
+        "Desayuno",
+        "Bruselas panorámica: Sablon, Palacio de Justicia, Parlamento Europeo, Atomium, Cincuentenario, Laeken, plaza de España, Manneken Pis",
+        "Recorrido a pie hasta Grand Place",
+        "La Haya: tiempo libre; Palacio de la Paz, Parlamento, Palacio Real",
+        "Continuación a Ámsterdam"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -109,15 +175,28 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [
+        "a06"
+      ],
+      "alerts": [
+        "Navidad: horarios y aperturas pendientes de verificar."
+      ]
     },
     {
       "id": "dia-07",
       "day": 7,
-      "date": null,
+      "date": "2026-12-26",
       "city": "Ámsterdam",
-      "summary": "Panorámica y tiempo libre; opcionales: canales, Marken y Volendam.",
-      "status": "verificado",
+      "country": "Países Bajos",
+      "summary": "Ámsterdam",
+      "timeline": [
+        "Desayuno",
+        "Panorámica: molino de Rembrandt (breve parada), RAI, plaza de los Museos, Rijksmuseum, Stedelijk, Van Gogh Museum",
+        "Leidseplein, antigua fábrica Heineken, barrio judío, monumento al Holocausto, sinagogas, mercado de pulgas",
+        "Puerto: exteriores de NEMO y Museo Marítimo",
+        "Opcionales: canales, Marken y Volendam"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -127,15 +206,23 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [],
+      "alerts": []
     },
     {
       "id": "dia-08",
       "day": 8,
-      "date": null,
+      "date": "2026-12-27",
       "city": "Ámsterdam – Colonia – Rin – Frankfurt",
-      "summary": "Tiempo libre en Colonia, crucero por el Rin y tiempo libre en Frankfurt.",
-      "status": "verificado",
+      "country": "Países Bajos / Alemania",
+      "summary": "Ámsterdam – Colonia – Rin – Frankfurt",
+      "timeline": [
+        "Desayuno",
+        "Salida a primera hora hacia Colonia; tiempo libre y catedral",
+        "Crucero por el Rin y valle de Loreley; tramo Boppard–St Goar según resumen del programa",
+        "Frankfurt: tiempo libre; Römerberg sugerido"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -145,15 +232,24 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [],
+      "alerts": []
     },
     {
       "id": "dia-09",
       "day": 9,
-      "date": null,
+      "date": "2026-12-28",
       "city": "Frankfurt – Reims – París",
-      "summary": "Tiempo libre en Reims; opcional: Iluminaciones de París.",
-      "status": "verificado",
+      "country": "Alemania / Francia",
+      "summary": "Frankfurt – Reims – París",
+      "timeline": [
+        "Desayuno",
+        "Salida a primera hora; paso por región de Verdún",
+        "Reims: tiempo libre y catedral",
+        "Continuación a París",
+        "Incluida Clásico-Vi: Iluminaciones de París"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -163,15 +259,23 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [],
+      "alerts": []
     },
     {
       "id": "dia-10",
       "day": 10,
-      "date": null,
-      "city": "París",
-      "summary": "Panorámica; opcional: Sena y Barrio Latino.",
-      "status": "verificado",
+      "date": "2026-12-29",
+      "city": "París panorámico",
+      "country": "Francia",
+      "summary": "París panorámico",
+      "timeline": [
+        "Desayuno",
+        "Panorámica: Concordia, Ópera, Campos Elíseos, Arco de Triunfo, Saint Germain y grandes bulevares",
+        "Tiempo libre",
+        "Opcional: paseo por Sena y Barrio Latino"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -181,15 +285,22 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [],
+      "alerts": []
     },
     {
       "id": "dia-11",
       "day": 11,
-      "date": null,
-      "city": "París",
-      "summary": "Día libre; opcionales: Versalles y Montmartre.",
-      "status": "verificado",
+      "date": "2026-12-30",
+      "city": "París – Versalles",
+      "country": "Francia",
+      "summary": "París – Versalles",
+      "timeline": [
+        "Desayuno",
+        "Incluida Clásico-Vi: Palacio de Versalles, jardines y Galería de los Espejos",
+        "Opcional por la tarde: Montmartre y Sacré-Cœur"
+      ],
+      "status": "propuesto",
       "sourceIds": [
         "tour-pdf"
       ],
@@ -199,16 +310,27 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [],
+      "alerts": []
     },
     {
       "id": "dia-12",
       "day": 12,
-      "date": null,
-      "city": "París – ciudad de origen",
-      "summary": "Fin del tour y traslado al aeropuerto; vuelo no verificado.",
-      "status": "verificado",
+      "date": "2026-12-31",
+      "city": "París – Ginebra – Londres – Bogotá",
+      "country": "Francia / Suiza / Reino Unido",
+      "summary": "París – Ginebra – Londres – Bogotá",
+      "timeline": [
+        "Traslado al aeropuerto: horario pendiente; desayuno sujeto a salida temprana",
+        "09:55 — París, LX4605 (referencia)",
+        "11:10 — Ginebra; escala 1 h 40 min",
+        "12:50 — Ginebra, LX354 (referencia)",
+        "13:40 — Londres; escala 7 h 55 min",
+        "21:35 — Salida hacia Bogotá, AV121 (referencia)"
+      ],
+      "status": "propuesto",
       "sourceIds": [
+        "travel-update",
         "tour-pdf"
       ],
       "sourcePage": 6,
@@ -217,7 +339,42 @@
       "hotelIds": [],
       "activityIds": [],
       "segmentIds": [],
-      "alertIds": []
+      "alertIds": [
+        "a12"
+      ],
+      "alerts": [
+        "Conexiones Swiss/Avianca y traslado al aeropuerto pendientes de confirmar."
+      ]
+    },
+    {
+      "id": "dia-13",
+      "day": 13,
+      "date": "2027-01-01",
+      "city": "Bogotá – Guatemala",
+      "country": "Colombia / Guatemala",
+      "summary": "Bogotá – Guatemala",
+      "timeline": [
+        "03:25 — Llegada original a Bogotá; referencia provisional 03:35",
+        "Escala prevista 7 h 15 min; con referencia provisional 7 h 05 min",
+        "10:40 — Salida Bogotá, AV34 (referencia)",
+        "13:05 — Llegada Guatemala; documento dice 1305 AM, pendiente boleto"
+      ],
+      "status": "propuesto",
+      "sourceIds": [
+        "travel-update"
+      ],
+      "sourcePage": null,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": [
+        "a13"
+      ],
+      "alerts": [
+        "AV121: llegada original 03:25; referencia provisional 03:35 (+10 min), no verificada en tiempo real. Llegada final 13:05 interpretada de 1305 AM."
+      ]
     }
   ]
 }
