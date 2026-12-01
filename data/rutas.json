@@ -1,6 +1,69 @@
 {
-  "schemaVersion": 1,
-  "points": [],
-  "segments": [],
-  "alternatives": []
+  "schemaVersion": 2,
+  "note": "Piloto de infraestructura; referencias de planificación, no asignaciones definitivas.",
+  "points": [
+    {
+      "id": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "query": "Heathrow Airport, London, United Kingdom",
+      "status": "propuesto"
+    },
+    {
+      "id": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "query": "Holiday Inn London West, London, United Kingdom",
+      "status": "alternativo"
+    },
+    {
+      "id": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "query": "Park Plaza London Park Royal, London, United Kingdom",
+      "status": "alternativo"
+    }
+  ],
+  "segments": [
+    {
+      "id": "lhr-hi",
+      "day": 2,
+      "from": "lhr",
+      "to": "hi-west",
+      "mode": "driving",
+      "status": "alternativo",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "lhr-pp",
+      "day": 2,
+      "from": "lhr",
+      "to": "pp-royal",
+      "mode": "driving",
+      "status": "alternativo",
+      "distance": null,
+      "duration": null
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "london-hotel",
+      "day": 2,
+      "title": "Hotel de Londres",
+      "status": "alternativo",
+      "options": [
+        {
+          "id": "hi-west",
+          "pointId": "hi-west",
+          "segmentId": "lhr-hi"
+        },
+        {
+          "id": "pp-royal",
+          "pointId": "pp-royal",
+          "segmentId": "lhr-pp"
+        }
+      ]
+    }
+  ]
 }
