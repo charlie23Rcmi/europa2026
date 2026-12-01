@@ -3,8 +3,12 @@
   "sources": [
     {
       "id": "tour-pdf",
-      "title": "EUROPA 2026  1 .pdf",
-      "type": "documento de referencia",
+      "title": "Programa original del operador",
+      "publicUrl": null
+    },
+    {
+      "id": "travel-update",
+      "title": "Travel Adventure — itinerario aéreo actualizado",
       "publicUrl": null
     }
   ]
