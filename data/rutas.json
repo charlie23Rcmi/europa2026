@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "note": "Piloto de infraestructura; referencias de planificación, no asignaciones definitivas.",
+  "note": "Investigación progresiva: día 01 integrado; día 02 piloto. Horarios locales y referencias provisionales.",
   "points": [
     {
       "id": "lhr",
@@ -22,6 +22,35 @@
       "name": "Park Plaza London Park Royal",
       "query": "Park Plaza London Park Royal, London, United Kingdom",
       "status": "alternativo"
+    },
+    {
+      "id": "gua-start",
+      "day": 1,
+      "name": "A — Punto de partida personal",
+      "query": null,
+      "status": "privado"
+    },
+    {
+      "id": "gua",
+      "day": 1,
+      "name": "B — Aeropuerto Internacional La Aurora",
+      "query": "Aeropuerto Internacional La Aurora, Guatemala",
+      "status": "documentado"
+    },
+    {
+      "id": "bog",
+      "day": 1,
+      "name": "C — Aeropuerto Internacional El Dorado",
+      "query": "Aeropuerto Internacional El Dorado, Bogotá, Colombia",
+      "status": "documentado"
+    },
+    {
+      "id": "guadeloupe",
+      "day": 1,
+      "name": "D — Guadalupe",
+      "query": "Guadeloupe, France",
+      "status": "estimado",
+      "note": "Referencia visual de cierre del día; no es escala ni posición real del avión."
     }
   ],
   "segments": [
@@ -44,6 +73,36 @@
       "status": "alternativo",
       "distance": null,
       "duration": null
+    },
+    {
+      "id": "start-gua",
+      "day": 1,
+      "from": "gua-start",
+      "to": "gua",
+      "mode": "driving",
+      "status": "pendiente",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "gua-bog",
+      "day": 1,
+      "from": "gua",
+      "to": "bog",
+      "mode": "flight",
+      "status": "documentado",
+      "duration": "3 h 20 min",
+      "distance": null
+    },
+    {
+      "id": "bog-guadeloupe",
+      "day": 1,
+      "from": "bog",
+      "to": "guadeloupe",
+      "mode": "reference",
+      "status": "estimado",
+      "duration": null,
+      "distance": null
     }
   ],
   "alternatives": [
