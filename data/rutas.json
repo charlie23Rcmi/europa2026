@@ -1,27 +1,39 @@
 {
   "schemaVersion": 2,
-  "note": "Investigación progresiva: día 01 integrado; día 02 piloto. Horarios locales y referencias provisionales.",
+  "note": "Puntos de referencia del programa existente; coordenadas aproximadas no verificadas externamente. No garantizan paradas. Distancias y tiempos terrestres pendientes.",
   "points": [
     {
       "id": "lhr",
       "day": 2,
       "name": "Aeropuerto Heathrow",
       "query": "Heathrow Airport, London, United Kingdom",
-      "status": "propuesto"
+      "status": "propuesto",
+      "coords": [
+        51.47,
+        -0.454
+      ]
     },
     {
       "id": "hi-west",
       "day": 2,
       "name": "Holiday Inn London West",
       "query": "Holiday Inn London West, London, United Kingdom",
-      "status": "alternativo"
+      "status": "alternativo",
+      "coords": [
+        51.523,
+        -0.26
+      ]
     },
     {
       "id": "pp-royal",
       "day": 2,
       "name": "Park Plaza London Park Royal",
       "query": "Park Plaza London Park Royal, London, United Kingdom",
-      "status": "alternativo"
+      "status": "alternativo",
+      "coords": [
+        51.527,
+        -0.284
+      ]
     },
     {
       "id": "gua-start",
@@ -51,6 +63,954 @@
       "query": "Guadeloupe, France",
       "status": "estimado",
       "note": "Referencia visual de cierre del día; no es escala ni posición real del avión."
+    },
+    {
+      "id": "d3-0",
+      "day": 3,
+      "name": "South Kensington",
+      "query": "South Kensington",
+      "status": "propuesto",
+      "coords": [
+        51.494,
+        -0.174
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "query": "Royal Albert Hall",
+      "status": "propuesto",
+      "coords": [
+        51.501,
+        -0.178
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "query": "Albert Memorial",
+      "status": "propuesto",
+      "coords": [
+        51.502,
+        -0.177
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "query": "Natural History Museum",
+      "status": "propuesto",
+      "coords": [
+        51.496,
+        -0.176
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-4",
+      "day": 3,
+      "name": "Victoria and Albert Museum",
+      "query": "Victoria and Albert Museum",
+      "status": "propuesto",
+      "coords": [
+        51.497,
+        -0.172
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-5",
+      "day": 3,
+      "name": "Harrods",
+      "query": "Harrods",
+      "status": "propuesto",
+      "coords": [
+        51.499,
+        -0.163
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-6",
+      "day": 3,
+      "name": "Hyde Park",
+      "query": "Hyde Park",
+      "status": "propuesto",
+      "coords": [
+        51.507,
+        -0.165
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-7",
+      "day": 3,
+      "name": "Chelsea",
+      "query": "Chelsea",
+      "status": "propuesto",
+      "coords": [
+        51.487,
+        -0.169
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-8",
+      "day": 3,
+      "name": "Belgravia",
+      "query": "Belgravia",
+      "status": "propuesto",
+      "coords": [
+        51.498,
+        -0.153
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-9",
+      "day": 3,
+      "name": "Mayfair",
+      "query": "Mayfair",
+      "status": "propuesto",
+      "coords": [
+        51.51,
+        -0.148
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-10",
+      "day": 3,
+      "name": "Piccadilly Circus",
+      "query": "Piccadilly Circus",
+      "status": "propuesto",
+      "coords": [
+        51.51,
+        -0.134
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-11",
+      "day": 3,
+      "name": "Trafalgar Square",
+      "query": "Trafalgar Square",
+      "status": "propuesto",
+      "coords": [
+        51.508,
+        -0.128
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-12",
+      "day": 3,
+      "name": "Downing Street",
+      "query": "Downing Street",
+      "status": "propuesto",
+      "coords": [
+        51.503,
+        -0.127
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-13",
+      "day": 3,
+      "name": "Westminster Abbey",
+      "query": "Westminster Abbey",
+      "status": "propuesto",
+      "coords": [
+        51.499,
+        -0.128
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-14",
+      "day": 3,
+      "name": "Big Ben",
+      "query": "Big Ben",
+      "status": "propuesto",
+      "coords": [
+        51.501,
+        -0.124
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d3-15",
+      "day": 3,
+      "name": "Buckingham Palace",
+      "query": "Buckingham Palace",
+      "status": "propuesto",
+      "coords": [
+        51.501,
+        -0.142
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-0",
+      "day": 4,
+      "name": "Londres",
+      "query": "Londres",
+      "status": "propuesto",
+      "coords": [
+        51.507,
+        -0.128
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-1",
+      "day": 4,
+      "name": "Bridge of Sighs Oxford",
+      "query": "Bridge of Sighs Oxford",
+      "status": "propuesto",
+      "coords": [
+        51.754,
+        -1.254
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-2",
+      "day": 4,
+      "name": "University Church of St Mary Oxford",
+      "query": "University Church of St Mary Oxford",
+      "status": "propuesto",
+      "coords": [
+        51.753,
+        -1.254
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-3",
+      "day": 4,
+      "name": "Cornmarket Street Oxford",
+      "query": "Cornmarket Street Oxford",
+      "status": "propuesto",
+      "coords": [
+        51.752,
+        -1.258
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-4",
+      "day": 4,
+      "name": "High Street Oxford",
+      "query": "High Street Oxford",
+      "status": "propuesto",
+      "coords": [
+        51.752,
+        -1.252
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-5",
+      "day": 4,
+      "name": "Windsor Castle",
+      "query": "Windsor Castle",
+      "status": "propuesto",
+      "coords": [
+        51.484,
+        -0.604
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d4-6",
+      "day": 4,
+      "name": "Londres",
+      "query": "Londres",
+      "status": "propuesto",
+      "coords": [
+        51.507,
+        -0.128
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d5-0",
+      "day": 5,
+      "name": "Londres",
+      "query": "Londres",
+      "status": "propuesto",
+      "coords": [
+        51.507,
+        -0.128
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d5-1",
+      "day": 5,
+      "name": "Folkestone Eurotunnel",
+      "query": "Folkestone Eurotunnel",
+      "status": "propuesto",
+      "coords": [
+        51.097,
+        1.12
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d5-2",
+      "day": 5,
+      "name": "Coquelles Eurotunnel",
+      "query": "Coquelles Eurotunnel",
+      "status": "propuesto",
+      "coords": [
+        50.936,
+        1.813
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d5-3",
+      "day": 5,
+      "name": "Brujas Markt",
+      "query": "Brujas Markt",
+      "status": "propuesto",
+      "coords": [
+        51.209,
+        3.224
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-0",
+      "day": 6,
+      "name": "Brujas",
+      "query": "Brujas",
+      "status": "propuesto",
+      "coords": [
+        51.209,
+        3.224
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-1",
+      "day": 6,
+      "name": "Sablon Bruselas",
+      "query": "Sablon Bruselas",
+      "status": "propuesto",
+      "coords": [
+        50.84,
+        4.355
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-2",
+      "day": 6,
+      "name": "Palacio de Justicia Bruselas",
+      "query": "Palacio de Justicia Bruselas",
+      "status": "propuesto",
+      "coords": [
+        50.837,
+        4.352
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-3",
+      "day": 6,
+      "name": "Parlamento Europeo Bruselas",
+      "query": "Parlamento Europeo Bruselas",
+      "status": "propuesto",
+      "coords": [
+        50.838,
+        4.375
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-4",
+      "day": 6,
+      "name": "Atomium",
+      "query": "Atomium",
+      "status": "propuesto",
+      "coords": [
+        50.895,
+        4.341
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-5",
+      "day": 6,
+      "name": "Parque del Cincuentenario",
+      "query": "Parque del Cincuentenario",
+      "status": "propuesto",
+      "coords": [
+        50.841,
+        4.393
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-6",
+      "day": 6,
+      "name": "Laeken Bruselas",
+      "query": "Laeken Bruselas",
+      "status": "propuesto",
+      "coords": [
+        50.884,
+        4.356
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-7",
+      "day": 6,
+      "name": "Plaza de España Bruselas",
+      "query": "Plaza de España Bruselas",
+      "status": "propuesto",
+      "coords": [
+        50.847,
+        4.355
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-8",
+      "day": 6,
+      "name": "Manneken Pis",
+      "query": "Manneken Pis",
+      "status": "propuesto",
+      "coords": [
+        50.845,
+        4.35
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-9",
+      "day": 6,
+      "name": "Grand Place",
+      "query": "Grand Place",
+      "status": "propuesto",
+      "coords": [
+        50.847,
+        4.352
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-10",
+      "day": 6,
+      "name": "Palacio de la Paz La Haya",
+      "query": "Palacio de la Paz La Haya",
+      "status": "propuesto",
+      "coords": [
+        52.086,
+        4.295
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-11",
+      "day": 6,
+      "name": "Binnenhof La Haya",
+      "query": "Binnenhof La Haya",
+      "status": "propuesto",
+      "coords": [
+        52.079,
+        4.313
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-12",
+      "day": 6,
+      "name": "Palacio Noordeinde",
+      "query": "Palacio Noordeinde",
+      "status": "propuesto",
+      "coords": [
+        52.08,
+        4.306
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d6-13",
+      "day": 6,
+      "name": "Ámsterdam",
+      "query": "Ámsterdam",
+      "status": "propuesto",
+      "coords": [
+        52.37,
+        4.895
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-0",
+      "day": 7,
+      "name": "Riekermolen Ámsterdam",
+      "query": "Riekermolen Ámsterdam",
+      "status": "propuesto",
+      "coords": [
+        52.326,
+        4.893
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-1",
+      "day": 7,
+      "name": "RAI Amsterdam",
+      "query": "RAI Amsterdam",
+      "status": "propuesto",
+      "coords": [
+        52.341,
+        4.89
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-2",
+      "day": 7,
+      "name": "Museumplein",
+      "query": "Museumplein",
+      "status": "propuesto",
+      "coords": [
+        52.357,
+        4.881
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-3",
+      "day": 7,
+      "name": "Rijksmuseum",
+      "query": "Rijksmuseum",
+      "status": "propuesto",
+      "coords": [
+        52.36,
+        4.885
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-4",
+      "day": 7,
+      "name": "Stedelijk Museum",
+      "query": "Stedelijk Museum",
+      "status": "propuesto",
+      "coords": [
+        52.358,
+        4.879
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-5",
+      "day": 7,
+      "name": "Van Gogh Museum",
+      "query": "Van Gogh Museum",
+      "status": "propuesto",
+      "coords": [
+        52.358,
+        4.881
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-6",
+      "day": 7,
+      "name": "Leidseplein",
+      "query": "Leidseplein",
+      "status": "propuesto",
+      "coords": [
+        52.364,
+        4.882
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-7",
+      "day": 7,
+      "name": "Heineken Experience",
+      "query": "Heineken Experience",
+      "status": "propuesto",
+      "coords": [
+        52.358,
+        4.891
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-8",
+      "day": 7,
+      "name": "Holocaust Names Monument",
+      "query": "Holocaust Names Monument",
+      "status": "propuesto",
+      "coords": [
+        52.365,
+        4.904
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-9",
+      "day": 7,
+      "name": "Sinagoga Portuguesa Ámsterdam",
+      "query": "Sinagoga Portuguesa Ámsterdam",
+      "status": "propuesto",
+      "coords": [
+        52.367,
+        4.905
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-10",
+      "day": 7,
+      "name": "Waterlooplein",
+      "query": "Waterlooplein",
+      "status": "propuesto",
+      "coords": [
+        52.368,
+        4.901
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-11",
+      "day": 7,
+      "name": "NEMO",
+      "query": "NEMO",
+      "status": "propuesto",
+      "coords": [
+        52.374,
+        4.912
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d7-12",
+      "day": 7,
+      "name": "Museo Marítimo Ámsterdam",
+      "query": "Museo Marítimo Ámsterdam",
+      "status": "propuesto",
+      "coords": [
+        52.372,
+        4.914
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d8-0",
+      "day": 8,
+      "name": "Ámsterdam",
+      "query": "Ámsterdam",
+      "status": "propuesto",
+      "coords": [
+        52.37,
+        4.895
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d8-1",
+      "day": 8,
+      "name": "Catedral de Colonia",
+      "query": "Catedral de Colonia",
+      "status": "propuesto",
+      "coords": [
+        50.941,
+        6.958
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d8-2",
+      "day": 8,
+      "name": "Boppard",
+      "query": "Boppard",
+      "status": "propuesto",
+      "coords": [
+        50.23,
+        7.59
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d8-3",
+      "day": 8,
+      "name": "St Goar",
+      "query": "St Goar",
+      "status": "propuesto",
+      "coords": [
+        50.15,
+        7.71
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d8-4",
+      "day": 8,
+      "name": "Römerberg Frankfurt",
+      "query": "Römerberg Frankfurt",
+      "status": "propuesto",
+      "coords": [
+        50.11,
+        8.682
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d9-0",
+      "day": 9,
+      "name": "Frankfurt",
+      "query": "Frankfurt",
+      "status": "propuesto",
+      "coords": [
+        50.11,
+        8.682
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d9-1",
+      "day": 9,
+      "name": "Verdún región",
+      "query": "Verdún región",
+      "status": "propuesto",
+      "coords": [
+        49.16,
+        5.38
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d9-2",
+      "day": 9,
+      "name": "Catedral de Reims",
+      "query": "Catedral de Reims",
+      "status": "propuesto",
+      "coords": [
+        49.254,
+        4.034
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d9-3",
+      "day": 9,
+      "name": "París",
+      "query": "París",
+      "status": "propuesto",
+      "coords": [
+        48.856,
+        2.352
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d10-0",
+      "day": 10,
+      "name": "Place de la Concorde",
+      "query": "Place de la Concorde",
+      "status": "propuesto",
+      "coords": [
+        48.866,
+        2.321
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d10-1",
+      "day": 10,
+      "name": "Opéra Garnier",
+      "query": "Opéra Garnier",
+      "status": "propuesto",
+      "coords": [
+        48.872,
+        2.331
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d10-2",
+      "day": 10,
+      "name": "Champs Élysées",
+      "query": "Champs Élysées",
+      "status": "propuesto",
+      "coords": [
+        48.87,
+        2.307
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d10-3",
+      "day": 10,
+      "name": "Arc de Triomphe",
+      "query": "Arc de Triomphe",
+      "status": "propuesto",
+      "coords": [
+        48.874,
+        2.295
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d10-4",
+      "day": 10,
+      "name": "Saint Germain des Prés",
+      "query": "Saint Germain des Prés",
+      "status": "propuesto",
+      "coords": [
+        48.854,
+        2.334
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d10-5",
+      "day": 10,
+      "name": "Grands Boulevards París",
+      "query": "Grands Boulevards París",
+      "status": "propuesto",
+      "coords": [
+        48.871,
+        2.347
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d11-0",
+      "day": 11,
+      "name": "París",
+      "query": "París",
+      "status": "propuesto",
+      "coords": [
+        48.856,
+        2.352
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d11-1",
+      "day": 11,
+      "name": "Palacio de Versalles",
+      "query": "Palacio de Versalles",
+      "status": "propuesto",
+      "coords": [
+        48.805,
+        2.12
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d11-2",
+      "day": 11,
+      "name": "Jardines de Versalles",
+      "query": "Jardines de Versalles",
+      "status": "propuesto",
+      "coords": [
+        48.807,
+        2.11
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d11-3",
+      "day": 11,
+      "name": "París",
+      "query": "París",
+      "status": "propuesto",
+      "coords": [
+        48.856,
+        2.352
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d12-0",
+      "day": 12,
+      "name": "París",
+      "query": "París",
+      "status": "propuesto",
+      "coords": [
+        48.856,
+        2.352
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d12-1",
+      "day": 12,
+      "name": "Aeropuerto Charles de Gaulle",
+      "query": "Aeropuerto Charles de Gaulle",
+      "status": "propuesto",
+      "coords": [
+        49.01,
+        2.55
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d12-2",
+      "day": 12,
+      "name": "Aeropuerto Ginebra",
+      "query": "Aeropuerto Ginebra",
+      "status": "propuesto",
+      "coords": [
+        46.238,
+        6.109
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d12-3",
+      "day": 12,
+      "name": "Heathrow",
+      "query": "Heathrow",
+      "status": "propuesto",
+      "coords": [
+        51.47,
+        -0.454
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d13-0",
+      "day": 13,
+      "name": "Aeropuerto El Dorado Bogotá",
+      "query": "Aeropuerto El Dorado Bogotá",
+      "status": "propuesto",
+      "coords": [
+        4.7016,
+        -74.1469
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "id": "d13-1",
+      "day": 13,
+      "name": "Aeropuerto La Aurora Guatemala",
+      "query": "Aeropuerto La Aurora Guatemala",
+      "status": "propuesto",
+      "coords": [
+        14.5833,
+        -90.5275
+      ],
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
     }
   ],
   "segments": [
@@ -103,6 +1063,686 @@
       "status": "estimado",
       "duration": null,
       "distance": null
+    },
+    {
+      "id": "s3-1",
+      "day": 3,
+      "from": "d3-0",
+      "to": "d3-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-2",
+      "day": 3,
+      "from": "d3-1",
+      "to": "d3-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-3",
+      "day": 3,
+      "from": "d3-2",
+      "to": "d3-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-4",
+      "day": 3,
+      "from": "d3-3",
+      "to": "d3-4",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-5",
+      "day": 3,
+      "from": "d3-4",
+      "to": "d3-5",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-6",
+      "day": 3,
+      "from": "d3-5",
+      "to": "d3-6",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-7",
+      "day": 3,
+      "from": "d3-6",
+      "to": "d3-7",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-8",
+      "day": 3,
+      "from": "d3-7",
+      "to": "d3-8",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-9",
+      "day": 3,
+      "from": "d3-8",
+      "to": "d3-9",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-10",
+      "day": 3,
+      "from": "d3-9",
+      "to": "d3-10",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-11",
+      "day": 3,
+      "from": "d3-10",
+      "to": "d3-11",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-12",
+      "day": 3,
+      "from": "d3-11",
+      "to": "d3-12",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-13",
+      "day": 3,
+      "from": "d3-12",
+      "to": "d3-13",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-14",
+      "day": 3,
+      "from": "d3-13",
+      "to": "d3-14",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s3-15",
+      "day": 3,
+      "from": "d3-14",
+      "to": "d3-15",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s4-1",
+      "day": 4,
+      "from": "d4-0",
+      "to": "d4-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s4-2",
+      "day": 4,
+      "from": "d4-1",
+      "to": "d4-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s4-3",
+      "day": 4,
+      "from": "d4-2",
+      "to": "d4-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s4-4",
+      "day": 4,
+      "from": "d4-3",
+      "to": "d4-4",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s4-5",
+      "day": 4,
+      "from": "d4-4",
+      "to": "d4-5",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s4-6",
+      "day": 4,
+      "from": "d4-5",
+      "to": "d4-6",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s5-1",
+      "day": 5,
+      "from": "d5-0",
+      "to": "d5-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s5-2",
+      "day": 5,
+      "from": "d5-1",
+      "to": "d5-2",
+      "mode": "shuttle",
+      "status": "propuesto",
+      "distance": null,
+      "duration": "35 min de travesía"
+    },
+    {
+      "id": "s5-3",
+      "day": 5,
+      "from": "d5-2",
+      "to": "d5-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-1",
+      "day": 6,
+      "from": "d6-0",
+      "to": "d6-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-2",
+      "day": 6,
+      "from": "d6-1",
+      "to": "d6-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-3",
+      "day": 6,
+      "from": "d6-2",
+      "to": "d6-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-4",
+      "day": 6,
+      "from": "d6-3",
+      "to": "d6-4",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-5",
+      "day": 6,
+      "from": "d6-4",
+      "to": "d6-5",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-6",
+      "day": 6,
+      "from": "d6-5",
+      "to": "d6-6",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-7",
+      "day": 6,
+      "from": "d6-6",
+      "to": "d6-7",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-8",
+      "day": 6,
+      "from": "d6-7",
+      "to": "d6-8",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-9",
+      "day": 6,
+      "from": "d6-8",
+      "to": "d6-9",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-10",
+      "day": 6,
+      "from": "d6-9",
+      "to": "d6-10",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-11",
+      "day": 6,
+      "from": "d6-10",
+      "to": "d6-11",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-12",
+      "day": 6,
+      "from": "d6-11",
+      "to": "d6-12",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s6-13",
+      "day": 6,
+      "from": "d6-12",
+      "to": "d6-13",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-1",
+      "day": 7,
+      "from": "d7-0",
+      "to": "d7-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-2",
+      "day": 7,
+      "from": "d7-1",
+      "to": "d7-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-3",
+      "day": 7,
+      "from": "d7-2",
+      "to": "d7-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-4",
+      "day": 7,
+      "from": "d7-3",
+      "to": "d7-4",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-5",
+      "day": 7,
+      "from": "d7-4",
+      "to": "d7-5",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-6",
+      "day": 7,
+      "from": "d7-5",
+      "to": "d7-6",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-7",
+      "day": 7,
+      "from": "d7-6",
+      "to": "d7-7",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-8",
+      "day": 7,
+      "from": "d7-7",
+      "to": "d7-8",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-9",
+      "day": 7,
+      "from": "d7-8",
+      "to": "d7-9",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-10",
+      "day": 7,
+      "from": "d7-9",
+      "to": "d7-10",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-11",
+      "day": 7,
+      "from": "d7-10",
+      "to": "d7-11",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s7-12",
+      "day": 7,
+      "from": "d7-11",
+      "to": "d7-12",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s8-1",
+      "day": 8,
+      "from": "d8-0",
+      "to": "d8-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s8-2",
+      "day": 8,
+      "from": "d8-1",
+      "to": "d8-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s8-3",
+      "day": 8,
+      "from": "d8-2",
+      "to": "d8-3",
+      "mode": "boat",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s8-4",
+      "day": 8,
+      "from": "d8-3",
+      "to": "d8-4",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s9-1",
+      "day": 9,
+      "from": "d9-0",
+      "to": "d9-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s9-2",
+      "day": 9,
+      "from": "d9-1",
+      "to": "d9-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s9-3",
+      "day": 9,
+      "from": "d9-2",
+      "to": "d9-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s10-1",
+      "day": 10,
+      "from": "d10-0",
+      "to": "d10-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s10-2",
+      "day": 10,
+      "from": "d10-1",
+      "to": "d10-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s10-3",
+      "day": 10,
+      "from": "d10-2",
+      "to": "d10-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s10-4",
+      "day": 10,
+      "from": "d10-3",
+      "to": "d10-4",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s10-5",
+      "day": 10,
+      "from": "d10-4",
+      "to": "d10-5",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s11-1",
+      "day": 11,
+      "from": "d11-0",
+      "to": "d11-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s11-2",
+      "day": 11,
+      "from": "d11-1",
+      "to": "d11-2",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s11-3",
+      "day": 11,
+      "from": "d11-2",
+      "to": "d11-3",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s12-1",
+      "day": 12,
+      "from": "d12-0",
+      "to": "d12-1",
+      "mode": "driving",
+      "status": "propuesto",
+      "distance": null,
+      "duration": null
+    },
+    {
+      "id": "s12-2",
+      "day": 12,
+      "from": "d12-1",
+      "to": "d12-2",
+      "mode": "flight",
+      "status": "propuesto",
+      "distance": null,
+      "duration": "1 h 15 min"
+    },
+    {
+      "id": "s12-3",
+      "day": 12,
+      "from": "d12-2",
+      "to": "d12-3",
+      "mode": "flight",
+      "status": "propuesto",
+      "distance": null,
+      "duration": "1 h 50 min"
+    },
+    {
+      "id": "s13-1",
+      "day": 13,
+      "from": "d13-0",
+      "to": "d13-1",
+      "mode": "flight",
+      "status": "propuesto",
+      "distance": null,
+      "duration": "3 h 25 min"
     }
   ],
   "alternatives": [
