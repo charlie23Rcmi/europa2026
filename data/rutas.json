@@ -1011,6 +1011,321 @@
         -90.5275
       ],
       "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+    },
+    {
+      "day": 5,
+      "id": "dover",
+      "name": "Puerto de Dover, Reino Unido",
+      "query": "Puerto de Dover, Reino Unido",
+      "coords": [
+        51.126,
+        1.333
+      ],
+      "status": "alternativo",
+      "note": "Alternativa de ferry según operador"
+    },
+    {
+      "day": 5,
+      "id": "calais",
+      "name": "Puerto de Calais, Francia",
+      "query": "Puerto de Calais, Francia",
+      "coords": [
+        50.966,
+        1.85
+      ],
+      "status": "alternativo",
+      "note": "Alternativa de ferry según operador"
+    },
+    {
+      "day": 5,
+      "id": "ibis-brugge",
+      "name": "Ibis Styles Brugge Centrum",
+      "query": "Ibis Styles Brugge Centrum",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 5,
+      "id": "green-brugge",
+      "name": "Green Park Hotel Brugge",
+      "query": "Green Park Hotel Brugge",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 5,
+      "id": "brussels-hotel",
+      "name": "Bruselas — hotel pendiente",
+      "query": "Bruselas — hotel pendiente",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 6,
+      "id": "corendon",
+      "name": "Corendon Plaza Amsterdam Schiphol Airport",
+      "query": "Corendon Plaza Amsterdam Schiphol Airport",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 6,
+      "id": "ibis-schiphol",
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "query": "Ibis Schiphol Amsterdam Airport",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 8,
+      "id": "novotel",
+      "name": "Novotel Frankfurt City",
+      "query": "Novotel Frankfurt City",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 8,
+      "id": "messe",
+      "name": "Frankfurt Messe affiliated by Meliá",
+      "query": "Frankfurt Messe affiliated by Meliá",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 8,
+      "id": "mercure",
+      "name": "Mercure Frankfurt Langen Airport",
+      "query": "Mercure Frankfurt Langen Airport",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 9,
+      "id": "ibis-nanterre",
+      "name": "Ibis Nanterre",
+      "query": "Ibis Nanterre",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 9,
+      "id": "ibis-defense",
+      "name": "Ibis Paris La Défense Courbevoie",
+      "query": "Ibis Paris La Défense Courbevoie",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 9,
+      "id": "bb-nanterre",
+      "name": "B&B Nanterre Rueil Malmaison",
+      "query": "B&B Nanterre Rueil Malmaison",
+      "coords": null,
+      "status": "alternativo",
+      "note": "Hotel previsto; coordenadas y asignación pendientes."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-0",
+      "name": "British Museum",
+      "query": "British Museum",
+      "coords": [
+        51.519,
+        -0.127
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-1",
+      "name": "Covent Garden",
+      "query": "Covent Garden",
+      "coords": [
+        51.512,
+        -0.124
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-2",
+      "name": "Soho Londres",
+      "query": "Soho Londres",
+      "coords": [
+        51.514,
+        -0.133
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-3",
+      "name": "Leicester Square",
+      "query": "Leicester Square",
+      "coords": [
+        51.51,
+        -0.13
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-4",
+      "name": "Tower of London",
+      "query": "Tower of London",
+      "coords": [
+        51.508,
+        -0.076
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-5",
+      "name": "Tower Bridge",
+      "query": "Tower Bridge",
+      "coords": [
+        51.505,
+        -0.075
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 3,
+      "id": "opt-3-6",
+      "name": "St Paul's Cathedral",
+      "query": "St Paul's Cathedral",
+      "coords": [
+        51.514,
+        -0.098
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 5,
+      "id": "opt-5-0",
+      "name": "Basílica de la Santa Sangre Brujas",
+      "query": "Basílica de la Santa Sangre Brujas",
+      "coords": [
+        51.208,
+        3.226
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 5,
+      "id": "opt-5-1",
+      "name": "Burg Brujas",
+      "query": "Burg Brujas",
+      "coords": [
+        51.208,
+        3.226
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 5,
+      "id": "opt-5-2",
+      "name": "Puente de San Bonifacio Brujas",
+      "query": "Puente de San Bonifacio Brujas",
+      "coords": [
+        51.205,
+        3.225
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 7,
+      "id": "opt-7-0",
+      "name": "Marken Países Bajos",
+      "query": "Marken Países Bajos",
+      "coords": [
+        52.458,
+        5.107
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 7,
+      "id": "opt-7-1",
+      "name": "Volendam Países Bajos",
+      "query": "Volendam Países Bajos",
+      "coords": [
+        52.495,
+        5.075
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 10,
+      "id": "opt-10-0",
+      "name": "Bateaux Mouches París",
+      "query": "Bateaux Mouches París",
+      "coords": [
+        48.864,
+        2.306
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 10,
+      "id": "opt-10-1",
+      "name": "Barrio Latino París",
+      "query": "Barrio Latino París",
+      "coords": [
+        48.849,
+        2.346
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 11,
+      "id": "opt-11-0",
+      "name": "Montmartre París",
+      "query": "Montmartre París",
+      "coords": [
+        48.887,
+        2.34
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+    },
+    {
+      "day": 11,
+      "id": "opt-11-1",
+      "name": "Sacré-Cœur París",
+      "query": "Sacré-Cœur París",
+      "coords": [
+        48.886,
+        2.343
+      ],
+      "status": "alternativo",
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
     }
   ],
   "segments": [
@@ -1743,6 +2058,146 @@
       "status": "propuesto",
       "distance": null,
       "duration": "3 h 25 min"
+    },
+    {
+      "day": 5,
+      "id": "d5-dover",
+      "from": "d5-0",
+      "to": "dover",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 5,
+      "id": "d5-ferry",
+      "from": "dover",
+      "to": "calais",
+      "mode": "ferry",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 5,
+      "id": "d5-calais",
+      "from": "calais",
+      "to": "d5-3",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 5,
+      "id": "to-ibis-brugge",
+      "from": "d5-3",
+      "to": "ibis-brugge",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 5,
+      "id": "to-green-brugge",
+      "from": "d5-3",
+      "to": "green-brugge",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 5,
+      "id": "to-brussels-hotel",
+      "from": "d5-3",
+      "to": "brussels-hotel",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 6,
+      "id": "to-corendon",
+      "from": "d6-13",
+      "to": "corendon",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 6,
+      "id": "to-ibis-schiphol",
+      "from": "d6-13",
+      "to": "ibis-schiphol",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 8,
+      "id": "to-novotel",
+      "from": "d8-4",
+      "to": "novotel",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 8,
+      "id": "to-messe",
+      "from": "d8-4",
+      "to": "messe",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 8,
+      "id": "to-mercure",
+      "from": "d8-4",
+      "to": "mercure",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 9,
+      "id": "to-ibis-nanterre",
+      "from": "d9-3",
+      "to": "ibis-nanterre",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 9,
+      "id": "to-ibis-defense",
+      "from": "d9-3",
+      "to": "ibis-defense",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
+    },
+    {
+      "day": 9,
+      "id": "to-bb-nanterre",
+      "from": "d9-3",
+      "to": "bb-nanterre",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
     }
   ],
   "alternatives": [
@@ -1761,6 +2216,111 @@
           "id": "pp-royal",
           "pointId": "pp-royal",
           "segmentId": "lhr-pp"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "id": "channel-crossing",
+      "title": "Cruce del canal de la Mancha",
+      "status": "alternativo",
+      "options": [
+        {
+          "id": "shuttle",
+          "pointId": "d5-1",
+          "segmentId": "s5-2"
+        },
+        {
+          "id": "ferry",
+          "pointId": "dover",
+          "segmentId": "d5-ferry"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "id": "brujas-hotel",
+      "title": "Alojamiento previsto — operador",
+      "status": "alternativo",
+      "options": [
+        {
+          "id": "ibis-brugge",
+          "pointId": "ibis-brugge",
+          "segmentId": "to-ibis-brugge"
+        },
+        {
+          "id": "green-brugge",
+          "pointId": "green-brugge",
+          "segmentId": "to-green-brugge"
+        },
+        {
+          "id": "brussels-hotel",
+          "pointId": "brussels-hotel",
+          "segmentId": "to-brussels-hotel"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "id": "amsterdam-hotel",
+      "title": "Alojamiento previsto — operador",
+      "status": "alternativo",
+      "options": [
+        {
+          "id": "corendon",
+          "pointId": "corendon",
+          "segmentId": "to-corendon"
+        },
+        {
+          "id": "ibis-schiphol",
+          "pointId": "ibis-schiphol",
+          "segmentId": "to-ibis-schiphol"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "id": "frankfurt-hotel",
+      "title": "Alojamiento previsto — operador",
+      "status": "alternativo",
+      "options": [
+        {
+          "id": "novotel",
+          "pointId": "novotel",
+          "segmentId": "to-novotel"
+        },
+        {
+          "id": "messe",
+          "pointId": "messe",
+          "segmentId": "to-messe"
+        },
+        {
+          "id": "mercure",
+          "pointId": "mercure",
+          "segmentId": "to-mercure"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "id": "paris-hotel",
+      "title": "Alojamiento previsto — operador",
+      "status": "alternativo",
+      "options": [
+        {
+          "id": "ibis-nanterre",
+          "pointId": "ibis-nanterre",
+          "segmentId": "to-ibis-nanterre"
+        },
+        {
+          "id": "ibis-defense",
+          "pointId": "ibis-defense",
+          "segmentId": "to-ibis-defense"
+        },
+        {
+          "id": "bb-nanterre",
+          "pointId": "bb-nanterre",
+          "segmentId": "to-bb-nanterre"
         }
       ]
     }
