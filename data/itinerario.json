@@ -1,4 +1,223 @@
 {
   "schemaVersion": 1,
-  "days": []
+  "visibility": "public",
+  "note": "Programa referencial del operador, no confirmación de reservas ni horarios personales. Fechas privadas omitidas.",
+  "days": [
+    {
+      "id": "dia-01",
+      "day": 1,
+      "date": null,
+      "city": "Salida internacional",
+      "summary": "Traslado aéreo sugerido; reserva no verificada.",
+      "status": "propuesto",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 1,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-02",
+      "day": 2,
+      "date": null,
+      "city": "Londres",
+      "summary": "Llegada y traslado al alojamiento.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 2,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-03",
+      "day": 3,
+      "date": null,
+      "city": "Londres",
+      "summary": "Panorámica: South Kensington, Westminster y Buckingham. Opcionales: Museo Británico y Covent Garden; Londres nocturna.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 3,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-04",
+      "day": 4,
+      "date": null,
+      "city": "Londres",
+      "summary": "Día libre; excursión opcional Oxford y Windsor.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 3,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-05",
+      "day": 5,
+      "date": null,
+      "city": "Londres – Brujas",
+      "summary": "Cruce del canal; tarde libre. Opcional: canales de Brujas. Alternativa de alojamiento en Bruselas.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 3,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-06",
+      "day": 6,
+      "date": null,
+      "city": "Brujas – Bruselas – La Haya – Ámsterdam",
+      "summary": "Panorámica de Bruselas y tiempo libre en La Haya.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 4,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-07",
+      "day": 7,
+      "date": null,
+      "city": "Ámsterdam",
+      "summary": "Panorámica y tiempo libre; opcionales: canales, Marken y Volendam.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 4,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-08",
+      "day": 8,
+      "date": null,
+      "city": "Ámsterdam – Colonia – Rin – Frankfurt",
+      "summary": "Tiempo libre en Colonia, crucero por el Rin y tiempo libre en Frankfurt.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 5,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-09",
+      "day": 9,
+      "date": null,
+      "city": "Frankfurt – Reims – París",
+      "summary": "Tiempo libre en Reims; opcional: Iluminaciones de París.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 5,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-10",
+      "day": 10,
+      "date": null,
+      "city": "París",
+      "summary": "Panorámica; opcional: Sena y Barrio Latino.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 5,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-11",
+      "day": 11,
+      "date": null,
+      "city": "París",
+      "summary": "Día libre; opcionales: Versalles y Montmartre.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 5,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    },
+    {
+      "id": "dia-12",
+      "day": 12,
+      "date": null,
+      "city": "París – ciudad de origen",
+      "summary": "Fin del tour y traslado al aeropuerto; vuelo no verificado.",
+      "status": "verificado",
+      "sourceIds": [
+        "tour-pdf"
+      ],
+      "sourcePage": 6,
+      "updatedAt": "2026-12-01",
+      "pointIds": [],
+      "hotelIds": [],
+      "activityIds": [],
+      "segmentIds": [],
+      "alertIds": []
+    }
+  ]
 }
