@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "statuses": [
+    "confirmado",
+    "verificado",
+    "estimado",
+    "ambiguo",
+    "no especificado",
+    "propuesto",
+    "descartado"
+  ],
+  "recordFields": [
+    "id",
+    "status",
+    "sourceIds",
+    "updatedAt",
+    "alertIds"
+  ],
+  "pointFields": [
+    "name",
+    "address",
+    "latitude",
+    "longitude",
+    "arrival",
+    "departure",
+    "visitType",
+    "canDisembark",
+    "cost",
+    "mapsUrl",
+    "notes"
+  ],
+  "segmentFields": [
+    "fromId",
+    "toId",
+    "mode",
+    "distanceKm",
+    "durationMinutes",
+    "mapsUrl",
+    "alternativeGroupId"
+  ],
+  "dayFields": [
+    "date",
+    "country",
+    "city",
+    "summary",
+    "pointIds",
+    "hotelIds",
+    "activityIds",
+    "segmentIds"
+  ],
+  "privacy": "No publicar datos personales, reservas ni documentos privados."
+}
