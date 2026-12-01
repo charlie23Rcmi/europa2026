@@ -1,4 +1,40 @@
 {
   "schemaVersion": 1,
-  "alerts": []
+  "alerts": [
+    {
+      "id": "a01",
+      "day": 1,
+      "text": "Números de vuelo provisionales; pendientes boletos."
+    },
+    {
+      "id": "a02",
+      "day": 2,
+      "text": "Hotel y aeropuerto exacto pendientes de documentación."
+    },
+    {
+      "id": "a03",
+      "day": 3,
+      "text": "Panorámica no garantiza bajadas en todos los puntos."
+    },
+    {
+      "id": "a05",
+      "day": 5,
+      "text": "Cruce y alojamiento alternativos según operador."
+    },
+    {
+      "id": "a06",
+      "day": 6,
+      "text": "Navidad: horarios y aperturas pendientes de verificar."
+    },
+    {
+      "id": "a12",
+      "day": 12,
+      "text": "Conexiones Swiss/Avianca y traslado al aeropuerto pendientes de confirmar."
+    },
+    {
+      "id": "a13",
+      "day": 13,
+      "text": "AV121: llegada original 03:25; referencia provisional 03:35 (+10 min), no verificada en tiempo real. Llegada final 13:05 interpretada de 1305 AM."
+    }
+  ]
 }
