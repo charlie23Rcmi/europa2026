@@ -11,7 +11,8 @@
       "coords": [
         51.47,
         -0.454
-      ]
+      ],
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "hi-west",
@@ -22,7 +23,8 @@
       "coords": [
         51.523,
         -0.26
-      ]
+      ],
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "pp-royal",
@@ -33,7 +35,8 @@
       "coords": [
         51.527,
         -0.284
-      ]
+      ],
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "gua-start",
@@ -47,14 +50,16 @@
       "day": 1,
       "name": "B — Aeropuerto Internacional La Aurora",
       "query": "Aeropuerto Internacional La Aurora, Guatemala",
-      "status": "documentado"
+      "status": "documentado",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "bog",
       "day": 1,
       "name": "C — Aeropuerto Internacional El Dorado",
       "query": "Aeropuerto Internacional El Dorado, Bogotá, Colombia",
-      "status": "documentado"
+      "status": "documentado",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "guadeloupe",
@@ -62,955 +67,1038 @@
       "name": "D — Guadalupe",
       "query": "Guadeloupe, France",
       "status": "estimado",
-      "note": "Referencia visual de cierre del día; no es escala ni posición real del avión."
+      "note": "Referencia visual de cierre del día; no es escala ni posición real del avión.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-0",
       "day": 3,
       "name": "South Kensington",
-      "query": "South Kensington",
+      "query": "South Kensington, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.494,
         -0.174
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-1",
       "day": 3,
       "name": "Royal Albert Hall",
-      "query": "Royal Albert Hall",
+      "query": "Royal Albert Hall, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.501,
         -0.178
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-2",
       "day": 3,
       "name": "Albert Memorial",
-      "query": "Albert Memorial",
+      "query": "Albert Memorial, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.502,
         -0.177
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-3",
       "day": 3,
       "name": "Natural History Museum",
-      "query": "Natural History Museum",
+      "query": "Natural History Museum, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.496,
         -0.176
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-4",
       "day": 3,
       "name": "Victoria and Albert Museum",
-      "query": "Victoria and Albert Museum",
+      "query": "Victoria and Albert Museum, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.497,
         -0.172
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-5",
       "day": 3,
       "name": "Harrods",
-      "query": "Harrods",
+      "query": "Harrods, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.499,
         -0.163
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-6",
       "day": 3,
       "name": "Hyde Park",
-      "query": "Hyde Park",
+      "query": "Hyde Park, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.507,
         -0.165
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-7",
       "day": 3,
       "name": "Chelsea",
-      "query": "Chelsea",
+      "query": "Chelsea, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.487,
         -0.169
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-8",
       "day": 3,
       "name": "Belgravia",
-      "query": "Belgravia",
+      "query": "Belgravia, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.498,
         -0.153
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-9",
       "day": 3,
       "name": "Mayfair",
-      "query": "Mayfair",
+      "query": "Mayfair, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.51,
         -0.148
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-10",
       "day": 3,
       "name": "Piccadilly Circus",
-      "query": "Piccadilly Circus",
+      "query": "Piccadilly Circus, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.51,
         -0.134
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-11",
       "day": 3,
       "name": "Trafalgar Square",
-      "query": "Trafalgar Square",
+      "query": "Trafalgar Square, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.508,
         -0.128
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-12",
       "day": 3,
       "name": "Downing Street",
-      "query": "Downing Street",
+      "query": "Downing Street, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.503,
         -0.127
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-13",
       "day": 3,
       "name": "Westminster Abbey",
-      "query": "Westminster Abbey",
+      "query": "Westminster Abbey, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.499,
         -0.128
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-14",
       "day": 3,
       "name": "Big Ben",
-      "query": "Big Ben",
+      "query": "Big Ben, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.501,
         -0.124
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d3-15",
       "day": 3,
       "name": "Buckingham Palace",
-      "query": "Buckingham Palace",
+      "query": "Buckingham Palace, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.501,
         -0.142
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-0",
       "day": 4,
       "name": "Londres",
-      "query": "Londres",
+      "query": "Londres, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.507,
         -0.128
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-1",
       "day": 4,
       "name": "Bridge of Sighs Oxford",
-      "query": "Bridge of Sighs Oxford",
+      "query": "Bridge of Sighs Oxford, Oxford, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.754,
         -1.254
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-2",
       "day": 4,
       "name": "University Church of St Mary Oxford",
-      "query": "University Church of St Mary Oxford",
+      "query": "University Church of St Mary Oxford, Oxford, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.753,
         -1.254
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-3",
       "day": 4,
       "name": "Cornmarket Street Oxford",
-      "query": "Cornmarket Street Oxford",
+      "query": "Cornmarket Street Oxford, Oxford, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.752,
         -1.258
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-4",
       "day": 4,
       "name": "High Street Oxford",
-      "query": "High Street Oxford",
+      "query": "High Street Oxford, Oxford, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.752,
         -1.252
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-5",
       "day": 4,
       "name": "Windsor Castle",
-      "query": "Windsor Castle",
+      "query": "Windsor Castle, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.484,
         -0.604
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d4-6",
       "day": 4,
       "name": "Londres",
-      "query": "Londres",
+      "query": "Londres, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.507,
         -0.128
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d5-0",
       "day": 5,
       "name": "Londres",
-      "query": "Londres",
+      "query": "Londres, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.507,
         -0.128
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d5-1",
       "day": 5,
       "name": "Folkestone Eurotunnel",
-      "query": "Folkestone Eurotunnel",
+      "query": "Folkestone Eurotunnel, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.097,
         1.12
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d5-2",
       "day": 5,
       "name": "Coquelles Eurotunnel",
-      "query": "Coquelles Eurotunnel",
+      "query": "Coquelles Eurotunnel, Coquelles, France",
       "status": "propuesto",
       "coords": [
         50.936,
         1.813
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d5-3",
       "day": 5,
       "name": "Brujas Markt",
-      "query": "Brujas Markt",
+      "query": "Brujas Markt, Belgium",
       "status": "propuesto",
       "coords": [
         51.209,
         3.224
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-0",
       "day": 6,
       "name": "Brujas",
-      "query": "Brujas",
+      "query": "Brujas, Belgium",
       "status": "propuesto",
       "coords": [
         51.209,
         3.224
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-1",
       "day": 6,
       "name": "Sablon Bruselas",
-      "query": "Sablon Bruselas",
+      "query": "Sablon Bruselas, Belgium",
       "status": "propuesto",
       "coords": [
         50.84,
         4.355
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-2",
       "day": 6,
       "name": "Palacio de Justicia Bruselas",
-      "query": "Palacio de Justicia Bruselas",
+      "query": "Palacio de Justicia Bruselas, Belgium",
       "status": "propuesto",
       "coords": [
         50.837,
         4.352
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-3",
       "day": 6,
       "name": "Parlamento Europeo Bruselas",
-      "query": "Parlamento Europeo Bruselas",
+      "query": "Parlamento Europeo Bruselas, Belgium",
       "status": "propuesto",
       "coords": [
         50.838,
         4.375
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-4",
       "day": 6,
       "name": "Atomium",
-      "query": "Atomium",
+      "query": "Atomium, Belgium",
       "status": "propuesto",
       "coords": [
         50.895,
         4.341
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-5",
       "day": 6,
       "name": "Parque del Cincuentenario",
-      "query": "Parque del Cincuentenario",
+      "query": "Parque del Cincuentenario, Belgium",
       "status": "propuesto",
       "coords": [
         50.841,
         4.393
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-6",
       "day": 6,
       "name": "Laeken Bruselas",
-      "query": "Laeken Bruselas",
+      "query": "Laeken Bruselas, Belgium",
       "status": "propuesto",
       "coords": [
         50.884,
         4.356
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-7",
       "day": 6,
       "name": "Plaza de España Bruselas",
-      "query": "Plaza de España Bruselas",
+      "query": "Plaza de España Bruselas, Belgium",
       "status": "propuesto",
       "coords": [
         50.847,
         4.355
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-8",
       "day": 6,
       "name": "Manneken Pis",
-      "query": "Manneken Pis",
+      "query": "Manneken Pis, Belgium",
       "status": "propuesto",
       "coords": [
         50.845,
         4.35
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-9",
       "day": 6,
       "name": "Grand Place",
-      "query": "Grand Place",
+      "query": "Grand Place, Belgium",
       "status": "propuesto",
       "coords": [
         50.847,
         4.352
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-10",
       "day": 6,
       "name": "Palacio de la Paz La Haya",
-      "query": "Palacio de la Paz La Haya",
+      "query": "Palacio de la Paz La Haya, Netherlands",
       "status": "propuesto",
       "coords": [
         52.086,
         4.295
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-11",
       "day": 6,
       "name": "Binnenhof La Haya",
-      "query": "Binnenhof La Haya",
+      "query": "Binnenhof La Haya, Netherlands",
       "status": "propuesto",
       "coords": [
         52.079,
         4.313
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-12",
       "day": 6,
       "name": "Palacio Noordeinde",
-      "query": "Palacio Noordeinde",
+      "query": "Palacio Noordeinde, Netherlands",
       "status": "propuesto",
       "coords": [
         52.08,
         4.306
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d6-13",
       "day": 6,
       "name": "Ámsterdam",
-      "query": "Ámsterdam",
+      "query": "Ámsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.37,
         4.895
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-0",
       "day": 7,
       "name": "Riekermolen Ámsterdam",
-      "query": "Riekermolen Ámsterdam",
+      "query": "Riekermolen Ámsterdam, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.326,
         4.893
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-1",
       "day": 7,
       "name": "RAI Amsterdam",
-      "query": "RAI Amsterdam",
+      "query": "RAI Amsterdam, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.341,
         4.89
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-2",
       "day": 7,
       "name": "Museumplein",
-      "query": "Museumplein",
+      "query": "Museumplein, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.357,
         4.881
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-3",
       "day": 7,
       "name": "Rijksmuseum",
-      "query": "Rijksmuseum",
+      "query": "Rijksmuseum, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.36,
         4.885
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-4",
       "day": 7,
       "name": "Stedelijk Museum",
-      "query": "Stedelijk Museum",
+      "query": "Stedelijk Museum, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.358,
         4.879
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-5",
       "day": 7,
       "name": "Van Gogh Museum",
-      "query": "Van Gogh Museum",
+      "query": "Van Gogh Museum, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.358,
         4.881
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-6",
       "day": 7,
       "name": "Leidseplein",
-      "query": "Leidseplein",
+      "query": "Leidseplein, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.364,
         4.882
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-7",
       "day": 7,
       "name": "Heineken Experience",
-      "query": "Heineken Experience",
+      "query": "Heineken Experience, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.358,
         4.891
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-8",
       "day": 7,
       "name": "Holocaust Names Monument",
-      "query": "Holocaust Names Monument",
+      "query": "Holocaust Names Monument, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.365,
         4.904
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-9",
       "day": 7,
       "name": "Sinagoga Portuguesa Ámsterdam",
-      "query": "Sinagoga Portuguesa Ámsterdam",
+      "query": "Sinagoga Portuguesa Ámsterdam, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.367,
         4.905
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-10",
       "day": 7,
       "name": "Waterlooplein",
-      "query": "Waterlooplein",
+      "query": "Waterlooplein, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.368,
         4.901
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d7-11",
       "day": 7,
-      "name": "NEMO",
-      "query": "NEMO",
+      "name": "NEMO Science Museum",
+      "query": "NEMO Science Museum, Oosterdok 2, 1011 VX Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
-        52.374,
-        4.912
+        52.37381,
+        4.91219
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "address verified; coordinates approximate",
+      "address": "Oosterdok 2, 1011 VX Amsterdam",
+      "geoSource": "https://www.nemosciencemuseum.nl/en/plan-your-visit",
+      "coordinateSource": "https://www.meer.com/nemo/en"
     },
     {
       "id": "d7-12",
       "day": 7,
       "name": "Museo Marítimo Ámsterdam",
-      "query": "Museo Marítimo Ámsterdam",
+      "query": "Museo Marítimo Ámsterdam, Amsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.372,
         4.914
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d8-0",
       "day": 8,
       "name": "Ámsterdam",
-      "query": "Ámsterdam",
+      "query": "Ámsterdam, Netherlands",
       "status": "propuesto",
       "coords": [
         52.37,
         4.895
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d8-1",
       "day": 8,
       "name": "Catedral de Colonia",
-      "query": "Catedral de Colonia",
+      "query": "Catedral de Colonia, Germany",
       "status": "propuesto",
       "coords": [
         50.941,
         6.958
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d8-2",
       "day": 8,
       "name": "Boppard",
-      "query": "Boppard",
+      "query": "Boppard, Germany",
       "status": "propuesto",
       "coords": [
         50.23,
         7.59
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d8-3",
       "day": 8,
       "name": "St Goar",
-      "query": "St Goar",
+      "query": "St Goar, Germany",
       "status": "propuesto",
       "coords": [
         50.15,
         7.71
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d8-4",
       "day": 8,
       "name": "Römerberg Frankfurt",
-      "query": "Römerberg Frankfurt",
+      "query": "Römerberg Frankfurt, Germany",
       "status": "propuesto",
       "coords": [
         50.11,
         8.682
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d9-0",
       "day": 9,
       "name": "Frankfurt",
-      "query": "Frankfurt",
+      "query": "Frankfurt, Germany",
       "status": "propuesto",
       "coords": [
         50.11,
         8.682
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d9-1",
       "day": 9,
       "name": "Verdún región",
-      "query": "Verdún región",
+      "query": "Verdún región, France",
       "status": "propuesto",
       "coords": [
         49.16,
         5.38
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d9-2",
       "day": 9,
       "name": "Catedral de Reims",
-      "query": "Catedral de Reims",
+      "query": "Catedral de Reims, France",
       "status": "propuesto",
       "coords": [
         49.254,
         4.034
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d9-3",
       "day": 9,
       "name": "París",
-      "query": "París",
+      "query": "París, France",
       "status": "propuesto",
       "coords": [
         48.856,
         2.352
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d10-0",
       "day": 10,
       "name": "Place de la Concorde",
-      "query": "Place de la Concorde",
+      "query": "Place de la Concorde, Paris, France",
       "status": "propuesto",
       "coords": [
         48.866,
         2.321
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d10-1",
       "day": 10,
       "name": "Opéra Garnier",
-      "query": "Opéra Garnier",
+      "query": "Opéra Garnier, Paris, France",
       "status": "propuesto",
       "coords": [
         48.872,
         2.331
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d10-2",
       "day": 10,
       "name": "Champs Élysées",
-      "query": "Champs Élysées",
+      "query": "Champs Élysées, Paris, France",
       "status": "propuesto",
       "coords": [
         48.87,
         2.307
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d10-3",
       "day": 10,
       "name": "Arc de Triomphe",
-      "query": "Arc de Triomphe",
+      "query": "Arc de Triomphe, Paris, France",
       "status": "propuesto",
       "coords": [
         48.874,
         2.295
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d10-4",
       "day": 10,
       "name": "Saint Germain des Prés",
-      "query": "Saint Germain des Prés",
+      "query": "Saint Germain des Prés, Paris, France",
       "status": "propuesto",
       "coords": [
         48.854,
         2.334
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d10-5",
       "day": 10,
       "name": "Grands Boulevards París",
-      "query": "Grands Boulevards París",
+      "query": "Grands Boulevards París, Paris, France",
       "status": "propuesto",
       "coords": [
         48.871,
         2.347
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d11-0",
       "day": 11,
       "name": "París",
-      "query": "París",
+      "query": "París, France",
       "status": "propuesto",
       "coords": [
         48.856,
         2.352
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d11-1",
       "day": 11,
       "name": "Palacio de Versalles",
-      "query": "Palacio de Versalles",
+      "query": "Palacio de Versalles, France",
       "status": "propuesto",
       "coords": [
         48.805,
         2.12
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d11-2",
       "day": 11,
       "name": "Jardines de Versalles",
-      "query": "Jardines de Versalles",
+      "query": "Jardines de Versalles, France",
       "status": "propuesto",
       "coords": [
         48.807,
         2.11
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d11-3",
       "day": 11,
       "name": "París",
-      "query": "París",
+      "query": "París, France",
       "status": "propuesto",
       "coords": [
         48.856,
         2.352
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d12-0",
       "day": 12,
       "name": "París",
-      "query": "París",
+      "query": "París, France",
       "status": "propuesto",
       "coords": [
         48.856,
         2.352
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d12-1",
       "day": 12,
       "name": "Aeropuerto Charles de Gaulle",
-      "query": "Aeropuerto Charles de Gaulle",
+      "query": "Aeropuerto Charles de Gaulle, France",
       "status": "propuesto",
       "coords": [
         49.01,
         2.55
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d12-2",
       "day": 12,
       "name": "Aeropuerto Ginebra",
-      "query": "Aeropuerto Ginebra",
+      "query": "Aeropuerto Ginebra, Switzerland",
       "status": "propuesto",
       "coords": [
         46.238,
         6.109
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d12-3",
       "day": 12,
       "name": "Heathrow",
-      "query": "Heathrow",
+      "query": "Heathrow, London, United Kingdom",
       "status": "propuesto",
       "coords": [
         51.47,
         -0.454
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d13-0",
       "day": 13,
       "name": "Aeropuerto El Dorado Bogotá",
-      "query": "Aeropuerto El Dorado Bogotá",
+      "query": "Aeropuerto El Dorado Bogotá, Colombia",
       "status": "propuesto",
       "coords": [
         4.7016,
         -74.1469
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "id": "d13-1",
       "day": 13,
       "name": "Aeropuerto La Aurora Guatemala",
-      "query": "Aeropuerto La Aurora Guatemala",
+      "query": "Aeropuerto La Aurora Guatemala, Guatemala",
       "status": "propuesto",
       "coords": [
         14.5833,
         -90.5275
       ],
-      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido."
+      "note": "Coordenadas aproximadas; orden ilustrativo, no confirma parada ni recorrido.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
@@ -1022,7 +1110,8 @@
         1.333
       ],
       "status": "alternativo",
-      "note": "Alternativa de ferry según operador"
+      "note": "Alternativa de ferry según operador",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
@@ -1034,298 +1123,326 @@
         1.85
       ],
       "status": "alternativo",
-      "note": "Alternativa de ferry según operador"
+      "note": "Alternativa de ferry según operador",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
       "id": "ibis-brugge",
       "name": "Ibis Styles Brugge Centrum",
-      "query": "Ibis Styles Brugge Centrum",
+      "query": "Ibis Styles Brugge Centrum, Belgium",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
       "id": "green-brugge",
       "name": "Green Park Hotel Brugge",
-      "query": "Green Park Hotel Brugge",
+      "query": "Green Park Hotel Brugge, Belgium",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
       "id": "brussels-hotel",
       "name": "Bruselas — hotel pendiente",
-      "query": "Bruselas — hotel pendiente",
+      "query": null,
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "pending hotel"
     },
     {
       "day": 6,
       "id": "corendon",
       "name": "Corendon Plaza Amsterdam Schiphol Airport",
-      "query": "Corendon Plaza Amsterdam Schiphol Airport",
+      "query": "Corendon Plaza Amsterdam Schiphol Airport, Netherlands",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 6,
       "id": "ibis-schiphol",
       "name": "Ibis Schiphol Amsterdam Airport",
-      "query": "Ibis Schiphol Amsterdam Airport",
+      "query": "Ibis Schiphol Amsterdam Airport, Netherlands",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 8,
       "id": "novotel",
       "name": "Novotel Frankfurt City",
-      "query": "Novotel Frankfurt City",
+      "query": "Novotel Frankfurt City, Germany",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 8,
       "id": "messe",
       "name": "Frankfurt Messe affiliated by Meliá",
-      "query": "Frankfurt Messe affiliated by Meliá",
+      "query": "Frankfurt Messe affiliated by Meliá, Germany",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 8,
       "id": "mercure",
       "name": "Mercure Frankfurt Langen Airport",
-      "query": "Mercure Frankfurt Langen Airport",
+      "query": "Mercure Frankfurt Langen Airport, Germany",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 9,
       "id": "ibis-nanterre",
       "name": "Ibis Nanterre",
-      "query": "Ibis Nanterre",
+      "query": "Ibis Nanterre, France",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 9,
       "id": "ibis-defense",
       "name": "Ibis Paris La Défense Courbevoie",
-      "query": "Ibis Paris La Défense Courbevoie",
+      "query": "Ibis Paris La Défense Courbevoie, France",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 9,
       "id": "bb-nanterre",
       "name": "B&B Nanterre Rueil Malmaison",
-      "query": "B&B Nanterre Rueil Malmaison",
+      "query": "B&B Nanterre Rueil Malmaison, France",
       "coords": null,
       "status": "alternativo",
-      "note": "Hotel previsto; coordenadas y asignación pendientes."
+      "note": "Hotel previsto; coordenadas y asignación pendientes.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-0",
       "name": "British Museum",
-      "query": "British Museum",
+      "query": "British Museum, London, United Kingdom",
       "coords": [
         51.519,
         -0.127
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-1",
       "name": "Covent Garden",
-      "query": "Covent Garden",
+      "query": "Covent Garden, London, United Kingdom",
       "coords": [
         51.512,
         -0.124
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-2",
       "name": "Soho Londres",
-      "query": "Soho Londres",
+      "query": "Soho Londres, London, United Kingdom",
       "coords": [
         51.514,
         -0.133
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-3",
       "name": "Leicester Square",
-      "query": "Leicester Square",
+      "query": "Leicester Square, London, United Kingdom",
       "coords": [
         51.51,
         -0.13
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-4",
       "name": "Tower of London",
-      "query": "Tower of London",
+      "query": "Tower of London, London, United Kingdom",
       "coords": [
         51.508,
         -0.076
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-5",
       "name": "Tower Bridge",
-      "query": "Tower Bridge",
+      "query": "Tower Bridge, London, United Kingdom",
       "coords": [
         51.505,
         -0.075
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 3,
       "id": "opt-3-6",
       "name": "St Paul's Cathedral",
-      "query": "St Paul's Cathedral",
+      "query": "St Paul's Cathedral, London, United Kingdom",
       "coords": [
         51.514,
         -0.098
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
       "id": "opt-5-0",
       "name": "Basílica de la Santa Sangre Brujas",
-      "query": "Basílica de la Santa Sangre Brujas",
+      "query": "Basílica de la Santa Sangre Brujas, Belgium",
       "coords": [
         51.208,
         3.226
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
       "id": "opt-5-1",
       "name": "Burg Brujas",
-      "query": "Burg Brujas",
+      "query": "Burg Brujas, Belgium",
       "coords": [
         51.208,
         3.226
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 5,
       "id": "opt-5-2",
       "name": "Puente de San Bonifacio Brujas",
-      "query": "Puente de San Bonifacio Brujas",
+      "query": "Puente de San Bonifacio Brujas, Belgium",
       "coords": [
         51.205,
         3.225
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 7,
       "id": "opt-7-0",
       "name": "Marken Países Bajos",
-      "query": "Marken Países Bajos",
+      "query": "Marken Países Bajos, Netherlands",
       "coords": [
         52.458,
         5.107
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 7,
       "id": "opt-7-1",
       "name": "Volendam Países Bajos",
-      "query": "Volendam Países Bajos",
+      "query": "Volendam Países Bajos, Netherlands",
       "coords": [
         52.495,
         5.075
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 10,
       "id": "opt-10-0",
       "name": "Bateaux Mouches París",
-      "query": "Bateaux Mouches París",
+      "query": "Bateaux Mouches París, Paris, France",
       "coords": [
         48.864,
         2.306
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 10,
       "id": "opt-10-1",
       "name": "Barrio Latino París",
-      "query": "Barrio Latino París",
+      "query": "Barrio Latino París, Paris, France",
       "coords": [
         48.849,
         2.346
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 11,
       "id": "opt-11-0",
       "name": "Montmartre París",
-      "query": "Montmartre París",
+      "query": "Montmartre París, Paris, France",
       "coords": [
         48.887,
         2.34
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     },
     {
       "day": 11,
       "id": "opt-11-1",
       "name": "Sacré-Cœur París",
-      "query": "Sacré-Cœur París",
+      "query": "Sacré-Cœur París, Paris, France",
       "coords": [
         48.886,
         2.343
       ],
       "status": "alternativo",
-      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación."
+      "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
+      "geoValidation": "context normalized; exact location pending"
     }
   ],
   "segments": [
