@@ -1,4 +1,130 @@
 {
-  "schemaVersion": 1,
-  "flights": []
+  "schemaVersion": 2,
+  "status": "preliminar",
+  "source": "Planificación previa basada en cotización de agencia; pendiente cotejo con boletos",
+  "baggage": {
+    "checkedKg": 23,
+    "cabinKg": 10,
+    "status": "Pendiente confirmar por tramo"
+  },
+  "airports": {
+    "GUA": [
+      "Guatemala",
+      "La Aurora"
+    ],
+    "BOG": [
+      "Bogotá",
+      "El Dorado"
+    ],
+    "LHR": [
+      "Londres",
+      "Heathrow"
+    ],
+    "CDG": [
+      "París",
+      "Charles de Gaulle"
+    ],
+    "GVA": [
+      "Ginebra",
+      "Genève Aéroport"
+    ]
+  },
+  "flights": [
+    {
+      "id": 1,
+      "number": "AV35",
+      "airline": "Avianca",
+      "from": "GUA",
+      "to": "BOG",
+      "departureDate": "2026-12-20",
+      "departureTime": "14:00",
+      "arrivalDate": "2026-12-20",
+      "arrivalTime": "18:20",
+      "durationMinutes": 200,
+      "connectionMinutes": 305,
+      "terminal": null,
+      "gate": null,
+      "notes": null
+    },
+    {
+      "id": 2,
+      "number": "AV120",
+      "airline": "Avianca",
+      "from": "BOG",
+      "to": "LHR",
+      "departureDate": "2026-12-20",
+      "departureTime": "23:25",
+      "arrivalDate": "2026-12-21",
+      "arrivalTime": "14:35",
+      "durationMinutes": 610,
+      "connectionMinutes": null,
+      "terminal": null,
+      "gate": null,
+      "notes": null
+    },
+    {
+      "id": 3,
+      "number": "LX4605",
+      "airline": "SWISS",
+      "from": "CDG",
+      "to": "GVA",
+      "departureDate": "2026-12-31",
+      "departureTime": "09:55",
+      "arrivalDate": "2026-12-31",
+      "arrivalTime": "11:10",
+      "durationMinutes": 75,
+      "connectionMinutes": 100,
+      "terminal": null,
+      "gate": null,
+      "notes": "Operador efectivo por confirmar"
+    },
+    {
+      "id": 4,
+      "number": "LX354",
+      "airline": "SWISS",
+      "from": "GVA",
+      "to": "LHR",
+      "departureDate": "2026-12-31",
+      "departureTime": "12:50",
+      "arrivalDate": "2026-12-31",
+      "arrivalTime": "13:40",
+      "durationMinutes": 110,
+      "connectionMinutes": 475,
+      "terminal": null,
+      "gate": null,
+      "notes": null
+    },
+    {
+      "id": 5,
+      "number": "AV121",
+      "airline": "Avianca",
+      "from": "LHR",
+      "to": "BOG",
+      "departureDate": "2026-12-31",
+      "departureTime": "21:35",
+      "arrivalDate": "2027-01-01",
+      "arrivalTime": "03:25",
+      "durationMinutes": 650,
+      "connectionMinutes": 435,
+      "terminal": null,
+      "gate": null,
+      "notes": "Hora alternativa preliminar 03:35; escala resultante 7 h 05 min"
+    },
+    {
+      "id": 6,
+      "number": "AV34",
+      "airline": "Avianca",
+      "from": "BOG",
+      "to": "GUA",
+      "departureDate": "2027-01-01",
+      "departureTime": "10:40",
+      "arrivalDate": "2027-01-01",
+      "arrivalTime": "13:05",
+      "durationMinutes": 205,
+      "connectionMinutes": null,
+      "terminal": null,
+      "gate": null,
+      "notes": null
+    }
+  ]
 }
