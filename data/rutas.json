@@ -51,7 +51,11 @@
       "name": "B — Aeropuerto Internacional La Aurora",
       "query": "Aeropuerto Internacional La Aurora, Guatemala",
       "status": "documentado",
-      "geoValidation": "context normalized; exact location pending"
+      "geoValidation": "approximate reference; not independently verified",
+      "coords": [
+        14.5833,
+        -90.5275
+      ]
     },
     {
       "id": "bog",
@@ -59,7 +63,11 @@
       "name": "C — Aeropuerto Internacional El Dorado",
       "query": "Aeropuerto Internacional El Dorado, Bogotá, Colombia",
       "status": "documentado",
-      "geoValidation": "context normalized; exact location pending"
+      "geoValidation": "approximate reference; not independently verified",
+      "coords": [
+        4.7016,
+        -74.1469
+      ]
     },
     {
       "id": "guadeloupe",
@@ -68,7 +76,11 @@
       "query": "Guadeloupe, France",
       "status": "estimado",
       "note": "Referencia visual de cierre del día; no es escala ni posición real del avión.",
-      "geoValidation": "context normalized; exact location pending"
+      "geoValidation": "approximate reference; not independently verified",
+      "coords": [
+        16.25,
+        -61.55
+      ]
     },
     {
       "id": "d3-0",
@@ -1443,6 +1455,19 @@
       "status": "alternativo",
       "note": "Referencia de excursión opcional o condicionada a categoría; no implica contratación.",
       "geoValidation": "context normalized; exact location pending"
+    },
+    {
+      "id": "d12-bog",
+      "day": 12,
+      "name": "Bogotá — llegada el día 13",
+      "query": "Aeropuerto El Dorado Bogotá, Colombia",
+      "status": "propuesto",
+      "coords": [
+        4.7016,
+        -74.1469
+      ],
+      "note": "Destino del vuelo nocturno AV121; llegada prevista el 1 de enero, no el 31 de diciembre.",
+      "geoValidation": "context normalized; exact location pending"
     }
   ],
   "segments": [
@@ -2315,6 +2340,16 @@
       "duration": null,
       "distance": null,
       "status": "alternativo"
+    },
+    {
+      "id": "s12-4",
+      "day": 12,
+      "from": "d12-3",
+      "to": "d12-bog",
+      "mode": "flight",
+      "status": "propuesto",
+      "distance": null,
+      "duration": "11 h 50 min"
     }
   ],
   "alternatives": [
