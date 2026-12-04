@@ -1,0 +1,461 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 2,
+  "date": "2026-12-21",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "hi-west",
+    "name": "Holiday Inn London West",
+    "visitType": "hotel alternativo",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "hotelAlternatives": [
+    "hi-west",
+    "pp-royal"
+  ],
+  "spots": [
+    {
+      "id": "PS-D02-HIW-01",
+      "title": "Primera noche en Londres",
+      "description": "Fachada iluminada",
+      "relationshipToItinerary": "Oportunidad condicionada al hotel alternativo hi-west",
+      "subjectLocation": {
+        "name": "Fachada iluminada",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=4%20Portal%20Way%2C%20London%20W3%206RT%2C%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "vertical",
+        "instructions": "Acera peatonal frente a fachada; retrato con maleta; fotógrafo a 5–8 m, vertical 1x o 0.6x.",
+        "recommendedLight": "Nocturna; aprovechar iluminación disponible"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-01-A",
+          "directUrl": "https://digital.ihg.com/is/image/ihg/holiday-inn-london-4678022039-original",
+          "sourcePageUrl": "https://www.ihg.com/holidayinn/hotels/gb/en/london/lonpw/hoteldetail",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-HIW-01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            0,
+            100
+          ],
+          "walkingMinutesOneWayRange": [
+            0,
+            2
+          ],
+          "additionalMinutesRoundTripRange": [
+            5,
+            8
+          ]
+        },
+        "access": "Sujeto a acceso seguro y horario",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Noche de invierno; frío, viento y lluvia posibles; no pronóstico confirmado.",
+        "restrictions": [
+          "Máximo de planificación 500 m por trayecto; preferencia menos de 300 m",
+          "No obstruir tránsito; permanecer lejos del borde de andén"
+        ],
+        "hotelDependency": "hi-west"
+      },
+      "verification": {
+        "sources": [
+          "https://www.ihg.com/holidayinn/hotels/gb/en/london/lonpw/hoteldetail",
+          "https://www.hilondonwest.co.uk/contact-location.php",
+          "https://www.hilondonwest.co.uk/skyline.php"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+          "Distancias y tiempos estimados; rutas peatonales no medidas.",
+          "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+          "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+          "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+          "Horario/acceso a terraza en diciembre, eventual consumo y tarifa/acceso al andén pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación visual explícita; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D02-HIW-02",
+      "title": "Londres desde la terraza",
+      "description": "Skyline Restaurant and Terrace",
+      "relationshipToItinerary": "Oportunidad condicionada al hotel alternativo hi-west",
+      "subjectLocation": {
+        "name": "Skyline Restaurant and Terrace",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=4%20Portal%20Way%2C%20London%20W3%206RT%2C%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "vertical",
+        "instructions": "Junto a barandal seguro, mirando la ciudad; fotógrafo a 2–4 m, vertical 1x.",
+        "recommendedLight": "Nocturna; aprovechar iluminación disponible"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-02-A",
+          "directUrl": "https://www.hilondonwest.co.uk/images/skyline_small.jpg",
+          "sourcePageUrl": "https://www.hilondonwest.co.uk/skyline.php",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-HIW-02-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            0,
+            100
+          ],
+          "walkingMinutesOneWayRange": null,
+          "additionalMinutesRoundTripRange": [
+            5,
+            15
+          ]
+        },
+        "access": "Sujeto a acceso seguro y horario",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Noche de invierno; frío, viento y lluvia posibles; no pronóstico confirmado.",
+        "restrictions": [
+          "Máximo de planificación 500 m por trayecto; preferencia menos de 300 m",
+          "No obstruir tránsito; permanecer lejos del borde de andén"
+        ],
+        "hotelDependency": "hi-west"
+      },
+      "verification": {
+        "sources": [
+          "https://www.hilondonwest.co.uk/skyline.php",
+          "https://www.hilondonwest.co.uk/contact-location.php",
+          "https://www.hilondonwest.co.uk/skyline.php"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+          "Distancias y tiempos estimados; rutas peatonales no medidas.",
+          "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+          "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+          "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+          "Horario/acceso a terraza en diciembre, eventual consumo y tarifa/acceso al andén pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación visual explícita; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D02-HIW-03",
+      "title": "Mi primer Underground londinense",
+      "description": "North Acton Underground Station",
+      "relationshipToItinerary": "Oportunidad condicionada al hotel alternativo hi-west",
+      "subjectLocation": {
+        "name": "North Acton Underground Station",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=North%20Acton%20Underground%20Station%20London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "horizontal",
+        "instructions": "Junto a señal o banco en zona segura del andén; fotógrafo a 3–5 m, 1x horizontal; no flash.",
+        "recommendedLight": "Nocturna; aprovechar iluminación disponible"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-03-A",
+          "directUrl": "https://static.wixstatic.com/media/c5366f_78086f84271840e987869d630cf50139~mv2.jpg",
+          "sourcePageUrl": "https://www.sciopolis.co.uk/oneportalway/location",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-HIW-03-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            250,
+            400
+          ],
+          "walkingMinutesOneWayRange": [
+            3,
+            6
+          ],
+          "additionalMinutesRoundTripRange": [
+            11,
+            22
+          ]
+        },
+        "access": "Sujeto a acceso seguro y horario",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Noche de invierno; frío, viento y lluvia posibles; no pronóstico confirmado.",
+        "restrictions": [
+          "Máximo de planificación 500 m por trayecto; preferencia menos de 300 m",
+          "No obstruir tránsito; permanecer lejos del borde de andén"
+        ],
+        "hotelDependency": "hi-west"
+      },
+      "verification": {
+        "sources": [
+          "https://www.sciopolis.co.uk/oneportalway/location",
+          "https://www.hilondonwest.co.uk/contact-location.php",
+          "https://www.hilondonwest.co.uk/skyline.php"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+          "Distancias y tiempos estimados; rutas peatonales no medidas.",
+          "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+          "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+          "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+          "Horario/acceso a terraza en diciembre, eventual consumo y tarifa/acceso al andén pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación visual explícita; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [
+    {
+      "id": "PS-D02-HIW-04",
+      "title": "El tren de la Central Line",
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-04-A",
+          "directUrl": "https://s3.geograph.org.uk/geophotos/04/35/28/4352831_834b4978_1024x1024.jpg",
+          "sourcePageUrl": "https://www.geograph.org.uk/photo/4352831",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Rechazo explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-HIW-05",
+      "title": "El nuevo Londres",
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-05-A",
+          "directUrl": "https://media.onthemarket.com/properties/12666761/1428788867/image-0-1024x1024.jpg",
+          "sourcePageUrl": "https://www.onthemarket.com/details/12666761/",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Rechazo explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-HIW-06",
+      "title": "Autobús rojo sobre el canal",
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-06-A",
+          "directUrl": "https://s0.geograph.org.uk/photos/78/77/787790_e81c897a.jpg",
+          "sourcePageUrl": "https://www.geograph.org.uk/photo/787790",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Rechazo explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-HIW-07",
+      "title": "Reflejos del Grand Union Canal",
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-07-A",
+          "directUrl": "https://s0.geograph.org.uk/geophotos/02/92/11/2921191_a4c5387e.jpg",
+          "sourcePageUrl": "https://www.geograph.org.uk/photo/2921191",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Rechazo explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-HIW-08",
+      "title": "Arte urbano y arquitectura británica",
+      "images": {
+        "target": {
+          "id": "PS-D02-HIW-08-A",
+          "directUrl": "https://images.wsj.net/im-737546/?size=1&width=1278",
+          "sourcePageUrl": "https://www.wsj.com/articles/london-has-become-the-land-of-1-million-home-b610de5f",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Rechazo explícito; no volver a presentar salvo solicitud."
+      }
+    }
+  ],
+  "pendingIssues": [
+    "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+    "Distancias y tiempos estimados; rutas peatonales no medidas.",
+    "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+    "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+    "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+    "Horario/acceso a terraza en diciembre, eventual consumo y tarifa/acceso al andén pendientes."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
