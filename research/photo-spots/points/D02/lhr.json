@@ -1,0 +1,523 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 2,
+  "date": "2026-12-21",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "lhr",
+    "name": "Aeropuerto Heathrow",
+    "visitType": "llegada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D02-LHR-01",
+      "title": "Primera vista aérea de Londres",
+      "description": "Ala y paisaje urbano desde ventanilla en aproximación; identificación exacta del paisaje pendiente.",
+      "relationshipToItinerary": "Oportunidad durante aproximación a Heathrow",
+      "subjectLocation": {
+        "name": "Paisaje urbano de Londres (identificación pendiente)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "non_fixed",
+        "address": null,
+        "googleMapsUrl": null,
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": "variable",
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "Desde ventanilla, reducir reflejos acercando el móvil al cristal y disparar en ráfaga durante el descenso; depende de trayectoria y asiento.",
+        "recommendedLight": "Antes del aterrizaje; puesta de sol 15:53 hora local"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-01-A",
+          "directUrl": "https://s1.wklcdn.com/image_8/249405/15275718/9549565.700x525.jpg",
+          "sourcePageUrl": "https://es.wikiloc.com/rutas-avion/mad-lhr-15275697",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-LHR-01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "not_applicable_fixed_location",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": 0,
+        "walkingMinutes": 0,
+        "photoMinutes": 2,
+        "additionalMinutes": null,
+        "estimates": {
+          "walkingMinutesRange": [
+            0,
+            0
+          ],
+          "photoMinutesRange": [
+            1,
+            2
+          ]
+        },
+        "access": "Asiento ventanilla",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Luz diurna limitada; puesta de sol 15:53, tiempo meteorológico pendiente",
+        "restrictions": [
+          "No obstruir circulación ni fotografiar controles restringidos"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://es.wikiloc.com/rutas-avion/mad-lhr-15275697",
+          "https://www.heathrow.com/airline-contact-info/avianca",
+          "https://mediacentre.heathrow.com/pressrelease/detail/4061",
+          "https://www.heathrow.com/at-the-airport/airport-maps",
+          "https://www.timeanddate.com/sun/uk/london?month=12"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "No se ha comprobado nuevamente la recuperación exacta de las imágenes originales ni sus licencias.",
+          "No hay segunda fotografía de ubicación certificada; para la toma aérea no hay posición fija.",
+          "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
+          "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual definitiva explícita; no equivale a certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D02-LHR-02",
+      "title": "Llegada a The Queen’s Terminal",
+      "description": "Retrato de llegada con equipaje y señalización de T2; posición exacta pendiente.",
+      "relationshipToItinerary": "Oportunidad vinculada a llegada T2",
+      "subjectLocation": {
+        "name": "The Queen’s Terminal",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": "Heathrow Terminal 2, London, United Kingdom (referencia general)",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow+Terminal+2",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "Buscar la señalización original al salir de llegadas; retrato con equipaje, cámara a altura de pecho; ubicación interior/exterior exacta no confirmada.",
+        "recommendedLight": "Luz disponible, evitar obstruir circulación"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-02-A",
+          "directUrl": "https://www.aviationbusinessme.com/cloud/2021/10/26/OiDhRzGc-2MMJZPJFVNKLBPDOJIVYXR4GEU-1200x900.jpg",
+          "sourcePageUrl": "https://www.aviationbusinessme.com/news/uk-travel-restrictions",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-LHR-02-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": 6,
+        "additionalMinutes": null,
+        "estimates": {
+          "walkingMinutesRange": [
+            3,
+            5
+          ],
+          "photoMinutesRange": [
+            3,
+            6
+          ]
+        },
+        "access": "Acceso peatonal sujeto a verificación y normas de terminal",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Luz diurna limitada; puesta de sol 15:53, tiempo meteorológico pendiente",
+        "restrictions": [
+          "No obstruir circulación ni fotografiar controles restringidos"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.aviationbusinessme.com/news/uk-travel-restrictions",
+          "https://www.heathrow.com/airline-contact-info/avianca",
+          "https://mediacentre.heathrow.com/pressrelease/detail/4061",
+          "https://www.heathrow.com/at-the-airport/airport-maps",
+          "https://www.timeanddate.com/sun/uk/london?month=12"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "No se ha comprobado nuevamente la recuperación exacta de las imágenes originales ni sus licencias.",
+          "No hay segunda fotografía de ubicación certificada; para la toma aérea no hay posición fija.",
+          "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
+          "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual definitiva explícita; no equivale a certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D02-LHR-03",
+      "title": "Slipstream lateral",
+      "description": "Curvas de Slipstream con columnas y escaleras mecánicas.",
+      "relationshipToItinerary": "Oportunidad vinculada a llegada T2",
+      "subjectLocation": {
+        "name": "Slipstream, Covered Court T2",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": "Heathrow Terminal 2, London, United Kingdom (referencia general)",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow+Terminal+2",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": "lateral estimada",
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "Buscar un ángulo lateral en Covered Court con columnas y escaleras, sin obstruir circulación; planta baja es hipótesis.",
+        "recommendedLight": "Luz disponible, evitar obstruir circulación"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-03-A",
+          "directUrl": "https://www.richardwilsonsculptor.com/assets/images/squares/sculptures.jpg",
+          "sourcePageUrl": "https://richardwilsonsculptor.com/sculptures.html",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-LHR-03-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": 8,
+        "additionalMinutes": null,
+        "estimates": {
+          "walkingMinutesRange": [
+            5,
+            8
+          ],
+          "photoMinutesRange": [
+            4,
+            8
+          ]
+        },
+        "access": "Acceso peatonal sujeto a verificación y normas de terminal",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Luz diurna limitada; puesta de sol 15:53, tiempo meteorológico pendiente",
+        "restrictions": [
+          "No obstruir circulación ni fotografiar controles restringidos"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://richardwilsonsculptor.com/sculptures.html",
+          "https://www.heathrow.com/airline-contact-info/avianca",
+          "https://mediacentre.heathrow.com/pressrelease/detail/4061",
+          "https://www.heathrow.com/at-the-airport/airport-maps",
+          "https://www.timeanddate.com/sun/uk/london?month=12"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "No se ha comprobado nuevamente la recuperación exacta de las imágenes originales ni sus licencias.",
+          "No hay segunda fotografía de ubicación certificada; para la toma aérea no hay posición fija.",
+          "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
+          "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual definitiva explícita; no equivale a certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D02-LHR-04",
+      "title": "Slipstream frontal",
+      "description": "Perspectiva longitudinal de Slipstream y líneas arquitectónicas.",
+      "relationshipToItinerary": "Oportunidad vinculada a llegada T2",
+      "subjectLocation": {
+        "name": "Slipstream, Covered Court T2",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": "Heathrow Terminal 2, London, United Kingdom (referencia general)",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow+Terminal+2",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": "longitudinal estimada",
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "Alinear cámara con eje longitudinal de la escultura y líneas del atrio; planta baja es hipótesis.",
+        "recommendedLight": "Luz disponible, evitar obstruir circulación"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-04-A",
+          "directUrl": "https://d.ibtimes.co.uk/en/full/1375353/sculpture-head.jpg",
+          "sourcePageUrl": "https://www.ibtimes.co.uk/new-heathrow-terminal-2-first-glimpse-spacious-inside-slipstream-sculpture-by-richard-wilson-1445782",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-LHR-04-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": 8,
+        "additionalMinutes": null,
+        "estimates": {
+          "walkingMinutesRange": [
+            5,
+            8
+          ],
+          "photoMinutesRange": [
+            4,
+            8
+          ]
+        },
+        "access": "Acceso peatonal sujeto a verificación y normas de terminal",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Luz diurna limitada; puesta de sol 15:53, tiempo meteorológico pendiente",
+        "restrictions": [
+          "No obstruir circulación ni fotografiar controles restringidos"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.ibtimes.co.uk/new-heathrow-terminal-2-first-glimpse-spacious-inside-slipstream-sculpture-by-richard-wilson-1445782",
+          "https://www.heathrow.com/airline-contact-info/avianca",
+          "https://mediacentre.heathrow.com/pressrelease/detail/4061",
+          "https://www.heathrow.com/at-the-airport/airport-maps",
+          "https://www.timeanddate.com/sun/uk/london?month=12"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "No se ha comprobado nuevamente la recuperación exacta de las imágenes originales ni sus licencias.",
+          "No hay segunda fotografía de ubicación certificada; para la toma aérea no hay posición fija.",
+          "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
+          "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual definitiva explícita; no equivale a certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [
+    {
+      "id": "PS-D02-LHR-05",
+      "title": "The Queen’s Terminal",
+      "description": "Rótulo y fachada de T2.",
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-05-A",
+          "directUrl": "https://mediacentre.heathrow.com/contents/archives/175/81/images/thumb1200x630_width/heathrow_1758115524510_thumb.jpg",
+          "sourcePageUrl": "https://mediacentre.heathrow.com/image/details/23419",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Primer filtro explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-LHR-06",
+      "title": "Underground y avión",
+      "description": "Metro y avión.",
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-06-A",
+          "directUrl": "https://tubemapper.com/wp-content/uploads/2010/03/heathrow123-plane-bw-1024x683.jpg",
+          "sourcePageUrl": "https://tubemapper.com/heathrow-terminals-2-and-3/",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Primer filtro explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-LHR-07",
+      "title": "Un avión sobre nosotros",
+      "description": "Retrato de espaldas con avión en Myrtle Avenue.",
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-07-A",
+          "directUrl": "https://weeklytales.com/media/pages/articles/the-plane-spotters-of-myrtle-avenue/707726c280-1708620994/the-plane-spotters-of-myrtle-avenue_00012.jpg",
+          "sourcePageUrl": "https://weeklytales.com/articles/the-plane-spotters-of-myrtle-avenue",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Primer filtro explícito; no volver a presentar salvo solicitud."
+      }
+    },
+    {
+      "id": "PS-D02-LHR-08",
+      "title": "Aviones sobre casas británicas",
+      "description": "Casas y avión en Myrtle Avenue.",
+      "images": {
+        "target": {
+          "id": "PS-D02-LHR-08-A",
+          "directUrl": "https://www.photohound.co/images/1010483m.jpg",
+          "sourcePageUrl": "https://www.photohound.co/spot/myrtle-avenue-planespotting-1002912",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Primer filtro explícito; no volver a presentar salvo solicitud."
+      }
+    }
+  ],
+  "pendingIssues": [
+    "No se ha comprobado nuevamente la recuperación exacta de las imágenes originales ni sus licencias.",
+    "No hay segunda fotografía de ubicación certificada; para la toma aérea no hay posición fija.",
+    "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
+    "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
