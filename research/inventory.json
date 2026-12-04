@@ -1,0 +1,1924 @@
+{
+  "schemaVersion": 1,
+  "itineraryVersion": "0.7.54i",
+  "routeSourceSha": "9df3b12d8d66a9e45368cad3e7a2327276ed951b",
+  "note": "Inventario de investigación; no modifica itinerario. Coordenadas de ruta no equivalen a posición de cámara. Referencias complementarias pueden solaparse: vincular sin duplicar misiones.",
+  "points": [
+    {
+      "id": "gua-start",
+      "day": 1,
+      "name": "Punto privado — excluir investigación",
+      "status": "privado",
+      "query": null,
+      "coordinates": null,
+      "coordinateStatus": null,
+      "researchDisposition": "skip",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "gua",
+      "day": 1,
+      "name": "B — Aeropuerto Internacional La Aurora",
+      "status": "documentado",
+      "query": "Aeropuerto Internacional La Aurora, Guatemala",
+      "coordinates": [
+        14.5833,
+        -90.5275
+      ],
+      "coordinateStatus": "approximate reference; not independently verified",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "bog",
+      "day": 1,
+      "name": "C — Aeropuerto Internacional El Dorado",
+      "status": "documentado",
+      "query": "Aeropuerto Internacional El Dorado, Bogotá, Colombia",
+      "coordinates": [
+        4.7016,
+        -74.1469
+      ],
+      "coordinateStatus": "approximate reference; not independently verified",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "guadeloupe",
+      "day": 1,
+      "name": "D — Guadalupe",
+      "status": "estimado",
+      "query": "Guadeloupe, France",
+      "coordinates": [
+        16.25,
+        -61.55
+      ],
+      "coordinateStatus": "approximate reference; not independently verified",
+      "researchDisposition": "skip",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "status": "propuesto",
+      "query": "Heathrow Airport, London, United Kingdom",
+      "coordinates": [
+        51.47,
+        -0.454
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "status": "alternativo",
+      "query": "Holiday Inn London West, London, United Kingdom",
+      "coordinates": [
+        51.523,
+        -0.26
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "status": "alternativo",
+      "query": "Park Plaza London Park Royal, London, United Kingdom",
+      "coordinates": [
+        51.527,
+        -0.284
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-0",
+      "day": 3,
+      "name": "South Kensington",
+      "status": "propuesto",
+      "query": "South Kensington, London, United Kingdom",
+      "coordinates": [
+        51.494,
+        -0.174
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "status": "propuesto",
+      "query": "Royal Albert Hall, London, United Kingdom",
+      "coordinates": [
+        51.501,
+        -0.178
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "status": "propuesto",
+      "query": "Albert Memorial, London, United Kingdom",
+      "coordinates": [
+        51.502,
+        -0.177
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "status": "propuesto",
+      "query": "Natural History Museum, London, United Kingdom",
+      "coordinates": [
+        51.496,
+        -0.176
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-4",
+      "day": 3,
+      "name": "Victoria and Albert Museum",
+      "status": "propuesto",
+      "query": "Victoria and Albert Museum, London, United Kingdom",
+      "coordinates": [
+        51.497,
+        -0.172
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-5",
+      "day": 3,
+      "name": "Harrods",
+      "status": "propuesto",
+      "query": "Harrods, London, United Kingdom",
+      "coordinates": [
+        51.499,
+        -0.163
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-6",
+      "day": 3,
+      "name": "Hyde Park",
+      "status": "propuesto",
+      "query": "Hyde Park, London, United Kingdom",
+      "coordinates": [
+        51.507,
+        -0.165
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-7",
+      "day": 3,
+      "name": "Chelsea",
+      "status": "propuesto",
+      "query": "Chelsea, London, United Kingdom",
+      "coordinates": [
+        51.487,
+        -0.169
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-8",
+      "day": 3,
+      "name": "Belgravia",
+      "status": "propuesto",
+      "query": "Belgravia, London, United Kingdom",
+      "coordinates": [
+        51.498,
+        -0.153
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-9",
+      "day": 3,
+      "name": "Mayfair",
+      "status": "propuesto",
+      "query": "Mayfair, London, United Kingdom",
+      "coordinates": [
+        51.51,
+        -0.148
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-10",
+      "day": 3,
+      "name": "Piccadilly Circus",
+      "status": "propuesto",
+      "query": "Piccadilly Circus, London, United Kingdom",
+      "coordinates": [
+        51.51,
+        -0.134
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-11",
+      "day": 3,
+      "name": "Trafalgar Square",
+      "status": "propuesto",
+      "query": "Trafalgar Square, London, United Kingdom",
+      "coordinates": [
+        51.508,
+        -0.128
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-12",
+      "day": 3,
+      "name": "Downing Street",
+      "status": "propuesto",
+      "query": "Downing Street, London, United Kingdom",
+      "coordinates": [
+        51.503,
+        -0.127
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-13",
+      "day": 3,
+      "name": "Westminster Abbey",
+      "status": "propuesto",
+      "query": "Westminster Abbey, London, United Kingdom",
+      "coordinates": [
+        51.499,
+        -0.128
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-14",
+      "day": 3,
+      "name": "Big Ben",
+      "status": "propuesto",
+      "query": "Big Ben, London, United Kingdom",
+      "coordinates": [
+        51.501,
+        -0.124
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d3-15",
+      "day": 3,
+      "name": "Buckingham Palace",
+      "status": "propuesto",
+      "query": "Buckingham Palace, London, United Kingdom",
+      "coordinates": [
+        51.501,
+        -0.142
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-0",
+      "day": 3,
+      "name": "British Museum",
+      "status": "alternativo",
+      "query": "British Museum, London, United Kingdom",
+      "coordinates": [
+        51.519,
+        -0.127
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-1",
+      "day": 3,
+      "name": "Covent Garden",
+      "status": "alternativo",
+      "query": "Covent Garden, London, United Kingdom",
+      "coordinates": [
+        51.512,
+        -0.124
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-2",
+      "day": 3,
+      "name": "Soho Londres",
+      "status": "alternativo",
+      "query": "Soho Londres, London, United Kingdom",
+      "coordinates": [
+        51.514,
+        -0.133
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-3",
+      "day": 3,
+      "name": "Leicester Square",
+      "status": "alternativo",
+      "query": "Leicester Square, London, United Kingdom",
+      "coordinates": [
+        51.51,
+        -0.13
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-4",
+      "day": 3,
+      "name": "Tower of London",
+      "status": "alternativo",
+      "query": "Tower of London, London, United Kingdom",
+      "coordinates": [
+        51.508,
+        -0.076
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-5",
+      "day": 3,
+      "name": "Tower Bridge",
+      "status": "alternativo",
+      "query": "Tower Bridge, London, United Kingdom",
+      "coordinates": [
+        51.505,
+        -0.075
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-3-6",
+      "day": 3,
+      "name": "St Paul's Cathedral",
+      "status": "alternativo",
+      "query": "St Paul's Cathedral, London, United Kingdom",
+      "coordinates": [
+        51.514,
+        -0.098
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d3-pdf-1",
+      "day": 3,
+      "name": "Palacio de Westminster y Parlamento",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d3-pdf-2",
+      "day": 3,
+      "name": "Río Támesis",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d3-pdf-3",
+      "day": 3,
+      "name": "City de Londres",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d3-proposal-1",
+      "day": 3,
+      "name": "Westminster Bridge",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d3-proposal-2",
+      "day": 3,
+      "name": "London Eye",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d4-0",
+      "day": 4,
+      "name": "Londres",
+      "status": "propuesto",
+      "query": "Londres, United Kingdom",
+      "coordinates": [
+        51.507,
+        -0.128
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d4-1",
+      "day": 4,
+      "name": "Bridge of Sighs Oxford",
+      "status": "propuesto",
+      "query": "Bridge of Sighs Oxford, Oxford, United Kingdom",
+      "coordinates": [
+        51.754,
+        -1.254
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d4-2",
+      "day": 4,
+      "name": "University Church of St Mary Oxford",
+      "status": "propuesto",
+      "query": "University Church of St Mary Oxford, Oxford, United Kingdom",
+      "coordinates": [
+        51.753,
+        -1.254
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d4-3",
+      "day": 4,
+      "name": "Cornmarket Street Oxford",
+      "status": "propuesto",
+      "query": "Cornmarket Street Oxford, Oxford, United Kingdom",
+      "coordinates": [
+        51.752,
+        -1.258
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d4-4",
+      "day": 4,
+      "name": "High Street Oxford",
+      "status": "propuesto",
+      "query": "High Street Oxford, Oxford, United Kingdom",
+      "coordinates": [
+        51.752,
+        -1.252
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d4-5",
+      "day": 4,
+      "name": "Windsor Castle",
+      "status": "propuesto",
+      "query": "Windsor Castle, United Kingdom",
+      "coordinates": [
+        51.484,
+        -0.604
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d4-6",
+      "day": 4,
+      "name": "Londres",
+      "status": "propuesto",
+      "query": "Londres, United Kingdom",
+      "coordinates": [
+        51.507,
+        -0.128
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d4-pdf-1",
+      "day": 4,
+      "name": "Centro histórico de Oxford",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d4-pdf-2",
+      "day": 4,
+      "name": "Centro histórico de Windsor",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d4-pdf-3",
+      "day": 4,
+      "name": "Plaza central de Windsor",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d5-0",
+      "day": 5,
+      "name": "Londres",
+      "status": "propuesto",
+      "query": "Londres, United Kingdom",
+      "coordinates": [
+        51.507,
+        -0.128
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d5-1",
+      "day": 5,
+      "name": "Folkestone Eurotunnel",
+      "status": "propuesto",
+      "query": "Folkestone Eurotunnel, United Kingdom",
+      "coordinates": [
+        51.097,
+        1.12
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d5-2",
+      "day": 5,
+      "name": "Coquelles Eurotunnel",
+      "status": "propuesto",
+      "query": "Coquelles Eurotunnel, Coquelles, France",
+      "coordinates": [
+        50.936,
+        1.813
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d5-3",
+      "day": 5,
+      "name": "Brujas Markt",
+      "status": "propuesto",
+      "query": "Brujas Markt, Belgium",
+      "coordinates": [
+        51.209,
+        3.224
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "dover",
+      "day": 5,
+      "name": "Puerto de Dover, Reino Unido",
+      "status": "alternativo",
+      "query": "Puerto de Dover, Reino Unido",
+      "coordinates": [
+        51.126,
+        1.333
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "calais",
+      "day": 5,
+      "name": "Puerto de Calais, Francia",
+      "status": "alternativo",
+      "query": "Puerto de Calais, Francia",
+      "coordinates": [
+        50.966,
+        1.85
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "ibis-brugge",
+      "day": 5,
+      "name": "Ibis Styles Brugge Centrum",
+      "status": "alternativo",
+      "query": "Ibis Styles Brugge Centrum, Belgium",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "green-brugge",
+      "day": 5,
+      "name": "Green Park Hotel Brugge",
+      "status": "alternativo",
+      "query": "Green Park Hotel Brugge, Belgium",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "brussels-hotel",
+      "day": 5,
+      "name": "Bruselas — hotel pendiente",
+      "status": "alternativo",
+      "query": null,
+      "coordinates": null,
+      "coordinateStatus": "pending hotel",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-5-0",
+      "day": 5,
+      "name": "Basílica de la Santa Sangre Brujas",
+      "status": "alternativo",
+      "query": "Basílica de la Santa Sangre Brujas, Belgium",
+      "coordinates": [
+        51.208,
+        3.226
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-5-1",
+      "day": 5,
+      "name": "Burg Brujas",
+      "status": "alternativo",
+      "query": "Burg Brujas, Belgium",
+      "coordinates": [
+        51.208,
+        3.226
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-5-2",
+      "day": 5,
+      "name": "Puente de San Bonifacio Brujas",
+      "status": "alternativo",
+      "query": "Puente de San Bonifacio Brujas, Belgium",
+      "coordinates": [
+        51.205,
+        3.225
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d5-pdf-1",
+      "day": 5,
+      "name": "Minnewater (Lago del Amor)",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d5-pdf-2",
+      "day": 5,
+      "name": "Canal Dijver",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d5-pdf-3",
+      "day": 5,
+      "name": "Canales y puentes de Brujas",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d5-pdf-4",
+      "day": 5,
+      "name": "Región de Flandes",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d6-0",
+      "day": 6,
+      "name": "Brujas",
+      "status": "propuesto",
+      "query": "Brujas, Belgium",
+      "coordinates": [
+        51.209,
+        3.224
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-1",
+      "day": 6,
+      "name": "Sablon Bruselas",
+      "status": "propuesto",
+      "query": "Sablon Bruselas, Belgium",
+      "coordinates": [
+        50.84,
+        4.355
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-2",
+      "day": 6,
+      "name": "Palacio de Justicia Bruselas",
+      "status": "propuesto",
+      "query": "Palacio de Justicia Bruselas, Belgium",
+      "coordinates": [
+        50.837,
+        4.352
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-3",
+      "day": 6,
+      "name": "Parlamento Europeo Bruselas",
+      "status": "propuesto",
+      "query": "Parlamento Europeo Bruselas, Belgium",
+      "coordinates": [
+        50.838,
+        4.375
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-4",
+      "day": 6,
+      "name": "Atomium",
+      "status": "propuesto",
+      "query": "Atomium, Belgium",
+      "coordinates": [
+        50.895,
+        4.341
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-5",
+      "day": 6,
+      "name": "Parque del Cincuentenario",
+      "status": "propuesto",
+      "query": "Parque del Cincuentenario, Belgium",
+      "coordinates": [
+        50.841,
+        4.393
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-6",
+      "day": 6,
+      "name": "Laeken Bruselas",
+      "status": "propuesto",
+      "query": "Laeken Bruselas, Belgium",
+      "coordinates": [
+        50.884,
+        4.356
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-7",
+      "day": 6,
+      "name": "Plaza de España Bruselas",
+      "status": "propuesto",
+      "query": "Plaza de España Bruselas, Belgium",
+      "coordinates": [
+        50.847,
+        4.355
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-8",
+      "day": 6,
+      "name": "Manneken Pis",
+      "status": "propuesto",
+      "query": "Manneken Pis, Belgium",
+      "coordinates": [
+        50.845,
+        4.35
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-9",
+      "day": 6,
+      "name": "Grand Place",
+      "status": "propuesto",
+      "query": "Grand Place, Belgium",
+      "coordinates": [
+        50.847,
+        4.352
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-10",
+      "day": 6,
+      "name": "Palacio de la Paz La Haya",
+      "status": "propuesto",
+      "query": "Palacio de la Paz La Haya, Netherlands",
+      "coordinates": [
+        52.086,
+        4.295
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-11",
+      "day": 6,
+      "name": "Binnenhof La Haya",
+      "status": "propuesto",
+      "query": "Binnenhof La Haya, Netherlands",
+      "coordinates": [
+        52.079,
+        4.313
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-12",
+      "day": 6,
+      "name": "Palacio Noordeinde",
+      "status": "propuesto",
+      "query": "Palacio Noordeinde, Netherlands",
+      "coordinates": [
+        52.08,
+        4.306
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d6-13",
+      "day": 6,
+      "name": "Ámsterdam",
+      "status": "propuesto",
+      "query": "Ámsterdam, Netherlands",
+      "coordinates": [
+        52.37,
+        4.895
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "corendon",
+      "day": 6,
+      "name": "Corendon Plaza Amsterdam Schiphol Airport",
+      "status": "alternativo",
+      "query": "Corendon Plaza Amsterdam Schiphol Airport, Netherlands",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "ibis-schiphol",
+      "day": 6,
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "status": "alternativo",
+      "query": "Ibis Schiphol Amsterdam Airport, Netherlands",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d6-pdf-1",
+      "day": 6,
+      "name": "Ayuntamiento de Bruselas",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d6-pdf-2",
+      "day": 6,
+      "name": "Casas de los gremios",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d6-pdf-3",
+      "day": 6,
+      "name": "Casa del Rey",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d6-pdf-4",
+      "day": 6,
+      "name": "Centro histórico de Bruselas",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d7-0",
+      "day": 7,
+      "name": "Riekermolen Ámsterdam",
+      "status": "propuesto",
+      "query": "Riekermolen Ámsterdam, Amsterdam, Netherlands",
+      "coordinates": [
+        52.326,
+        4.893
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-1",
+      "day": 7,
+      "name": "RAI Amsterdam",
+      "status": "propuesto",
+      "query": "RAI Amsterdam, Amsterdam, Netherlands",
+      "coordinates": [
+        52.341,
+        4.89
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-2",
+      "day": 7,
+      "name": "Museumplein",
+      "status": "propuesto",
+      "query": "Museumplein, Amsterdam, Netherlands",
+      "coordinates": [
+        52.357,
+        4.881
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-3",
+      "day": 7,
+      "name": "Rijksmuseum",
+      "status": "propuesto",
+      "query": "Rijksmuseum, Amsterdam, Netherlands",
+      "coordinates": [
+        52.36,
+        4.885
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-4",
+      "day": 7,
+      "name": "Stedelijk Museum",
+      "status": "propuesto",
+      "query": "Stedelijk Museum, Amsterdam, Netherlands",
+      "coordinates": [
+        52.358,
+        4.879
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-5",
+      "day": 7,
+      "name": "Van Gogh Museum",
+      "status": "propuesto",
+      "query": "Van Gogh Museum, Amsterdam, Netherlands",
+      "coordinates": [
+        52.358,
+        4.881
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-6",
+      "day": 7,
+      "name": "Leidseplein",
+      "status": "propuesto",
+      "query": "Leidseplein, Amsterdam, Netherlands",
+      "coordinates": [
+        52.364,
+        4.882
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-7",
+      "day": 7,
+      "name": "Heineken Experience",
+      "status": "propuesto",
+      "query": "Heineken Experience, Amsterdam, Netherlands",
+      "coordinates": [
+        52.358,
+        4.891
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-8",
+      "day": 7,
+      "name": "Holocaust Names Monument",
+      "status": "propuesto",
+      "query": "Holocaust Names Monument, Amsterdam, Netherlands",
+      "coordinates": [
+        52.365,
+        4.904
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-9",
+      "day": 7,
+      "name": "Sinagoga Portuguesa Ámsterdam",
+      "status": "propuesto",
+      "query": "Sinagoga Portuguesa Ámsterdam, Amsterdam, Netherlands",
+      "coordinates": [
+        52.367,
+        4.905
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-10",
+      "day": 7,
+      "name": "Waterlooplein",
+      "status": "propuesto",
+      "query": "Waterlooplein, Amsterdam, Netherlands",
+      "coordinates": [
+        52.368,
+        4.901
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-11",
+      "day": 7,
+      "name": "NEMO Science Museum",
+      "status": "propuesto",
+      "query": "NEMO Science Museum, Oosterdok 2, 1011 VX Amsterdam, Netherlands",
+      "coordinates": [
+        52.37381,
+        4.91219
+      ],
+      "coordinateStatus": "address verified; coordinates approximate",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d7-12",
+      "day": 7,
+      "name": "Museo Marítimo Ámsterdam",
+      "status": "propuesto",
+      "query": "Museo Marítimo Ámsterdam, Amsterdam, Netherlands",
+      "coordinates": [
+        52.372,
+        4.914
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-7-0",
+      "day": 7,
+      "name": "Marken Países Bajos",
+      "status": "alternativo",
+      "query": "Marken Países Bajos, Netherlands",
+      "coordinates": [
+        52.458,
+        5.107
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-7-1",
+      "day": 7,
+      "name": "Volendam Países Bajos",
+      "status": "alternativo",
+      "query": "Volendam Países Bajos, Netherlands",
+      "coordinates": [
+        52.495,
+        5.075
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d7-pdf-1",
+      "day": 7,
+      "name": "Concertgebouw",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d7-pdf-2",
+      "day": 7,
+      "name": "Barrio judío",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d7-pdf-3",
+      "day": 7,
+      "name": "Puerto de Ámsterdam",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d7-pdf-4",
+      "day": 7,
+      "name": "Réplica del galeón Amsterdam",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d7-pdf-5",
+      "day": 7,
+      "name": "Canales de Ámsterdam",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d8-0",
+      "day": 8,
+      "name": "Ámsterdam",
+      "status": "propuesto",
+      "query": "Ámsterdam, Netherlands",
+      "coordinates": [
+        52.37,
+        4.895
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d8-1",
+      "day": 8,
+      "name": "Catedral de Colonia",
+      "status": "propuesto",
+      "query": "Catedral de Colonia, Germany",
+      "coordinates": [
+        50.941,
+        6.958
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d8-2",
+      "day": 8,
+      "name": "Boppard",
+      "status": "propuesto",
+      "query": "Boppard, Germany",
+      "coordinates": [
+        50.23,
+        7.59
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d8-3",
+      "day": 8,
+      "name": "St Goar",
+      "status": "propuesto",
+      "query": "St Goar, Germany",
+      "coordinates": [
+        50.15,
+        7.71
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d8-4",
+      "day": 8,
+      "name": "Römerberg Frankfurt",
+      "status": "propuesto",
+      "query": "Römerberg Frankfurt, Germany",
+      "coordinates": [
+        50.11,
+        8.682
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "novotel",
+      "day": 8,
+      "name": "Novotel Frankfurt City",
+      "status": "alternativo",
+      "query": "Novotel Frankfurt City, Germany",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "messe",
+      "day": 8,
+      "name": "Frankfurt Messe affiliated by Meliá",
+      "status": "alternativo",
+      "query": "Frankfurt Messe affiliated by Meliá, Germany",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "mercure",
+      "day": 8,
+      "name": "Mercure Frankfurt Langen Airport",
+      "status": "alternativo",
+      "query": "Mercure Frankfurt Langen Airport, Germany",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d8-pdf-1",
+      "day": 8,
+      "name": "Valle de Loreley",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d8-pdf-2",
+      "day": 8,
+      "name": "Castillos y pueblos del Rin",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d8-proposal-1",
+      "day": 8,
+      "name": "Centro histórico de Colonia",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d8-proposal-2",
+      "day": 8,
+      "name": "Distrito financiero de Frankfurt",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d9-0",
+      "day": 9,
+      "name": "Frankfurt",
+      "status": "propuesto",
+      "query": "Frankfurt, Germany",
+      "coordinates": [
+        50.11,
+        8.682
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d9-1",
+      "day": 9,
+      "name": "Verdún región",
+      "status": "propuesto",
+      "query": "Verdún región, France",
+      "coordinates": [
+        49.16,
+        5.38
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d9-2",
+      "day": 9,
+      "name": "Catedral de Reims",
+      "status": "propuesto",
+      "query": "Catedral de Reims, France",
+      "coordinates": [
+        49.254,
+        4.034
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d9-3",
+      "day": 9,
+      "name": "París",
+      "status": "propuesto",
+      "query": "París, France",
+      "coordinates": [
+        48.856,
+        2.352
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "ibis-nanterre",
+      "day": 9,
+      "name": "Ibis Nanterre",
+      "status": "alternativo",
+      "query": "Ibis Nanterre, France",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "ibis-defense",
+      "day": 9,
+      "name": "Ibis Paris La Défense Courbevoie",
+      "status": "alternativo",
+      "query": "Ibis Paris La Défense Courbevoie, France",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "bb-nanterre",
+      "day": 9,
+      "name": "B&B Nanterre Rueil Malmaison",
+      "status": "alternativo",
+      "query": "B&B Nanterre Rueil Malmaison, France",
+      "coordinates": null,
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d9-pdf-1",
+      "day": 9,
+      "name": "Centro histórico de Reims",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d9-pdf-2",
+      "day": 9,
+      "name": "Región de Champagne",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d9-pdf-3",
+      "day": 9,
+      "name": "Iluminaciones de París",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d10-0",
+      "day": 10,
+      "name": "Place de la Concorde",
+      "status": "propuesto",
+      "query": "Place de la Concorde, Paris, France",
+      "coordinates": [
+        48.866,
+        2.321
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d10-1",
+      "day": 10,
+      "name": "Opéra Garnier",
+      "status": "propuesto",
+      "query": "Opéra Garnier, Paris, France",
+      "coordinates": [
+        48.872,
+        2.331
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d10-2",
+      "day": 10,
+      "name": "Champs Élysées",
+      "status": "propuesto",
+      "query": "Champs Élysées, Paris, France",
+      "coordinates": [
+        48.87,
+        2.307
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d10-3",
+      "day": 10,
+      "name": "Arc de Triomphe",
+      "status": "propuesto",
+      "query": "Arc de Triomphe, Paris, France",
+      "coordinates": [
+        48.874,
+        2.295
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d10-4",
+      "day": 10,
+      "name": "Saint Germain des Prés",
+      "status": "propuesto",
+      "query": "Saint Germain des Prés, Paris, France",
+      "coordinates": [
+        48.854,
+        2.334
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d10-5",
+      "day": 10,
+      "name": "Grands Boulevards París",
+      "status": "propuesto",
+      "query": "Grands Boulevards París, Paris, France",
+      "coordinates": [
+        48.871,
+        2.347
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-10-0",
+      "day": 10,
+      "name": "Bateaux Mouches París",
+      "status": "alternativo",
+      "query": "Bateaux Mouches París, Paris, France",
+      "coordinates": [
+        48.864,
+        2.306
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-10-1",
+      "day": 10,
+      "name": "Barrio Latino París",
+      "status": "alternativo",
+      "query": "Barrio Latino París, Paris, France",
+      "coordinates": [
+        48.849,
+        2.346
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d10-pdf-1",
+      "day": 10,
+      "name": "Río Sena",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-1",
+      "day": 10,
+      "name": "Torre Eiffel",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-2",
+      "day": 10,
+      "name": "Trocadéro",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-3",
+      "day": 10,
+      "name": "Champ de Mars",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-4",
+      "day": 10,
+      "name": "Rue de l’Université",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-5",
+      "day": 10,
+      "name": "Avenue de Camoëns",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-6",
+      "day": 10,
+      "name": "Pont de Bir-Hakeim",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-7",
+      "day": 10,
+      "name": "Notre-Dame de París",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d10-proposal-8",
+      "day": 10,
+      "name": "Louvre exterior",
+      "status": "proposed_extra",
+      "source": "Propuesta del coordinador; no es parada confirmada",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d11-0",
+      "day": 11,
+      "name": "París",
+      "status": "propuesto",
+      "query": "París, France",
+      "coordinates": [
+        48.856,
+        2.352
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d11-1",
+      "day": 11,
+      "name": "Palacio de Versalles",
+      "status": "propuesto",
+      "query": "Palacio de Versalles, France",
+      "coordinates": [
+        48.805,
+        2.12
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d11-2",
+      "day": 11,
+      "name": "Jardines de Versalles",
+      "status": "propuesto",
+      "query": "Jardines de Versalles, France",
+      "coordinates": [
+        48.807,
+        2.11
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d11-3",
+      "day": 11,
+      "name": "París",
+      "status": "propuesto",
+      "query": "París, France",
+      "coordinates": [
+        48.856,
+        2.352
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-11-0",
+      "day": 11,
+      "name": "Montmartre París",
+      "status": "alternativo",
+      "query": "Montmartre París, Paris, France",
+      "coordinates": [
+        48.887,
+        2.34
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "opt-11-1",
+      "day": 11,
+      "name": "Sacré-Cœur París",
+      "status": "alternativo",
+      "query": "Sacré-Cœur París, Paris, France",
+      "coordinates": [
+        48.886,
+        2.343
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "extra-d11-pdf-1",
+      "day": 11,
+      "name": "Galería de los Espejos",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d11-pdf-2",
+      "day": 11,
+      "name": "Capilla Real de Versalles",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d11-pdf-3",
+      "day": 11,
+      "name": "Aposentos visitables",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "extra-d11-pdf-4",
+      "day": 11,
+      "name": "Calles de Montmartre",
+      "status": "documentary_reference",
+      "source": "PDF Special Tours, referencias complementarias",
+      "researchDisposition": "review"
+    },
+    {
+      "id": "d12-0",
+      "day": 12,
+      "name": "París",
+      "status": "propuesto",
+      "query": "París, France",
+      "coordinates": [
+        48.856,
+        2.352
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d12-1",
+      "day": 12,
+      "name": "Aeropuerto Charles de Gaulle",
+      "status": "propuesto",
+      "query": "Aeropuerto Charles de Gaulle, France",
+      "coordinates": [
+        49.01,
+        2.55
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d12-2",
+      "day": 12,
+      "name": "Aeropuerto Ginebra",
+      "status": "propuesto",
+      "query": "Aeropuerto Ginebra, Switzerland",
+      "coordinates": [
+        46.238,
+        6.109
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d12-3",
+      "day": 12,
+      "name": "Heathrow",
+      "status": "propuesto",
+      "query": "Heathrow, London, United Kingdom",
+      "coordinates": [
+        51.47,
+        -0.454
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d12-bog",
+      "day": 12,
+      "name": "Bogotá — llegada el día 13",
+      "status": "propuesto",
+      "query": "Aeropuerto El Dorado Bogotá, Colombia",
+      "coordinates": [
+        4.7016,
+        -74.1469
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d13-0",
+      "day": 13,
+      "name": "Aeropuerto El Dorado Bogotá",
+      "status": "propuesto",
+      "query": "Aeropuerto El Dorado Bogotá, Colombia",
+      "coordinates": [
+        4.7016,
+        -74.1469
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    },
+    {
+      "id": "d13-1",
+      "day": 13,
+      "name": "Aeropuerto La Aurora Guatemala",
+      "status": "propuesto",
+      "query": "Aeropuerto La Aurora Guatemala, Guatemala",
+      "coordinates": [
+        14.5833,
+        -90.5275
+      ],
+      "coordinateStatus": "context normalized; exact location pending",
+      "researchDisposition": "review",
+      "source": "data/rutas.json"
+    }
+  ]
+}
