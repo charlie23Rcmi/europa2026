@@ -22,3 +22,5 @@
 - Inventario común: `research/inventory.json` (116 puntos de rutas y 41 referencias adicionales diferenciadas).
 - Espacio de Alfred Photo Spots: `research/photo-spots/`, con reglas y maestro incremental.
 - El investigador solo escribe en su espacio; el coordinador audita e integra. No se modificó `index.html` ni el itinerario operativo. Versión del portal: V0.7.54i.
+
+- Alcance Photo Spots aprobado: excluir Guatemala y Colombia en ida y regreso; días 01 y 13 excluidos, día 12 solo Europa. Inventario y reglas actualizados. Sin nueva versión del portal.
