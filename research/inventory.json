@@ -13,7 +13,8 @@
       "coordinates": null,
       "coordinateStatus": null,
       "researchDisposition": "skip",
-      "source": "data/rutas.json"
+      "source": "data/rutas.json",
+      "exclusionReason": "Fuera del alcance de Photo Spots por decisión del usuario (Guatemala/Colombia)."
     },
     {
       "id": "gua",
@@ -26,8 +27,9 @@
         -90.5275
       ],
       "coordinateStatus": "approximate reference; not independently verified",
-      "researchDisposition": "review",
-      "source": "data/rutas.json"
+      "researchDisposition": "skip",
+      "source": "data/rutas.json",
+      "exclusionReason": "Fuera del alcance de Photo Spots por decisión del usuario (Guatemala/Colombia)."
     },
     {
       "id": "bog",
@@ -40,8 +42,9 @@
         -74.1469
       ],
       "coordinateStatus": "approximate reference; not independently verified",
-      "researchDisposition": "review",
-      "source": "data/rutas.json"
+      "researchDisposition": "skip",
+      "source": "data/rutas.json",
+      "exclusionReason": "Fuera del alcance de Photo Spots por decisión del usuario (Guatemala/Colombia)."
     },
     {
       "id": "guadeloupe",
@@ -1889,8 +1892,9 @@
         -74.1469
       ],
       "coordinateStatus": "context normalized; exact location pending",
-      "researchDisposition": "review",
-      "source": "data/rutas.json"
+      "researchDisposition": "skip",
+      "source": "data/rutas.json",
+      "exclusionReason": "Fuera del alcance de Photo Spots por decisión del usuario (Guatemala/Colombia)."
     },
     {
       "id": "d13-0",
@@ -1903,8 +1907,9 @@
         -74.1469
       ],
       "coordinateStatus": "context normalized; exact location pending",
-      "researchDisposition": "review",
-      "source": "data/rutas.json"
+      "researchDisposition": "skip",
+      "source": "data/rutas.json",
+      "exclusionReason": "Fuera del alcance de Photo Spots por decisión del usuario (Guatemala/Colombia)."
     },
     {
       "id": "d13-1",
@@ -1917,8 +1922,18 @@
         -90.5275
       ],
       "coordinateStatus": "context normalized; exact location pending",
-      "researchDisposition": "review",
-      "source": "data/rutas.json"
+      "researchDisposition": "skip",
+      "source": "data/rutas.json",
+      "exclusionReason": "Fuera del alcance de Photo Spots por decisión del usuario (Guatemala/Colombia)."
     }
-  ]
+  ],
+  "photoSpotsScope": {
+    "excludedCountries": [
+      "Guatemala",
+      "Colombia"
+    ],
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-31",
+    "note": "Excluir también aeropuertos, escalas, traslados y alrededores en esos países; día 12 solo Europa. Guadalupe es referencia estimada, no visita."
+  }
 }
