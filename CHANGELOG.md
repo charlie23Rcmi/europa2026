@@ -17,3 +17,8 @@
 - Conservar funcionalidades aprobadas y sincronizar encabezado y exportación JSON.
 - Distinguir cambios aplicados en repositorio, publicación efectiva y aprobación del usuario.
 - Mantener la última versión de cambio de cada módulo sin modificar la de los demás; reconstruir las versiones históricas únicamente con evidencia.
+
+## Investigación — 2026-12-04 (sin nueva versión del portal)
+- Inventario común: `research/inventory.json` (116 puntos de rutas y 41 referencias adicionales diferenciadas).
+- Espacio de Alfred Photo Spots: `research/photo-spots/`, con reglas y maestro incremental.
+- El investigador solo escribe en su espacio; el coordinador audita e integra. No se modificó `index.html` ni el itinerario operativo. Versión del portal: V0.7.54i.
