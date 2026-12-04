@@ -4,9 +4,53 @@
   "category": "photo_spots",
   "inventory": "research/inventory.json",
   "itineraryVersion": "0.7.54i",
-  "researchStatus": "not_started",
+  "researchStatus": "in_progress",
   "handoffStatus": "pending",
-  "points": [],
-  "days": [],
-  "pendingIssues": []
+  "points": [
+    {
+      "inventoryId": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "document": "research/photo-spots/points/D02/lhr.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 8,
+      "approved": 4,
+      "rejected": 4,
+      "pendingImageReverification": 4,
+      "pendingCameraCoordinates": 4,
+      "integrationStatus": "pending"
+    }
+  ],
+  "days": [
+    {
+      "day": 2,
+      "status": "in_progress",
+      "applicablePoints": 3,
+      "reviewedPoints": 1,
+      "pendingPoints": 2
+    }
+  ],
+  "pendingIssues": [
+    {
+      "inventoryId": "lhr",
+      "issues": [
+        "No se ha comprobado nuevamente la recuperación exacta de las imágenes originales ni sus licencias.",
+        "No hay segunda fotografía de ubicación certificada; para la toma aérea no hay posición fija.",
+        "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
+        "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
+      ]
+    }
+  ],
+  "summary": {
+    "inventoryTotal": 157,
+    "excluded": 7,
+    "applicable": 150,
+    "reviewed": 1,
+    "pendingInitialReview": 149,
+    "fullyVerified": 0,
+    "opportunities": 8,
+    "approved": 4,
+    "rejected": 4
+  }
 }
