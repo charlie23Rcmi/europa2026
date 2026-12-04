@@ -1,0 +1,544 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-0",
+    "name": "South Kensington",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P01-01",
+      "title": "Londres victoriano",
+      "description": "Thurloe Street",
+      "relationshipToItinerary": "Condicionado a parada del recorrido panorámico South Kensington",
+      "subjectLocation": {
+        "name": "Thurloe Street",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thurloe%20Street%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "Caminar hacia el fotógrafo desde la acera; incluir comercios y fachadas en perspectiva; 1x.",
+        "recommendedLight": "Luz disponible; sujeto a horario del recorrido"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P01-01-A",
+          "directUrl": "https://www.savebritainsheritage.org/uploads/upload/Thurloe_St1.jpg",
+          "sourcePageUrl": "https://www.savebritainsheritage.org/news/press-release-councillors-throw-out-controversial-south-kensington-station-plans",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P01-01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.geograph.org.uk/photo/7956658",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image_verification",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            50,
+            200
+          ],
+          "additionalMinutesRoundTripRange": [
+            5,
+            10
+          ]
+        },
+        "access": "Acera pública si se permite bajar del autobús",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "restrictions": [
+          "Distancias cortas; no obstruir tránsito ni ingresar a propiedad privada"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.savebritainsheritage.org/news/press-release-councillors-throw-out-controversial-south-kensington-station-plans",
+          "https://www.geograph.org.uk/photo/7956658"
+        ],
+        "verifiedAt": null,
+        "confidence": "partial",
+        "pendingIssues": [
+          "Parada y posibilidad de bajar del autobús no confirmadas; referencia del itinerario aproximada.",
+          "Distancias y tiempos estimados, no rutas medidas; no sumar como recorrido optimizado.",
+          "Posiciones del viajero y del fotógrafo sin certificación; coordenadas de foto 02 comunicadas previamente requieren revalidación documental.",
+          "URL directa de las referencias B no recuperada; para 04 y 05 no se ha confirmado la imagen B exacta, la guía de 05 es solo complemento.",
+          "Imagen A definitiva de 03 no cotejada con la original del primer filtro; conservar URL original sin afirmar identidad.",
+          "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Usuario aprueba definitivamente las cinco oportunidades; aprobación visual, no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P01-02",
+      "title": "Underground histórico",
+      "description": "South Kensington Underground Station",
+      "relationshipToItinerary": "Condicionado a parada del recorrido panorámico South Kensington",
+      "subjectLocation": {
+        "name": "South Kensington Underground Station",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=South%20Kensington%20Underground%20Station%20London%20United%20Kingdom",
+        "streetViewUrl": null,
+        "reportedOriginalCamera": {
+          "latitude": 51.49479,
+          "longitude": -0.172094,
+          "bearingDegrees": 202,
+          "verificationStatus": "pending_reverification",
+          "sourcePageUrl": "https://www.geograph.org.uk/photo/2062819"
+        }
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "De pie frente a la entrada dejando visible el símbolo Underground; fotógrafo en zona peatonal.",
+        "recommendedLight": "Luz disponible; sujeto a horario del recorrido"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P01-02-A",
+          "directUrl": "https://s0.geograph.org.uk/geophotos/02/06/28/2062819_c42625c2.jpg",
+          "sourcePageUrl": "https://www.geograph.org.uk/photo/2062819",
+          "repositoryFile": null,
+          "author": "David Martin",
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P01-02-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image_verification",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            50,
+            200
+          ],
+          "additionalMinutesRoundTripRange": [
+            5,
+            10
+          ]
+        },
+        "access": "Acera pública si se permite bajar del autobús",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "restrictions": [
+          "Distancias cortas; no obstruir tránsito ni ingresar a propiedad privada"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.geograph.org.uk/photo/2062819"
+        ],
+        "verifiedAt": null,
+        "confidence": "partial",
+        "pendingIssues": [
+          "Parada y posibilidad de bajar del autobús no confirmadas; referencia del itinerario aproximada.",
+          "Distancias y tiempos estimados, no rutas medidas; no sumar como recorrido optimizado.",
+          "Posiciones del viajero y del fotógrafo sin certificación; coordenadas de foto 02 comunicadas previamente requieren revalidación documental.",
+          "URL directa de las referencias B no recuperada; para 04 y 05 no se ha confirmado la imagen B exacta, la guía de 05 es solo complemento.",
+          "Imagen A definitiva de 03 no cotejada con la original del primer filtro; conservar URL original sin afirmar identidad.",
+          "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Usuario aprueba definitivamente las cinco oportunidades; aprobación visual, no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P01-03",
+      "title": "Elegancia británica",
+      "description": "Thurloe Square",
+      "relationshipToItinerary": "Condicionado a parada del recorrido panorámico South Kensington",
+      "subjectLocation": {
+        "name": "Thurloe Square",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thurloe%20Square%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "vertical",
+        "instructions": "Caminar junto a columnas blancas; fotógrafo delante, vertical 1x, profundidad de acera.",
+        "recommendedLight": "Luz disponible; sujeto a horario del recorrido"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P01-03-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/631effe27fee83267d1c849d/5544f5c1-e4d6-4275-8576-a9841d43c3d9/thurloe%2B.jpg?format=1500w",
+          "sourcePageUrl": "https://www.williammorrisproperty.com/portfolio/thurloe-square-let",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved",
+          "note": "URL del primer filtro; identidad con imagen definitiva pendiente."
+        },
+        "realLocation": {
+          "id": "PS-D03-P01-03-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image_verification",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            200,
+            400
+          ],
+          "additionalMinutesRoundTripRange": [
+            12,
+            20
+          ]
+        },
+        "access": "Acera pública si se permite bajar del autobús",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "restrictions": [
+          "Distancias cortas; no obstruir tránsito ni ingresar a propiedad privada"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.williammorrisproperty.com/portfolio/thurloe-square-let"
+        ],
+        "verifiedAt": null,
+        "confidence": "partial",
+        "pendingIssues": [
+          "Parada y posibilidad de bajar del autobús no confirmadas; referencia del itinerario aproximada.",
+          "Distancias y tiempos estimados, no rutas medidas; no sumar como recorrido optimizado.",
+          "Posiciones del viajero y del fotógrafo sin certificación; coordenadas de foto 02 comunicadas previamente requieren revalidación documental.",
+          "URL directa de las referencias B no recuperada; para 04 y 05 no se ha confirmado la imagen B exacta, la guía de 05 es solo complemento.",
+          "Imagen A definitiva de 03 no cotejada con la original del primer filtro; conservar URL original sin afirmar identidad.",
+          "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Usuario aprueba definitivamente las cinco oportunidades; aprobación visual, no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P01-04",
+      "title": "Navidad en South Kensington",
+      "description": "GAIL's South Kensington",
+      "relationshipToItinerary": "Condicionado a parada del recorrido panorámico South Kensington",
+      "subjectLocation": {
+        "name": "GAIL's South Kensington",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=GAIL's%20South%20Kensington%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": null,
+        "instructions": "Junto al escaparate con café y abrigo; fotógrafo en diagonal; decoración 2026 pendiente.",
+        "recommendedLight": "Luz disponible; sujeto a horario del recorrido"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P01-04-A",
+          "directUrl": "https://gails.com/cdn/shop/files/GAILS_SOUTH_KEN_029.jpg?v=1764758974&width=3000",
+          "sourcePageUrl": "https://gails.com/pages/south-kensington",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P01-04-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image_verification",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            100,
+            250
+          ],
+          "additionalMinutesRoundTripRange": [
+            8,
+            12
+          ]
+        },
+        "access": "Acera pública si se permite bajar del autobús",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "restrictions": [
+          "Distancias cortas; no obstruir tránsito ni ingresar a propiedad privada"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://gails.com/pages/south-kensington"
+        ],
+        "verifiedAt": null,
+        "confidence": "partial",
+        "pendingIssues": [
+          "Parada y posibilidad de bajar del autobús no confirmadas; referencia del itinerario aproximada.",
+          "Distancias y tiempos estimados, no rutas medidas; no sumar como recorrido optimizado.",
+          "Posiciones del viajero y del fotógrafo sin certificación; coordenadas de foto 02 comunicadas previamente requieren revalidación documental.",
+          "URL directa de las referencias B no recuperada; para 04 y 05 no se ha confirmado la imagen B exacta, la guía de 05 es solo complemento.",
+          "Imagen A definitiva de 03 no cotejada con la original del primer filtro; conservar URL original sin afirmar identidad.",
+          "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Usuario aprueba definitivamente las cinco oportunidades; aprobación visual, no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P01-05",
+      "title": "La casa más delgada",
+      "description": "5 Thurloe Square",
+      "relationshipToItinerary": "Condicionado a parada del recorrido panorámico South Kensington",
+      "subjectLocation": {
+        "name": "5 Thurloe Square",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=5%20Thurloe%20Square%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "vertical",
+        "instructions": "Señalar extremo angosto desde acera pública; fotógrafo busca ilusión óptica, vertical.",
+        "recommendedLight": "Luz disponible; sujeto a horario del recorrido"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P01-05-A",
+          "directUrl": "https://www.foodieexplorers.co.uk/wp-content/uploads/2025/04/20250425_134647.jpg",
+          "sourcePageUrl": "https://www.foodieexplorers.co.uk/the-thin-house-at-thurloe-square/",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P01-05-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image_verification",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            150,
+            350
+          ],
+          "additionalMinutesRoundTripRange": [
+            10,
+            15
+          ]
+        },
+        "access": "Acera pública si se permite bajar del autobús",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "restrictions": [
+          "Distancias cortas; no obstruir tránsito ni ingresar a propiedad privada"
+        ],
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.foodieexplorers.co.uk/the-thin-house-at-thurloe-square/",
+          "https://www.explorest.com/places/england/kensington/thin-house-on-thurloe-square"
+        ],
+        "verifiedAt": null,
+        "confidence": "partial",
+        "pendingIssues": [
+          "Parada y posibilidad de bajar del autobús no confirmadas; referencia del itinerario aproximada.",
+          "Distancias y tiempos estimados, no rutas medidas; no sumar como recorrido optimizado.",
+          "Posiciones del viajero y del fotógrafo sin certificación; coordenadas de foto 02 comunicadas previamente requieren revalidación documental.",
+          "URL directa de las referencias B no recuperada; para 04 y 05 no se ha confirmado la imagen B exacta, la guía de 05 es solo complemento.",
+          "Imagen A definitiva de 03 no cotejada con la original del primer filtro; conservar URL original sin afirmar identidad.",
+          "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Usuario aprueba definitivamente las cinco oportunidades; aprobación visual, no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Parada y posibilidad de bajar del autobús no confirmadas; referencia del itinerario aproximada.",
+    "Distancias y tiempos estimados, no rutas medidas; no sumar como recorrido optimizado.",
+    "Posiciones del viajero y del fotógrafo sin certificación; coordenadas de foto 02 comunicadas previamente requieren revalidación documental.",
+    "URL directa de las referencias B no recuperada; para 04 y 05 no se ha confirmado la imagen B exacta, la guía de 05 es solo complemento.",
+    "Imagen A definitiva de 03 no cotejada con la original del primer filtro; conservar URL original sin afirmar identidad.",
+    "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+    "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
