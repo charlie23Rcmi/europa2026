@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-2",
+    "name": "Albert Memorial",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P03-01",
+      "title": "Retrato casual",
+      "relationshipToItinerary": "Condicionado a parada panorámica Albert Memorial",
+      "subjectLocation": {
+        "name": "Albert Memorial, Kensington Gardens",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Albert+Memorial+Kensington+Gardens+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "De pie con abrigo, mirada directa; fotógrafo enfrente, 1x, altura de ojos; monumento detrás.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P03-01-A",
+          "directUrl": "https://cdn.mos.cms.futurecdn.net/zbHtFu7gb9trX7BghYxxXd.jpg",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P03-01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            5,
+            8
+          ]
+        },
+        "access": "Parada y acceso peatonal pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://cdn.mos.cms.futurecdn.net/zbHtFu7gb9trX7BghYxxXd.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias pendientes; tiempos estimados.",
+          "01: página original y localización exacta de retrato pendientes de cotejo; URL directa conservada.",
+          "03: fotografía de invierno no es retrato masculino posado; aprobada como excepción expresa por el usuario al aceptar la oportunidad. No afirmar que muestra una pose verificada.",
+          "Referencias B, recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "No se encontró referencia masculina navideña adecuada."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Primer filtro convertido en aprobación definitiva conforme a cambio de método confirmado por usuario."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P03-03",
+      "title": "Caminando en invierno",
+      "relationshipToItinerary": "Condicionado a parada panorámica Albert Memorial",
+      "subjectLocation": {
+        "name": "Albert Memorial, Kensington Gardens",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Albert+Memorial+Kensington+Gardens+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar de espaldas o tres cuartos hacia el monumento; fotógrafo centrado en sendero, vertical 1x.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P03-03-A",
+          "directUrl": "https://www.royalparks.org.uk/sites/default/files/2023-06/Lancadter%20Walk%20to%20the%20Albert%20Memorial.jpg",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P03-03-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            6,
+            10
+          ]
+        },
+        "access": "Parada y acceso peatonal pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.royalparks.org.uk/sites/default/files/2023-06/Lancadter%20Walk%20to%20the%20Albert%20Memorial.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias pendientes; tiempos estimados.",
+          "01: página original y localización exacta de retrato pendientes de cotejo; URL directa conservada.",
+          "03: fotografía de invierno no es retrato masculino posado; aprobada como excepción expresa por el usuario al aceptar la oportunidad. No afirmar que muestra una pose verificada.",
+          "Referencias B, recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+          "No se encontró referencia masculina navideña adecuada."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Primer filtro convertido en aprobación definitiva conforme a cambio de método confirmado por usuario."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [
+    {
+      "id": "PS-D03-P03-02",
+      "title": "Elegancia británica clásica",
+      "images": {
+        "target": {
+          "sourcePageUrl": "https://www.npg.org.uk/collections/search/portrait/mw188785/Bunny-Roger",
+          "directUrl": null,
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "decidedAt": "2026-12-04"
+      }
+    }
+  ],
+  "pendingIssues": [
+    "Parada del autobús no confirmada.",
+    "Posiciones exactas del fotógrafo y viajero, orientación y distancias pendientes; tiempos estimados.",
+    "01: página original y localización exacta de retrato pendientes de cotejo; URL directa conservada.",
+    "03: fotografía de invierno no es retrato masculino posado; aprobada como excepción expresa por el usuario al aceptar la oportunidad. No afirmar que muestra una pose verificada.",
+    "Referencias B, recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+    "No se encontró referencia masculina navideña adecuada."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
