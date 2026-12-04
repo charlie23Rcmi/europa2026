@@ -20,15 +20,50 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "document": "research/photo-spots/points/D02/hi-west.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 8,
+      "approved": 3,
+      "rejected": 5,
+      "pendingImageReverification": 3,
+      "pendingCameraCoordinates": 3,
+      "integrationStatus": "pending",
+      "hotelDependency": "hi-west"
+    },
+    {
+      "inventoryId": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "document": "research/photo-spots/points/D02/pp-royal.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 3,
+      "approved": 2,
+      "rejected": 1,
+      "pendingImageReverification": 2,
+      "pendingCameraCoordinates": 2,
+      "integrationStatus": "pending",
+      "hotelDependency": "pp-royal"
     }
   ],
   "days": [
     {
       "day": 2,
-      "status": "in_progress",
+      "status": "reviewed_pending_verification",
       "applicablePoints": 3,
-      "reviewedPoints": 1,
-      "pendingPoints": 2
+      "reviewedPoints": 3,
+      "pendingPoints": 0,
+      "fullyVerified": 0,
+      "hotelAlternatives": [
+        "hi-west",
+        "pp-royal"
+      ]
     }
   ],
   "pendingIssues": [
@@ -40,17 +75,46 @@
         "Coordenadas de cámara, orientación exacta y Street View pendientes; no sustituir por coordenadas del aeropuerto.",
         "Acceso efectivo a Covered Court desde llegadas y ubicación exacta del retrato pendientes de verificar."
       ]
+    },
+    {
+      "inventoryId": "hi-west",
+      "issues": [
+        "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+        "Distancias y tiempos estimados; rutas peatonales no medidas.",
+        "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+        "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+        "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+        "Horario/acceso a terraza en diciembre, eventual consumo y tarifa/acceso al andén pendientes."
+      ]
+    },
+    {
+      "inventoryId": "pp-royal",
+      "issues": [
+        "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+        "Distancias y tiempos estimados; rutas peatonales no medidas.",
+        "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+        "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+        "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+        "PPR-01: URL directa exacta de la fotografía objetivo no recuperada; conservar página original, no sustituir imagen. Paso peatonal y posición exacta de PPR-02 pendientes."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 1,
-    "pendingInitialReview": 149,
+    "reviewed": 3,
+    "pendingInitialReview": 147,
     "fullyVerified": 0,
-    "opportunities": 8,
-    "approved": 4,
-    "rejected": 4
+    "opportunities": 19,
+    "approved": 9,
+    "rejected": 10
+  },
+  "methodology": {
+    "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
+    "walkingDistance": "Máximo de planificación preliminar 500 m por trayecto para hoteles, preferencia menos de 300 m; distancias cortas.",
+    "winter": "Considerar frío, luz, viento y tiempo total ida/foto/regreso.",
+    "portrait": "Priorizar viajero protagonista; indicar posición, pose, cámara y fotógrafo; distinguir referencias originales de adaptaciones.",
+    "presentation": "Visual, concisa, con acción de aprobación clara."
   }
 }
