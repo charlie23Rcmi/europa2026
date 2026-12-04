@@ -1,0 +1,269 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 2,
+  "date": "2026-12-21",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "pp-royal",
+    "name": "Park Plaza London Park Royal",
+    "visitType": "hotel alternativo",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "hotelAlternatives": [
+    "hi-west",
+    "pp-royal"
+  ],
+  "spots": [
+    {
+      "id": "PS-D02-PPR-01",
+      "title": "Llegada nocturna al Park Plaza",
+      "description": "Fachada iluminada",
+      "relationshipToItinerary": "Oportunidad condicionada al hotel alternativo pp-royal",
+      "subjectLocation": {
+        "name": "Fachada iluminada",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=628%20Western%20Avenue%2C%20London%20W3%200TA%2C%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "vertical",
+        "instructions": "Zona peatonal frente al acceso, con equipaje; fotógrafo a 5–8 m, vertical 1x o 0.6x.",
+        "recommendedLight": "Nocturna; aprovechar iluminación disponible"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-PPR-01-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.dayuse.co.uk/hotels/united-kingdom/park-plaza-london-royal-pphe-group",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-PPR-01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            0,
+            100
+          ],
+          "walkingMinutesOneWayRange": [
+            0,
+            2
+          ],
+          "additionalMinutesRoundTripRange": [
+            5,
+            10
+          ]
+        },
+        "access": "Sujeto a acceso seguro y horario",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Noche de invierno; frío, viento y lluvia posibles; no pronóstico confirmado.",
+        "restrictions": [
+          "Máximo de planificación 500 m por trayecto; preferencia menos de 300 m",
+          "No obstruir tránsito; permanecer lejos del borde de andén"
+        ],
+        "hotelDependency": "pp-royal"
+      },
+      "verification": {
+        "sources": [
+          "https://www.dayuse.co.uk/hotels/united-kingdom/park-plaza-london-royal-pphe-group",
+          "https://www.radissonhotels.com/en-us/hotels/park-plaza-london-park-royal/contact",
+          "https://content.tfl.gov.uk/station-design-idiom-2.pdf"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+          "Distancias y tiempos estimados; rutas peatonales no medidas.",
+          "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+          "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+          "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+          "PPR-01: URL directa exacta de la fotografía objetivo no recuperada; conservar página original, no sustituir imagen. Paso peatonal y posición exacta de PPR-02 pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación visual explícita; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D02-PPR-02",
+      "title": "Underground Art Déco",
+      "description": "Park Royal Underground Station",
+      "relationshipToItinerary": "Oportunidad condicionada al hotel alternativo pp-royal",
+      "subjectLocation": {
+        "name": "Park Royal Underground Station",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "address": null,
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Park%20Royal%20Underground%20Station%20London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "cameraDirection": null,
+        "bearingDegrees": null,
+        "orientation": "vertical",
+        "instructions": "Acera segura frente a entrada o diagonal; fotógrafo a 5–8 m, vertical 1x o 0.6x; incluir torre y roundel; usar paso peatonal habilitado, no cruzar A40 directamente.",
+        "recommendedLight": "Nocturna; aprovechar iluminación disponible"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D02-PPR-02-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/61be080d8fc3a61ab7d5cd34/1639920661601-QB97XJ8N7HWI1U08CHK6/Park%2BRoyal%2B%28from%2Bthe%2Bongoing%2BUnderground%2Bproject%29.jpg",
+          "sourcePageUrl": "https://www.philipbutlerphotography.com/work/tube-station-typologies",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D02-PPR-02-B",
+          "directUrl": null,
+          "sourcePageUrl": "Philip Butler",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image_verification",
+          "approvalStatus": "pending"
+        }
+      },
+      "videoReferences": [],
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "distanceMetersOneWayRange": [
+            200,
+            300
+          ],
+          "walkingMinutesOneWayRange": [
+            3,
+            4
+          ],
+          "additionalMinutesRoundTripRange": [
+            11,
+            16
+          ]
+        },
+        "access": "Sujeto a acceso seguro y horario",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Noche de invierno; frío, viento y lluvia posibles; no pronóstico confirmado.",
+        "restrictions": [
+          "Máximo de planificación 500 m por trayecto; preferencia menos de 300 m",
+          "No obstruir tránsito; permanecer lejos del borde de andén"
+        ],
+        "hotelDependency": "pp-royal"
+      },
+      "verification": {
+        "sources": [
+          "https://www.philipbutlerphotography.com/work/tube-station-typologies",
+          "https://www.radissonhotels.com/en-us/hotels/park-plaza-london-park-royal/contact",
+          "https://content.tfl.gov.uk/station-design-idiom-2.pdf"
+        ],
+        "verifiedAt": "2026-12-04",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+          "Distancias y tiempos estimados; rutas peatonales no medidas.",
+          "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+          "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+          "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+          "PPR-01: URL directa exacta de la fotografía objetivo no recuperada; conservar página original, no sustituir imagen. Paso peatonal y posición exacta de PPR-02 pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación visual explícita; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [
+    {
+      "id": "PS-D02-PPR-03",
+      "title": "Contraste clásico y moderno",
+      "images": {
+        "target": {
+          "id": "PS-D02-PPR-03-A",
+          "directUrl": "https://assets.londonist.com/uploads/2023/07/i730/p110_park_royal_3.jpg",
+          "sourcePageUrl": "https://londonist.com/london/transport/modernist-tube-stations-london-underground",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "approvedAt": null,
+        "decidedAt": "2026-12-04",
+        "comments": "Rechazo explícito; no volver a presentar salvo solicitud."
+      }
+    }
+  ],
+  "pendingIssues": [
+    "Coordenadas y posiciones exactas de fotógrafo y viajero, orientación y Street View sin certificar.",
+    "Distancias y tiempos estimados; rutas peatonales no medidas.",
+    "Referencias originales requieren nueva comprobación de recuperación exacta y licencia; no se almacenan imágenes sin permiso.",
+    "Las fotos objetivo muestran principalmente lugares; las poses son adaptaciones propuestas, no retratos de referencia certificados.",
+    "Alojamiento aún no confirmado; acceso e iluminación sujetos a condiciones del día.",
+    "PPR-01: URL directa exacta de la fotografía objetivo no recuperada; conservar página original, no sustituir imagen. Paso peatonal y posición exacta de PPR-02 pendientes."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
