@@ -1,0 +1,19 @@
+# Europa 2026 — Historial de cambios
+
+## V0.7.54i — 2026-12-04
+- Módulo: Cine y gaming. Fotografías 04 (Royal Albert Hall) y 06 (Albert Memorial) sustituidas y aprobadas por el usuario.
+- Commits de fotografías: `59640eea27a016d5a7ad40dc4a416fa67b0e0872` y `406739783390b41869c2db83444ad20002fa423a`.
+- Versión general sincronizada en encabezado y exportación JSON.
+- Pendiente: fotografía 03, estreno No Time to Die; no sustituir por otra sin autorización.
+- Publicación de la etiqueta i pendiente de verificación; validación visual de las fotos 04 y 06 confirmada por el usuario.
+- Los demás módulos permanecen intactos.
+
+## V0.7.54h — Base heredada
+- Commit `97ebb2b2d0ac4ca1bb2f9708e37089c01d8b7613`: alternativas de estreno y referencias de lugares para revisión.
+- Historial anterior: consultar commits de GitHub; no se asignan retrospectivamente versiones por módulo sin evidencia.
+
+## Reglas de control
+- Cada entrega debe indicar versión global, módulos afectados, cambios autorizados, commits, pendientes y estado de publicación y validación.
+- Conservar funcionalidades aprobadas y sincronizar encabezado y exportación JSON.
+- Distinguir cambios aplicados en repositorio, publicación efectiva y aprobación del usuario.
+- Mantener la última versión de cambio de cada módulo sin modificar la de los demás; reconstruir las versiones históricas únicamente con evidencia.
