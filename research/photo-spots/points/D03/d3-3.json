@@ -1,0 +1,464 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-3",
+    "name": "Natural History Museum",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P04-01",
+      "title": "Estilo casual británico",
+      "relationshipToItinerary": "Condicionado a parada panorámica; exterior",
+      "subjectLocation": {
+        "name": "Natural History Museum — exterior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, abrigo y fachada de fondo; fotógrafo en acera segura enfrente, sin ocupar calzada.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P04-01-A",
+          "directUrl": "https://www.colorado.edu/center/ciest/sites/default/files/styles/original_image_size/public/2026-03/Luke.jpg?itok=C0q4leKz",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P04-01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            5,
+            10
+          ]
+        },
+        "access": "Descenso del autobús y acera pública segura",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Exterior; frío, viento y lluvia posibles",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.colorado.edu/center/ciest/sites/default/files/styles/original_image_size/public/2026-03/Luke.jpg?itok=C0q4leKz"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+          "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+          "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+          "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+          "No se almacenan imágenes sin permiso. Referencias B pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P04-02",
+      "title": "Recuerdo del museo",
+      "relationshipToItinerary": "Condicionado a parada panorámica; exterior",
+      "subjectLocation": {
+        "name": "Natural History Museum — exterior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo y otra señalando rótulo; vertical 1x.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P04-02-A",
+          "directUrl": "https://i.insider.com/65fc3797895d82203032e623?width=700",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P04-02-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            3,
+            5
+          ]
+        },
+        "access": "Descenso del autobús y acera pública segura",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Exterior; frío, viento y lluvia posibles",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://i.insider.com/65fc3797895d82203032e623?width=700"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+          "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+          "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+          "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+          "No se almacenan imágenes sin permiso. Referencias B pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P04-03",
+      "title": "Frente a la ballena gigante",
+      "relationshipToItinerary": "Condicionado a parada panorámica; interior",
+      "subjectLocation": {
+        "name": "Hintze Hall — galería superior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado en balaustrada mirando a cámara; galería superior de Hintze Hall, 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P04-03-A",
+          "directUrl": "https://divernet.com/wp-content/uploads/2024/10/image-65-768x942.jpg",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P04-03-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": null
+        },
+        "access": "Entrada al museo, tiempo libre y acceso efectivo pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Interior; exposición al frío durante acceso y colas",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://divernet.com/wp-content/uploads/2024/10/image-65-768x942.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+          "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+          "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+          "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+          "No se almacenan imágenes sin permiso. Referencias B pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P04-04",
+      "title": "El explorador del museo",
+      "relationshipToItinerary": "Condicionado a parada panorámica; interior",
+      "subjectLocation": {
+        "name": "Hintze Hall — galería superior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Medio cuerpo, postura relajada y ballena diagonal; fotógrafo enfrente en galería superior.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P04-04-A",
+          "directUrl": "https://portal.research.lu.se/files-asset/80258330/Andreas_Nord.jpg/",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P04-04-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": null
+        },
+        "access": "Entrada al museo, tiempo libre y acceso efectivo pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Interior; exposición al frío durante acceso y colas",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://portal.research.lu.se/files-asset/80258330/Andreas_Nord.jpg/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+          "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+          "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+          "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+          "No se almacenan imágenes sin permiso. Referencias B pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P04-05",
+      "title": "Santa Claws — Navidad",
+      "relationshipToItinerary": "Condicionado a parada panorámica; interior",
+      "subjectLocation": {
+        "name": "Exhibición Santa Claws — ubicación pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar retrato junto a exhibición T. rex navideño; pose y punto de cámara pendientes.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P04-05-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.nhm.ac.uk/press-office/press-releases/santa-claws-returns--annual-festive-t-rex-display-now-on-at-the-.html",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P04-05-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": null
+        },
+        "access": "Entrada al museo, tiempo libre y acceso efectivo pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Interior; exposición al frío durante acceso y colas",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.nhm.ac.uk/press-office/press-releases/santa-claws-returns--annual-festive-t-rex-display-now-on-at-the-.html"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+          "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+          "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+          "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+          "No se almacenan imágenes sin permiso. Referencias B pendientes."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Parada del autobús y tiempo libre no confirmados.",
+    "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+    "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+    "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+    "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+    "No se almacenan imágenes sin permiso. Referencias B pendientes."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
