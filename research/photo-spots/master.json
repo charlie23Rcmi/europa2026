@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Europa 2026",
+  "category": "photo_spots",
+  "inventory": "research/inventory.json",
+  "itineraryVersion": "0.7.54i",
+  "researchStatus": "not_started",
+  "handoffStatus": "pending",
+  "points": [],
+  "days": [],
+  "pendingIssues": []
+}
