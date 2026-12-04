@@ -93,6 +93,20 @@
       "pendingImageReverification": 2,
       "pendingCameraCoordinates": 2,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "document": "research/photo-spots/points/D03/d3-3.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -112,8 +126,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 3,
-      "pendingPoints": 25,
+      "reviewedPoints": 4,
+      "pendingPoints": 24,
       "fullyVerified": 0
     }
   ],
@@ -182,17 +196,28 @@
         "Referencias B, recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
         "No se encontró referencia masculina navideña adecuada."
       ]
+    },
+    {
+      "inventoryId": "d3-3",
+      "issues": [
+        "Parada del autobús y tiempo libre no confirmados.",
+        "Posiciones exactas del fotógrafo y viajero, orientación y distancias no certificadas.",
+        "01–04: URL directa conservada; página original, autor, licencia y correspondencia exacta con imagen mostrada pendientes de cotejo.",
+        "05: referencia navideña aceptada sin retrato masculino; URL directa exacta y disponibilidad para 22 de diciembre pendientes de verificar en fuente oficial.",
+        "Interior: reserva, colas, acceso a galería, ubicación de exhibición y restricciones fotográficas pendientes de validar; no estimar duración sin datos.",
+        "No se almacenan imágenes sin permiso. Referencias B pendientes."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 6,
-    "pendingInitialReview": 144,
+    "reviewed": 7,
+    "pendingInitialReview": 143,
     "fullyVerified": 0,
-    "opportunities": 32,
-    "approved": 21,
+    "opportunities": 37,
+    "approved": 26,
     "rejected": 11
   },
   "methodology": {
