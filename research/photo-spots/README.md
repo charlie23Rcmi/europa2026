@@ -5,3 +5,6 @@ Guardar cada punto cerrado en points/DXX/<id>.json, con el ID exacto del inventa
 Actualizar master.json después de cada punto: añadir o actualizar su registro, sin borrar decisiones previas. Al cerrar cada día registrar su estado; al terminar toda la misión establecer researchStatus=completed únicamente si todos los puntos están cerrados o justificados, y handoffStatus=ready_for_audit. No declarar integración completada.
 Verificar lectura posterior a cada escritura y comunicar el commit al usuario. Si no hay permisos de escritura, detenerse y avisar; no fingir guardado.
 Único ámbito de escritura del investigador: research/photo-spots/. No editar portal, inventario compartido, CHANGELOG.md ni otros módulos. El coordinador administra estructura, auditoría y publicación. El repositorio es público: no incluir datos personales, reservas, credenciales ni archivos de imágenes sin permiso de redistribución. No usar enlaces temporales de ChatGPT como única evidencia.
+
+## Alcance geográfico obligatorio
+No investigar fotografías en Guatemala ni Colombia, incluidos aeropuertos, escalas, traslados y alrededores, tanto de ida como de regreso. Excluir los días 01 y 13; el día 12 investigar exclusivamente las locaciones europeas. Comenzar el día 02, llegada a Londres. Registrar exclusiones como fuera de alcance, no como pendientes.
