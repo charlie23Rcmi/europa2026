@@ -64,6 +64,21 @@
       "pendingImageReverification": 5,
       "pendingCameraCoordinates": 5,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "document": "research/photo-spots/points/D03/d3-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "supersededReferences": 4,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -83,8 +98,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 1,
-      "pendingPoints": 27,
+      "reviewedPoints": 2,
+      "pendingPoints": 26,
       "fullyVerified": 0
     }
   ],
@@ -131,24 +146,36 @@
         "Recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
         "Decoración navideña 2026, luz, clima y acceso efectivo pendientes."
       ]
+    },
+    {
+      "inventoryId": "d3-1",
+      "issues": [
+        "Parada del autobús no confirmada.",
+        "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+        "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+        "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+        "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+        "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 4,
-    "pendingInitialReview": 146,
+    "reviewed": 5,
+    "pendingInitialReview": 145,
     "fullyVerified": 0,
-    "opportunities": 24,
-    "approved": 14,
+    "opportunities": 29,
+    "approved": 19,
     "rejected": 10
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
     "walkingDistance": "Máximo de planificación preliminar 500 m por trayecto para hoteles, preferencia menos de 300 m; distancias cortas.",
     "winter": "Considerar frío, luz, viento y tiempo total ida/foto/regreso.",
-    "portrait": "Priorizar viajero protagonista; indicar posición, pose, cámara y fotógrafo; distinguir referencias originales de adaptaciones.",
-    "presentation": "Visual, concisa, con acción de aprobación clara."
+    "portrait": "Referencia principal: fotografía real de un hombre posando, preferiblemente en la ubicación exacta; arquitectura como apoyo para localizar encuadre. Indicar posición, pose, cámara y fotógrafo. Si no existe referencia adecuada, informarlo sin rellenar con fotos genéricas.",
+    "presentation": "Visual, concisa, con acción de aprobación clara.",
+    "christmas": "Priorizar referencias masculinas reales de temporada navideña cuando existan; no inventar decoración ni garantizar que se repita en 2026."
   }
 }
