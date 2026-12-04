@@ -79,6 +79,20 @@
       "pendingImageReverification": 5,
       "pendingCameraCoordinates": 5,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "document": "research/photo-spots/points/D03/d3-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 3,
+      "approved": 2,
+      "rejected": 1,
+      "pendingImageReverification": 2,
+      "pendingCameraCoordinates": 2,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -98,8 +112,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 2,
-      "pendingPoints": 26,
+      "reviewedPoints": 3,
+      "pendingPoints": 25,
       "fullyVerified": 0
     }
   ],
@@ -157,18 +171,29 @@
         "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
         "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
       ]
+    },
+    {
+      "inventoryId": "d3-2",
+      "issues": [
+        "Parada del autobús no confirmada.",
+        "Posiciones exactas del fotógrafo y viajero, orientación y distancias pendientes; tiempos estimados.",
+        "01: página original y localización exacta de retrato pendientes de cotejo; URL directa conservada.",
+        "03: fotografía de invierno no es retrato masculino posado; aprobada como excepción expresa por el usuario al aceptar la oportunidad. No afirmar que muestra una pose verificada.",
+        "Referencias B, recuperación exacta y licencias pendientes; no almacenar imágenes sin permiso.",
+        "No se encontró referencia masculina navideña adecuada."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 5,
-    "pendingInitialReview": 145,
+    "reviewed": 6,
+    "pendingInitialReview": 144,
     "fullyVerified": 0,
-    "opportunities": 29,
-    "approved": 19,
-    "rejected": 10
+    "opportunities": 32,
+    "approved": 21,
+    "rejected": 11
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
@@ -176,6 +201,7 @@
     "winter": "Considerar frío, luz, viento y tiempo total ida/foto/regreso.",
     "portrait": "Referencia principal: fotografía real de un hombre posando, preferiblemente en la ubicación exacta; arquitectura como apoyo para localizar encuadre. Indicar posición, pose, cámara y fotógrafo. Si no existe referencia adecuada, informarlo sin rellenar con fotos genéricas.",
     "presentation": "Visual, concisa, con acción de aprobación clara.",
-    "christmas": "Priorizar referencias masculinas reales de temporada navideña cuando existan; no inventar decoración ni garantizar que se repita en 2026."
+    "christmas": "Priorizar referencias masculinas reales de temporada navideña cuando existan; no inventar decoración ni garantizar que se repita en 2026.",
+    "approval": "Un único filtro visual: Aprobada significa que el usuario intentará replicar la foto; Rechazada significa que no interesa; Pendiente requiere más referencias. Registrar directamente decisiones definitivas en GitHub sin solicitar segunda aprobación; separar de certificación técnica."
   }
 }
