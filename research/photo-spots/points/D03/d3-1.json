@@ -1,0 +1,478 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-1",
+    "name": "Royal Albert Hall",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P02-A",
+      "title": "Pose casual",
+      "relationshipToItinerary": "Condicionado a parada panorámica Royal Albert Hall",
+      "subjectLocation": {
+        "name": "Entorno Royal Albert Hall (pendiente de cotejo por imagen)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Albert+Hall+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, mirada lateral; 1x, cuerpo completo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P02-A-A",
+          "sourcePageUrl": "https://timesofindia.indiatimes.com/life-style/spotlight/dont-understand-why-people-expect-a-comedian-to-always-be-happy-zakir-khan/articleshow/107262585.cms",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P02-A-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acceso peatonal seguro pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://timesofindia.indiatimes.com/life-style/spotlight/dont-understand-why-people-expect-a-comedian-to-always-be-happy-zakir-khan/articleshow/107262585.cms"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+          "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+          "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+          "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+          "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación definitiva visual explícita de referencia masculina A; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P02-B",
+      "title": "Sentado",
+      "relationshipToItinerary": "Condicionado a parada panorámica Royal Albert Hall",
+      "subjectLocation": {
+        "name": "Entorno Royal Albert Hall (pendiente de cotejo por imagen)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Albert+Hall+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Sentado en gradas, postura relajada; cámara a altura del pecho.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P02-B-A",
+          "sourcePageUrl": "https://www.imperial.ac.uk/Stories/my-imperial-story-oluwafemi/",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P02-B-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acceso peatonal seguro pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.imperial.ac.uk/Stories/my-imperial-story-oluwafemi/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+          "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+          "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+          "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+          "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación definitiva visual explícita de referencia masculina B; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P02-C",
+      "title": "Panorámica",
+      "relationshipToItinerary": "Condicionado a parada panorámica Royal Albert Hall",
+      "subjectLocation": {
+        "name": "Entorno Royal Albert Hall (pendiente de cotejo por imagen)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Albert+Hall+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo completo con edificio de fondo; 1x o 0.6x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P02-C-A",
+          "sourcePageUrl": "https://www.instyle.gr/celebrity/celebrity-news/magepse-to-londino-o-konstantinos-argy/",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P02-C-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acceso peatonal seguro pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.instyle.gr/celebrity/celebrity-news/magepse-to-londino-o-konstantinos-argy/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+          "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+          "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+          "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+          "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación definitiva visual explícita de referencia masculina C; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P02-D",
+      "title": "Caminando",
+      "relationshipToItinerary": "Condicionado a parada panorámica Royal Albert Hall",
+      "subjectLocation": {
+        "name": "Entorno Royal Albert Hall (pendiente de cotejo por imagen)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Albert+Hall+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo, paso natural; fotógrafo desde base de escalinatas, propuesta pendiente.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P02-D-A",
+          "sourcePageUrl": "https://www.imperial.ac.uk/Stories/my-imperial-story-sukorno/",
+          "directUrl": "https://www.imperial.ac.uk/Stories/my-imperial-story-sukorno/assets/DyVrrnDDuI/imperial_ugp_0412243124-4096x2732.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P02-D-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acceso peatonal seguro pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.imperial.ac.uk/Stories/my-imperial-story-sukorno/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+          "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+          "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+          "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+          "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación definitiva visual explícita de referencia masculina D; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P02-E",
+      "title": "Estilo de invierno",
+      "relationshipToItinerary": "Condicionado a parada panorámica Royal Albert Hall",
+      "subjectLocation": {
+        "name": "Entorno Royal Albert Hall (pendiente de cotejo por imagen)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Albert+Hall+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado en balaustrada, piernas cruzadas, abrigo; 1x o 2x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P02-E-A",
+          "sourcePageUrl": "https://www.imperial.ac.uk/stories/my-imperial-support/",
+          "directUrl": "https://www.imperial.ac.uk/stories/my-imperial-support/assets/kamz6Hc4tY/patrick_imp_prospectus2021_ja-0211-1-2560x1707.jpeg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P02-E-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acceso peatonal seguro pendientes",
+        "winterConditions": "Frío y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.imperial.ac.uk/stories/my-imperial-support/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús no confirmada.",
+          "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+          "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+          "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+          "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+          "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación definitiva visual explícita de referencia masculina E; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "supersededReferences": [
+    {
+      "id": "PS-D03-P02-01",
+      "title": "Las escalinatas reales",
+      "sourcePageUrl": "https://www.royalalberthall.com/about-the-hall/building-and-history/our-history/south-porch",
+      "directUrl": null,
+      "status": "superseded_as_primary_reference",
+      "userApproval": "not_decided",
+      "note": "El usuario pidió cambiar el enfoque a hombres posando; no equivale a rechazo individual. Solo posible apoyo arquitectónico tras cotejo."
+    },
+    {
+      "id": "PS-D03-P02-02",
+      "title": "Navidad real",
+      "sourcePageUrl": null,
+      "directUrl": "https://www.mrsmithworldphotography.com/photos/Royal-Albert-Hall-Christmas-1.jpg",
+      "status": "superseded_as_primary_reference",
+      "userApproval": "not_decided",
+      "note": "El usuario pidió cambiar el enfoque a hombres posando; no equivale a rechazo individual. Solo posible apoyo arquitectónico tras cotejo."
+    },
+    {
+      "id": "PS-D03-P02-03",
+      "title": "La gran postal del Royal Albert Hall",
+      "sourcePageUrl": null,
+      "directUrl": "https://www.southkenculturequarter.com/media/images/screenshot_2026-06-24_150509.png",
+      "status": "superseded_as_primary_reference",
+      "userApproval": "not_decided",
+      "note": "El usuario pidió cambiar el enfoque a hombres posando; no equivale a rechazo individual. Solo posible apoyo arquitectónico tras cotejo."
+    },
+    {
+      "id": "PS-D03-P02-04",
+      "title": "Elegancia victoriana",
+      "sourcePageUrl": null,
+      "directUrl": "https://cache.marriott.com/is/image/marriotts7prod/tx-lonpg-royal-albert-hall-34486%3AFeature-Hor?fit=constrain&wid=1920",
+      "status": "superseded_as_primary_reference",
+      "userApproval": "not_decided",
+      "note": "El usuario pidió cambiar el enfoque a hombres posando; no equivale a rechazo individual. Solo posible apoyo arquitectónico tras cotejo."
+    }
+  ],
+  "groupLogistics": {
+    "estimatedTotalMinutes": [
+      10,
+      20
+    ],
+    "status": "conditional_unverified"
+  },
+  "pendingIssues": [
+    "Parada del autobús no confirmada.",
+    "Posición exacta del fotógrafo y sujeto, orientación, distancias y ubicación real de cada retrato pendientes de certificación.",
+    "A, B y C: URL directa exacta pendiente; D y E: conservar URL directa previamente recuperada, cotejo y licencias pendientes.",
+    "Referencia arquitectónica complementaria exacta no recuperada; no sustituir por imagen genérica.",
+    "No se encontró retrato masculino navideño adecuado; no declarar decoración 2026 confirmada.",
+    "Tiempo conjunto de 10–20 minutos es estimado, condicionado al acceso y proximidad efectiva de encuadres."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
