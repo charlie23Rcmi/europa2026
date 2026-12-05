@@ -43,8 +43,13 @@
           "repositoryFile": null,
           "retrievalStatus": "approved_reference_url_pending",
           "verifiedAt": null,
-          "verificationEvidence": "Visual approval recorded in conversation; exact image URL not recovered; do not substitute.",
-          "approvalStatus": "approved"
+          "verificationEvidence": "Visual approval recorded in conversation; exact image URL not recovered; do not substitute. Director confirmó coincidencia visual el 2026-12-05; URL sigue pendiente.",
+          "approvalStatus": "approved",
+          "identityVerification": {
+            "status": "original_confirmed_by_user",
+            "date": "2026-12-05",
+            "method": "Confirmación explícita del director de la candidata mostrada en conversación; URL directa y fuente no recuperadas"
+          }
         }
       },
       "userApproval": {
@@ -54,12 +59,78 @@
         "comments": "Explicit visual approval in second review, lot 01."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P04-02",
+      "title": "Retrato frente a Carfax Tower",
+      "subjectLocation": {
+        "name": "Carfax Tower, cruce de High Street y Cornmarket Street, Oxford",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Carfax%20Tower%2C%20cruce%20de%20High%20Street%20y%20Cornmarket%20Street%2C%20Oxford"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, abrigo, mirada lateral, torre detrás; adaptar pose femenina a retrato masculino; permanecer en acera.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P04-02-A",
+          "sourcePageUrl": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-8",
+          "directUrl": "https://gradsch.hku.hk/sites/default/files/pictures/2025-09/tehseen1.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "URL directa abierta e inspeccionada; fotografía muestra una mujer en abrigo frente a Carfax Tower; página institucional abierta. Aprobada como adaptación.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Exterior; respetar zonas peatonales y circulación.",
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://gradsch.hku.hk/sites/default/files/pictures/2025-09/tehseen1.jpg",
+          "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-8"
+        ],
+        "verifiedAt": "2026-12-05",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas de fotógrafo y persona, licencia, tiempo disponible y carga en portal pendientes."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación explícita del director, corrección auditoría 01."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
-    "Second review remains open: one approved pose reference; exact direct URL and source pending recovery.",
+    "Identidad visual de PS-D04-P04-01 confirmada por director; URL y fuente exactas no recuperadas.",
     "Carfax Tower telephone box match not certified; do not present as exact location or substitute image.",
     "Golden Cross and St Michael at the North Gate: no suitable reference found in initial targeted searches."
   ],
@@ -73,6 +144,6 @@
     "lot": 1,
     "date": "2026-12-05",
     "status": "additional_research_required",
-    "newVisualApprovals": 1
+    "newVisualApprovals": 2
   }
 }
