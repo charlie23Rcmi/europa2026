@@ -12,7 +12,7 @@
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
   "exactRecoveriesConfirmed": 3,
-  "directUrlsChanged": 3,
+  "directUrlsChanged": 8,
   "candidateSpots": 4,
   "missingCases": [
     {
@@ -32,18 +32,22 @@
     },
     {
       "id": "PS-D03-P02-A",
-      "status": "candidate_rejected_search_again",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [],
-      "reason": "Director solicitó buscar otra fotografía; aprobación histórica conservada.",
+      "reason": "Sustitución autorizada explícitamente lote 03; conservar aprobación e identidad histórica separadas.",
       "candidateDecisions": [
         {
           "url": "https://static.toiimg.com/thumb/imgsize-23456%2Cmsid-107263944%2Cwidth-600%2Cresizemode-4/107263944.jpg",
           "decision": "search_again",
           "date": "2026-12-04"
         }
-      ]
+      ],
+      "selectedUrl": "https://media.i.allsaints.com/image/list/fn_select%3Ajq%3Afirst%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%2011%29%29%20else%20empty%20end%29/f_auto%2Cq_auto%2Cdpr_auto%2Cw_837%2Ch_1046%2Cc_fit/USM005LB-5.json?_i=AG",
+      "replacementSourcePageUrl": "https://www.allsaints.com/us/men/sale/neo-double-breasted-leather-trench-coat/USM005LB-5.html",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "pending"
     },
     {
       "id": "PS-D03-P02-B",
@@ -62,7 +66,7 @@
     },
     {
       "id": "PS-D03-P02-C",
-      "status": "candidate_rejected_search_again",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [
@@ -71,18 +75,22 @@
           "evidence": "Imagen abierta; hombre de pie frente a fachada del Royal Albert Hall; crédito editorial Konstantinos Argiros/Instagram."
         }
       ],
-      "reason": "Director solicitó buscar otra fotografía; aprobación histórica conservada.",
+      "reason": "Sustitución autorizada explícitamente lote 03; conservar aprobación e identidad histórica separadas.",
       "candidateDecisions": [
         {
           "url": "https://www.instyle.gr/wp-content/uploads/2024/09/argiros_albert_royal_hall_fb.jpg",
           "decision": "search_again",
           "date": "2026-12-04"
         }
-      ]
+      ],
+      "selectedUrl": "https://images.squarespace-cdn.com/content/v1/5b0dd7581aef1d319395b854/cf12f681-38f4-4afd-8a18-559625ed1865/Ziggy%2BAlberts%2B-%2BRAH%2BShot%2B-%2BLS.png",
+      "replacementSourcePageUrl": "https://whenthehornblows.com/content/2025/9/30/long-read-ziggy-alberts-about-new-love-and-staying-healthy-on-tour",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open"
     },
     {
       "id": "PS-D03-P04-05",
-      "status": "candidate_rejected_search_again",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [
@@ -91,22 +99,30 @@
           "evidence": "Imagen principal abierta, dinosaurio con suéter navideño; crédito Trustees of the Natural History Museum."
         }
       ],
-      "reason": "Director solicitó buscar otra fotografía; aprobación histórica conservada.",
+      "reason": "Sustitución autorizada explícitamente lote 03; conservar aprobación e identidad histórica separadas.",
       "candidateDecisions": [
         {
           "url": "https://www.nhm.ac.uk/content/dam/nhm-www/press-office/dinosaur%20resized%202026.jpg",
           "decision": "search_again",
           "date": "2026-12-04"
         }
-      ]
+      ],
+      "selectedUrl": "https://media.timeout.com/images/106340501/image.jpg",
+      "replacementSourcePageUrl": "https://www.timeout.com/london/news/in-pictures-the-natural-history-museums-t-rex-has-a-jazzy-new-christmas-jumper-for-the-2025-festive-season-110925",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open"
     },
     {
       "id": "PS-D03-P06-01",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Sustitución autorizada explícitamente lote 03; conservar aprobación e identidad histórica separadas.",
+      "selectedUrl": "https://culted.com/cdn-cgi/image/width%3D1024%2Cquality%3D82%2Cformat%3Dauto/https%3A/cms.culted.com/api/media/file/1-COVER-9.jpg",
+      "replacementSourcePageUrl": "https://culted.com/fashion/loro-pianas-harrods-pop-up-you-know-we-head-down-with-thomas-meacock/",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "pending"
     },
     {
       "id": "PS-D03-P06-02",
@@ -129,11 +145,15 @@
     },
     {
       "id": "PS-D03-P06-03",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Sustitución autorizada explícitamente lote 03; conservar aprobación e identidad histórica separadas.",
+      "selectedUrl": "https://i0.wp.com/www.twentyfirstcenturygent.com/wp-content/uploads/2017/11/IMG_9236.jpg?resize=715%2C1200&ssl=1",
+      "replacementSourcePageUrl": "https://www.twentyfirstcenturygent.com/2017/11/christmas-at-harrods-the-dolce-gabbana-takeover.html",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open"
     },
     {
       "id": "PS-D03-P07-02",
@@ -417,6 +437,7 @@
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
   },
-  "remainingMissingDirectUrls": 25,
-  "remainingCandidateSpots": 0
+  "remainingMissingDirectUrls": 20,
+  "remainingCandidateSpots": 0,
+  "replacementsApproved": 5
 }
