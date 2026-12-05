@@ -9,18 +9,70 @@
   "point": {
     "inventoryId": "d4-3",
     "name": "Cornmarket Street Oxford",
-    "researchStatus": "reviewed_no_suitable_reference"
+    "researchStatus": "reviewed_pending_verification"
   },
-  "spots": [],
+  "spots": [
+    {
+      "id": "PS-D04-P04-01",
+      "title": "Selfie al estilo británico",
+      "subjectLocation": {
+        "name": "Cabina roja en Oxford; correspondencia con Carfax Tower no confirmada",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Referencia de pose aprobada; recuperar imagen exacta y comprobar cabina antes de integrar.",
+        "orientation": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P04-01-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "approved_reference_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Visual approval recorded in conversation; exact image URL not recovered; do not substitute.",
+          "approvalStatus": "approved"
+        }
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Explicit visual approval in second review, lot 01."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
   "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
-    "Resultados de stock o transeúntes sin pose y localización inequívoca; no seleccionar."
+    "Second review remains open: one approved pose reference; exact direct URL and source pending recovery.",
+    "Carfax Tower telephone box match not certified; do not present as exact location or substitute image.",
+    "Golden Cross and St Michael at the North Gate: no suitable reference found in initial targeted searches."
   ],
   "researchSources": [
     "https://www.oxfordlocal.org/places/streets/cornmarket-street/"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
-  "integrationStatus": "pending"
+  "integrationStatus": "pending",
+  "secondReview": {
+    "lot": 1,
+    "date": "2026-12-05",
+    "status": "additional_research_required",
+    "newVisualApprovals": 1
+  }
 }
