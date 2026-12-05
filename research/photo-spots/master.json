@@ -362,6 +362,20 @@
       "pendingImageReverification": 9,
       "pendingCameraCoordinates": 9,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "opt-3-6",
+      "day": 3,
+      "name": "St Paul's Cathedral",
+      "document": "research/photo-spots/points/D03/opt-3-6.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 8,
+      "approved": 8,
+      "rejected": 0,
+      "pendingImageReverification": 8,
+      "pendingCameraCoordinates": 8,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -381,8 +395,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 22,
-      "pendingPoints": 6,
+      "reviewedPoints": 23,
+      "pendingPoints": 5,
       "fullyVerified": 0
     }
   ],
@@ -635,17 +649,26 @@
         "04 y 05: enlaces individuales Getty pendientes. 08: adaptación desde embarcación a ribera; 09: adaptación de dos referencias, distribución de casetas de 2026 pendiente.",
         "Horario 11:00–22:00 del mercado comunicado en investigación previa; fuente oficial exacta pendiente de recuperar. Nocturnas condicionadas a horario e iluminación."
       ]
+    },
+    {
+      "inventoryId": "opt-3-6",
+      "issues": [
+        "Visita opcional; disponibilidad de tiempo, distancias, acceso, coordenadas exactas de cámara y persona pendientes.",
+        "Correspondencia de ubicación, recuperación exacta de imágenes, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "02: enlace exacto Getty pendiente; 08 reutiliza pose 02 y escenario 2024. Decoración exterior 2026 sin confirmar.",
+        "05 y 06: localización exacta pendiente. 07: adaptación de referencia de evento previo. Nocturnas condicionadas a iluminación y horario."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 25,
-    "pendingInitialReview": 125,
+    "reviewed": 26,
+    "pendingInitialReview": 124,
     "fullyVerified": 0,
-    "opportunities": 119,
-    "approved": 107,
+    "opportunities": 127,
+    "approved": 115,
     "rejected": 12
   },
   "methodology": {
