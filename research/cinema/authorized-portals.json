@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "date": "2026-12-05",
-  "status": "ten_portals_authorized_five_partial",
+  "status": "thirteen_portals_authorized_eight_partial",
   "portals": [
     {
       "name": "Sceen It",
@@ -78,6 +78,60 @@
       "authorized": true,
       "approval": "partial",
       "photoUse": "requires_individual_validation_scope_not_specified"
+    },
+    {
+      "name": "Filmaps",
+      "url": "https://www.filmaps.com/",
+      "role": "titles_gps_routes",
+      "authorized": true,
+      "approval": "partial",
+      "features": {
+        "titles": true,
+        "gps": true,
+        "routes": true,
+        "filmStill": false,
+        "realPhoto": false,
+        "pair": false,
+        "timestamp": false
+      },
+      "featureScope": "provisional researcher classification based on prior tests; user approved portal partially, not individual features",
+      "photoUse": "individual validation required"
+    },
+    {
+      "name": "FilmingMap",
+      "url": "https://filmingmap.com/",
+      "role": "titles_gps_real_location_candidates",
+      "authorized": true,
+      "approval": "partial",
+      "features": {
+        "titles": true,
+        "gps": true,
+        "routes": false,
+        "filmStill": false,
+        "realPhoto": true,
+        "pair": false,
+        "timestamp": false
+      },
+      "featureScope": "provisional researcher classification based on prior tests; user approved portal partially, not individual features",
+      "photoUse": "individual validation required"
+    },
+    {
+      "name": "The Movie Map",
+      "url": "https://themoviemap.com/",
+      "role": "titles_location_index",
+      "authorized": true,
+      "approval": "partial",
+      "features": {
+        "titles": true,
+        "gps": true,
+        "routes": false,
+        "filmStill": false,
+        "realPhoto": false,
+        "pair": false,
+        "timestamp": false
+      },
+      "featureScope": "provisional researcher classification based on prior tests; user approved portal partially, not individual features",
+      "photoUse": "individual validation required"
     }
   ],
   "userValidation": {
@@ -93,12 +147,30 @@
     "Portal rendering and reuse permissions remain separate checks.",
     "New locations remain blocked during correction 01."
   ],
-  "additionalPortals": "lot_02_pending",
+  "additionalPortals": "lot_03_pending",
   "evaluations": [
     {
       "lot": 1,
       "decision": "all_three_partial",
       "note": "User did not specify exact photo permissions; no automatic photo certification."
+    },
+    {
+      "lot": 2,
+      "decision": "all_three_partial",
+      "note": "Explicit user text takes precedence over prior UI selection. Feature scope provisional."
     }
-  ]
+  ],
+  "futureEvaluation": {
+    "perPortal": true,
+    "features": [
+      "titles",
+      "gps",
+      "filmStill",
+      "realPhoto",
+      "pair",
+      "timestamp",
+      "routes"
+    ],
+    "showDirectLinksBeforeApproval": true
+  }
 }
