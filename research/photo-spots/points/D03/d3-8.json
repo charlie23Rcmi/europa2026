@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-8",
+    "name": "Belgravia",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P09-01",
+      "title": "Elegancia en las calles británicas",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "St Barnabas Street y Ranelagh Grove",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Barnabas%20Street%20y%20Ranelagh%20Grove%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado en poste, mano en cintura, mirada directa; fotógrafo enfrente, vertical 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P09-01-A",
+          "sourcePageUrl": "https://kitblake.com/blogs/news/a-testament-to-fuller-cuts",
+          "directUrl": "https://cdn.shopify.com/s/files/1/0610/6025/1889/files/DSCF3970_1024x1024.jpg?v=1695125159",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P09-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0610/6025/1889/files/DSCF3970_1024x1024.jpg?v=1695125159",
+          "https://kitblake.com/blogs/news/a-testament-to-fuller-cuts"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P09-02",
+      "title": "Retrato aristocrático",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Entorno The Pembroke",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Entorno%20The%20Pembroke%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, abrigo, postura firme; fotógrafo enfrente, vertical 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P09-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://media.licdn.com/dms/image/v2/D4E22AQFshdJOsb6G_Q/feedshare-shrink_800/B4EZmpWtG2IMAk-/0/1759482935455?e=2147483647&t=wI74DZVV6_oO7bEFY8LMbQ1En4foC12mz3Pv5uUFTO4&v=beta",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P09-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://media.licdn.com/dms/image/v2/D4E22AQFshdJOsb6G_Q/feedshare-shrink_800/B4EZmpWtG2IMAk-/0/1759482935455?e=2147483647&t=wI74DZVV6_oO7bEFY8LMbQ1En4foC12mz3Pv5uUFTO4&v=beta"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P09-03",
+      "title": "Navidad entre flores",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Peggy Porschen, Elizabeth Street",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Peggy%20Porschen%2C%20Elizabeth%20Street%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo y otra sujetando abrigo; fotógrafo enfrente, arco decorativo completo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P09-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://cld.accentuate.io/74732470444/1614378425482/Belgravia-Cover-.jpg?options=w_1600&v=1750173873384",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P09-03-B",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.belgraviavillage.com/sites/belgravialdn.com/files/styles/aspect_ratio_3_4_1021w/public/2025/11/Christmas%20Lights%202025-28.jpg.webp?h=ace3ccd6&itok=cE05-aJ7",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://cld.accentuate.io/74732470444/1614378425482/Belgravia-Cover-.jpg?options=w_1600&v=1750173873384",
+          "https://www.belgraviavillage.com/sites/belgravialdn.com/files/styles/aspect_ratio_3_4_1021w/public/2025/11/Christmas%20Lights%202025-28.jpg.webp?h=ace3ccd6&itok=cE05-aJ7"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones.",
+          "Adaptación de referencias de establecimientos distintos; decoración 2026 pendiente."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+    "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+    "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+    "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
