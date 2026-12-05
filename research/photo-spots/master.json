@@ -447,6 +447,21 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-0",
+      "day": 4,
+      "name": "Londres",
+      "document": "research/photo-spots/points/D04/d4-0.json",
+      "researchStatus": "reviewed_reuse_existing",
+      "pointApprovalStatus": "approved",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "reusedReferences": 5,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -468,6 +483,14 @@
       "applicablePoints": 28,
       "reviewedPoints": 28,
       "pendingPoints": 0,
+      "fullyVerified": 0
+    },
+    {
+      "day": 4,
+      "status": "in_progress",
+      "applicablePoints": 10,
+      "reviewedPoints": 1,
+      "pendingPoints": 9,
       "fullyVerified": 0
     }
   ],
@@ -772,14 +795,21 @@
         "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
         "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
       ]
+    },
+    {
+      "inventoryId": "d4-0",
+      "issues": [
+        "Hotel asignado y horario de salida pendientes; reutilización condicionada a tiempo disponible.",
+        "Conservar pendientes técnicos y de recuperación de las referencias originales, incluida Corrección Fotográfica 01."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 31,
-    "pendingInitialReview": 119,
+    "reviewed": 32,
+    "pendingInitialReview": 118,
     "fullyVerified": 0,
     "opportunities": 152,
     "approved": 140,
