@@ -26,3 +26,10 @@
 - Alcance Photo Spots aprobado: excluir Guatemala y Colombia en ida y regreso; días 01 y 13 excluidos, día 12 solo Europa. Inventario y reglas actualizados. Sin nueva versión del portal.
 
 - Investigación Cine: creado `research/cinema/` con reglas y maestro incremental. Primer filtro por títulos; segundo por escenas e imágenes. Mismo inventario común y exclusiones geográficas. Sin cambios en portal ni Photo Spots; versión visible sin incremento.
+
+## V0.7.54j — 2026-12-04 — Photo Spots (piloto)
+- Nuevo acceso principal Photo Spots, versión del módulo V0.7.54j. Vista preliminar limitada a D02 y D03; Cine y gaming y otros módulos sin cambios funcionales.
+- Auditoría: 31 JSON individuales leídos; IDs y cantidades de aprobaciones coinciden con master.json. D02: 3 puntos, 9 aprobadas, 10 rechazadas. D03: 28 puntos, 131 aprobadas, 2 rechazadas. Total 140 aprobadas, 12 rechazadas; 112 con URL directa registrada, 28 sin ella; 0 con coordenadas de cámara registradas. No se ha certificado recuperación de imágenes ni derechos de reutilización.
+- Presentación por día y punto, secciones contraíbles, carga bajo demanda, sin sustituciones de imágenes, fuentes e instrucciones disponibles; filtro de hotel D02 mediante selección existente. Se muestran enlaces originales; carga externa puede fallar. No hay optimización de ruta ni mapa de cámara certificado.
+- Commit del portal: `75358564d00d5188b4214db189c896371023f29b`. Pendiente verificación funcional/publicación y validación visual. Foto 03 de No Time to Die sigue pendiente; no fue modificada en esta versión.
+- Se mantiene intacta la investigación original. Esta versión presenta resultados visualmente aprobados sin declararlos certificados.
