@@ -9,18 +9,414 @@
   "point": {
     "inventoryId": "extra-d4-pdf-3",
     "name": "Plaza central de Windsor",
-    "researchStatus": "reviewed_no_suitable_reference"
+    "researchStatus": "reviewed_pending_verification"
   },
-  "spots": [],
-  "rejectedSpots": [],
+  "spots": [
+    {
+      "id": "PS-D04-P10-04",
+      "title": "Retrato junto a la reina Victoria",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Estatua de la reina Victoria, Castle Hill, Windsor (correspondencia pendiente)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Pose casual masculina junto al pedestal, lentes oscuros y bebida en mano; castillo detrás.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P10-04-A",
+          "directUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/f3/a6/46/caption.jpg?h=900&s=1&w=1200",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/f3/a6/46/caption.jpg?h=900&s=1&w=1200"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación visual explícita del director."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P10-05",
+      "title": "Selfie entre hermanos",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Entorno exterior de Windsor Castle; punto exacto pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar fotografía grupal a dos viajeros hombro con hombro, torres del castillo detrás.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P10-05-A",
+          "directUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/f3/cb/54/caption.jpg?h=446&s=1&w=674",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 1,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/f3/cb/54/caption.jpg?h=446&s=1&w=674"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación visual explícita del director."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P10-06",
+      "title": "Selfie frente a la entrada real",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Entrada de Windsor Castle, arco y torres; acceso y punto exacto pendientes",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar selfie a dos hermanos, mantener arco y torres visibles.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P10-06-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://chadwickworldcruise.wixsite.com/my-site/post/july-26-2024-windsor-castle-england",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 1,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://chadwickworldcruise.wixsite.com/my-site/post/july-26-2024-windsor-castle-england"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación visual explícita del director."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [
+    {
+      "id": "PS-D04-P10-01",
+      "title": "Navidad junto al castillo",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Castle Hill, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Referencia de ambiente navideño, sin pose original.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P10-01-A",
+          "directUrl": "https://i0.wp.com/ilovewindsor.co.uk/wp-content/uploads/2024/11/windsor-christmas-lights-switch-on.webp?fit=1200%2C686&ssl=1",
+          "sourcePageUrl": "https://ilovewindsor.co.uk/2024/11/07/windsors-christmas-lights-switch-on-sat-16th-november-2024/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "rejected"
+        }
+      },
+      "logistics": {
+        "photoMinutes": null,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://i0.wp.com/ilovewindsor.co.uk/wp-content/uploads/2024/11/windsor-christmas-lights-switch-on.webp?fit=1200%2C686&ssl=1",
+          "https://ilovewindsor.co.uk/2024/11/07/windsors-christmas-lights-switch-on-sat-16th-november-2024/"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "rejected",
+        "decidedAt": "2026-12-05",
+        "comments": "Rechazo explícito: no muestra pose replicable ni ubicación útil para ambos hermanos."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P10-02",
+      "title": "Postal nocturna de Windsor",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Castle Hill, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Árbol, estatua y edificios; referencia de ambiente sin pose original.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P10-02-A",
+          "directUrl": "https://eu-assets.simpleview-europe.com/greatwestway/imageresizer/?action=ProductDetailProFullWidth&image=%2Fdmsimgs%2F04AE22E793FD960418A7D371C87D84E5523E2913.jpg",
+          "sourcePageUrl": "https://www.greatwestway.co.uk/see-and-do/festivals-and-events/windsor-castle-garter-tower-christmas-illuminations-p3872661",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "rejected"
+        }
+      },
+      "logistics": {
+        "photoMinutes": null,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://eu-assets.simpleview-europe.com/greatwestway/imageresizer/?action=ProductDetailProFullWidth&image=%2Fdmsimgs%2F04AE22E793FD960418A7D371C87D84E5523E2913.jpg",
+          "https://www.greatwestway.co.uk/see-and-do/festivals-and-events/windsor-castle-garter-tower-christmas-illuminations-p3872661"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "rejected",
+        "decidedAt": "2026-12-05",
+        "comments": "Rechazo explícito: no muestra pose replicable ni ubicación útil para ambos hermanos."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P10-03",
+      "title": "Iluminación cinematográfica",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Windsor Castle, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Proyecciones sobre el castillo; referencia de ambiente sin pose original.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P10-03-A",
+          "directUrl": "https://www.windsor.gov.uk/dbimgs/PXL_20241121_171720901_1000.jpg",
+          "sourcePageUrl": "https://www.windsor.gov.uk/ideas-and-inspiration/blog-latest-news/read/2024/11/why-i-love-windsor-at-christmas-b24",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "rejected"
+        }
+      },
+      "logistics": {
+        "photoMinutes": null,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://www.windsor.gov.uk/dbimgs/PXL_20241121_171720901_1000.jpg",
+          "https://www.windsor.gov.uk/ideas-and-inspiration/blog-latest-news/read/2024/11/why-i-love-windsor-at-christmas-b24"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "rejected",
+        "decidedAt": "2026-12-05",
+        "comments": "Rechazo explícito: no muestra pose replicable ni ubicación útil para ambos hermanos."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
   "reusedReferences": [],
   "pendingIssues": [
-    "No se confirmó pose con localización exacta en plaza central; imagen de dos hombres ante columnata no certificada como esta plaza."
+    "No se confirmó pose con localización exacta en plaza central; imagen de dos hombres ante columnata no certificada como esta plaza.",
+    "Segunda revisión: 3 aprobadas y 3 rechazadas; plaza exacta y parada no especificadas en itinerario. P10-06 sin URL directa; P10-04 y P10-05 sin página original individual. No certificar acceso ni integración."
   ],
   "researchSources": [
-    "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971"
+    "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971",
+    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/f3/a6/46/caption.jpg?h=900&s=1&w=1200",
+    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/f3/cb/54/caption.jpg?h=446&s=1&w=674",
+    "https://chadwickworldcruise.wixsite.com/my-site/post/july-26-2024-windsor-castle-england"
   ],
   "selectionMode": "autonomous_preselection",
-  "pointApprovalStatus": "pending",
-  "integrationStatus": "pending"
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending",
+  "secondReview": {
+    "status": "visual_review_complete_technical_pending",
+    "date": "2026-12-05",
+    "newVisualApprovals": 3,
+    "newVisualRejections": 3
+  }
 }
