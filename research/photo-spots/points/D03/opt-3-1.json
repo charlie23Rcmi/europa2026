@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "opt-3-1",
+    "name": "Covent Garden",
+    "visitType": "opcional; acceso no confirmado",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P18-01",
+      "title": "Bajo el árbol icónico",
+      "relationshipToItinerary": "Visita opcional; condicionada a tiempo y acceso",
+      "subjectLocation": {
+        "name": "Piazza, árbol principal",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Piazza%2C%20%C3%A1rbol%20principal%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Fotografía entre hermanos de pie con árbol iluminado; vertical 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P18-01-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.ctfassets.net/9cxgygtadmvl/26dI1AQznKvfiHsZx8GKQt/084ef93adcae638e46ff20b41e751d23/england-familyvacation-covent-garden-christmastree_-_Lucas_England.jpg?fit=fill&fl=progressive&fm=jpg&h=1100&q=90&w=870",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P18-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Área de acceso público sujeto a horarios y restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, lluvia y viento posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.ctfassets.net/9cxgygtadmvl/26dI1AQznKvfiHsZx8GKQt/084ef93adcae638e46ff20b41e751d23/england-familyvacation-covent-garden-christmastree_-_Lucas_England.jpg?fit=fill&fl=progressive&fm=jpg&h=1100&q=90&w=870",
+          "https://www.coventgarden.london/experience/christmas-in-covent-garden"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Decoración de temporada anterior no garantiza encuadre 2026.",
+          "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P18-02",
+      "title": "Bajo las campanas gigantes",
+      "relationshipToItinerary": "Visita opcional; condicionada a tiempo y acceso",
+      "subjectLocation": {
+        "name": "Market Building, trineo si disponible",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Market%20Building%2C%20trineo%20si%20disponible%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Posar junto al trineo, sujetar abrigo, mirada a cámara; vertical 1x. Excepción: referencia femenina.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P18-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.squarespace-cdn.com/content/5c046163b98a78932069510f/1729509280750-AT13301HXAPIKXSPXOAV/Covent%2BGarden%2BChristmas%2BDecoration.jpg?content-type=image%2Fjpeg&format=1500w",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P18-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Área de acceso público sujeto a horarios y restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, lluvia y viento posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/5c046163b98a78932069510f/1729509280750-AT13301HXAPIKXSPXOAV/Covent%2BGarden%2BChristmas%2BDecoration.jpg?content-type=image%2Fjpeg&format=1500w",
+          "https://www.coventgarden.london/experience/christmas-in-covent-garden"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Decoración de temporada anterior no garantiza encuadre 2026.",
+          "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P18-03",
+      "title": "Caballero de Covent Garden",
+      "relationshipToItinerary": "Visita opcional; condicionada a tiempo y acceso",
+      "subjectLocation": {
+        "name": "Covent Garden, ubicación pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Covent%20Garden%2C%20ubicaci%C3%B3n%20pendiente%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, bufanda, sonrisa natural; vertical 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P18-03-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P18-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Área de acceso público sujeto a horarios y restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, lluvia y viento posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.coventgarden.london/experience/christmas-in-covent-garden"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Decoración de temporada anterior no garantiza encuadre 2026.",
+          "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P18-05",
+      "title": "Nieve en la Piazza",
+      "relationshipToItinerary": "Visita opcional; condicionada a tiempo y acceso",
+      "subjectLocation": {
+        "name": "West Piazza, árbol principal",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=West%20Piazza%2C%20%C3%A1rbol%20principal%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Retrato individual y entre hermanos durante nieve artificial; 1x sin flash.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P18-05-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://londonite.co.uk/wp-content/uploads/2024/12/20231215-Carnaby-Covent-Garden-487-scaled.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P18-05-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Área de acceso público sujeto a horarios y restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, lluvia y viento posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://londonite.co.uk/wp-content/uploads/2024/12/20231215-Carnaby-Covent-Garden-487-scaled.jpg",
+          "https://www.coventgarden.london/experience/christmas-in-covent-garden"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Decoración de temporada anterior no garantiza encuadre 2026.",
+          "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P18-06",
+      "title": "Postal navideña",
+      "relationshipToItinerary": "Visita opcional; condicionada a tiempo y acceso",
+      "subjectLocation": {
+        "name": "Piazza, árbol principal",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Piazza%2C%20%C3%A1rbol%20principal%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar composición a retrato individual junto al árbol; vertical cuerpo completo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P18-06-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://yvettheworld.com/wp-content/uploads/2023/12/20231217_075223-01-640x800.jpeg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P18-06-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Área de acceso público sujeto a horarios y restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, lluvia y viento posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://yvettheworld.com/wp-content/uploads/2023/12/20231217_075223-01-640x800.jpeg",
+          "https://www.coventgarden.london/experience/christmas-in-covent-garden"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Decoración de temporada anterior no garantiza encuadre 2026.",
+          "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingSpots": [
+    {
+      "id": "PS-D03-P18-04",
+      "title": "Explorador de Seven Dials",
+      "userApproval": {
+        "status": "pending",
+        "decidedAt": null
+      },
+      "reason": "Sin referencia visual adecuada; excluida del filtro."
+    }
+  ],
+  "pendingIssues": [
+    "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+    "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+    "Decoración de temporada anterior no garantiza encuadre 2026.",
+    "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
