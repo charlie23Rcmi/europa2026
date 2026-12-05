@@ -121,6 +121,20 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-5",
+      "day": 3,
+      "name": "Harrods",
+      "document": "research/photo-spots/points/D03/d3-5.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 4,
+      "approved": 4,
+      "rejected": 0,
+      "pendingImageReverification": 4,
+      "pendingCameraCoordinates": 4,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -140,8 +154,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 5,
-      "pendingPoints": 23,
+      "reviewedPoints": 6,
+      "pendingPoints": 22,
       "fullyVerified": 0
     }
   ],
@@ -233,17 +247,29 @@
         "Referencias B y licencias pendientes; no almacenar imágenes sin permiso.",
         "Acceso, colas, recorrido interior y apertura del jardín pendientes; no estimar duración sin datos."
       ]
+    },
+    {
+      "inventoryId": "d3-5",
+      "issues": [
+        "Parada del autobús y tiempo disponible no confirmados.",
+        "Posiciones exactas de fotógrafo y sujetos, orientación y distancias peatonales pendientes de certificación.",
+        "01–03: páginas de referencia conservadas; URL directa exacta, autor, licencia y cotejo visual pendientes.",
+        "04: republicación Pinterest; publicación original, autor y licencia pendientes. Requiere tercera persona.",
+        "Decoración de años anteriores no garantiza mismo encuadre en 2026; comprobar campaña y luz efectiva el 22 de diciembre.",
+        "Referencias B pendientes; no almacenar imágenes sin permiso.",
+        "03: confirmar ubicación del árbol, acceso y tiempo requerido."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 8,
-    "pendingInitialReview": 142,
+    "reviewed": 9,
+    "pendingInitialReview": 141,
     "fullyVerified": 0,
-    "opportunities": 41,
-    "approved": 30,
+    "opportunities": 45,
+    "approved": 34,
     "rejected": 11
   },
   "methodology": {
