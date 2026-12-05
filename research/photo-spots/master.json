@@ -163,6 +163,48 @@
       "pendingImageReverification": 3,
       "pendingCameraCoordinates": 3,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-8",
+      "day": 3,
+      "name": "Belgravia",
+      "document": "research/photo-spots/points/D03/d3-8.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 3,
+      "approved": 3,
+      "rejected": 0,
+      "pendingImageReverification": 3,
+      "pendingCameraCoordinates": 3,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-9",
+      "day": 3,
+      "name": "Mayfair",
+      "document": "research/photo-spots/points/D03/d3-9.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 4,
+      "approved": 4,
+      "rejected": 0,
+      "pendingImageReverification": 4,
+      "pendingCameraCoordinates": 4,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-10",
+      "day": 3,
+      "name": "Piccadilly Circus",
+      "document": "research/photo-spots/points/D03/d3-10.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -182,8 +224,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 8,
-      "pendingPoints": 20,
+      "reviewedPoints": 11,
+      "pendingPoints": 17,
       "fullyVerified": 0
     }
   ],
@@ -309,17 +351,44 @@
         "03: se presentó también una imagen alternativa de la sesión cuya identidad no se confirmó; conservar como objetivo el enlace original de la última solicitud.",
         "Referencias B, autor y licencia pendientes. No almacenar archivos de imágenes sin permiso."
       ]
+    },
+    {
+      "inventoryId": "d3-8",
+      "issues": [
+        "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+        "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+        "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+        "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+      ]
+    },
+    {
+      "inventoryId": "d3-9",
+      "issues": [
+        "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+        "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+        "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+        "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+      ]
+    },
+    {
+      "inventoryId": "d3-10",
+      "issues": [
+        "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+        "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+        "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+        "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 11,
-    "pendingInitialReview": 139,
+    "reviewed": 14,
+    "pendingInitialReview": 136,
     "fullyVerified": 0,
-    "opportunities": 53,
-    "approved": 41,
+    "opportunities": 65,
+    "approved": 53,
     "rejected": 12
   },
   "methodology": {
