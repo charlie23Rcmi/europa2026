@@ -286,13 +286,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P22-04-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://scalensstudio.com/mini-photoshoot",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/5d5fe3fd025df20001e16fd7/1687788298411-ZLWYP18GRESUS22BNPUQ/Photoshoot%2Bin%2BLondon.%2BPhotographer%2Bin%2BLondon.jpg?format=500w",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P22-04-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 06",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "URL presented in prior turn; not independently revalidated."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P22-04-B",
@@ -365,13 +383,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P22-05-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://uk.pinterest.com/pin/762445411904023881/",
+          "directUrl": "https://i.pinimg.com/originals/bd/b2/b2/bdb2b216aa708588f711d10c98216b9f.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P22-05-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 06",
+            "technicalAvailability": "previously_reported_access_error",
+            "portalLoad": "pending",
+            "note": "URL presented in prior turn; not independently revalidated."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P22-05-B",
