@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 2,
+  "date": "2026-12-21",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "pp-royal",
+    "name": "Park Plaza London Park Royal",
+    "researchStatus": "closed_no_selected_references"
+  },
+  "titles": [],
+  "rejectedTitles": [
+    {
+      "id": "CIN-D02-P03-01",
+      "originalTitle": "Shaun of the Dead",
+      "year": 2004,
+      "type": "movie",
+      "relationshipToLocation": "ASDA, Western Road",
+      "sources": [
+        "https://www.reelstreets.com/films/shaun-of-the-dead/"
+      ],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": 900,
+        "walkingMinutesEstimate": [
+          15,
+          20
+        ],
+        "verifiedRoute": false
+      },
+      "scenes": []
+    },
+    {
+      "id": "CIN-D02-P03-02",
+      "originalTitle": "Derailed",
+      "year": 2005,
+      "type": "movie",
+      "relationshipToLocation": "Central Middlesex Hospital",
+      "sources": [],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": 1200,
+        "walkingMinutesEstimate": [
+          18,
+          25
+        ],
+        "verifiedRoute": false
+      },
+      "scenes": []
+    },
+    {
+      "id": "CIN-D02-P03-03",
+      "originalTitle": "28 Days Later",
+      "year": 2002,
+      "type": "movie",
+      "relationshipToLocation": "Central Middlesex Hospital",
+      "sources": [
+        "https://moviemaps.org/locations/551"
+      ],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": 1200,
+        "walkingMinutesEstimate": [
+          18,
+          25
+        ],
+        "verifiedRoute": false
+      },
+      "scenes": []
+    },
+    {
+      "id": "CIN-D02-P03-04",
+      "originalTitle": "Eastern Promises",
+      "year": 2007,
+      "type": "movie",
+      "relationshipToLocation": "Serena Pharmacy, Harlesden",
+      "sources": [
+        "https://moviemaps.org/locations/biu"
+      ],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": 2600,
+        "walkingMinutesEstimate": [
+          35,
+          45
+        ],
+        "verifiedRoute": false
+      },
+      "scenes": []
+    },
+    {
+      "id": "CIN-D02-P03-05",
+      "originalTitle": "An Education",
+      "year": 2009,
+      "type": "movie",
+      "relationshipToLocation": "87 Creffield Road",
+      "sources": [
+        "https://moviemaps.org/locations/o0"
+      ],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": null,
+        "walkingMinutesEstimate": null,
+        "verifiedRoute": false
+      },
+      "scenes": []
+    },
+    {
+      "id": "CIN-D02-P03-06",
+      "originalTitle": "Pressure",
+      "year": 2026,
+      "type": "movie",
+      "relationshipToLocation": "Princes Gardens",
+      "sources": [
+        "https://www.hhgera.com/filming-2024"
+      ],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": 510,
+        "walkingMinutesEstimate": [
+          10,
+          15
+        ],
+        "verifiedRoute": false
+      },
+      "scenes": []
+    },
+    {
+      "id": "CIN-D02-P03-07",
+      "originalTitle": "The Thick of It",
+      "year": 2005,
+      "type": "series",
+      "relationshipToLocation": "Former Guinness factory, Cumberland Avenue",
+      "sources": [],
+      "userInterestStatus": "rejected",
+      "reason": "Director descartó todas las candidatas tras revisar mapa y proximidad; motivo individual no especificado.",
+      "logistics": {
+        "straightLineDistanceMetersEstimate": 730,
+        "walkingMinutesEstimate": [
+          12,
+          18
+        ],
+        "verifiedRoute": false
+      },
+      "scenes": []
+    }
+  ],
+  "rejectedScenes": [],
+  "relatedReferences": [
+    {
+      "inventoryId": "hi-west",
+      "title": "The Gentlemen",
+      "status": "not_selected_for_pp-royal",
+      "originalApprovalUnchanged": true
+    }
+  ],
+  "pendingIssues": [],
+  "limitations": [
+    "Distancias y tiempos preliminares estimados, no rutas medidas; no se certificaron escenas porque todas las candidatas fueron rechazadas.",
+    "Fuentes individuales de Derailed y The Thick of It no quedaron recuperadas como URL."
+  ],
+  "pointApprovalStatus": "closed_by_user_rejection",
+  "technicalCertificationStatus": "not_applicable",
+  "integrationStatus": "pending",
+  "counts": {
+    "titlesFound": 7,
+    "titlesApproved": 0,
+    "titlesRejected": 7,
+    "scenesApproved": 0,
+    "imagesApproved": 0
+  }
+}
