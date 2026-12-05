@@ -1,0 +1,352 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "d3-3",
+    "name": "Natural History Museum",
+    "researchStatus": "paused_for_coordinator_review"
+  },
+  "titles": [
+    {
+      "id": "CIN-D03-P04-01",
+      "originalTitle": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "type": "movie",
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D03-P04-01-S01",
+          "description": "Recepción en la embajada",
+          "userApproval": {
+            "status": "approved"
+          },
+          "subjectLocation": {
+            "name": "Hintze Hall",
+            "latitude": null,
+            "longitude": null
+          },
+          "timestamp": null,
+          "timestampEstimate": "00:11:27 (prior research, not independently rechecked)",
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending"
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P04-01-S01-A",
+              "directUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+              "protectedUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+              "status": "protected_url_tool_access_failed",
+              "alternativeUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/108165.jpg/w/600/h/340/crop/true/nos/8020%20MI%20Final%20Reckoning%20Natural%20History%20Museum%2001.png",
+              "alternativeStatus": "visually_inspected_same_provider_id_not_byte_identity",
+              "source": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+              "approvalStatus": "user_approved_protected_url",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P04-01-S01-B",
+              "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "status": "visually_inspected_shared_orientation_candidate_not_approved",
+              "approvalStatus": "candidate_not_approved"
+            }
+          },
+          "technicalCertificationStatus": "pending",
+          "integrationStatus": "pending_coordinator_review"
+        },
+        {
+          "id": "CIN-D03-P04-01-S02",
+          "description": "Reencuentro con Grace",
+          "userApproval": {
+            "status": "approved"
+          },
+          "subjectLocation": {
+            "name": "Hintze Hall",
+            "latitude": null,
+            "longitude": null
+          },
+          "timestamp": null,
+          "timestampEstimate": null,
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending"
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P04-01-S02-A",
+              "directUrl": null,
+              "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+              "status": "official_clip_no_verified_still",
+              "approvalStatus": "scene_approved_image_not_individually_approved",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P04-01-S02-B",
+              "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "status": "visually_inspected_shared_orientation_candidate_not_approved",
+              "approvalStatus": "candidate_not_approved"
+            }
+          },
+          "technicalCertificationStatus": "pending",
+          "integrationStatus": "pending_coordinator_review"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D03-P04-02",
+      "originalTitle": "Eternals",
+      "year": 2021,
+      "type": "movie",
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D03-P04-02-S01",
+          "description": "Sersi y la estatua de Darwin",
+          "userApproval": {
+            "status": "approved"
+          },
+          "subjectLocation": {
+            "name": "Hintze Hall, Charles Darwin statue",
+            "latitude": null,
+            "longitude": null
+          },
+          "timestamp": null,
+          "timestampEstimate": "00:07:59 (subtitle estimate, not frame verified)",
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending"
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P04-02-S01-A",
+              "directUrl": null,
+              "status": "missing_still",
+              "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+              "approvalStatus": "scene_approved_image_not_individually_approved",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P04-02-S01-B",
+              "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+              "url": "https://londondrum.com/i/att/hintze-hall.webp",
+              "status": "visually_inspected_candidate_not_approved",
+              "approvalStatus": "candidate_not_approved"
+            }
+          },
+          "technicalCertificationStatus": "pending",
+          "integrationStatus": "pending_coordinator_review"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D03-P04-03",
+      "originalTitle": "The Mummy",
+      "year": 2017,
+      "type": "movie",
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D03-P04-03-S01",
+          "description": "Galería de minerales",
+          "userApproval": {
+            "status": "approved"
+          },
+          "subjectLocation": {
+            "name": "Minerals Gallery",
+            "latitude": null,
+            "longitude": null
+          },
+          "timestamp": null,
+          "timestampEstimate": null,
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending"
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P04-03-S01-A",
+              "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+              "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+              "status": "visually_inspected_behind_the_scenes",
+              "approvalStatus": "scene_approved_image_not_individually_approved",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P04-03-S01-B",
+              "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+              "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+              "status": "visually_inspected_candidate_not_approved",
+              "approvalStatus": "candidate_not_approved"
+            }
+          },
+          "technicalCertificationStatus": "pending",
+          "integrationStatus": "pending_coordinator_review"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D03-P04-04",
+      "originalTitle": "Lara Croft: Tomb Raider",
+      "year": 2001,
+      "type": "movie",
+      "userInterestStatus": "approved",
+      "scenes": []
+    },
+    {
+      "id": "CIN-D03-P04-05",
+      "originalTitle": "Paddington",
+      "year": 2014,
+      "type": "movie",
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D03-P04-05-S01",
+          "description": "Bajo los arcos de Hintze Hall",
+          "userApproval": {
+            "status": "approved"
+          },
+          "subjectLocation": {
+            "name": "Hintze Hall",
+            "latitude": null,
+            "longitude": null
+          },
+          "timestamp": null,
+          "timestampEstimate": null,
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending"
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P04-05-S01-A",
+              "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+              "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+              "status": "visually_inspected_film_still",
+              "approvalStatus": "scene_approved_image_not_individually_approved",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P04-05-S01-B",
+              "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "status": "visually_inspected_candidate_not_approved",
+              "approvalStatus": "candidate_not_approved"
+            }
+          },
+          "technicalCertificationStatus": "pending",
+          "integrationStatus": "pending_coordinator_review"
+        }
+      ]
+    }
+  ],
+  "rejectedTitles": [
+    {
+      "id": "CIN-D03-P04-06",
+      "originalTitle": "Jupiter Ascending",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-07",
+      "originalTitle": "Basic Instinct 2",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-08",
+      "originalTitle": "Greystoke",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-09",
+      "originalTitle": "Loch Ness",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-10",
+      "originalTitle": "Agatha Christie's Poirot",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-11",
+      "originalTitle": "Spooks",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-12",
+      "originalTitle": "Andy's Dinosaur Adventures",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-13",
+      "originalTitle": "Andy's Prehistoric Adventures",
+      "userInterestStatus": "rejected"
+    }
+  ],
+  "rejectedScenes": [
+    {
+      "id": "CIN-D03-P04-02-S02",
+      "description": "Eternals — Sprite y Dane",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-03-S02",
+      "description": "The Mummy — Tank Room",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-04-S01",
+      "description": "Tomb Raider — Interior de la residencia",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P04-05-S02",
+      "description": "Paddington — Encuentro con Millicent",
+      "status": "rejected"
+    }
+  ],
+  "auditFile": "research/cinema/integrity-v2.1/d3-3.json",
+  "recoveryFollowup": {
+    "status": "0_of_2_additional_stills_recovered",
+    "sources": {
+      "CIN-D03-P04-01-S02": [
+        "https://movie-screencaps.com/mission-impossible-the-final-reckoning-2025-4k/",
+        "https://www.cinematicfreeze.com/mission-impossible-the-final-reckoning-2025-stills/"
+      ],
+      "CIN-D03-P04-02-S01": [
+        "https://www.cap-that.com/marvel/eternals/1080/",
+        "https://www.cap-that.com/marvel/eternals/2160/"
+      ]
+    },
+    "note": "Sources located in prior research; no individual still recovered."
+  },
+  "pendingIssues": [
+    "Two missing A stills: Grace and Sersi.",
+    "Protected 108165 URL access failed; alternate same provider ID previously visually inspected, exact equivalence not certified.",
+    "All B candidates unapproved individually; shared Hintze Hall URL intentional.",
+    "Portal render tests, image rights review, exact image identity and camera geometry pending. No image binaries copied."
+  ],
+  "pointApprovalStatus": "five_scenes_approved",
+  "technicalCertificationStatus": "partial_documentary_only",
+  "integrationStatus": "pending_coordinator_review",
+  "counts": {
+    "titlesFound": 13,
+    "titlesApproved": 5,
+    "titlesRejected": 8,
+    "scenesApproved": 5,
+    "scenesRejected": 4,
+    "imagesApproved": 1,
+    "exactImagePairsCertified": 0,
+    "distinctImagesPreviouslyReportedInspected": 6,
+    "missingAStills": 2
+  }
+}
