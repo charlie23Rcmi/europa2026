@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Windsor",
+  "point": {
+    "inventoryId": "d4-5",
+    "name": "Windsor Castle",
+    "researchStatus": "reviewed_pending_user_validation"
+  },
+  "spots": [
+    {
+      "id": "PS-D04-P06-01",
+      "title": "Retrato con el castillo al fondo",
+      "subjectLocation": {
+        "name": "Church Street, Windsor, junto a Drury House",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Church%20Street%2C%20Windsor%2C%20junto%20a%20Drury%20House%2C%20United%20Kingdom"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Persona en lateral de calle, mirando cámara, hombros relajados; fotógrafo hacia el castillo, encuadre horizontal 1x, sin invadir circulación. Ubicar los rótulos de Drury House y Fortescues; posición exacta pendiente.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P06-01-A",
+          "sourcePageUrl": "https://careers.arm.com/why-arm-omar-ali",
+          "directUrl": "https://tbcdn.talentbrew.com/company/33099/cms/img_3167-new.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct URL opened and matched indexed visual in this session; portal rendering not tested.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": 3,
+        "estimate": true,
+        "access": "Exterior público; sujeto al recorrido y sin bloquear paso.",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, posible lluvia; no pronóstico confirmado."
+      },
+      "verification": {
+        "sources": [
+          "https://careers.arm.com/why-arm-omar-ali",
+          "https://tbcdn.talentbrew.com/company/33099/cms/img_3167-new.jpg",
+          "https://www.windsor.gov.uk/food-and-drink/fortescues-of-windsor-p1855711",
+          "https://www.windsor.gov.uk/food-and-drink/the-cobbles-p256601"
+        ],
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
+          "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Validación posterior en página del coordinador."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "El programa contempla exterior; descartar referencias dentro del castillo. Decoración de banderas de la foto no garantizada en diciembre.",
+    "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
+    "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+  ],
+  "researchSources": [
+    "https://www.windsor.gov.uk/food-and-drink/fortescues-of-windsor-p1855711",
+    "https://www.windsor.gov.uk/food-and-drink/the-cobbles-p256601"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
