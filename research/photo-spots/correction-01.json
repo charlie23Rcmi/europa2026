@@ -12,7 +12,7 @@
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
   "exactRecoveriesConfirmed": 7,
-  "directUrlsChanged": 21,
+  "directUrlsChanged": 27,
   "candidateSpots": 4,
   "missingCases": [
     {
@@ -213,11 +213,15 @@
     },
     {
       "id": "PS-D03-P14-05",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 08 corregido; carga portal pendiente.",
+      "selectedUrl": "https://uceap.universityofcalifornia.edu/sites/default/files/marketing-images/program-page-images/summer-at-queen-mary-gallery-2.jpg",
+      "replacementSourcePageUrl": "https://uceap.universityofcalifornia.edu/programs/summer-at-queen-mary-london",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open_not_revalidated"
     },
     {
       "id": "PS-D03-P14-06",
@@ -329,43 +333,63 @@
     },
     {
       "id": "PS-D03-P24-06",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 08 corregido; carga portal pendiente.",
+      "selectedUrl": "https://media.fp-files.com/user/8y/8ygmixysywwe2/mapPreview_763943_0gp434xchcc16.jpg",
+      "replacementSourcePageUrl": "https://findpenguins.com/8ygmixysywwe2",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open_not_revalidated"
     },
     {
       "id": "PS-D03-P25-01",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 08 corregido; carga portal pendiente.",
+      "selectedUrl": "https://img1.wsimg.com/isteam/ip/5976323b-c4b6-4214-9eac-20b2e7ee3386/Joe%201.jpg",
+      "replacementSourcePageUrl": "https://joehayman.uk/professional",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open_not_revalidated"
     },
     {
       "id": "PS-D03-P25-03",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 08 corregido; carga portal pendiente.",
+      "selectedUrl": "https://www.linz.de/fileadmin/_processed_/2/b/csm__C114628__c__Tobias_Lehmann_d7294ebb33.jpg",
+      "replacementSourcePageUrl": "https://www.linz.de/weihnachtsmarkthopping",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open_not_revalidated"
     },
     {
       "id": "PS-D03-P25-04",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 08 corregido; carga portal pendiente.",
+      "selectedUrl": "https://www.scs.fraunhofer.de/de/newsletter/scs-adventskalender-2025/inhalte/jcr%3Acontent/contentPar/sectioncomponent/sectionParsys/textwithasset/imageComponent/image.img.jpg/1764888947757/251201-Scholl-Gluehwein.jpg",
+      "replacementSourcePageUrl": "https://www.scs.fraunhofer.de/de/newsletter/scs-adventskalender-2025/inhalte.html",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open_not_revalidated"
     },
     {
       "id": "PS-D03-P26-05",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 08 corregido; carga portal pendiente.",
+      "selectedUrl": "https://images.squarespace-cdn.com/content/v1/5008748ce4b039e5965e8caa/1704135260662-MF8WYAI1UVVT0029G30S/LDN-589.jpg",
+      "replacementSourcePageUrl": "https://www.kevintumlinson.com/",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open_not_revalidated"
     }
   ],
   "existingChecks": [
@@ -489,7 +513,7 @@
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
   },
-  "remainingMissingDirectUrls": 7,
+  "remainingMissingDirectUrls": 1,
   "remainingCandidateSpots": 0,
-  "replacementsApproved": 14
+  "replacementsApproved": 20
 }
