@@ -9,9 +9,400 @@
   "point": {
     "inventoryId": "extra-d4-pdf-2",
     "name": "Centro histórico de Windsor",
-    "researchStatus": "reviewed_reuse_existing"
+    "researchStatus": "reviewed_pending_verification"
   },
-  "spots": [],
+  "spots": [
+    {
+      "id": "PS-D04-P09-01",
+      "title": "Dos viajeros por Windsor",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Centro histórico de Windsor",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Pose hombro con hombro, lentes oscuros; adaptar con abrigos.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P09-01-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Decoración exacta para la fecha pendiente."
+      },
+      "verification": {
+        "sources": [
+          "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Recuperar URL directa y fuente individual cuando falten; verificar correspondencia, ubicación, licencia y carga."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-05",
+        "decidedAt": "2026-12-05",
+        "comments": "Evaluación explícita Centro histórico de Windsor."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P09-02",
+      "title": "Navidad entre calles británicas",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Windsor, calle exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar juntos bajo luces doradas con abrigos largos; referencia de ambiente.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P09-02-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.windsorcarriages.co.uk/christmas",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Decoración exacta para la fecha pendiente."
+      },
+      "verification": {
+        "sources": [
+          "https://www.windsorcarriages.co.uk/christmas"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Recuperar URL directa y fuente individual cuando falten; verificar correspondencia, ubicación, licencia y carga."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-05",
+        "decidedAt": "2026-12-05",
+        "comments": "Evaluación explícita Centro histórico de Windsor."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P09-03",
+      "title": "Caminata cinematográfica de Navidad",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Peascod Street, Windsor",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar juntos de espaldas hacia castillo; referencia de composición y ambiente.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P09-03-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.airial.travel/attractions/united-kingdom/peascod-street-v80BVWpK",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Decoración exacta para la fecha pendiente."
+      },
+      "verification": {
+        "sources": [
+          "https://www.airial.travel/attractions/united-kingdom/peascod-street-v80BVWpK"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Recuperar URL directa y fuente individual cuando falten; verificar correspondencia, ubicación, licencia y carga."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-05",
+        "decidedAt": "2026-12-05",
+        "comments": "Evaluación explícita Centro histórico de Windsor."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P09-04",
+      "title": "Navidad bajo la corona real",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Windsor Royal Station (correspondencia pendiente)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos de pie bajo decoración; confirmar ubicación cubierta.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P09-04-A",
+          "directUrl": "https://www.visitlondon.com/-/media/images/london/visit/blog/windsor-at-christmas/windsor-christmas-town-lights-1920x1080.jpg",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Decoración exacta para la fecha pendiente."
+      },
+      "verification": {
+        "sources": [
+          "https://www.visitlondon.com/-/media/images/london/visit/blog/windsor-at-christmas/windsor-christmas-town-lights-1920x1080.jpg"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Recuperar URL directa y fuente individual cuando falten; verificar correspondencia, ubicación, licencia y carga."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-05",
+        "decidedAt": "2026-12-05",
+        "comments": "Evaluación explícita Centro histórico de Windsor."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P09-05",
+      "title": "Postal navideña real",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Windsor, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Árbol iluminado, castillo y decoración; referencia de ambiente.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P09-05-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.macdonaldhotels.co.uk/news/magical-places-for-christmas",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": null,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Decoración exacta para la fecha pendiente."
+      },
+      "verification": {
+        "sources": [
+          "https://www.macdonaldhotels.co.uk/news/magical-places-for-christmas"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Recuperar URL directa y fuente individual cuando falten; verificar correspondencia, ubicación, licencia y carga."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-05",
+        "decidedAt": "2026-12-05",
+        "comments": "Evaluación explícita Centro histórico de Windsor."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P09-06",
+      "title": "Recuerdo de dos hermanos en Windsor",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Windsor, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Brazo sobre hombro, sonrisa natural, castillo detrás.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P09-06-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.windsorenglish.com/our-team",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Decoración exacta para la fecha pendiente."
+      },
+      "verification": {
+        "sources": [
+          "https://www.windsorenglish.com/our-team"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Recuperar URL directa y fuente individual cuando falten; verificar correspondencia, ubicación, licencia y carga."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-05",
+        "decidedAt": "2026-12-05",
+        "comments": "Evaluación explícita Centro histórico de Windsor."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
   "rejectedSpots": [],
   "reusedReferences": [
     {
@@ -21,12 +412,19 @@
     }
   ],
   "pendingIssues": [
-    "Church Street ya registrado con vista al castillo; reutilizar sin duplicar."
+    "Church Street ya registrado con vista al castillo; reutilizar sin duplicar.",
+    "Cinco referencias aprobadas sin URL directa registrada; recuperar imágenes exactas, no sustituir. La sexta URL no está certificada. No garantizar decoración de 2026."
   ],
   "researchSources": [
-    "https://www.windsor.gov.uk/visitor-information/history-of-windsor"
+    "https://www.windsor.gov.uk/visitor-information/history-of-windsor",
+    "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971",
+    "https://www.windsorcarriages.co.uk/christmas",
+    "https://www.airial.travel/attractions/united-kingdom/peascod-street-v80BVWpK",
+    "https://www.visitlondon.com/-/media/images/london/visit/blog/windsor-at-christmas/windsor-christmas-town-lights-1920x1080.jpg",
+    "https://www.macdonaldhotels.co.uk/news/magical-places-for-christmas",
+    "https://www.windsorenglish.com/our-team"
   ],
   "selectionMode": "autonomous_preselection",
-  "pointApprovalStatus": "pending",
+  "pointApprovalStatus": "approved",
   "integrationStatus": "pending"
 }
