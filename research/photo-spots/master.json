@@ -404,6 +404,35 @@
       "pendingImageReverification": 5,
       "pendingCameraCoordinates": 5,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d3-pdf-3",
+      "day": 3,
+      "name": "City de Londres",
+      "document": "research/photo-spots/points/D03/extra-d3-pdf-3.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 8,
+      "approved": 8,
+      "rejected": 0,
+      "pendingImageReverification": 8,
+      "pendingCameraCoordinates": 8,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d3-proposal-1",
+      "day": 3,
+      "name": "Westminster Bridge",
+      "document": "research/photo-spots/points/D03/extra-d3-proposal-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 2,
+      "approved": 2,
+      "rejected": 0,
+      "pendingVisualProposals": 3,
+      "pendingImageReverification": 2,
+      "pendingCameraCoordinates": 2,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -423,8 +452,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 25,
-      "pendingPoints": 3,
+      "reviewedPoints": 27,
+      "pendingPoints": 1,
       "fullyVerified": 0
     }
   ],
@@ -704,17 +733,33 @@
         "01,03,04: enlaces individuales Getty pendientes; 02: posición estimada; 05: disponibilidad del puesto de 2022 en 2026 pendiente.",
         "Fechas del mercado comunicadas en investigación previa: 02 noviembre 2026–03 enero 2027; fuente oficial exacta pendiente de recuperar. Evitar duplicidades con otros puntos."
       ]
+    },
+    {
+      "inventoryId": "extra-d3-pdf-3",
+      "issues": [
+        "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+        "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+      ]
+    },
+    {
+      "inventoryId": "extra-d3-proposal-1",
+      "issues": [
+        "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+        "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "Referencias anteriores retiradas por exceso de parejas; 03,04,05 sin decisión explícita, no contabilizar como rechazo. No se halló referencia navideña entre dos hombres suficientemente adecuada. Evitar duplicidades con Big Ben y Parlamento."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 28,
-    "pendingInitialReview": 122,
+    "reviewed": 30,
+    "pendingInitialReview": 120,
     "fullyVerified": 0,
-    "opportunities": 138,
-    "approved": 126,
+    "opportunities": 148,
+    "approved": 136,
     "rejected": 12
   },
   "methodology": {
