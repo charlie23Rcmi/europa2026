@@ -290,6 +290,35 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "opt-3-1",
+      "day": 3,
+      "name": "Covent Garden",
+      "document": "research/photo-spots/points/D03/opt-3-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingVisualProposals": 1,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "opt-3-2",
+      "day": 3,
+      "name": "Soho Londres",
+      "document": "research/photo-spots/points/D03/opt-3-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -309,8 +338,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 17,
-      "pendingPoints": 11,
+      "reviewedPoints": 19,
+      "pendingPoints": 9,
       "fullyVerified": 0
     }
   ],
@@ -518,17 +547,35 @@
         "Recuperación exacta, correspondencia de ubicación, autoría y licencia de imágenes pendientes de cotejo; no almacenar imágenes sin permiso.",
         "No se encontró referencia masculina navideña adecuada."
       ]
+    },
+    {
+      "inventoryId": "opt-3-1",
+      "issues": [
+        "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+        "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "Decoración de temporada anterior no garantiza encuadre 2026.",
+        "04 sin referencia visual adecuada, pendiente sin decisión; no computar como rechazo. 03 sin enlace exacto. 02 excepción femenina; disponibilidad del trineo pendiente. Nieve artificial anunciada cada hora 12:00–21:00 del 4 al 31 diciembre 2026; comprobar operación durante visita."
+      ]
+    },
+    {
+      "inventoryId": "opt-3-2",
+      "issues": [
+        "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+        "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "Decoración de temporada anterior no garantiza encuadre 2026.",
+        "Autores originales de 02 y 03 pendientes; ubicación exacta 04 pendiente. 05 adapta pose 03 a decoración 2025; diseño 2026 diferente, imagen exacta pendiente."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 20,
-    "pendingInitialReview": 130,
+    "reviewed": 22,
+    "pendingInitialReview": 128,
     "fullyVerified": 0,
-    "opportunities": 93,
-    "approved": 81,
+    "opportunities": 103,
+    "approved": 91,
     "rejected": 12
   },
   "methodology": {
