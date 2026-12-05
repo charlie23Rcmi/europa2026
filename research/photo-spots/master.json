@@ -829,11 +829,11 @@
     "status": "partial",
     "date": "2026-12-04",
     "approvedPreserved": 140,
-    "missingDirectUrls": 28,
+    "missingDirectUrls": 26,
     "existingUrlsTested": 25,
     "existingUrlsUntested": 87,
-    "exactRecoveriesConfirmed": 0,
-    "candidateSpots": 4,
+    "exactRecoveriesConfirmed": 2,
+    "candidateSpots": 2,
     "policy": {
       "required": [
         "spotId",
@@ -847,6 +847,8 @@
       ],
       "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
       "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
-    }
+    },
+    "directUrlsChanged": 2,
+    "originalMissingDirectUrls": 28
   }
 }
