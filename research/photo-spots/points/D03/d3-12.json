@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-12",
+    "name": "Downing Street",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P13-01",
+      "title": "Recuerdo de Downing Street",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso público",
+      "subjectLocation": {
+        "name": "Whitehall, entrada de Downing Street",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Downing%20Street%20Whitehall%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Postura relajada, perfil ligero, sonrisa natural; fotógrafo desde acera pública, vertical 1x. No requiere posar junto a agentes.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P13-01-A",
+          "sourcePageUrl": "https://www.minoritynomad.com/blog/the-minority-nomad-30-day-challenge",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/665604881782aa23525c3d06/1717529870237-U1SXY1IR9HONFDH613TX/Security-Detail.-Number-10-Downing-Street.-Official-Residence-of-Bristihs-PM.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P13-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Acera pública permitida; respetar restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/665604881782aa23525c3d06/1717529870237-U1SXY1IR9HONFDH613TX/Security-Detail.-Number-10-Downing-Street.-Official-Residence-of-Bristihs-PM.jpg",
+          "https://www.minoritynomad.com/blog/the-minority-nomad-30-day-challenge"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Acceso a Downing Street restringido; únicamente espacios públicos permitidos, respetar señalización e instrucciones de autoridades.",
+          "Parada de autobús, tiempo disponible y distancias a pie pendientes.",
+          "Posiciones exactas, identidad de cabinas, cotejo de referencias, autor y licencia pendientes. No almacenar imágenes sin permiso.",
+          "02 y 03 pueden aprovecharse en Big Ben (d3-14) si coincide ubicación; no duplicar desplazamientos.",
+          "03 no es referencia invernal; no se encontró referencia masculina navideña adecuada."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P13-02",
+      "title": "Invierno en Whitehall",
+      "relationshipToItinerary": "Alternativa hacia Parliament Square / Big Ben (d3-14); ubicación exacta pendiente",
+      "subjectLocation": {
+        "name": "Cabina roja con Big Ben de fondo; ubicación pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Parliament%20Square%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo, bufanda, teléfono en manos junto a cabina; vertical con Big Ben de fondo.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P13-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://st5.depositphotos.com/21610024/64513/i/450/depositphotos_645136060-stock-photo-smiling-man-smartphone-his-hands.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P13-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Acera pública permitida; respetar restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://st5.depositphotos.com/21610024/64513/i/450/depositphotos_645136060-stock-photo-smiling-man-smartphone-his-hands.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Acceso a Downing Street restringido; únicamente espacios públicos permitidos, respetar señalización e instrucciones de autoridades.",
+          "Parada de autobús, tiempo disponible y distancias a pie pendientes.",
+          "Posiciones exactas, identidad de cabinas, cotejo de referencias, autor y licencia pendientes. No almacenar imágenes sin permiso.",
+          "02 y 03 pueden aprovecharse en Big Ben (d3-14) si coincide ubicación; no duplicar desplazamientos.",
+          "03 no es referencia invernal; no se encontró referencia masculina navideña adecuada."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P13-03",
+      "title": "Postal británica",
+      "relationshipToItinerary": "Alternativa hacia Parliament Square / Big Ben (d3-14); ubicación exacta pendiente",
+      "subjectLocation": {
+        "name": "Parliament Square, zona alternativa",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Parliament%20Square%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Junto a cabina roja, brazos relajados, sonrisa; vertical 1x con Big Ben.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P13-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.gooverseas.com/sites/default/files/styles/1014x/public/image-collections/2025-11-45/2.png?itok=rHd48_jV",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P13-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Acera pública permitida; respetar restricciones",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.gooverseas.com/sites/default/files/styles/1014x/public/image-collections/2025-11-45/2.png?itok=rHd48_jV"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Acceso a Downing Street restringido; únicamente espacios públicos permitidos, respetar señalización e instrucciones de autoridades.",
+          "Parada de autobús, tiempo disponible y distancias a pie pendientes.",
+          "Posiciones exactas, identidad de cabinas, cotejo de referencias, autor y licencia pendientes. No almacenar imágenes sin permiso.",
+          "02 y 03 pueden aprovecharse en Big Ben (d3-14) si coincide ubicación; no duplicar desplazamientos.",
+          "03 no es referencia invernal; no se encontró referencia masculina navideña adecuada."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Acceso a Downing Street restringido; únicamente espacios públicos permitidos, respetar señalización e instrucciones de autoridades.",
+    "Parada de autobús, tiempo disponible y distancias a pie pendientes.",
+    "Posiciones exactas, identidad de cabinas, cotejo de referencias, autor y licencia pendientes. No almacenar imágenes sin permiso.",
+    "02 y 03 pueden aprovecharse en Big Ben (d3-14) si coincide ubicación; no duplicar desplazamientos.",
+    "03 no es referencia invernal; no se encontró referencia masculina navideña adecuada."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
