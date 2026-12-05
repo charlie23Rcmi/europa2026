@@ -139,13 +139,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P14-02-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
-          "author": "AzmanJaka, Getty Images, mayo 2022 (atribución presentada, pendiente cotejo)",
+          "sourcePageUrl": "https://experience.tripster.ru/experience/33391/",
+          "directUrl": "https://cdn.tripster.ru/thumbs2/759ce9d8-59ef-11ef-893b-0ae948a171db.1080x1440.jpeg",
+          "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P14-02-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": "AzmanJaka, Getty Images, mayo 2022 (atribución presentada, pendiente cotejo)",
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 09",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending",
+            "note": "URL presentada en turno anterior; apertura directa independiente, autoría y licencia pendientes. Pose estática adaptable a caminata."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P14-02-B",
