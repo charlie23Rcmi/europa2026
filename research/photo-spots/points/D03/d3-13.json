@@ -459,14 +459,33 @@
       "images": {
         "target": {
           "id": "PS-D03-P14-06-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://x.com/wabbey/status/1870147033387999504",
+          "directUrl": "https://pbs.twimg.com/media/GfQYz8kXoCgfjPU.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
           "approvalStatus": "approved",
-          "referenceSpotId": "PS-D03-P14-02"
+          "referenceSpotId": "PS-D03-P14-02",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P14-06-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved",
+            "referenceSpotId": "PS-D03-P14-02"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 06",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "URL presented in prior turn; not independently revalidated."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P14-06-B",
