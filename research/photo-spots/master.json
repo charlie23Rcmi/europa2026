@@ -476,6 +476,96 @@
       "pendingImageReverification": 2,
       "pendingCameraCoordinates": 2,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-2",
+      "day": 4,
+      "name": "University Church of St Mary Oxford",
+      "document": "research/photo-spots/points/D04/d4-2.json",
+      "researchStatus": "reviewed_no_suitable_reference",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-3",
+      "day": 4,
+      "name": "Cornmarket Street Oxford",
+      "document": "research/photo-spots/points/D04/d4-3.json",
+      "researchStatus": "reviewed_no_suitable_reference",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-4",
+      "day": 4,
+      "name": "High Street Oxford",
+      "document": "research/photo-spots/points/D04/d4-4.json",
+      "researchStatus": "reviewed_no_suitable_reference",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-5",
+      "day": 4,
+      "name": "Windsor Castle",
+      "document": "research/photo-spots/points/D04/d4-5.json",
+      "researchStatus": "reviewed_pending_user_validation",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-6",
+      "day": 4,
+      "name": "Londres",
+      "document": "research/photo-spots/points/D04/d4-6.json",
+      "researchStatus": "reviewed_reuse_existing",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d4-pdf-1",
+      "day": 4,
+      "name": "Centro histórico de Oxford",
+      "document": "research/photo-spots/points/D04/extra-d4-pdf-1.json",
+      "researchStatus": "reviewed_pending_user_validation",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -503,8 +593,8 @@
       "day": 4,
       "status": "in_progress",
       "applicablePoints": 10,
-      "reviewedPoints": 2,
-      "pendingPoints": 8,
+      "reviewedPoints": 8,
+      "pendingPoints": 2,
       "fullyVerified": 0
     }
   ],
@@ -824,18 +914,59 @@
         "No suitable Christmas or two-men reference verified in this search.",
         "Author, redistribution licence and portal load pending; no files copied."
       ]
+    },
+    {
+      "inventoryId": "d4-2",
+      "issues": [
+        "No se halló retrato masculino verificable con la iglesia como fondo; Radcliffe Camera es otro monumento y se registra en centro histórico."
+      ]
+    },
+    {
+      "inventoryId": "d4-3",
+      "issues": [
+        "Resultados de stock o transeúntes sin pose y localización inequívoca; no seleccionar."
+      ]
+    },
+    {
+      "inventoryId": "d4-4",
+      "issues": [
+        "Retrato indexado sin URL directa ni punto exacto confirmado; no seleccionar."
+      ]
+    },
+    {
+      "inventoryId": "d4-5",
+      "issues": [
+        "El programa contempla exterior; descartar referencias dentro del castillo. Decoración de banderas de la foto no garantizada en diciembre.",
+        "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
+        "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+      ]
+    },
+    {
+      "inventoryId": "d4-6",
+      "issues": [
+        "Regreso al alojamiento; hora y hotel pendientes. No duplicar fotografías."
+      ]
+    },
+    {
+      "inventoryId": "extra-d4-pdf-1",
+      "issues": [
+        "Referencia complementaria próxima a St Mary; no confundir biblioteca con iglesia.",
+        "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
+        "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 33,
-    "pendingInitialReview": 117,
+    "reviewed": 39,
+    "pendingInitialReview": 111,
     "fullyVerified": 0,
-    "opportunities": 155,
+    "opportunities": 157,
     "approved": 142,
-    "rejected": 13
+    "rejected": 13,
+    "preselected": 2
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
