@@ -123,13 +123,30 @@
       "images": {
         "target": {
           "id": "PS-D03-P23-02-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://partyflock.nl/artist/157840%3AOzzie-Guven",
+          "directUrl": "https://partyflock.nl/images/artist/157840_808x808_648232/Ozzie-Guven.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P23-02-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 07",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P23-02-B",
@@ -608,14 +625,32 @@
       "images": {
         "target": {
           "id": "PS-D03-P23-08-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://www.mgmt.ucl.ac.uk/blog/sultan-alawar-how-ucl-and-chevening-are-helping-him-drive-change",
+          "directUrl": "https://www.mgmt.ucl.ac.uk/sites/default/files/styles/larger__700_wide_/public/blog_photos/Sultan%20700.jpg?itok=FMR-EB2j",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
           "approvalStatus": "approved",
-          "referenceSpotId": "PS-D03-P23-02"
+          "referenceSpotId": "PS-D03-P23-02",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P23-08-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved",
+            "referenceSpotId": "PS-D03-P23-02"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 07",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P23-08-B",
