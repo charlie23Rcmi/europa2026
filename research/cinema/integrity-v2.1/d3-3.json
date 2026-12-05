@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "2.1",
+  "date": "2026-12-05",
+  "point": "d3-3",
+  "status": "partial_audit_not_ready_for_integration",
+  "policy": {
+    "requireDirectUrl": true,
+    "requireVisualInspection": true,
+    "requireIdentityApproval": true,
+    "requirePortalRenderTest": true,
+    "requireRightsReview": true,
+    "geometryMayRemainPending": true,
+    "noSilentSubstitution": true,
+    "doNotRedistributeUnlicensedImages": true
+  },
+  "scenes": [
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "A": {
+        "protectedUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "status": "protected_url_tool_access_failed",
+        "alternativeUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/108165.jpg/w/600/h/340/crop/true/nos/8020%20MI%20Final%20Reckoning%20Natural%20History%20Museum%2001.png",
+        "alternativeStatus": "visually_inspected_same_provider_id_not_byte_identity",
+        "source": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum"
+      },
+      "B": {
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+        "status": "visually_inspected_shared_orientation_candidate_not_approved"
+      }
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "A": {
+        "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "status": "official_clip_no_verified_still"
+      },
+      "B": {
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+        "status": "visually_inspected_shared_orientation_candidate_not_approved"
+      }
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "A": {
+        "status": "missing_still",
+        "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+      },
+      "B": {
+        "url": "https://londondrum.com/i/att/hintze-hall.webp",
+        "status": "visually_inspected_candidate_not_approved"
+      }
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "A": {
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "status": "visually_inspected_behind_the_scenes"
+      },
+      "B": {
+        "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+        "status": "visually_inspected_candidate_not_approved"
+      }
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "A": {
+        "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "status": "visually_inspected_film_still"
+      },
+      "B": {
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+        "status": "visually_inspected_candidate_not_approved"
+      }
+    }
+  ],
+  "failedAccess": [
+    "https://tassiedevilabroad.com/wp-content/uploads/2017/12/charles-darwin.jpg",
+    "https://media1.thrillophilia.com/filestore/fl1w8l607mlwea2yszdhirxh6883_shutterstock_93136537.jpg?h=600&w=auto",
+    "https://www.nhm.ac.uk/content/dam/nhm-www/visit/Galleriesandfloorplans/nature-and-us-visual-guide/NandUS-Visual-guide-HintzeHall_Staircase_FocusLeft.jpg"
+  ],
+  "limitations": [
+    "No browser portal integration test performed; no HTTP headers or hashes recorded; rights unverified. Tool access failures do not prove broken links.",
+    "No image files copied; no point closure or master changes."
+  ]
+}
