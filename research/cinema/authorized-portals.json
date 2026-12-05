@@ -1,37 +1,83 @@
 {
   "schemaVersion": "3.0",
   "date": "2026-12-05",
-  "status": "five_portals_authorized_by_user",
+  "status": "ten_portals_authorized_five_partial",
   "portals": [
     {
       "name": "Sceen It",
       "url": "https://www.sceen-it.com/",
       "role": "scene_stills",
-      "authorized": true
+      "authorized": true,
+      "approval": "complete"
     },
     {
       "name": "ReelStreets",
       "url": "https://www.reelstreets.com/",
       "role": "then_now_pairs",
-      "authorized": true
+      "authorized": true,
+      "approval": "complete"
     },
     {
       "name": "MovieMaps",
       "url": "https://moviemaps.org/",
       "role": "location_index_and_stills",
-      "authorized": true
+      "authorized": true,
+      "approval": "complete",
+      "priority": "primary"
     },
     {
       "name": "The Worldwide Guide to Movie Locations",
       "url": "https://www.movie-locations.com/",
       "role": "location_photographs",
-      "authorized": true
+      "authorized": true,
+      "approval": "complete"
     },
     {
       "name": "SceneFound",
       "url": "https://www.scenefound.com/",
       "role": "scene_index_and_stills_location_requires_corroboration",
-      "authorized": true
+      "authorized": true,
+      "approval": "complete"
+    },
+    {
+      "name": "Movie Scene Map",
+      "url": "https://moviescenemap.io/",
+      "role": "titles_and_gps_only",
+      "authorized": true,
+      "approval": "partial",
+      "photoUse": "not_authorized"
+    },
+    {
+      "name": "Filmed At",
+      "url": "https://filmedat.com/",
+      "role": "titles_and_gps_only",
+      "authorized": true,
+      "approval": "partial",
+      "photoUse": "not_authorized"
+    },
+    {
+      "name": "Ext.Street",
+      "url": "https://www.extstreet.com/",
+      "role": "complementary_scene_index_timestamps",
+      "authorized": true,
+      "approval": "partial",
+      "photoUse": "requires_individual_validation_scope_not_specified"
+    },
+    {
+      "name": "Atlas of Wonders",
+      "url": "https://www.atlasofwonders.com/",
+      "role": "complementary_location_guides",
+      "authorized": true,
+      "approval": "partial",
+      "photoUse": "requires_individual_validation_scope_not_specified"
+    },
+    {
+      "name": "Then & Now Movie Locations",
+      "url": "https://www.thennowmovielocations.com/",
+      "role": "complementary_comparisons",
+      "authorized": true,
+      "approval": "partial",
+      "photoUse": "requires_individual_validation_scope_not_specified"
     }
   ],
   "userValidation": {
@@ -47,5 +93,12 @@
     "Portal rendering and reuse permissions remain separate checks.",
     "New locations remain blocked during correction 01."
   ],
-  "additionalPortals": "pending user approval"
+  "additionalPortals": "lot_02_pending",
+  "evaluations": [
+    {
+      "lot": 1,
+      "decision": "all_three_partial",
+      "note": "User did not specify exact photo permissions; no automatic photo certification."
+    }
+  ]
 }
