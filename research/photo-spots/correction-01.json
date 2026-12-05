@@ -1,7 +1,7 @@
 {
   "id": "CF01",
   "date": "2026-12-04",
-  "status": "partial",
+  "status": "visual_correction_complete_technical_audit_pending",
   "scope": "D02–D03",
   "approvedPreserved": 140,
   "missingDirectUrls": 28,
@@ -12,7 +12,7 @@
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
   "exactRecoveriesConfirmed": 7,
-  "directUrlsChanged": 27,
+  "directUrlsChanged": 28,
   "candidateSpots": 4,
   "missingCases": [
     {
@@ -205,11 +205,15 @@
     },
     {
       "id": "PS-D03-P14-02",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 09; apertura directa y carga portal pendientes.",
+      "selectedUrl": "https://cdn.tripster.ru/thumbs2/759ce9d8-59ef-11ef-893b-0ae948a171db.1080x1440.jpeg",
+      "replacementSourcePageUrl": "https://experience.tripster.ru/experience/33391/",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "pending"
     },
     {
       "id": "PS-D03-P14-05",
@@ -513,7 +517,16 @@
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
   },
-  "remainingMissingDirectUrls": 1,
+  "remainingMissingDirectUrls": 0,
   "remainingCandidateSpots": 0,
-  "replacementsApproved": 20
+  "replacementsApproved": 21,
+  "visualCorrectionCompletedAt": "2026-12-04",
+  "visualCorrectionSummary": {
+    "originalsConfirmedByUser": 7,
+    "replacementsApproved": 21,
+    "remainingMissingDirectUrls": 0,
+    "technicalAuditClosed": false,
+    "day04Authorized": false,
+    "notes": "28 casos con URL registrada y decisión visual. No implica 140 imágenes verificadas ni cierre de auditoría técnica. Mantener suspensión D04 hasta autorización explícita del director."
+  }
 }
