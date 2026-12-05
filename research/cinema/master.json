@@ -22,6 +22,23 @@
       "scenesApproved": 12,
       "imagesApproved": 24,
       "exactImagePairsCertified": 0
+    },
+    {
+      "inventoryId": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "file": "research/cinema/points/D02/hi-west.json",
+      "researchStatus": "closed_with_pending_verification",
+      "pointApprovalStatus": "approved",
+      "technicalCertificationStatus": "pending",
+      "integrationStatus": "pending",
+      "titlesFound": 13,
+      "titlesApproved": 1,
+      "titlesRejected": 12,
+      "scenesApproved": 1,
+      "imagesApproved": 3,
+      "exactImagePairsCertified": 0,
+      "exactPublicImageUrlsVerified": 1
     }
   ],
   "days": [
@@ -29,15 +46,19 @@
       "day": 2,
       "status": "in_progress",
       "pointsApplicable": 3,
-      "pointsDocumented": 1,
+      "pointsDocumented": 2,
       "pointsTechnicallyCertified": 0,
-      "nextPoint": "hi-west"
+      "nextPoint": "pp-royal"
     }
   ],
   "pendingIssues": [
     {
       "inventoryId": "lhr",
       "description": "24 visual approvals retained; exact rendered image identities and 12 camera positions pending; Love Actually final location disputed. Do not substitute or certify."
+    },
+    {
+      "inventoryId": "hi-west",
+      "description": "Three exact user-selected attachments fingerprinted; B01 public URL visually verified, A01/A02 public URLs and technical coordinates pending; no substitution."
     }
   ],
   "legacyReferences": [
@@ -59,15 +80,17 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "pointsDocumented": 1,
-    "pointsNotYetDocumented": 149,
+    "pointsDocumented": 2,
+    "pointsNotYetDocumented": 148,
     "pointsTechnicallyCertified": 0,
-    "titlesFound": 50,
-    "titlesApproved": 7,
-    "titlesRejected": 43,
-    "scenesApproved": 12,
+    "titlesFound": 63,
+    "titlesApproved": 8,
+    "titlesRejected": 55,
+    "scenesApproved": 13,
     "scenesRejected": 0,
-    "imagesApproved": 24,
-    "exactImagePairsCertified": 0
+    "imagesApproved": 27,
+    "exactImagePairsCertified": 0,
+    "scenesNotSelected": 1,
+    "exactPublicImageUrlsVerifiedHiWest": 1
   }
 }
