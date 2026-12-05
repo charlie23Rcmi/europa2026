@@ -358,13 +358,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P11-05-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://www.dealmoon.co.uk/post/20725",
+          "directUrl": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/ugc/97f/a53/2ae/3c795399a8a9ad8a30ecec3.jpg_1280_1280_3_77f2.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P11-05-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit user certification lote 04",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "URL presentada anteriormente; no revalidada en esta ejecución. La certificación del usuario no implica cotejo independiente."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P11-05-B",
