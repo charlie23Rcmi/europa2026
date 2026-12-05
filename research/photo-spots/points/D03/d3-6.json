@@ -127,13 +127,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P07-02-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://www.carlthompson.co.uk/further-reading-blogs/2015/11/30/winter-trend-military-jackets",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/54661df4e4b0c1af99306b69/1448884538568-AGMN4GW9RTCH1IZJJNM8/ke17ZwdGBToddI8pDm48kJ599YwvHMGengvSH-yGiKF7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0k5fwC0WRNFJBIXiBeNI5fJakJqvzQz2QMRbQnJWeGM0zJFgBYyJCpEHw4qJqrCGuw/IMG_6045%2Bcopy.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P07-02-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit user certification lote 04",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending",
+            "note": "URL presentada anteriormente; no revalidada en esta ejecución. La certificación del usuario no implica cotejo independiente."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P07-02-B",
@@ -295,13 +313,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P07-04-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://stylelovely.com/crimenesdelamoda/2015/12/22/london-day-3/",
+          "directUrl": "https://stylelovely.com/crimenesdelamoda/files/2015/12/DSC06570.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P07-04-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit user certification lote 04",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "URL presentada anteriormente; no revalidada en esta ejecución. La certificación del usuario no implica cotejo independiente."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P07-04-B",
