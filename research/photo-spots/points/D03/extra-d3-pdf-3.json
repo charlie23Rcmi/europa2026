@@ -1,0 +1,673 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "extra-d3-pdf-3",
+    "name": "City de Londres",
+    "visitType": "punto adicional; acceso no confirmado",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P26-01",
+      "title": "Elegancia navideña británica",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Leadenhall Market",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Chaqueta acolchada, bufanda, manos en bolsillos, mirada directa; 2x plano medio con decoración.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-01-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/574512d92eeb81676262d877/e36dc820-25b9-4477-8011-c88fc663b6d4/Dating-Photographer-London-UK-Ian-Kobylanski-967.jpg?format=2500w",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/574512d92eeb81676262d877/e36dc820-25b9-4477-8011-c88fc663b6d4/Dating-Photographer-London-UK-Ian-Kobylanski-967.jpg?format=2500w"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-02",
+      "title": "Caballero victoriano",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Leadenhall Market, galería",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market%2C%20galer%C3%ADa%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo, postura firme, mirada directa; abrigo invernal; vertical 1x centrado.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://leonardjay.co.uk/cdn/shop/files/IMG_9781.jpg?v=1697215166&width=1946",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://leonardjay.co.uk/cdn/shop/files/IMG_9781.jpg?v=1697215166&width=1946"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-03",
+      "title": "Estilo londinense",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Leadenhall Market",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminando, una mano en bolsillo, mirada lateral; vertical 1x cuerpo completo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.marrkt.com/cdn/shop/files/Khabi-Mirza-Mobile_1500x.jpg?v=1649674268",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.marrkt.com/cdn/shop/files/Khabi-Mirza-Mobile_1500x.jpg?v=1649674268"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-04",
+      "title": "Retrato entre arcos góticos",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "St Dunstan in the East, arco pendiente de cotejo",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Dunstan%20in%20the%20East%2C%20arco%20pendiente%20de%20cotejo%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Sujetar ambos lados del abrigo y sonreír; vertical 1x centrado en arco.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/5008748ce4b039e5965e8caa/1704135224220-RFDXXM8A9G3API30WL1L/LDN-25.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-04-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/5008748ce4b039e5965e8caa/1704135224220-RFDXXM8A9G3API30WL1L/LDN-25.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-05",
+      "title": "Explorador entre ruinas",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "St Dunstan in the East",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Dunstan%20in%20the%20East%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo, mirada hacia arriba, postura relajada; vertical 1x con arcos y gradas.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-05-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-05-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-06",
+      "title": "Postal bajo el árbol victoriano",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Centro de Leadenhall Market",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Leadenhall%20Market%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos de pie lado a lado, brazos sobre hombros, mirada a cámara; tercera persona vertical 1x con árbol completo. Referencia mixta adaptada.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-06-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://media.viviendodeviaje.com/londres/Leadenhall-market-londres-navidad-1540x1190.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-06-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://media.viviendodeviaje.com/londres/Leadenhall-market-londres-navidad-1540x1190.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-07",
+      "title": "Caminata navideña",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Leadenhall Market",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos caminando hacia cámara y conversando con abrigos; tercera persona 1x con árbol y techo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-07-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.myushop.net/uploads/blog_20180418/0_05_LONDON/MAYU/2025APR/IMG_5986%20%281%29.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-07-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.myushop.net/uploads/blog_20180418/0_05_LONDON/MAYU/2025APR/IMG_5986%20%281%29.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P26-08",
+      "title": "Navidad bajo la nieve",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Leadenhall Market",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, mirada ligeramente arriba durante nieve artificial; vertical 1x sin flash; composición de dos referencias.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P26-08-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/574512d92eeb81676262d877/e36dc820-25b9-4477-8011-c88fc663b6d4/Dating-Photographer-London-UK-Ian-Kobylanski-967.jpg?format=2500w",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved",
+          "referenceSpotId": "PS-D03-P26-01"
+        },
+        "realLocation": {
+          "id": "PS-D03-P26-08-B",
+          "sourcePageUrl": null,
+          "directUrl": "https://i0.wp.com/london-post.co.uk/wp-content/uploads/2021/11/Leadenhall-Christmas-Tree_2020.jpg?fit=1182%2C1773&ssl=1",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/574512d92eeb81676262d877/e36dc820-25b9-4477-8011-c88fc663b6d4/Dating-Photographer-London-UK-Ian-Kobylanski-967.jpg?format=2500w",
+          "https://i0.wp.com/london-post.co.uk/wp-content/uploads/2021/11/Leadenhall-Christmas-Tree_2020.jpg?fit=1182%2C1773&ssl=1"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "groupLogistics": {
+    "estimatedPhotoMinutes": [
+      15,
+      25
+    ],
+    "transfersExcluded": true,
+    "accuracy": "unverified_estimate"
+  },
+  "pendingIssues": [
+    "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+    "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+    "05: enlace Getty pendiente. 04: arco exacto pendiente. 08: combinación de referencias, decoración y nieve 2026 pendientes de comprobar con fuente oficial. Horarios de nieve comunicados anteriormente 12:00,14:00,16:00,18:00, cinco minutos; verificar. St Dunstan cierra al anochecer, confirmar horario."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
