@@ -74,6 +74,25 @@
       "imagesApproved": 1,
       "imagesRejected": 2,
       "exactImagePairsCertified": 0
+    },
+    {
+      "inventoryId": "d3-0",
+      "day": 3,
+      "name": "South Kensington",
+      "file": "research/cinema/points/D03/d3-0.json",
+      "researchStatus": "closed_with_pending_verification",
+      "pointApprovalStatus": "approved",
+      "technicalCertificationStatus": "pending",
+      "integrationStatus": "pending",
+      "titlesFound": 12,
+      "titlesApproved": 5,
+      "titlesRejected": 7,
+      "titlesWithSelectedNewReferences": 1,
+      "legacyReferencesPreserved": 1,
+      "scenesApproved": 1,
+      "scenesRejected": 8,
+      "imagesApproved": 0,
+      "exactImagePairsCertified": 0
     }
   ],
   "days": [
@@ -90,9 +109,9 @@
       "day": 3,
       "status": "in_progress",
       "pointsApplicable": 28,
-      "pointsDocumented": 1,
+      "pointsDocumented": 2,
       "pointsTechnicallyCertified": 0,
-      "nextPoint": "d3-0"
+      "nextPoint": "d3-2"
     }
   ],
   "pendingIssues": [
@@ -107,6 +126,10 @@
     {
       "inventoryId": "d3-1",
       "description": "Skyfall original only by user decision; no image B; exact historical camera position pending. No Time to Die legacy unchanged, photo 03 integration pending; historical image URLs not recovered."
+    },
+    {
+      "inventoryId": "d3-0",
+      "description": "You walking sequence: Cornwall Gardens corroborated; 21 Cornwall Gardens supplied by director and documented as Kate exterior by Meg For It, exact walking frame/camera match and image B remain pending. Kingsman legacy unchanged."
     }
   ],
   "legacyReferences": [
@@ -128,14 +151,14 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "pointsDocumented": 4,
-    "pointsNotYetDocumented": 146,
+    "pointsDocumented": 5,
+    "pointsNotYetDocumented": 145,
     "pointsTechnicallyCertified": 0,
-    "titlesFound": 81,
-    "titlesApproved": 10,
-    "titlesRejected": 71,
-    "scenesApproved": 14,
-    "scenesRejected": 4,
+    "titlesFound": 93,
+    "titlesApproved": 15,
+    "titlesRejected": 78,
+    "scenesApproved": 15,
+    "scenesRejected": 12,
     "imagesApproved": 28,
     "exactImagePairsCertified": 0,
     "scenesNotSelected": 1,
@@ -143,5 +166,5 @@
     "pointsClosedNoSelection": 1,
     "imagesRejected": 2
   },
-  "nextPoint": "d3-0"
+  "nextPoint": "d3-2"
 }
