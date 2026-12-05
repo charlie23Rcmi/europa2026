@@ -11,8 +11,8 @@
   "imageRenderedIdentityPending": 17,
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
-  "exactRecoveriesConfirmed": 0,
-  "directUrlsChanged": 0,
+  "exactRecoveriesConfirmed": 2,
+  "directUrlsChanged": 2,
   "candidateSpots": 4,
   "missingCases": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "id": "PS-D03-P02-B",
-      "status": "candidate_retrieved_identity_pending",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [
@@ -42,7 +42,9 @@
           "evidence": "Imagen abierta y pie de foto de publicación registrada: sentado en gradas con Royal Albert Hall detrás."
         }
       ],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Director confirmó explícitamente que es la fotografía original; disponibilidad técnica del portal pendiente.",
+      "identityConfirmedAt": "2026-12-04",
+      "selectedUrl": "https://www.imperial.ac.uk/Stories/my-imperial-story-oluwafemi/assets/4QbF569QXE/oluwafemi-oladosu-master-s-student-profile-feature-image_img_1886-2048x1365.jpg"
     },
     {
       "id": "PS-D03-P02-C",
@@ -80,7 +82,7 @@
     },
     {
       "id": "PS-D03-P06-02",
-      "status": "candidate_retrieved_identity_pending",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [
@@ -93,7 +95,9 @@
           "evidence": "Imagen horizontal abierta de misma sesión."
         }
       ],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Director confirmó explícitamente que es la fotografía original; disponibilidad técnica del portal pendiente.",
+      "identityConfirmedAt": "2026-12-04",
+      "selectedUrl": "https://a.storyblok.com/f/274250/2000x2500/8df02e52c0/samsoe_samsoe_our_stories_centra_content_4x5_harrods_hero_m.jpg/m/3840x0/filters:quality(75)"
     },
     {
       "id": "PS-D03-P06-03",
@@ -384,5 +388,7 @@
     ],
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
-  }
+  },
+  "remainingMissingDirectUrls": 26,
+  "remainingCandidateSpots": 2
 }
