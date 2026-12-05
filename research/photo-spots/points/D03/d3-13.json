@@ -42,13 +42,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P14-01-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://www.pelago.com/en/activity/pgva5camf-gorgeous-influencer-photography-experience-trip-in-london-london/",
+          "directUrl": "https://www.pelago.com/img/products/GB-United%20Kingdom/gorgeous-influencer-photography-experience-trip-in-london/7299f58e-f158-4f12-a2b9-fe6555c6b307_gorgeous-influencer-photography-experience-trip-in-london.jpg",
           "author": "AzmanJaka, Getty Images, octubre 2024 (atribución presentada, pendiente cotejo)",
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P14-01-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": "AzmanJaka, Getty Images, octubre 2024 (atribución presentada, pendiente cotejo)",
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit user certification lote 04",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "URL presentada anteriormente; no revalidada en esta ejecución. La certificación del usuario no implica cotejo independiente."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P14-01-B",
