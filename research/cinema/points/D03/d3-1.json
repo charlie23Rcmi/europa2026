@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "d3-1",
+    "name": "Royal Albert Hall",
+    "researchStatus": "closed_with_pending_verification"
+  },
+  "titles": [
+    {
+      "id": "CIN-D03-P02-01",
+      "originalTitle": "Die Another Day",
+      "year": 2002,
+      "type": "movie",
+      "relationshipType": "premiere_event",
+      "userInterestStatus": "approved",
+      "finalSelectionStatus": "no_approved_references",
+      "scenes": []
+    },
+    {
+      "id": "CIN-D03-P02-02",
+      "originalTitle": "Skyfall",
+      "year": 2012,
+      "type": "movie",
+      "relationshipToLocation": "Estreno mundial el 23 de octubre de 2012; no rodaje de escena",
+      "relationshipType": "premiere_event",
+      "userInterestStatus": "approved",
+      "sources": [
+        "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+        "https://www.cbsnews.com/pictures/skyfall-world-premiere/"
+      ],
+      "scenes": [
+        {
+          "id": "CIN-D03-P02-02-E02",
+          "description": "Pose individual durante estreno mundial",
+          "referenceType": "premiere_event",
+          "timestamp": null,
+          "eventDate": "2012-10-23",
+          "subjectLocation": {
+            "name": "Royal Albert Hall, South Steps, Prince Consort Road, London, United Kingdom",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Queen+Elizabeth+II+Diamond+Jubilee+Steps+Royal+Albert+Hall",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": "Hacia Royal Albert Hall como alternativa conmemorativa",
+            "bearingDegrees": null,
+            "orientation": "vertical",
+            "instructions": "Reproducir pose individual del retrato aprobado; no afirmar coincidencia exacta de posición o fondo histórico."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P02-02-E02-A",
+              "directUrl": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded",
+              "approvalStatus": "approved",
+              "noSubstitution": true
+            },
+            "realLocation": null
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": 5,
+            "photoMinutesEstimated": true,
+            "access": "Exterior; sujeto a restricciones",
+            "restrictions": [
+              "Decoración temporal del estreno no disponible; posición original no certificada"
+            ]
+          },
+          "verification": {
+            "confidence": "partial",
+            "verifiedAt": null,
+            "pendingIssues": [
+              "Posición original de fotógrafo y sujeto no certificada; URL conservada de la selección previa, no revalidada en este cierre."
+            ]
+          },
+          "feasibility": "commemorative",
+          "userApproval": {
+            "status": "approved",
+            "comments": "Únicamente fotografía original del estreno. Rechazadas B01 y B02."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    }
+  ],
+  "legacyReferences": [
+    {
+      "title": "No Time to Die",
+      "year": 2021,
+      "relationshipType": "premiere_event",
+      "eventDate": "2021-09-28",
+      "status": "previously_approved",
+      "preserveOriginalImages": true,
+      "source": "https://catalogue.royalalberthall.com/record/works/Work12293",
+      "pending": "photo 03 integration; exact historic image identifiers and URLs not recovered in this closure",
+      "instructions": "No modificar ni sustituir fotografías originales; coordinador conserva referencias existentes."
+    }
+  ],
+  "rejectedTitles": [
+    {
+      "id": "CIN-D03-P02-03",
+      "originalTitle": "Spectre",
+      "year": 2015,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-04",
+      "originalTitle": "If Only",
+      "year": 2004,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-05",
+      "originalTitle": "The Fourth Protocol",
+      "year": 1987,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-06",
+      "originalTitle": "The Public Eye",
+      "year": 1992,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-07",
+      "originalTitle": "Great Balls of Fire!",
+      "year": 1989,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-08",
+      "originalTitle": "Brassed Off",
+      "year": 1996,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-09",
+      "originalTitle": "Spice World",
+      "year": 1997,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-10",
+      "originalTitle": "Killing Eve",
+      "year": 2018,
+      "type": "series",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    },
+    {
+      "id": "CIN-D03-P02-11",
+      "originalTitle": "The ABC Murders",
+      "year": 2018,
+      "type": "series",
+      "userInterestStatus": "rejected",
+      "reason": "Filtro complementario del circuito: rechazo expreso del director."
+    }
+  ],
+  "rejectedScenes": [
+    {
+      "id": "CIN-D03-P02-01-E01",
+      "description": "Die Another Day — Llegada de James Bond",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P02-01-E02",
+      "description": "Die Another Day — Panorámica azul",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P02-02-E01",
+      "description": "Skyfall — Pose de cuerpo completo",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P02-02-E03",
+      "description": "Skyfall — Escalinatas del estreno",
+      "status": "rejected"
+    }
+  ],
+  "rejectedImages": [
+    {
+      "id": "CIN-D03-P02-02-E02-B01",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P02-02-E02-B02",
+      "status": "rejected"
+    }
+  ],
+  "pendingIssues": [
+    "No se certificó posición exacta del fotógrafo de Skyfall; no hay imagen B por decisión expresa.",
+    "No Time to Die conserva aprobación histórica; foto 03 pendiente de integración, URLs históricas no recuperadas en este cierre.",
+    "Los descartes de Albert Memorial pertenecen a d3-2, no a este archivo."
+  ],
+  "pointApprovalStatus": "approved",
+  "technicalCertificationStatus": "pending",
+  "integrationStatus": "pending",
+  "counts": {
+    "titlesFound": 11,
+    "titlesApproved": 2,
+    "titlesRejected": 9,
+    "titlesWithSelectedNewReferences": 1,
+    "legacyReferencesPreserved": 1,
+    "scenesApproved": 1,
+    "scenesRejected": 4,
+    "imagesApproved": 1,
+    "imagesRejected": 2,
+    "exactImagePairsCertified": 0
+  }
+}
