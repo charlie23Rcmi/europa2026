@@ -319,6 +319,35 @@
       "pendingImageReverification": 5,
       "pendingCameraCoordinates": 5,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "opt-3-3",
+      "day": 3,
+      "name": "Leicester Square",
+      "document": "research/photo-spots/points/D03/opt-3-3.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "opt-3-4",
+      "day": 3,
+      "name": "Tower of London",
+      "document": "research/photo-spots/points/D03/opt-3-4.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 2,
+      "approved": 2,
+      "rejected": 0,
+      "pendingVisualProposals": 3,
+      "pendingImageReverification": 2,
+      "pendingCameraCoordinates": 2,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -338,8 +367,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 19,
-      "pendingPoints": 9,
+      "reviewedPoints": 21,
+      "pendingPoints": 7,
       "fullyVerified": 0
     }
   ],
@@ -565,17 +594,35 @@
         "Decoración de temporada anterior no garantiza encuadre 2026.",
         "Autores originales de 02 y 03 pendientes; ubicación exacta 04 pendiente. 05 adapta pose 03 a decoración 2025; diseño 2026 diferente, imagen exacta pendiente."
       ]
+    },
+    {
+      "inventoryId": "opt-3-3",
+      "issues": [
+        "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+        "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "Decoración de temporada anterior no garantiza encuadre 2026.",
+        "Disponibilidad de esculturas durante montaje navideño, acceso a pista, precios y horarios exactos pendientes. Patinaje de pago, 10–15 min fotográficos estimados excluyen patinaje."
+      ]
+    },
+    {
+      "inventoryId": "opt-3-4",
+      "issues": [
+        "Visita opcional; trayecto, tiempo disponible, distancias y coordenadas exactas pendientes.",
+        "Recuperación exacta de imágenes, correspondencia de ubicación, autoría y licencia pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "Decoración de temporada anterior no garantiza encuadre 2026.",
+        "02,03,05 retiradas del filtro por referencias insuficientes; pendientes sin decisión, no contabilizar como rechazadas. Ambas aprobadas requieren entrada; confirmar trono navideño 2026. Evento oficial Christmas at the Tower hasta 03 enero 2027, incluido en entrada."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 22,
-    "pendingInitialReview": 128,
+    "reviewed": 24,
+    "pendingInitialReview": 126,
     "fullyVerified": 0,
-    "opportunities": 103,
-    "approved": 91,
+    "opportunities": 110,
+    "approved": 98,
     "rejected": 12
   },
   "methodology": {
