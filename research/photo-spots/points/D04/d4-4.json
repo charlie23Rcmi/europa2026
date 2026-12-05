@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Oxford",
+  "point": {
+    "inventoryId": "d4-4",
+    "name": "High Street Oxford",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Retrato indexado sin URL directa ni punto exacto confirmado; no seleccionar."
+  ],
+  "researchSources": [
+    "https://www.oxfordlocal.org/places/streets/high-street/"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
