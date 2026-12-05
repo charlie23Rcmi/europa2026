@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "extra-d3-proposal-2",
+    "name": "London Eye",
+    "visitType": "punto adicional; acceso no confirmado",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P28-01",
+      "title": "Caballero junto a la farola",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Victoria Embankment",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria%20Embankment%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo, postura relajada, mirada lateral; ambos pies en acera; fotógrafo 1x con farola y rueda.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P28-01-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/52f02bc3e4b001d22eec3311/1551994155796-HX41BKDXHBHEJCDUDNJW/London%2BEye%2B%23EyeLoveLondon%2B%7C%2BThe%2BModern%2BOtter",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P28-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no requiere subir a London Eye; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/52f02bc3e4b001d22eec3311/1551994155796-HX41BKDXHBHEJCDUDNJW/London%2BEye%2B%23EyeLoveLondon%2B%7C%2BThe%2BModern%2BOtter"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
+          "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P28-02",
+      "title": "Postal de invierno",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Victoria Embankment",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria%20Embankment%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Chaqueta acolchada, manos en bolsillos, sonrisa; 1x con rueda completa.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P28-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://profile-images.xing.com/images/04c8e3e6ff040326333652275f94d70f-1/gabriel-silva.1024x1024.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P28-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no requiere subir a London Eye; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://profile-images.xing.com/images/04c8e3e6ff040326333652275f94d70f-1/gabriel-silva.1024x1024.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
+          "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P28-03",
+      "title": "Elegancia nocturna",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Ribera norte, posición exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ribera%20norte%2C%20posici%C3%B3n%20exacta%20pendiente%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano sujetando abrigo, mirada directa; vertical 1x modo nocturno con reflejos.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P28-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://c.superprof.com/i/a/36691489/15807896/600/20250601182445/dentist-with-passion-teach-graduate-from-kcl-ucat-dentistry-and-medicine-tutor-both-online-and-person.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P28-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no requiere subir a London Eye; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://c.superprof.com/i/a/36691489/15807896/600/20250601182445/dentist-with-passion-teach-graduate-from-kcl-ucat-dentistry-and-medicine-tutor-both-online-and-person.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
+          "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P28-04",
+      "title": "Invierno bajo las luces",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Ribera norte, espacio público",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ribera%20norte%2C%20espacio%20p%C3%BAblico%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Chaqueta cerrada, manos en bolsillos, expresión relajada; 1x con persona a un lado y rueda iluminada.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P28-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://static.ra.co/images/profiles/square/ealbes.jpg?dateUpdated=1714668926000",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P28-04-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no requiere subir a London Eye; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://static.ra.co/images/profiles/square/ealbes.jpg?dateUpdated=1714668926000"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
+          "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "groupLogistics": {
+    "estimatedPhotoMinutes": [
+      10,
+      15
+    ],
+    "accuracy": "unverified_estimate"
+  },
+  "pendingIssues": [
+    "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+    "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+    "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
+    "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
