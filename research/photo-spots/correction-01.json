@@ -1,0 +1,388 @@
+{
+  "id": "CF01",
+  "date": "2026-12-04",
+  "status": "partial",
+  "scope": "D02–D03",
+  "approvedPreserved": 140,
+  "missingDirectUrls": 28,
+  "missingSourcePages": 20,
+  "existingUrls": 112,
+  "existingUrlsTested": 25,
+  "imageRenderedIdentityPending": 17,
+  "toolAccessError": 8,
+  "existingUrlsUntested": 87,
+  "exactRecoveriesConfirmed": 0,
+  "directUrlsChanged": 0,
+  "candidateSpots": 4,
+  "missingCases": [
+    {
+      "id": "PS-D02-PPR-01",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P02-A",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P02-B",
+      "status": "candidate_retrieved_identity_pending",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [
+        {
+          "url": "https://www.imperial.ac.uk/Stories/my-imperial-story-oluwafemi/assets/4QbF569QXE/oluwafemi-oladosu-master-s-student-profile-feature-image_img_1886-2048x1365.jpg",
+          "evidence": "Imagen abierta y pie de foto de publicación registrada: sentado en gradas con Royal Albert Hall detrás."
+        }
+      ],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P02-C",
+      "status": "candidate_retrieved_identity_pending",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [
+        {
+          "url": "https://www.instyle.gr/wp-content/uploads/2024/09/argiros_albert_royal_hall_fb.jpg",
+          "evidence": "Imagen abierta; hombre de pie frente a fachada del Royal Albert Hall; crédito editorial Konstantinos Argiros/Instagram."
+        }
+      ],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P04-05",
+      "status": "candidate_retrieved_identity_pending",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [
+        {
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/press-office/dinosaur%20resized%202026.jpg",
+          "evidence": "Imagen principal abierta, dinosaurio con suéter navideño; crédito Trustees of the Natural History Museum."
+        }
+      ],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P06-01",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P06-02",
+      "status": "candidate_retrieved_identity_pending",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [
+        {
+          "url": "https://a.storyblok.com/f/274250/2000x2500/8df02e52c0/samsoe_samsoe_our_stories_centra_content_4x5_harrods_hero_m.jpg/m/3840x0/filters:quality(75)",
+          "evidence": "Imagen vertical abierta; hombre frente a entrada Harrods."
+        },
+        {
+          "url": "https://a.storyblok.com/f/274250/1920x1080/53a0e13c0c/samsoe_samsoe_our_stories_centra_content_16x9_harrods_hero.jpg/m/3840x0/filters:quality(75)",
+          "evidence": "Imagen horizontal abierta de misma sesión."
+        }
+      ],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P06-03",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": true,
+      "sourcePageOpened": true,
+      "candidates": [],
+      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+    },
+    {
+      "id": "PS-D03-P07-02",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P07-04",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P11-05",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P14-01",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P14-02",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P14-05",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P14-06",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P15-02",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P15-03",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P15-06",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P18-03",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P22-04",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P22-05",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P23-02",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P23-08",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P24-06",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P25-01",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P25-03",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P25-04",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    },
+    {
+      "id": "PS-D03-P26-05",
+      "status": "exact_image_not_recovered",
+      "sourcePagePresent": false,
+      "sourcePageOpened": false,
+      "candidates": [],
+      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+    }
+  ],
+  "existingChecks": [
+    {
+      "id": "PS-D02-LHR-01",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D02-LHR-03",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D02-LHR-04",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D02-HIW-02",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D02-PPR-02",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P01-02",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P01-03",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P01-05",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P02-D",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P02-E",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P03-01",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P03-03",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P04-02",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P04-03",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P04-04",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P05-01",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D03-P05-02",
+      "status": "image_rendered_identity_pending"
+    },
+    {
+      "id": "PS-D02-LHR-02",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D02-HIW-01",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D02-HIW-03",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D03-P01-01",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D03-P01-04",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D03-P04-01",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D03-P05-03",
+      "status": "tool_access_error_cause_unknown"
+    },
+    {
+      "id": "PS-D03-P05-04",
+      "status": "tool_access_error_cause_unknown"
+    }
+  ],
+  "limitations": [
+    "Apertura web permite ver imagen pero no garantiza acceso directo desde portal ni expone siempre estado HTTP, MIME o respuesta original; entorno de ejecución sin DNS externo.",
+    "No se recuperó evidencia visual histórica inequívoca; no certificar identidad por similitud ni atribuir errores de herramienta a restricciones del servidor.",
+    "No se efectuaron pruebas de carga desde origen del portal."
+  ],
+  "preApprovalPolicy": {
+    "required": [
+      "spotId",
+      "directUrl",
+      "sourcePageUrl",
+      "authorIfAvailable",
+      "licenseIfAvailable",
+      "verificationDate",
+      "retrievalResult",
+      "exactImageIdentityEvidence"
+    ],
+    "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
+    "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
+  }
+}
