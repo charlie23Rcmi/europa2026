@@ -829,7 +829,7 @@
     "status": "partial",
     "date": "2026-12-04",
     "approvedPreserved": 140,
-    "missingDirectUrls": 7,
+    "missingDirectUrls": 1,
     "existingUrlsTested": 25,
     "existingUrlsUntested": 87,
     "exactRecoveriesConfirmed": 7,
@@ -848,8 +848,8 @@
       "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
       "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
     },
-    "directUrlsChanged": 21,
+    "directUrlsChanged": 27,
     "originalMissingDirectUrls": 28,
-    "replacementsApproved": 14
+    "replacementsApproved": 20
   }
 }
