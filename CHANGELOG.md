@@ -33,3 +33,10 @@
 - Presentación por día y punto, secciones contraíbles, carga bajo demanda, sin sustituciones de imágenes, fuentes e instrucciones disponibles; filtro de hotel D02 mediante selección existente. Se muestran enlaces originales; carga externa puede fallar. No hay optimización de ruta ni mapa de cámara certificado.
 - Commit del portal: `75358564d00d5188b4214db189c896371023f29b`. Pendiente verificación funcional/publicación y validación visual. Foto 03 de No Time to Die sigue pendiente; no fue modificada en esta versión.
 - Se mantiene intacta la investigación original. Esta versión presenta resultados visualmente aprobados sin declararlos certificados.
+
+## V0.7.54k — 2026-12-04 — Photo Spots
+- Autorización del director: quitar del portal fotografías sin carga y duplicadas; no recuperar ni sustituir.
+- CF01: 140 URLs registradas; siete repeticiones exactas de URL detectadas entre los 140 registros (Hyde Park 1, Westminster Abbey 2, Soho 1, Tower Bridge 1, St Paul's Cathedral 1, City de Londres 1). Máximo 133 URL distintas antes de pruebas de carga y selección de hotel.
+- El módulo comprueba carga real desde el navegador, en lotes ordenados; no crea tarjetas ni locaciones vacías; conserva primera referencia disponible de cada URL y descarta huellas de píxeles iguales cuando el servidor permite leerlas. Muestra conteos efectivos de visibles, sin carga y duplicadas. No modifica los JSON de investigación ni las aprobaciones históricas. Días 02 y 03 únicamente.
+- Limitación: DNS externo no disponible desde entorno de ejecución; no se han obtenido resultados efectivos de carga. CORS puede impedir comparación de imágenes de URL distintas. El navegador aplica el filtro en cada visita; publicación y validación visual pendientes.
+- Commit del portal: f192acc32c9a8a53012c3276a3dc6b8f2395f3cb. Otros módulos sin cambios funcionales.
