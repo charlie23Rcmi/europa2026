@@ -4,8 +4,8 @@
   "category": "cinema",
   "inventory": "research/inventory.json",
   "itineraryVersion": "0.7.54i",
-  "researchStatus": "paused_for_coordinator_review",
-  "handoffStatus": "partial_documentary_ready_for_review",
+  "researchStatus": "correction_01_in_progress",
+  "handoffStatus": "blocked_pending_photo_correction",
   "points": [
     {
       "inventoryId": "lhr",
@@ -219,5 +219,14 @@
     "audit": "research/cinema/integrity-v2.1/d3-3.json",
     "scope": "All seven documented points; partial certification only",
     "resumePoint": "d3-3"
+  },
+  "correction": {
+    "id": "01",
+    "file": "research/cinema/correction-01.json",
+    "status": "in_progress",
+    "newLocationsBlocked": true,
+    "exactRecoveries": 0,
+    "alternativesPendingApproval": 3,
+    "baselineApprovedWithoutDirectUrl": 15
   }
 }
