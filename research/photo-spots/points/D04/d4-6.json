@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d4-6",
+    "name": "Londres",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "hi-west",
+      "document": "research/photo-spots/points/D02/hi-west.json",
+      "condition": "Sujeto a ruta, tiempo y hotel cuando corresponda; sin duplicar."
+    },
+    {
+      "inventoryId": "pp-royal",
+      "document": "research/photo-spots/points/D02/pp-royal.json",
+      "condition": "Sujeto a ruta, tiempo y hotel cuando corresponda; sin duplicar."
+    }
+  ],
+  "pendingIssues": [
+    "Regreso al alojamiento; hora y hotel pendientes. No duplicar fotografías."
+  ],
+  "researchSources": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
