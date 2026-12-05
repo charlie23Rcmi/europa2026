@@ -392,13 +392,30 @@
       "images": {
         "target": {
           "id": "PS-D03-P04-05-A",
-          "directUrl": null,
-          "sourcePageUrl": "https://www.nhm.ac.uk/press-office/press-releases/santa-claws-returns--annual-festive-t-rex-display-now-on-at-the-.html",
+          "directUrl": "https://media.timeout.com/images/106340501/image.jpg",
+          "sourcePageUrl": "https://www.timeout.com/london/news/in-pictures-the-natural-history-museums-t-rex-has-a-jazzy-new-christmas-jumper-for-the-2025-festive-season-110925",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P04-05-A",
+            "directUrl": null,
+            "sourcePageUrl": "https://www.nhm.ac.uk/press-office/press-releases/santa-claws-returns--annual-festive-t-rex-display-now-on-at-the-.html",
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "Original no identificada; sustitución explícita lote 03; URL presentada anteriormente, no verificada nuevamente en esta ejecución."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P04-05-B",
