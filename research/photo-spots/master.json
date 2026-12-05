@@ -566,6 +566,36 @@
       "pendingImageReverification": 0,
       "pendingCameraCoordinates": 1,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d4-pdf-2",
+      "day": 4,
+      "name": "Centro histórico de Windsor",
+      "document": "research/photo-spots/points/D04/extra-d4-pdf-2.json",
+      "researchStatus": "reviewed_reuse_existing",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d4-pdf-3",
+      "day": 4,
+      "name": "Plaza central de Windsor",
+      "document": "research/photo-spots/points/D04/extra-d4-pdf-3.json",
+      "researchStatus": "reviewed_no_suitable_reference",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -591,10 +621,10 @@
     },
     {
       "day": 4,
-      "status": "in_progress",
+      "status": "reviewed_pending_verification",
       "applicablePoints": 10,
-      "reviewedPoints": 8,
-      "pendingPoints": 2,
+      "reviewedPoints": 10,
+      "pendingPoints": 0,
       "fullyVerified": 0
     }
   ],
@@ -954,14 +984,26 @@
         "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
         "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
       ]
+    },
+    {
+      "inventoryId": "extra-d4-pdf-2",
+      "issues": [
+        "Church Street ya registrado con vista al castillo; reutilizar sin duplicar."
+      ]
+    },
+    {
+      "inventoryId": "extra-d4-pdf-3",
+      "issues": [
+        "No se confirmó pose con localización exacta en plaza central; imagen de dos hombres ante columnata no certificada como esta plaza."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 39,
-    "pendingInitialReview": 111,
+    "reviewed": 41,
+    "pendingInitialReview": 109,
     "fullyVerified": 0,
     "opportunities": 157,
     "approved": 142,
