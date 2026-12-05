@@ -12,7 +12,7 @@
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
   "exactRecoveriesConfirmed": 7,
-  "directUrlsChanged": 19,
+  "directUrlsChanged": 21,
   "candidateSpots": 4,
   "missingCases": [
     {
@@ -305,19 +305,27 @@
     },
     {
       "id": "PS-D03-P23-02",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 07; apertura directa y carga portal pendientes.",
+      "selectedUrl": "https://partyflock.nl/images/artist/157840_808x808_648232/Ozzie-Guven.jpg",
+      "replacementSourcePageUrl": "https://partyflock.nl/artist/157840%3AOzzie-Guven",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "pending"
     },
     {
       "id": "PS-D03-P23-08",
-      "status": "exact_image_not_recovered",
+      "status": "replacement_approved_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Sustitución autorizada lote 07; apertura directa y carga portal pendientes.",
+      "selectedUrl": "https://www.mgmt.ucl.ac.uk/sites/default/files/styles/larger__700_wide_/public/blog_photos/Sultan%20700.jpg?itok=FMR-EB2j",
+      "replacementSourcePageUrl": "https://www.mgmt.ucl.ac.uk/blog/sultan-alawar-how-ucl-and-chevening-are-helping-him-drive-change",
+      "replacementApprovedAt": "2026-12-04",
+      "technicalAvailability": "pending"
     },
     {
       "id": "PS-D03-P24-06",
@@ -481,7 +489,7 @@
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
   },
-  "remainingMissingDirectUrls": 9,
+  "remainingMissingDirectUrls": 7,
   "remainingCandidateSpots": 0,
-  "replacementsApproved": 12
+  "replacementsApproved": 14
 }
