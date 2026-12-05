@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Windsor",
+  "point": {
+    "inventoryId": "extra-d4-pdf-2",
+    "name": "Centro histórico de Windsor",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "d4-5",
+      "document": "research/photo-spots/points/D04/d4-5.json",
+      "condition": "Sin duplicar; sujeto al recorrido"
+    }
+  ],
+  "pendingIssues": [
+    "Church Street ya registrado con vista al castillo; reutilizar sin duplicar."
+  ],
+  "researchSources": [
+    "https://www.windsor.gov.uk/visitor-information/history-of-windsor"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
