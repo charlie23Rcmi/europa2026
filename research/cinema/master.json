@@ -4,8 +4,8 @@
   "category": "cinema",
   "inventory": "research/inventory.json",
   "itineraryVersion": "0.7.54i",
-  "researchStatus": "in_progress",
-  "handoffStatus": "pending",
+  "researchStatus": "paused_for_coordinator_review",
+  "handoffStatus": "partial_documentary_ready_for_review",
   "points": [
     {
       "inventoryId": "lhr",
@@ -112,6 +112,25 @@
       "scenesRejected": 0,
       "imagesApproved": 2,
       "exactImagePairsCertified": 0
+    },
+    {
+      "inventoryId": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "file": "research/cinema/points/D03/d3-3.json",
+      "researchStatus": "paused_for_coordinator_review",
+      "pointApprovalStatus": "five_scenes_approved",
+      "technicalCertificationStatus": "partial_documentary_only",
+      "integrationStatus": "pending_coordinator_review",
+      "titlesFound": 13,
+      "titlesApproved": 5,
+      "titlesRejected": 8,
+      "scenesApproved": 5,
+      "scenesRejected": 4,
+      "imagesApproved": 1,
+      "exactImagePairsCertified": 0,
+      "distinctImagesPreviouslyReportedInspected": 6,
+      "missingAStills": 2
     }
   ],
   "days": [
@@ -126,9 +145,9 @@
     },
     {
       "day": 3,
-      "status": "in_progress",
+      "status": "paused_for_coordinator_review",
       "pointsApplicable": 28,
-      "pointsDocumented": 3,
+      "pointsDocumented": 4,
       "pointsTechnicallyCertified": 0,
       "nextPoint": "d3-3"
     }
@@ -153,6 +172,10 @@
     {
       "inventoryId": "d3-2",
       "description": "Argylle historical 05/06 URLs recovered from current portal; preserve both. Image 05 access, exact earlier chat image identity, timestamp, camera/subject coordinates and framing remain pending. Image 06 access previously reported verified."
+    },
+    {
+      "inventoryId": "d3-3",
+      "description": "Five approved scenes; six distinct images previously reported inspected, two missing A stills, all B candidates awaiting individual approval, portal rendering and rights not tested. No further points authorized pending coordinator verdict."
     }
   ],
   "legacyReferences": [
@@ -174,20 +197,27 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "pointsDocumented": 6,
-    "pointsNotYetDocumented": 144,
+    "pointsDocumented": 7,
+    "pointsNotYetDocumented": 143,
     "pointsTechnicallyCertified": 0,
-    "titlesFound": 100,
-    "titlesApproved": 16,
-    "titlesRejected": 84,
-    "scenesApproved": 16,
-    "scenesRejected": 12,
-    "imagesApproved": 30,
+    "titlesFound": 113,
+    "titlesApproved": 21,
+    "titlesRejected": 92,
+    "scenesApproved": 21,
+    "scenesRejected": 16,
+    "imagesApproved": 31,
     "exactImagePairsCertified": 0,
     "scenesNotSelected": 1,
     "exactPublicImageUrlsVerifiedHiWest": 1,
     "pointsClosedNoSelection": 1,
     "imagesRejected": 2
   },
-  "nextPoint": "d3-3"
+  "nextPoint": "d3-3",
+  "handoff": {
+    "date": "2026-12-05",
+    "status": "awaiting_coordinator_verdict",
+    "audit": "research/cinema/integrity-v2.1/d3-3.json",
+    "scope": "All seven documented points; partial certification only",
+    "resumePoint": "d3-3"
+  }
 }
