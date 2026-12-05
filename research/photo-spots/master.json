@@ -563,15 +563,16 @@
       "day": 4,
       "name": "Centro histórico de Oxford",
       "document": "research/photo-spots/points/D04/extra-d4-pdf-1.json",
-      "researchStatus": "reviewed_pending_user_validation",
-      "pointApprovalStatus": "pending",
-      "opportunities": 1,
-      "approved": 0,
-      "rejected": 0,
-      "preselected": 1,
-      "pendingImageReverification": 0,
-      "pendingCameraCoordinates": 1,
-      "integrationStatus": "pending"
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 7,
+      "approved": 5,
+      "rejected": 2,
+      "preselected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending",
+      "pendingDirectUrl": 4
     },
     {
       "inventoryId": "extra-d4-pdf-2",
@@ -1015,10 +1016,10 @@
     "reviewed": 41,
     "pendingInitialReview": 109,
     "fullyVerified": 0,
-    "opportunities": 165,
-    "approved": 150,
-    "rejected": 13,
-    "preselected": 2
+    "opportunities": 171,
+    "approved": 155,
+    "rejected": 15,
+    "preselected": 1
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
