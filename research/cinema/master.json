@@ -93,6 +93,25 @@
       "scenesRejected": 8,
       "imagesApproved": 0,
       "exactImagePairsCertified": 0
+    },
+    {
+      "inventoryId": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "file": "research/cinema/points/D03/d3-2.json",
+      "researchStatus": "closed_with_pending_verification",
+      "pointApprovalStatus": "approved",
+      "technicalCertificationStatus": "pending",
+      "integrationStatus": "pending",
+      "titlesFound": 7,
+      "titlesApproved": 1,
+      "titlesRejected": 6,
+      "titlesWithSelectedNewReferences": 0,
+      "legacyReferencesPreserved": 1,
+      "scenesApproved": 1,
+      "scenesRejected": 0,
+      "imagesApproved": 2,
+      "exactImagePairsCertified": 0
     }
   ],
   "days": [
@@ -109,9 +128,9 @@
       "day": 3,
       "status": "in_progress",
       "pointsApplicable": 28,
-      "pointsDocumented": 2,
+      "pointsDocumented": 3,
       "pointsTechnicallyCertified": 0,
-      "nextPoint": "d3-2"
+      "nextPoint": "d3-3"
     }
   ],
   "pendingIssues": [
@@ -130,6 +149,10 @@
     {
       "inventoryId": "d3-0",
       "description": "You walking sequence: Cornwall Gardens corroborated; 21 Cornwall Gardens supplied by director and documented as Kate exterior by Meg For It, exact walking frame/camera match and image B remain pending. Kingsman legacy unchanged."
+    },
+    {
+      "inventoryId": "d3-2",
+      "description": "Argylle historical 05/06 URLs recovered from current portal; preserve both. Image 05 access, exact earlier chat image identity, timestamp, camera/subject coordinates and framing remain pending. Image 06 access previously reported verified."
     }
   ],
   "legacyReferences": [
@@ -151,20 +174,20 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "pointsDocumented": 5,
-    "pointsNotYetDocumented": 145,
+    "pointsDocumented": 6,
+    "pointsNotYetDocumented": 144,
     "pointsTechnicallyCertified": 0,
-    "titlesFound": 93,
-    "titlesApproved": 15,
-    "titlesRejected": 78,
-    "scenesApproved": 15,
+    "titlesFound": 100,
+    "titlesApproved": 16,
+    "titlesRejected": 84,
+    "scenesApproved": 16,
     "scenesRejected": 12,
-    "imagesApproved": 28,
+    "imagesApproved": 30,
     "exactImagePairsCertified": 0,
     "scenesNotSelected": 1,
     "exactPublicImageUrlsVerifiedHiWest": 1,
     "pointsClosedNoSelection": 1,
     "imagesRejected": 2
   },
-  "nextPoint": "d3-2"
+  "nextPoint": "d3-3"
 }
