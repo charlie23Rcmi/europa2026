@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Oxford",
+  "point": {
+    "inventoryId": "d4-1",
+    "name": "Bridge of Sighs Oxford",
+    "researchStatus": "candidates_pending_approval"
+  },
+  "spots": [
+    {
+      "id": "PS-D04-P02-01",
+      "title": "Panorámica casual",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Desde lado Catte Street hacia New College Lane; persona cerca de acera, manos en bolsillos; cámara 1x, encuadre amplio.",
+        "orientation": "square"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-01-A",
+          "sourcePageUrl": "https://www.sbs.ox.ac.uk/oxford-experience/blogs/kalpana-chauhan/my-journey-through-cybersecurity-business-leaders-programme",
+          "directUrl": "https://www.sbs.ox.ac.uk/sites/default/files/styles/col_xs_9_1x_1by1/public/shayan%20bridge%20of%20sighs.jpeg?h=d318f057&itok=JVTUBM-i",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
+          "approvalStatus": "pending"
+        }
+      },
+      "userApproval": {
+        "status": "pending"
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P02-02",
+      "title": "Señalando el puente",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Desde lado Catte Street hacia arco; persona más próxima al puente, señalar arriba, cámara vertical 1x desde zona segura.",
+        "orientation": "vertical"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-02-A",
+          "sourcePageUrl": "https://fengyibin66.github.io/gallery.html",
+          "directUrl": "https://fengyibin66.github.io/pictures/gallery/travel_life/UK/atOxford.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
+          "approvalStatus": "pending"
+        }
+      },
+      "userApproval": {
+        "status": "pending"
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P02-03",
+      "title": "Elegancia desde el lado opuesto",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Desde New College Lane mirando hacia Catte Street; persona junto a muro, fotógrafo en acera, horizontal 1x; Sheldonian al fondo.",
+        "orientation": "horizontal"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-03-A",
+          "sourcePageUrl": "https://fuchtergroup.site.ox.ac.uk/people",
+          "directUrl": "https://fuchtergroup.site.ox.ac.uk/sites/g/files/vzsiac1086/files/2026-01/harry_0.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
+          "approvalStatus": "pending"
+        }
+      },
+      "userApproval": {
+        "status": "pending"
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "pendingIssues": [
+    "Exact camera coordinates and tour time pending.",
+    "No suitable Christmas or two-men reference verified in this search.",
+    "Author, redistribution licence and portal load pending; no files copied."
+  ],
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
