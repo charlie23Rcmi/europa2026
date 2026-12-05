@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "extra-d3-proposal-1",
+    "name": "Westminster Bridge",
+    "visitType": "punto adicional; acceso no confirmado",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P27-01",
+      "title": "Elegancia británica",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Westminster Bridge, perspectiva hacia London Eye",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%2C%20perspectiva%20hacia%20London%20Eye%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo abierto, manos en bolsillos y mirada lateral; fotógrafo 1x con London Eye y barandilla.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P27-01-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://joomboos.24sata.hr/media/img/c3/10/6dd0e765e34121e3961e.jpeg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P27-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://joomboos.24sata.hr/media/img/c3/10/6dd0e765e34121e3961e.jpeg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Referencias anteriores retiradas por exceso de parejas; 03,04,05 sin decisión explícita, no contabilizar como rechazo. No se halló referencia navideña entre dos hombres suficientemente adecuada. Evitar duplicidades con Big Ben y Parlamento."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P27-02",
+      "title": "Caballero sobre Westminster Bridge",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Westminster Bridge, barandilla",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%2C%20barandilla%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ligeramente apoyado en barandilla, bufanda, manos en bolsillos, sonrisa natural; 1x perspectiva diagonal.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P27-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://pbs.twimg.com/profile_images/1370204059861446657/Y3ZvXtc6_400x400.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P27-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público sujeto a horarios y restricciones; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; sin pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://pbs.twimg.com/profile_images/1370204059861446657/Y3ZvXtc6_400x400.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+          "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "Referencias anteriores retiradas por exceso de parejas; 03,04,05 sin decisión explícita, no contabilizar como rechazo. No se halló referencia navideña entre dos hombres suficientemente adecuada. Evitar duplicidades con Big Ben y Parlamento."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingSpots": [
+    {
+      "id": "PS-D03-P27-03",
+      "title": "Retrato con la baranda victoriana",
+      "userApproval": {
+        "status": "pending",
+        "decidedAt": null
+      },
+      "reason": "Retirada del filtro anterior; sin rechazo explícito."
+    },
+    {
+      "id": "PS-D03-P27-04",
+      "title": "Noche en Westminster Bridge",
+      "userApproval": {
+        "status": "pending",
+        "decidedAt": null
+      },
+      "reason": "Retirada del filtro anterior; sin rechazo explícito."
+    },
+    {
+      "id": "PS-D03-P27-05",
+      "title": "Navidad entre hermanos sobre el puente",
+      "userApproval": {
+        "status": "pending",
+        "decidedAt": null
+      },
+      "reason": "Retirada del filtro anterior; sin rechazo explícito."
+    }
+  ],
+  "pendingIssues": [
+    "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+    "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+    "Referencias anteriores retiradas por exceso de parejas; 03,04,05 sin decisión explícita, no contabilizar como rechazo. No se halló referencia navideña entre dos hombres suficientemente adecuada. Evitar duplicidades con Big Ben y Parlamento."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
