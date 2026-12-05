@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Windsor",
+  "point": {
+    "inventoryId": "extra-d4-pdf-3",
+    "name": "Plaza central de Windsor",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No se confirmó pose con localización exacta en plaza central; imagen de dos hombres ante columnata no certificada como esta plaza."
+  ],
+  "researchSources": [
+    "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
