@@ -124,12 +124,18 @@
         "target": {
           "id": "PS-D03-P02-B-A",
           "sourcePageUrl": "https://www.imperial.ac.uk/Stories/my-imperial-story-oluwafemi/",
-          "directUrl": null,
+          "directUrl": "https://www.imperial.ac.uk/Stories/my-imperial-story-oluwafemi/assets/4QbF569QXE/oluwafemi-oladosu-master-s-student-profile-feature-image_img_1886-2048x1365.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit user confirmation of candidate in CF01; no replacement",
+            "technicalAvailability": "previously reported accessible; portal load and HTTP/MIME not independently verified in this turn"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P02-B-B",
