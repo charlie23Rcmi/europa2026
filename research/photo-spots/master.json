@@ -390,6 +390,20 @@
       "pendingImageReverification": 6,
       "pendingCameraCoordinates": 6,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d3-pdf-2",
+      "day": 3,
+      "name": "Río Támesis",
+      "document": "research/photo-spots/points/D03/extra-d3-pdf-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -409,8 +423,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 24,
-      "pendingPoints": 4,
+      "reviewedPoints": 25,
+      "pendingPoints": 3,
       "fullyVerified": 0
     }
   ],
@@ -681,17 +695,26 @@
         "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
         "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
       ]
+    },
+    {
+      "inventoryId": "extra-d3-pdf-2",
+      "issues": [
+        "Posiciones exactas de persona y fotógrafo, trayecto, distancias y tiempo disponible pendientes.",
+        "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "01,03,04: enlaces individuales Getty pendientes; 02: posición estimada; 05: disponibilidad del puesto de 2022 en 2026 pendiente.",
+        "Fechas del mercado comunicadas en investigación previa: 02 noviembre 2026–03 enero 2027; fuente oficial exacta pendiente de recuperar. Evitar duplicidades con otros puntos."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 27,
-    "pendingInitialReview": 123,
+    "reviewed": 28,
+    "pendingInitialReview": 122,
     "fullyVerified": 0,
-    "opportunities": 133,
-    "approved": 121,
+    "opportunities": 138,
+    "approved": 126,
     "rejected": 12
   },
   "methodology": {
