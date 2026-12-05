@@ -447,13 +447,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P24-06-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://findpenguins.com/8ygmixysywwe2",
+          "directUrl": "https://media.fp-files.com/user/8y/8ygmixysywwe2/mapPreview_763943_0gp434xchcc16.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P24-06-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 08 corregido",
+            "technicalAvailability": "previously_reported_open_not_revalidated",
+            "portalLoad": "pending",
+            "note": "Original historical approval retained; source/URL as presented in prior turn. No independent revalidation in this turn."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P24-06-B",
