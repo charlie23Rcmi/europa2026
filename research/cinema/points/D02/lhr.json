@@ -1,0 +1,1469 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 2,
+  "date": "2026-12-21",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "lhr",
+    "name": "Aeropuerto Heathrow",
+    "researchStatus": "closed_with_pending_verification"
+  },
+  "titles": [
+    {
+      "id": "CIN-D02-P01-01",
+      "originalTitle": "Die Another Day",
+      "year": 2002,
+      "type": "movie",
+      "relationshipToLocation": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "relationshipType": "restricted_real_filming",
+      "sources": [
+        "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+        "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-01-S01",
+          "description": "Martini de Bond",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_clip",
+          "subjectLocation": {
+            "name": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabina%20Boeing%20747%20de%20British%20Airways%2C%20hangar%20Heathrow%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-01-S01-A",
+              "directUrl": null,
+              "sourcePageUrl": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "clip_only",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-01-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [
+            {
+              "url": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+              "timestamp": null
+            }
+          ],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+              "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Hangar restringido; recreación alternativa durante vuelo, no lugar original.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "commemorative",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D02-P01-02",
+      "originalTitle": "Love Actually",
+      "year": 2003,
+      "type": "movie",
+      "relationshipToLocation": "Terminal 3, llegadas",
+      "relationshipType": "filming_location_reported",
+      "sources": [
+        "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+        "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+        "https://locationledger.co.uk/guides/love-actually/map/",
+        "https://www.scenefound.com/locations/movies/love-actually/end-scene"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-02-S01",
+          "description": "Reencuentro inicial",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Terminal 3, llegadas",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%203%2C%20llegadas%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-02-S01-A",
+              "directUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+              "sourcePageUrl": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-02-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+              "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+              "https://locationledger.co.uk/guides/love-actually/map/"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        },
+        {
+          "id": "CIN-D02-P01-02-S02",
+          "description": "Reencuentros finales",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Heathrow representado; rodaje del fotograma de actores pendiente",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20representado%3B%20rodaje%20del%20fotograma%20de%20actores%20pendiente%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-02-S02-A",
+              "directUrl": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+              "sourcePageUrl": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-02-S02-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+              "https://mediacentre.heathrow.com/pressrelease/detail/13594"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "pending",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D02-P01-03",
+      "originalTitle": "Edge of Tomorrow",
+      "year": 2014,
+      "type": "movie",
+      "relationshipToLocation": "Heathrow como referencia visual/VFX",
+      "relationshipType": "visual_effects_reference",
+      "sources": [
+        "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-03-S01",
+          "description": "Torre de control",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "VFX_comparison",
+          "subjectLocation": {
+            "name": "Heathrow como referencia visual/VFX",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20como%20referencia%20visual%2FVFX%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Composición digital/estudio; alternativa desde lugar permitido."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-03-S01-A",
+              "directUrl": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+              "sourcePageUrl": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-03-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Composición digital/estudio; alternativa desde lugar permitido."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Composición digital/estudio; alternativa desde lugar permitido.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "commemorative",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Composición digital/estudio; alternativa desde lugar permitido."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D02-P01-04",
+      "originalTitle": "The Counselor",
+      "year": 2013,
+      "type": "movie",
+      "relationshipToLocation": "Terminal 5",
+      "relationshipType": "filming_location_reported",
+      "sources": [
+        "https://moviemaps.org/images/1s75",
+        "https://moviemaps.org/locations/byl"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-04-S01",
+          "description": "Escalera mecánica",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Terminal 5",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Escalera y acceso airside/landside pendientes."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-04-S01-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1s75",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-04-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byl",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Escalera y acceso airside/landside pendientes."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1s75",
+              "https://moviemaps.org/locations/byl"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Escalera y acceso airside/landside pendientes.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D02-P01-05",
+      "originalTitle": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "type": "movie",
+      "relationshipToLocation": "Terminal 5",
+      "relationshipType": "filming_location_reported",
+      "sources": [
+        "https://moviemaps.org/images/1r4l",
+        "https://moviemaps.org/locations/byl",
+        "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/",
+        "https://moviemaps.org/images/1r53",
+        "https://moviemaps.org/images/1r4s",
+        "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+        "https://moviemaps.org/images/1r5a",
+        "https://moviemaps.org/locations/byn"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-05-S01",
+          "description": "Mostrador de información",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Terminal 5",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Mostrador actual y acceso pendientes."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S01-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r4l",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byl",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Mostrador actual y acceso pendientes."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1r4l",
+              "https://moviemaps.org/locations/byl",
+              "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Mostrador actual y acceso pendientes.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        },
+        {
+          "id": "CIN-D02-P01-05-S02",
+          "description": "Escaleras mecánicas",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Terminal 5 representa Terminal 2",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20representa%20Terminal%202%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "No buscar en T2; escalera exacta pendiente."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S02-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r53",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S02-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byl",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "No buscar en T2; escalera exacta pendiente."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1r53",
+              "https://moviemaps.org/locations/byl"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "No buscar en T2; escalera exacta pendiente.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        },
+        {
+          "id": "CIN-D02-P01-05-S03",
+          "description": "Panorámica aérea",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Terminal 5 Short Stay Car Park",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20Short%20Stay%20Car%20Park%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Perspectiva aérea no certificada; alternativa desde avión."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S03-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r4s",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S03-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Perspectiva aérea no certificada; alternativa desde avión."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1r4s",
+              "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Perspectiva aérea no certificada; alternativa desde avión.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "low",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        },
+        {
+          "id": "CIN-D02-P01-05-S04",
+          "description": "Carretera perimetral",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Western%20Perimeter%20Road%20entre%20Woodcock%20y%20Southern%20Perimeter%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S04-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r5a",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S04-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byn",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1r5a",
+              "https://moviemaps.org/locations/byn"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "low",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D02-P01-06",
+      "originalTitle": "Bend It Like Beckham",
+      "year": 2002,
+      "type": "movie",
+      "relationshipToLocation": "Heathrow, antigua torre de control",
+      "relationshipType": "filming_location_reported",
+      "sources": [
+        "https://www.reelstreets.com/films/bend-it-like-beckham/",
+        "https://moviemaps.org/images/1s72",
+        "https://moviemaps.org/locations/8j"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-06-S01",
+          "description": "Viaje a EE. UU.",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Heathrow, antigua torre de control",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%2C%20antigua%20torre%20de%20control%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Antigua torre desaparecida; recreación exacta no viable."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-06-S01-A",
+              "directUrl": "https://www.reelstreets.com/wp-content/uploads/2024/07/bilbe047-535x300.jpg",
+              "sourcePageUrl": "https://www.reelstreets.com/films/bend-it-like-beckham/",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-06-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Antigua torre desaparecida; recreación exacta no viable."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://www.reelstreets.com/films/bend-it-like-beckham/"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Antigua torre desaparecida; recreación exacta no viable.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "commemorative",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Antigua torre desaparecida; recreación exacta no viable."
+          },
+          "integrationStatus": "pending"
+        },
+        {
+          "id": "CIN-D02-P01-06-S02",
+          "description": "Pasarela interior",
+          "timestamp": null,
+          "reportedTimestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Heathrow, terminal sin identificar",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%2C%20terminal%20sin%20identificar%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Terminal y pasarela exactas pendientes."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-06-S02-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1s72.54w1es.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1s72",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-06-S02-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/8j",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Terminal y pasarela exactas pendientes."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1s72",
+              "https://moviemaps.org/locations/8j"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Terminal y pasarela exactas pendientes.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "pending",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Terminal y pasarela exactas pendientes."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D02-P01-40",
+      "originalTitle": "Ted Lasso",
+      "year": 2020,
+      "type": "series",
+      "relationshipToLocation": "Terminal 2",
+      "relationshipType": "filming_location_reported",
+      "sources": [
+        "https://moviemaps.org/images/1sa9",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+        "https://extstreet.com/Ted_Lasso.html"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P01-40-S01",
+          "description": "Llegada a Londres",
+          "timestamp": null,
+          "reportedTimestamp": "00:06:15",
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Terminal 2",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%202%20London%20Heathrow%20UK",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-40-S01-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1sa9",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-40-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado."
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://moviemaps.org/images/1sa9",
+              "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+              "https://extstreet.com/Ted_Lasso.html"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+              "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    }
+  ],
+  "rejectedTitles": [
+    {
+      "id": "CIN-D02-P01-07",
+      "originalTitle": "A Fish Called Wanda",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-08",
+      "originalTitle": "Agent Cody Banks 2: Destination London",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-09",
+      "originalTitle": "Wimbledon",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-10",
+      "originalTitle": "Our Kind of Traitor",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-11",
+      "originalTitle": "Arabesque",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-12",
+      "originalTitle": "The High Commissioner",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-13",
+      "originalTitle": "Carry On Cabby",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-14",
+      "originalTitle": "Carry On Emmannuelle",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-15",
+      "originalTitle": "Dr. Strangelove",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-16",
+      "originalTitle": "Teddy Bear (Miś)",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-17",
+      "originalTitle": "Ramji Londonwaley",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-18",
+      "originalTitle": "Closer",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-19",
+      "originalTitle": "The Fourth Protocol",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-20",
+      "originalTitle": "Red Nose Day Actually",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-21",
+      "originalTitle": "Robin Hood: Prince of Thieves",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-22",
+      "originalTitle": "Gambit",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-23",
+      "originalTitle": "Are You Being Served?",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-24",
+      "originalTitle": "The V.I.P.s",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-25",
+      "originalTitle": "Alfie Darling",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-26",
+      "originalTitle": "Quest for Love",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-27",
+      "originalTitle": "Time Without Pity",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-28",
+      "originalTitle": "I Could Go on Singing",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-29",
+      "originalTitle": "Three Hats for Lisa",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-30",
+      "originalTitle": "The Sandwich Man",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-31",
+      "originalTitle": "And Now for Something Completely Different",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-32",
+      "originalTitle": "84 Charing Cross Road",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-33",
+      "originalTitle": "Indiscreet",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-34",
+      "originalTitle": "Strange Bedfellows",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-35",
+      "originalTitle": "The Hostage",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-36",
+      "originalTitle": "The Bitch",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-37",
+      "originalTitle": "The Hypnotist",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-38",
+      "originalTitle": "Innocent Bystanders",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-39",
+      "originalTitle": "I Don't Want to Be Born",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-41",
+      "originalTitle": "Black Mirror",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-42",
+      "originalTitle": "Columbo",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-43",
+      "originalTitle": "Heathrow: Britain's Busiest Airport",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-44",
+      "originalTitle": "The British Touch: Bond Arrives in London",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-45",
+      "originalTitle": "LHR",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-46",
+      "originalTitle": "200 Meat Dogs Saved from Korea",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-47",
+      "originalTitle": "The Layover",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-48",
+      "originalTitle": "The Amazing Race",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-49",
+      "originalTitle": "Love at First Sight",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    },
+    {
+      "id": "CIN-D02-P01-50",
+      "originalTitle": "Red Eye",
+      "userInterestStatus": "rejected",
+      "reason": "Fuera de selección final según filtro del director; motivo individual no revalidado."
+    }
+  ],
+  "rejectedScenes": [],
+  "pendingIssues": [
+    "Identidad exacta de las 24 imágenes renderizadas por búsqueda dinámica no recuperable desde el chat; no sustituir. URLs de fotogramas son referencias enlazadas, no prueba de coincidencia con las imágenes renderizadas.",
+    "Las 12 imágenes B carecen de URL individual certificada. Las coordenadas de cámara/sujeto y orientación no están verificadas. No marcar certificación técnica completa.",
+    "Love Actually final: fotograma enlazado muestra actores; ubicación real controvertida. Mantener aprobación sin certificar.",
+    "Los descartes conservan la lista inicial; fuentes individuales no revalidadas para todos los títulos."
+  ],
+  "pointApprovalStatus": "approved",
+  "technicalCertificationStatus": "pending",
+  "integrationStatus": "pending",
+  "counts": {
+    "titlesFound": 50,
+    "titlesApproved": 7,
+    "moviesApproved": 6,
+    "seriesApproved": 1,
+    "titlesRejected": 43,
+    "scenesApproved": 12,
+    "imagesApproved": 24,
+    "exactImagePairsCertified": 0
+  },
+  "rules": {
+    "noSubstitution": true,
+    "publicRepositoryLinksOnly": true
+  },
+  "arrivalTerminal": {
+    "expected": "T2",
+    "source": "https://www.heathrow.com/airline-contact-info/avianca",
+    "status": "confirm_on_travel_date"
+  }
+}
