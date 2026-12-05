@@ -4,11 +4,42 @@
   "category": "cinema",
   "inventory": "research/inventory.json",
   "itineraryVersion": "0.7.54i",
-  "researchStatus": "not_started",
+  "researchStatus": "in_progress",
   "handoffStatus": "pending",
-  "points": [],
-  "days": [],
-  "pendingIssues": [],
+  "points": [
+    {
+      "inventoryId": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "file": "research/cinema/points/D02/lhr.json",
+      "researchStatus": "closed_with_pending_verification",
+      "pointApprovalStatus": "approved",
+      "technicalCertificationStatus": "pending",
+      "integrationStatus": "pending",
+      "titlesFound": 50,
+      "titlesApproved": 7,
+      "titlesRejected": 43,
+      "scenesApproved": 12,
+      "imagesApproved": 24,
+      "exactImagePairsCertified": 0
+    }
+  ],
+  "days": [
+    {
+      "day": 2,
+      "status": "in_progress",
+      "pointsApplicable": 3,
+      "pointsDocumented": 1,
+      "pointsTechnicallyCertified": 0,
+      "nextPoint": "hi-west"
+    }
+  ],
+  "pendingIssues": [
+    {
+      "inventoryId": "lhr",
+      "description": "24 visual approvals retained; exact rendered image identities and 12 camera positions pending; Love Actually final location disputed. Do not substitute or certify."
+    }
+  ],
   "legacyReferences": [
     {
       "title": "Kingsman",
@@ -23,5 +54,20 @@
       "title": "Argylle",
       "status": "previously_approved"
     }
-  ]
+  ],
+  "counts": {
+    "inventoryTotal": 157,
+    "excluded": 7,
+    "applicable": 150,
+    "pointsDocumented": 1,
+    "pointsNotYetDocumented": 149,
+    "pointsTechnicallyCertified": 0,
+    "titlesFound": 50,
+    "titlesApproved": 7,
+    "titlesRejected": 43,
+    "scenesApproved": 12,
+    "scenesRejected": 0,
+    "imagesApproved": 24,
+    "exactImagePairsCertified": 0
+  }
 }
