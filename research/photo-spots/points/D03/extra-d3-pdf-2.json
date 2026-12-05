@@ -42,13 +42,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P25-01-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://joehayman.uk/professional",
+          "directUrl": "https://img1.wsimg.com/isteam/ip/5976323b-c4b6-4214-9eac-20b2e7ee3386/Joe%201.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P25-01-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 08 corregido",
+            "technicalAvailability": "previously_reported_open_not_revalidated",
+            "portalLoad": "pending",
+            "note": "Original historical approval retained; source/URL as presented in prior turn. No independent revalidation in this turn."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P25-01-B",
@@ -202,13 +220,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P25-03-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
-          "author": null,
+          "sourcePageUrl": "https://www.linz.de/weihnachtsmarkthopping",
+          "directUrl": "https://www.linz.de/fileadmin/_processed_/2/b/csm__C114628__c__Tobias_Lehmann_d7294ebb33.jpg",
+          "author": "Tobias Lehmann (crédito reportado, pendiente cotejo)",
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P25-03-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 08 corregido",
+            "technicalAvailability": "previously_reported_open_not_revalidated",
+            "portalLoad": "pending",
+            "note": "Original historical approval retained; source/URL as presented in prior turn. No independent revalidation in this turn."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P25-03-B",
@@ -281,13 +317,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P25-04-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://www.scs.fraunhofer.de/de/newsletter/scs-adventskalender-2025/inhalte.html",
+          "directUrl": "https://www.scs.fraunhofer.de/de/newsletter/scs-adventskalender-2025/inhalte/jcr%3Acontent/contentPar/sectioncomponent/sectionParsys/textwithasset/imageComponent/image.img.jpg/1764888947757/251201-Scholl-Gluehwein.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P25-04-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 08 corregido",
+            "technicalAvailability": "previously_reported_open_not_revalidated",
+            "portalLoad": "pending",
+            "note": "Original historical approval retained; source/URL as presented in prior turn. No independent revalidation in this turn."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P25-04-B",
