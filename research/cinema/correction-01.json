@@ -1,0 +1,689 @@
+{
+  "schemaVersion": "2.1",
+  "correctionId": "01",
+  "date": "2026-12-05",
+  "status": "in_progress_block_new_locations",
+  "coordinatorBaseline": {
+    "scenesApproved": 21,
+    "imagesApproved": 31,
+    "approvedWithDirectUrl": 16,
+    "approvedWithoutDirectUrl": 15,
+    "certifiedPairs": 0
+  },
+  "scope": "All 21 scene records reviewed. Kingsman, No Time to Die and Argylle historical consolidation delegated; preserve unchanged.",
+  "rows": [
+    {
+      "point": "lhr",
+      "title": "Die Another Day",
+      "id": "CIN-D02-P01-01-S01",
+      "description": "Martini de Bond",
+      "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "images": [
+        {
+          "id": "CIN-D02-P01-01-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-01-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/British_Airways_BA_First_Class_Seat_Boeing_747.jpg/1280px-British_Airways_BA_First_Class_Seat_Boeing_747.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:British_Airways_BA_First_Class_Seat_Boeing_747.jpg",
+            "note": "Cabina de la misma clase/modelo, avión exacto no demostrado; conmemorativa.",
+            "status": "direct_image_returned_pending_user_approval"
+          }
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Love Actually",
+      "id": "CIN-D02-P01-02-S01",
+      "description": "Reencuentro inicial",
+      "location": "Terminal 3, llegadas",
+      "images": [
+        {
+          "id": "CIN-D02-P01-02-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+          "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-02-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": {
+            "url": "https://cdn.getyourguide.com/img/tour/935630bf9de39074131cda14ad9e0b029bf2bed0f4180ab357e01b5398c966bc.jpeg/145.jpg",
+            "source": "https://www.getyourguide.com/london-l57/london-kensington-to-heathrow-airport-private-transfer-t596540/",
+            "note": "Vestíbulo de llegadas T3, señalización visible; encuadre no idéntico.",
+            "status": "direct_image_returned_pending_user_approval"
+          }
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Love Actually",
+      "id": "CIN-D02-P01-02-S02",
+      "description": "Reencuentros finales",
+      "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+      "images": [
+        {
+          "id": "CIN-D02-P01-02-S02-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+          "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-02-S02-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Edge of Tomorrow",
+      "id": "CIN-D02-P01-03-S01",
+      "description": "Torre de control",
+      "location": "Heathrow como referencia visual/VFX",
+      "images": [
+        {
+          "id": "CIN-D02-P01-03-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+          "sourcePage": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-03-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": null,
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "The Counselor",
+      "id": "CIN-D02-P01-04-S01",
+      "description": "Escalera mecánica",
+      "location": "Terminal 5",
+      "images": [
+        {
+          "id": "CIN-D02-P01-04-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1s75",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-04-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://moviemaps.org/locations/byl",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Spooks: The Greater Good (MI-5)",
+      "id": "CIN-D02-P01-05-S01",
+      "description": "Mostrador de información",
+      "location": "Terminal 5",
+      "images": [
+        {
+          "id": "CIN-D02-P01-05-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1r4l",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-05-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://moviemaps.org/locations/byl",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Spooks: The Greater Good (MI-5)",
+      "id": "CIN-D02-P01-05-S02",
+      "description": "Escaleras mecánicas",
+      "location": "Terminal 5 representa Terminal 2",
+      "images": [
+        {
+          "id": "CIN-D02-P01-05-S02-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1r53",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-05-S02-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://moviemaps.org/locations/byl",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Spooks: The Greater Good (MI-5)",
+      "id": "CIN-D02-P01-05-S03",
+      "description": "Panorámica aérea",
+      "location": "Terminal 5 Short Stay Car Park",
+      "images": [
+        {
+          "id": "CIN-D02-P01-05-S03-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1r4s",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-05-S03-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Spooks: The Greater Good (MI-5)",
+      "id": "CIN-D02-P01-05-S04",
+      "description": "Carretera perimetral",
+      "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+      "images": [
+        {
+          "id": "CIN-D02-P01-05-S04-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1r5a",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-05-S04-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://moviemaps.org/locations/byn",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Bend It Like Beckham",
+      "id": "CIN-D02-P01-06-S01",
+      "description": "Viaje a EE. UU.",
+      "location": "Heathrow, antigua torre de control",
+      "images": [
+        {
+          "id": "CIN-D02-P01-06-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://www.reelstreets.com/wp-content/uploads/2024/07/bilbe047-535x300.jpg",
+          "sourcePage": "https://www.reelstreets.com/films/bend-it-like-beckham/",
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-06-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": null,
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Heathrow_control_tower_-_geograph.org.uk_-_581464.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Heathrow_control_tower_-_geograph.org.uk_-_581464.jpg",
+            "note": "Thomas Nugent, 2007, CC BY-SA 2.0 según Commons; torre demolida en 2013, solo histórica.",
+            "status": "direct_image_returned_pending_user_approval"
+          }
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Bend It Like Beckham",
+      "id": "CIN-D02-P01-06-S02",
+      "description": "Pasarela interior",
+      "location": "Heathrow, terminal sin identificar",
+      "images": [
+        {
+          "id": "CIN-D02-P01-06-S02-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1s72.54w1es.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1s72",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-06-S02-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://moviemaps.org/locations/8j",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "lhr",
+      "title": "Ted Lasso",
+      "id": "CIN-D02-P01-40-S01",
+      "description": "Llegada a Londres",
+      "location": "Terminal 2",
+      "images": [
+        {
+          "id": "CIN-D02-P01-40-S01-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+          "sourcePage": "https://moviemaps.org/images/1sa9",
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P01-40-S01-B",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "hi-west",
+      "title": "The Gentlemen",
+      "id": "CIN-D02-P02-01-S01",
+      "description": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "images": [
+        {
+          "id": "CIN-D02-P02-01-S01-A01",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": null,
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P02-01-S01-B01",
+          "approvalStatus": "approved",
+          "originalUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+          "sourcePage": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "prior_exact_match_current_url_visually_revalidated",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D02-P02-01-S01-A02",
+          "approvalStatus": "approved",
+          "originalUrl": null,
+          "sourcePage": null,
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-1",
+      "title": "Skyfall",
+      "id": "CIN-D03-P02-02-E02",
+      "description": "Pose individual durante estreno mundial",
+      "location": "Royal Albert Hall, South Steps, Prince Consort Road, London, United Kingdom",
+      "images": [
+        {
+          "id": "CIN-D03-P02-02-E02-A",
+          "approvalStatus": "approved",
+          "originalUrl": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "explicit_original_url_currently_revalidated",
+          "candidate": null
+        }
+      ],
+      "exception": "A only expressly authorized",
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-0",
+      "title": "You",
+      "id": "CIN-D03-P01-09-S01",
+      "description": "Joe caminando por Cornwall Gardens",
+      "location": "Frente al 21 Cornwall Gardens, London SW7 4AW, United Kingdom",
+      "images": [
+        {
+          "id": "CIN-D03-P01-09-S01-A",
+          "approvalStatus": "scene_approved_image_not_individually_certified",
+          "originalUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+          "sourcePage": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P01-09-S01-B",
+          "approvalStatus": "pending",
+          "originalUrl": null,
+          "sourcePage": null,
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-2",
+      "title": "Argylle",
+      "id": "CIN-D03-P03-01-S01",
+      "description": "Conversación de Elly Conway y Aidan Wilde junto al Albert Memorial",
+      "location": "Albert Memorial, Kensington Gardens, London, United Kingdom",
+      "images": [
+        {
+          "id": "CIN-D03-P03-01-S01-A",
+          "approvalStatus": "previously_approved",
+          "originalUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+          "sourcePage": "https://www.sceen-it.com/movie/1874/Argylle",
+          "accessStatus": "delegated_coordinator",
+          "identityStatus": "delegated",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P03-01-S01-B",
+          "approvalStatus": "previously_approved",
+          "originalUrl": "https://www.guidelondon.org.uk/wp-content/uploads/2021/06/Albert-Memorial.png",
+          "sourcePage": null,
+          "accessStatus": "delegated_coordinator",
+          "identityStatus": "delegated",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": true,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-3",
+      "title": "Mission: Impossible – The Final Reckoning",
+      "id": "CIN-D03-P04-01-S01",
+      "description": "Recepción en la embajada",
+      "location": "Hintze Hall",
+      "images": [
+        {
+          "id": "CIN-D03-P04-01-S01-A",
+          "approvalStatus": "user_approved_protected_url",
+          "originalUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+          "sourcePage": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+          "accessStatus": "tool_access_failed_not_proven_broken",
+          "identityStatus": "explicit_protected_url_not_revalidated",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P04-01-S01-B",
+          "approvalStatus": "candidate_not_approved",
+          "originalUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-3",
+      "title": "Mission: Impossible – The Final Reckoning",
+      "id": "CIN-D03-P04-01-S02",
+      "description": "Reencuentro con Grace",
+      "location": "Hintze Hall",
+      "images": [
+        {
+          "id": "CIN-D03-P04-01-S02-A",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "originalUrl": null,
+          "sourcePage": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P04-01-S02-B",
+          "approvalStatus": "candidate_not_approved",
+          "originalUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-3",
+      "title": "Eternals",
+      "id": "CIN-D03-P04-02-S01",
+      "description": "Sersi y la estatua de Darwin",
+      "location": "Hintze Hall, Charles Darwin statue",
+      "images": [
+        {
+          "id": "CIN-D03-P04-02-S01-A",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "originalUrl": null,
+          "sourcePage": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+          "accessStatus": "missing_direct_url",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P04-02-S01-B",
+          "approvalStatus": "candidate_not_approved",
+          "originalUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-3",
+      "title": "The Mummy",
+      "id": "CIN-D03-P04-03-S01",
+      "description": "Galería de minerales",
+      "location": "Minerals Gallery",
+      "images": [
+        {
+          "id": "CIN-D03-P04-03-S01-A",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "originalUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P04-03-S01-B",
+          "approvalStatus": "candidate_not_approved",
+          "originalUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    },
+    {
+      "point": "d3-3",
+      "title": "Paddington",
+      "id": "CIN-D03-P04-05-S01",
+      "description": "Bajo los arcos de Hintze Hall",
+      "location": "Hintze Hall",
+      "images": [
+        {
+          "id": "CIN-D03-P04-05-S01-A",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "originalUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        },
+        {
+          "id": "CIN-D03-P04-05-S01-B",
+          "approvalStatus": "candidate_not_approved",
+          "originalUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "sourcePage": null,
+          "accessStatus": "direct_image_returned_and_inspected",
+          "identityStatus": "exact_original_preview_not_independently_matched",
+          "candidate": null
+        }
+      ],
+      "exception": null,
+      "delegated": false,
+      "pairStatus": "not_certified"
+    }
+  ],
+  "recovery": {
+    "newExactRecoveries": 0,
+    "newAlternativesDirectlyInspected": 3,
+    "additionalCandidateSource": {
+      "id": "CIN-D02-P01-01-S01-A",
+      "url": "https://clip.cafe/img800/your-drink-sir.jpg",
+      "source": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+      "accessStatus": "tool_access_failed",
+      "note": "Original source image link located; not counted as recovered."
+    },
+    "missionImpossibleAlternative": {
+      "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/108165.jpg/w/600/h/340/crop/true/nos/8020%20MI%20Final%20Reckoning%20Natural%20History%20Museum%2001.png",
+      "status": "revalidated_visually_same_id_not_exact_original_byte_match"
+    }
+  },
+  "limitations": [
+    "Prior messages retrieved do not expose exact original rendered identities of 13 Heathrow missing images; original attachments A01/A02 not recovered, stored hashes alone cannot retrieve them.",
+    "No new exact A/B pair certified. No portal browser render tests performed. Rights pending. No approval inferred for alternatives.",
+    "Bend It Like Beckham old tower demolished in 2013 per Reelstreets; historical photo is not replicable.",
+    "The final Love Actually actor still location remains disputed; no shared B candidate assumed for that scene. Other missing references still require research, not definitively irrecoverable."
+  ],
+  "sources": [
+    "https://www.reelstreets.com/films/bend-it-like-beckham/",
+    "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+    "https://moviemaps.org/locations/byl",
+    "https://moviemaps.org/locations/byn",
+    "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/"
+  ]
+}
