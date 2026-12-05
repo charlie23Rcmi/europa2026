@@ -149,6 +149,20 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-7",
+      "day": 3,
+      "name": "Chelsea",
+      "document": "research/photo-spots/points/D03/d3-7.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 4,
+      "approved": 3,
+      "rejected": 1,
+      "pendingImageReverification": 3,
+      "pendingCameraCoordinates": 3,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -168,8 +182,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 7,
-      "pendingPoints": 21,
+      "reviewedPoints": 8,
+      "pendingPoints": 20,
       "fullyVerified": 0
     }
   ],
@@ -285,18 +299,28 @@
         "03 y 04: decoración y disposición de atracciones de años anteriores no garantizan mismo encuadre en 2026; entrada, disponibilidad y precio de atracción pendientes de verificar.",
         "Referencias B pendientes."
       ]
+    },
+    {
+      "inventoryId": "d3-7",
+      "issues": [
+        "Parada del autobús y tiempo disponible no confirmados.",
+        "Distancias a pie desde descenso y posiciones exactas pendientes; las tres poses comparten zona propuesta, no ubicación certificada.",
+        "El visor del chat no mostró las referencias; usuario aprobó después de recibir enlaces directos. Recuperación exacta y licencias pendientes de cotejo; no sustituir imágenes.",
+        "03: se presentó también una imagen alternativa de la sesión cuya identidad no se confirmó; conservar como objetivo el enlace original de la última solicitud.",
+        "Referencias B, autor y licencia pendientes. No almacenar archivos de imágenes sin permiso."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 10,
-    "pendingInitialReview": 140,
+    "reviewed": 11,
+    "pendingInitialReview": 139,
     "fullyVerified": 0,
-    "opportunities": 49,
-    "approved": 38,
-    "rejected": 11
+    "opportunities": 53,
+    "approved": 41,
+    "rejected": 12
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
