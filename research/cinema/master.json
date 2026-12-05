@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Europa 2026",
+  "category": "cinema",
+  "inventory": "research/inventory.json",
+  "itineraryVersion": "0.7.54i",
+  "researchStatus": "not_started",
+  "handoffStatus": "pending",
+  "points": [],
+  "days": [],
+  "pendingIssues": [],
+  "legacyReferences": [
+    {
+      "title": "Kingsman",
+      "status": "previously_approved"
+    },
+    {
+      "title": "No Time to Die",
+      "status": "previously_approved",
+      "pending": "photo 03 integration"
+    },
+    {
+      "title": "Argylle",
+      "status": "previously_approved"
+    }
+  ]
+}
