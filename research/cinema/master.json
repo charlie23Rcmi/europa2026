@@ -39,16 +39,32 @@
       "imagesApproved": 3,
       "exactImagePairsCertified": 0,
       "exactPublicImageUrlsVerified": 1
+    },
+    {
+      "inventoryId": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "file": "research/cinema/points/D02/pp-royal.json",
+      "researchStatus": "closed_no_selected_references",
+      "pointApprovalStatus": "closed_by_user_rejection",
+      "technicalCertificationStatus": "not_applicable",
+      "integrationStatus": "pending",
+      "titlesFound": 7,
+      "titlesApproved": 0,
+      "titlesRejected": 7,
+      "scenesApproved": 0,
+      "imagesApproved": 0
     }
   ],
   "days": [
     {
       "day": 2,
-      "status": "in_progress",
+      "status": "documented_with_pending_verification",
       "pointsApplicable": 3,
-      "pointsDocumented": 2,
+      "pointsDocumented": 3,
       "pointsTechnicallyCertified": 0,
-      "nextPoint": "pp-royal"
+      "nextPoint": null,
+      "pointsClosedNoSelection": 1
     }
   ],
   "pendingIssues": [
@@ -80,17 +96,19 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "pointsDocumented": 2,
-    "pointsNotYetDocumented": 148,
+    "pointsDocumented": 3,
+    "pointsNotYetDocumented": 147,
     "pointsTechnicallyCertified": 0,
-    "titlesFound": 63,
+    "titlesFound": 70,
     "titlesApproved": 8,
-    "titlesRejected": 55,
+    "titlesRejected": 62,
     "scenesApproved": 13,
     "scenesRejected": 0,
     "imagesApproved": 27,
     "exactImagePairsCertified": 0,
     "scenesNotSelected": 1,
-    "exactPublicImageUrlsVerifiedHiWest": 1
-  }
+    "exactPublicImageUrlsVerifiedHiWest": 1,
+    "pointsClosedNoSelection": 1
+  },
+  "nextPoint": "d3-0"
 }
