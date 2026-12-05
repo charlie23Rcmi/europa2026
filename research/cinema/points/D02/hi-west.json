@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 2,
+  "date": "2026-12-21",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "hi-west",
+    "name": "Holiday Inn London West",
+    "researchStatus": "closed_with_pending_verification"
+  },
+  "titles": [
+    {
+      "id": "CIN-D02-P02-01",
+      "originalTitle": "The Gentlemen",
+      "year": 2019,
+      "type": "movie",
+      "relationshipToLocation": "Rodaje real en pub cercano al hotel, no en hotel",
+      "relationshipType": "nearby_real_filming",
+      "sources": [
+        "https://www.movie-locations.com/movies/g/Gentlemen.php",
+        "https://princessvictoria.co.uk/the-gentleman/",
+        "https://www.scenefound.com/locations/places/429"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D02-P02-01-S01",
+          "description": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+          "timestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": "Interior del pub frente a la barra curva, posición aproximada inferida de las imágenes",
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Princess+Victoria+217+Uxbridge+Road+London",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": "Hacia puerta de entrada, barra a derecha y ventanales a izquierda",
+            "bearingDegrees": null,
+            "orientation": "horizontal",
+            "instructions": "Igualar perspectiva de B01; fotógrafo frente a barra curva, sujeto en puerta para A01 y junto a barra para A02. Pedir permiso al personal. No obstaculizar paso."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P02-01-S01-A01",
+              "description": "Fotograma aportado por director: personaje entrando por puerta acristalada; barra curva derecha, ventanales izquierda.",
+              "sha256OfUserAttachment": "3b6a111d3bc9225a1328fbda19bc87564ab3b91a339ca5344f1532adff7a47b6",
+              "directUrl": null,
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "exact_attachment_identified_public_url_pending",
+              "approvalStatus": "approved",
+              "redistributionAuthorized": false,
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D02-P02-01-S01-B01",
+              "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+              "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+              "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+              "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+              "repositoryFile": null,
+              "author": "Movie-Locations (crédito visible)",
+              "license": null,
+              "retrievalStatus": "exact_visual_match_verified",
+              "approvalStatus": "approved",
+              "redistributionAuthorized": false,
+              "noSubstitution": true
+            },
+            "additionalOriginalScenes": [
+              {
+                "id": "CIN-D02-P02-01-S01-A02",
+                "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+                "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+                "directUrl": null,
+                "sourcePageUrl": null,
+                "repositoryFile": null,
+                "author": null,
+                "license": null,
+                "retrievalStatus": "exact_attachment_identified_public_url_pending",
+                "approvalStatus": "approved",
+                "redistributionAuthorized": false,
+                "noSubstitution": true
+              }
+            ]
+          },
+          "videoReferences": [],
+          "logistics": {
+            "distanceMeters": null,
+            "straightLineDistanceMetersEstimate": 2200,
+            "walkingMinutes": null,
+            "walkingMinutesEstimate": [
+              30,
+              35
+            ],
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": "Pub abierto a clientes; acceso y permiso de fotografía en fecha de visita pendientes",
+            "restrictions": [
+              "Respetar clientes y personal"
+            ],
+            "hotelDependency": "hi-west",
+            "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+London+West&destination=The+Princess+Victoria+London&travelmode=walking"
+          },
+          "verification": {
+            "sources": [
+              "https://www.movie-locations.com/movies/g/Gentlemen.php",
+              "https://princessvictoria.co.uk/the-gentleman/",
+              "https://www.scenefound.com/locations/places/429"
+            ],
+            "verifiedAt": "2026-12-04",
+            "confidence": "partial",
+            "pendingIssues": [
+              "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+              "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+              "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "approvedAt": "2026-12-04",
+            "comments": "Director aprueba exclusivamente The Gentlemen y las tres imágenes aportadas; no sustituir."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    }
+  ],
+  "rejectedTitles": [
+    {
+      "id": "CIN-D02-P02-02",
+      "originalTitle": "About a Boy",
+      "year": 2002,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Selección final del director: conservar exclusivamente The Gentlemen en hi-west."
+    },
+    {
+      "id": "CIN-D02-P02-03",
+      "originalTitle": "Argylle",
+      "year": 2024,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Selección final del director: conservar exclusivamente The Gentlemen en hi-west."
+    },
+    {
+      "id": "CIN-D02-P02-04",
+      "originalTitle": "Aliens",
+      "year": 1986,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Selección final del director: conservar exclusivamente The Gentlemen en hi-west."
+    },
+    {
+      "id": "CIN-D02-P02-05",
+      "originalTitle": "Batman",
+      "year": 1989,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Selección final del director: conservar exclusivamente The Gentlemen en hi-west."
+    },
+    {
+      "id": "CIN-D02-P02-06",
+      "originalTitle": "The Chelsea Detective",
+      "year": 2022,
+      "type": "series",
+      "userInterestStatus": "rejected",
+      "reason": "Selección final del director: conservar exclusivamente The Gentlemen en hi-west."
+    },
+    {
+      "id": "CIN-D02-P02-07",
+      "originalTitle": "Pierre",
+      "year": 2026,
+      "type": "series",
+      "userInterestStatus": "rejected",
+      "reason": "Selección final del director: conservar exclusivamente The Gentlemen en hi-west."
+    },
+    {
+      "id": "CIN-D02-P02-08",
+      "originalTitle": "Alien",
+      "year": 1979,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Anterior a 1980; descarte preliminar autorizado."
+    },
+    {
+      "id": "CIN-D02-P02-09",
+      "originalTitle": "The Leather Boys",
+      "year": 1964,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Anterior a 1980; descarte preliminar autorizado."
+    },
+    {
+      "id": "CIN-D02-P02-10",
+      "originalTitle": "The Loneliness of the Long Distance Runner",
+      "year": 1962,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Anterior a 1980; descarte preliminar autorizado."
+    },
+    {
+      "id": "CIN-D02-P02-11",
+      "originalTitle": "Fuze",
+      "year": 2026,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Evidencia insuficiente; descarte preliminar autorizado."
+    },
+    {
+      "id": "CIN-D02-P02-12",
+      "originalTitle": "Ladybird Ladybird",
+      "year": 1994,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Evidencia insuficiente; descarte preliminar autorizado."
+    },
+    {
+      "id": "CIN-D02-P02-13",
+      "originalTitle": "Tender Loving Care",
+      "year": null,
+      "type": "movie",
+      "userInterestStatus": "rejected",
+      "reason": "Evidencia insuficiente; descarte preliminar autorizado."
+    }
+  ],
+  "rejectedScenes": [
+    {
+      "id": "CIN-D02-P02-01-S02",
+      "description": "Negociación con Dry Eye",
+      "status": "not_selected",
+      "reason": "Solo escena de entrada y tres imágenes autorizadas."
+    }
+  ],
+  "pendingIssues": [
+    "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+    "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+    "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas."
+  ],
+  "pointApprovalStatus": "approved",
+  "technicalCertificationStatus": "pending",
+  "integrationStatus": "pending",
+  "counts": {
+    "titlesFound": 13,
+    "titlesApproved": 1,
+    "moviesApproved": 1,
+    "seriesApproved": 0,
+    "titlesRejected": 12,
+    "scenesApproved": 1,
+    "imagesApproved": 3,
+    "exactImagePairsCertified": 0,
+    "exactPublicImageUrlsVerified": 1
+  }
+}
