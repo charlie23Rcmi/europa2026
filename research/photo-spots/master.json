@@ -219,6 +219,20 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-12",
+      "day": 3,
+      "name": "Downing Street",
+      "document": "research/photo-spots/points/D03/d3-12.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 3,
+      "approved": 3,
+      "rejected": 0,
+      "pendingImageReverification": 3,
+      "pendingCameraCoordinates": 3,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -238,8 +252,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 12,
-      "pendingPoints": 16,
+      "reviewedPoints": 13,
+      "pendingPoints": 15,
       "fullyVerified": 0
     }
   ],
@@ -401,17 +415,27 @@
         "Decoración navideña 2026 y disponibilidad del mercado pendientes de cotejo; imagen de temporada anterior.",
         "No almacenar imágenes sin permiso."
       ]
+    },
+    {
+      "inventoryId": "d3-12",
+      "issues": [
+        "Acceso a Downing Street restringido; únicamente espacios públicos permitidos, respetar señalización e instrucciones de autoridades.",
+        "Parada de autobús, tiempo disponible y distancias a pie pendientes.",
+        "Posiciones exactas, identidad de cabinas, cotejo de referencias, autor y licencia pendientes. No almacenar imágenes sin permiso.",
+        "02 y 03 pueden aprovecharse en Big Ben (d3-14) si coincide ubicación; no duplicar desplazamientos.",
+        "03 no es referencia invernal; no se encontró referencia masculina navideña adecuada."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 15,
-    "pendingInitialReview": 135,
+    "reviewed": 16,
+    "pendingInitialReview": 134,
     "fullyVerified": 0,
-    "opportunities": 69,
-    "approved": 57,
+    "opportunities": 72,
+    "approved": 60,
     "rejected": 12
   },
   "methodology": {
