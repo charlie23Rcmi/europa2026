@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Oxford",
+  "point": {
+    "inventoryId": "d4-2",
+    "name": "University Church of St Mary Oxford",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No se halló retrato masculino verificable con la iglesia como fondo; Radcliffe Camera es otro monumento y se registra en centro histórico."
+  ],
+  "researchSources": [
+    "https://www.cabinet.ox.ac.uk/south-porch-university-church-st-mary-virgin-oxford-1637-0"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
