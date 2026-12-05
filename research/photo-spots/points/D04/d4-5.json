@@ -9,7 +9,7 @@
   "point": {
     "inventoryId": "d4-5",
     "name": "Windsor Castle",
-    "researchStatus": "reviewed_pending_user_validation"
+    "researchStatus": "reviewed_pending_verification"
   },
   "spots": [
     {
@@ -79,6 +79,136 @@
         "comments": "Validación posterior en página del coordinador."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P06-02",
+      "title": "Entrada al castillo",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Windsor Castle, arco; ubicación y acceso pendientes",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo completo, manos detrás, postura relajada bajo arco.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P06-02-A",
+          "directUrl": "https://cdn-imgix.headout.com/media/images/18b07b77-c6df-4302-b764-84a87b7a4d1a-1774029601164-363293.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=50&w=3840",
+          "sourcePageUrl": "https://www.london-tickets.co.uk/windsor-castle-tickets/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://cdn-imgix.headout.com/media/images/18b07b77-c6df-4302-b764-84a87b7a4d1a-1774029601164-363293.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=50&w=3840",
+          "https://www.london-tickets.co.uk/windsor-castle-tickets/"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación visual explícita del director."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P06-03",
+      "title": "Postal del castillo — Long Walk",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Long Walk, Windsor; distancia y acceso pendientes",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar retrato masculino con abrigo y lentes oscuros y castillo al fondo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P06-03-A",
+          "directUrl": "https://3428097a79.clvaw-cdnwnd.com/7d94e8272ca0914d046c808326ff05c0/200037877-087fa087fe/Castelo%20de%20Windsor%20Inglaterra%20Blog%20da%20Ana%20Cassiano-edit-20240227202833.jpg",
+          "sourcePageUrl": "https://www.anacassiano.com/windsor-reino-unido/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://3428097a79.clvaw-cdnwnd.com/7d94e8272ca0914d046c808326ff05c0/200037877-087fa087fe/Castelo%20de%20Windsor%20Inglaterra%20Blog%20da%20Ana%20Cassiano-edit-20240227202833.jpg",
+          "https://www.anacassiano.com/windsor-reino-unido/"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación visual explícita del director."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "rejectedSpots": [],
@@ -86,11 +216,18 @@
   "pendingIssues": [
     "El programa contempla exterior; descartar referencias dentro del castillo. Decoración de banderas de la foto no garantizada en diciembre.",
     "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
-    "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+    "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros.",
+    "P06-02 y P06-03 aprobadas explícitamente; P06-01 sigue pendiente de aprobación. Verificar acceso exterior, distancia de Long Walk y URLs."
   ],
   "researchSources": [
     "https://www.windsor.gov.uk/food-and-drink/fortescues-of-windsor-p1855711",
-    "https://www.windsor.gov.uk/food-and-drink/the-cobbles-p256601"
+    "https://www.windsor.gov.uk/food-and-drink/the-cobbles-p256601",
+    "https://tbcdn.talentbrew.com/company/33099/cms/img_3167-new.jpg",
+    "https://careers.arm.com/why-arm-omar-ali",
+    "https://cdn-imgix.headout.com/media/images/18b07b77-c6df-4302-b764-84a87b7a4d1a-1774029601164-363293.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=50&w=3840",
+    "https://www.london-tickets.co.uk/windsor-castle-tickets/",
+    "https://3428097a79.clvaw-cdnwnd.com/7d94e8272ca0914d046c808326ff05c0/200037877-087fa087fe/Castelo%20de%20Windsor%20Inglaterra%20Blog%20da%20Ana%20Cassiano-edit-20240227202833.jpg",
+    "https://www.anacassiano.com/windsor-reino-unido/"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
