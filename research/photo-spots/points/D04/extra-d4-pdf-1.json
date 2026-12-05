@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Oxford",
+  "point": {
+    "inventoryId": "extra-d4-pdf-1",
+    "name": "Centro histórico de Oxford",
+    "researchStatus": "reviewed_pending_user_validation"
+  },
+  "spots": [
+    {
+      "id": "PS-D04-P08-01",
+      "title": "Retrato universitario frente a Radcliffe Camera",
+      "subjectLocation": {
+        "name": "Radcliffe Square, Oxford",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Radcliffe%20Square%2C%20Oxford%2C%20United%20Kingdom"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Persona en pavimento público frente a verja, mirando cámara; fotógrafo hacia biblioteca, 1x, encuadre medio cuadrado, cúpula visible. Posición exacta pendiente.",
+        "orientation": "square",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-01-A",
+          "sourcePageUrl": "https://www.dropwords.in/about",
+          "directUrl": "https://www.dropwords.in/assets/images/Akash%20Chapke.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct URL opened and matched indexed visual in this session; portal rendering not tested.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": 3,
+        "estimate": true,
+        "access": "Exterior público; sujeto al recorrido y sin bloquear paso.",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, posible lluvia; no pronóstico confirmado."
+      },
+      "verification": {
+        "sources": [
+          "https://www.dropwords.in/about",
+          "https://www.dropwords.in/assets/images/Akash%20Chapke.jpg",
+          "https://oxfordvisit.com/places-to-see/places-to-see-oxford/parks-meadows/radcliffesquare/"
+        ],
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
+          "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Validación posterior en página del coordinador."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Referencia complementaria próxima a St Mary; no confundir biblioteca con iglesia.",
+    "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
+    "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+  ],
+  "researchSources": [
+    "https://oxfordvisit.com/places-to-see/places-to-see-oxford/parks-meadows/radcliffesquare/"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
