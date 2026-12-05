@@ -247,6 +247,35 @@
       "pendingImageReverification": 6,
       "pendingCameraCoordinates": 6,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-14",
+      "day": 3,
+      "name": "Big Ben",
+      "document": "research/photo-spots/points/D03/d3-14.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 6,
+      "approved": 6,
+      "rejected": 0,
+      "pendingVisualProposals": 1,
+      "pendingImageReverification": 6,
+      "pendingCameraCoordinates": 6,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-15",
+      "day": 3,
+      "name": "Buckingham Palace",
+      "document": "research/photo-spots/points/D03/d3-15.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 5,
+      "approved": 5,
+      "rejected": 0,
+      "pendingImageReverification": 5,
+      "pendingCameraCoordinates": 5,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -266,8 +295,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 14,
-      "pendingPoints": 14,
+      "reviewedPoints": 16,
+      "pendingPoints": 12,
       "fullyVerified": 0
     }
   ],
@@ -448,17 +477,35 @@
         "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
         "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
       ]
+    },
+    {
+      "inventoryId": "d3-14",
+      "issues": [
+        "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+        "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+        "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+        "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+      ]
+    },
+    {
+      "inventoryId": "d3-15",
+      "issues": [
+        "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+        "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+        "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+        "No se encontró referencia masculina navideña adecuada en exterior del palacio. 05 depende de iluminación nocturna."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 17,
-    "pendingInitialReview": 133,
+    "reviewed": 19,
+    "pendingInitialReview": 131,
     "fullyVerified": 0,
-    "opportunities": 78,
-    "approved": 66,
+    "opportunities": 89,
+    "approved": 77,
     "rejected": 12
   },
   "methodology": {
