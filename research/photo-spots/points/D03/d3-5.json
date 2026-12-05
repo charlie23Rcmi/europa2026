@@ -43,12 +43,29 @@
         "target": {
           "id": "PS-D03-P06-01-A",
           "sourcePageUrl": "https://culted.com/fashion/loro-pianas-harrods-pop-up-you-know-we-head-down-with-thomas-meacock/",
-          "directUrl": null,
+          "directUrl": "https://culted.com/cdn-cgi/image/width%3D1024%2Cquality%3D82%2Cformat%3Dauto/https%3A/cms.culted.com/api/media/file/1-COVER-9.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P06-01-A",
+            "sourcePageUrl": "https://culted.com/fashion/loro-pianas-harrods-pop-up-you-know-we-head-down-with-thomas-meacock/",
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending",
+            "note": "Original no identificada; sustitución explícita lote 03; URL presentada anteriormente, no verificada nuevamente en esta ejecución."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P06-01-B",
@@ -229,12 +246,29 @@
         "target": {
           "id": "PS-D03-P06-03-A",
           "sourcePageUrl": "https://www.twentyfirstcenturygent.com/2017/11/christmas-at-harrods-the-dolce-gabbana-takeover.html",
-          "directUrl": null,
+          "directUrl": "https://i0.wp.com/www.twentyfirstcenturygent.com/wp-content/uploads/2017/11/IMG_9236.jpg?resize=715%2C1200&ssl=1",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P06-03-A",
+            "sourcePageUrl": "https://www.twentyfirstcenturygent.com/2017/11/christmas-at-harrods-the-dolce-gabbana-takeover.html",
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "technicalAvailability": "previously_reported_open",
+            "portalLoad": "pending",
+            "note": "Original no identificada; sustitución explícita lote 03; URL presentada anteriormente, no verificada nuevamente en esta ejecución."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P06-03-B",
