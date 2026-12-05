@@ -133,12 +133,18 @@
         "target": {
           "id": "PS-D03-P06-02-A",
           "sourcePageUrl": "https://www.samsoe.com/en-US/our-space/stories/harrods",
-          "directUrl": null,
+          "directUrl": "https://a.storyblok.com/f/274250/2000x2500/8df02e52c0/samsoe_samsoe_our_stories_centra_content_4x5_harrods_hero_m.jpg/m/3840x0/filters:quality(75)",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit user confirmation of candidate in CF01; no replacement",
+            "technicalAvailability": "previously reported accessible; portal load and HTTP/MIME not independently verified in this turn"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P06-02-B",
