@@ -11,8 +11,8 @@
   "imageRenderedIdentityPending": 17,
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
-  "exactRecoveriesConfirmed": 3,
-  "directUrlsChanged": 8,
+  "exactRecoveriesConfirmed": 7,
+  "directUrlsChanged": 12,
   "candidateSpots": 4,
   "missingCases": [
     {
@@ -157,35 +157,51 @@
     },
     {
       "id": "PS-D03-P07-02",
-      "status": "exact_image_not_recovered",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Usuario certificó original lote 04; cotejo independiente y carga portal pendientes.",
+      "selectedUrl": "https://images.squarespace-cdn.com/content/v1/54661df4e4b0c1af99306b69/1448884538568-AGMN4GW9RTCH1IZJJNM8/ke17ZwdGBToddI8pDm48kJ599YwvHMGengvSH-yGiKF7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0k5fwC0WRNFJBIXiBeNI5fJakJqvzQz2QMRbQnJWeGM0zJFgBYyJCpEHw4qJqrCGuw/IMG_6045%2Bcopy.jpg",
+      "recoveredSourcePageUrl": "https://www.carlthompson.co.uk/further-reading-blogs/2015/11/30/winter-trend-military-jackets",
+      "identityConfirmedAt": "2026-12-04",
+      "technicalAvailability": "pending"
     },
     {
       "id": "PS-D03-P07-04",
-      "status": "exact_image_not_recovered",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Usuario certificó original lote 04; cotejo independiente y carga portal pendientes.",
+      "selectedUrl": "https://stylelovely.com/crimenesdelamoda/files/2015/12/DSC06570.jpg",
+      "recoveredSourcePageUrl": "https://stylelovely.com/crimenesdelamoda/2015/12/22/london-day-3/",
+      "identityConfirmedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open"
     },
     {
       "id": "PS-D03-P11-05",
-      "status": "exact_image_not_recovered",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Usuario certificó original lote 04; cotejo independiente y carga portal pendientes.",
+      "selectedUrl": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/ugc/97f/a53/2ae/3c795399a8a9ad8a30ecec3.jpg_1280_1280_3_77f2.jpg",
+      "recoveredSourcePageUrl": "https://www.dealmoon.co.uk/post/20725",
+      "identityConfirmedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open"
     },
     {
       "id": "PS-D03-P14-01",
-      "status": "exact_image_not_recovered",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": false,
       "sourcePageOpened": false,
       "candidates": [],
-      "reason": "Sin URL ni página individual conservada; historial recuperado no contiene evidencia visual inequívoca."
+      "reason": "Usuario certificó original lote 04; cotejo independiente y carga portal pendientes.",
+      "selectedUrl": "https://www.pelago.com/img/products/GB-United%20Kingdom/gorgeous-influencer-photography-experience-trip-in-london/7299f58e-f158-4f12-a2b9-fe6555c6b307_gorgeous-influencer-photography-experience-trip-in-london.jpg",
+      "recoveredSourcePageUrl": "https://www.pelago.com/en/activity/pgva5camf-gorgeous-influencer-photography-experience-trip-in-london-london/",
+      "identityConfirmedAt": "2026-12-04",
+      "technicalAvailability": "previously_reported_open"
     },
     {
       "id": "PS-D03-P14-02",
@@ -437,7 +453,7 @@
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
   },
-  "remainingMissingDirectUrls": 20,
+  "remainingMissingDirectUrls": 16,
   "remainingCandidateSpots": 0,
   "replacementsApproved": 5
 }
