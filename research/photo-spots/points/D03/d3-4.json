@@ -1,0 +1,367 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-4",
+    "name": "Victoria and Albert Museum",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P05-01",
+      "title": "Elegancia británica",
+      "relationshipToItinerary": "Condicionado a parada panorámica V&A y acceso efectivo",
+      "subjectLocation": {
+        "name": "V&A — ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria+and+Albert+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminando, mirada lateral, abrigo abierto; fotógrafo enfrente, 1x o 2x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P05-01-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/54661df4e4b0c1af99306b69/1462873239957-53P30GM80TSA751TUDWA/_MG_2162%2Bcopy.jpg",
+          "sourcePageUrl": "https://www.carlthompson.co.uk/further-reading-blogs/2016/5/10/one-jacket-styled-two-ways-smart-formal",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P05-01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Ubicación y acceso pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Exposición al frío durante acceso o colas; condiciones exactas pendientes",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/54661df4e4b0c1af99306b69/1462873239957-53P30GM80TSA751TUDWA/_MG_2162%2Bcopy.jpg",
+          "https://www.carlthompson.co.uk/further-reading-blogs/2016/5/10/one-jacket-styled-two-ways-smart-formal"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Ubicación exacta de cada retrato, posiciones del fotógrafo y sujeto, orientación y distancias pendientes de certificación.",
+          "01: vinculación de sesión de moda al lugar exacto pendiente de cotejo.",
+          "02 y 03: página original exacta, autor y licencia pendientes de recuperar.",
+          "04: excepción navideña aprobada sin retrato masculino; fecha, instalación, ubicación y acceso el 22 de diciembre pendientes de cotejo con fuente oficial; confirmar identidad de imagen mostrada y enlazada.",
+          "Referencias B y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Acceso, colas, recorrido interior y apertura del jardín pendientes; no estimar duración sin datos."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P05-02",
+      "title": "Escalinata aristocrática",
+      "relationshipToItinerary": "Condicionado a parada panorámica V&A y acceso efectivo",
+      "subjectLocation": {
+        "name": "V&A — escalera interior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria+and+Albert+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado en barandilla, piernas cruzadas, mirada lateral; fotógrafo desde abajo, 1x, incluir curva de escalera.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P05-02-A",
+          "directUrl": "https://assets-cdn.vam.ac.uk/2022/09/05/10/09/27/014b9f5a-763f-43ff-893d-a19a216ec27e/the-rosalinde-and-arthur-gilbert-annual-lecture_1280.jpg",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P05-02-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Entrada al museo y acceso al recinto específico pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Exposición al frío durante acceso o colas; condiciones exactas pendientes",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://assets-cdn.vam.ac.uk/2022/09/05/10/09/27/014b9f5a-763f-43ff-893d-a19a216ec27e/the-rosalinde-and-arthur-gilbert-annual-lecture_1280.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Ubicación exacta de cada retrato, posiciones del fotógrafo y sujeto, orientación y distancias pendientes de certificación.",
+          "01: vinculación de sesión de moda al lugar exacto pendiente de cotejo.",
+          "02 y 03: página original exacta, autor y licencia pendientes de recuperar.",
+          "04: excepción navideña aprobada sin retrato masculino; fecha, instalación, ubicación y acceso el 22 de diciembre pendientes de cotejo con fuente oficial; confirmar identidad de imagen mostrada y enlazada.",
+          "Referencias B y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Acceso, colas, recorrido interior y apertura del jardín pendientes; no estimar duración sin datos."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P05-03",
+      "title": "Retrato en el jardín victoriano",
+      "relationshipToItinerary": "Condicionado a parada panorámica V&A y acceso efectivo",
+      "subjectLocation": {
+        "name": "John Madejski Garden",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria+and+Albert+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Postura relajada frente a cámara, fotógrafo a 2–3 m con fachada de ladrillo al fondo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P05-03-A",
+          "directUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/54/30/80/caption.jpg?h=1200&s=1&w=1200",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P05-03-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Entrada al museo y acceso al recinto específico pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Jardín exterior; frío, viento y lluvia posibles",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/54/30/80/caption.jpg?h=1200&s=1&w=1200"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Ubicación exacta de cada retrato, posiciones del fotógrafo y sujeto, orientación y distancias pendientes de certificación.",
+          "01: vinculación de sesión de moda al lugar exacto pendiente de cotejo.",
+          "02 y 03: página original exacta, autor y licencia pendientes de recuperar.",
+          "04: excepción navideña aprobada sin retrato masculino; fecha, instalación, ubicación y acceso el 22 de diciembre pendientes de cotejo con fuente oficial; confirmar identidad de imagen mostrada y enlazada.",
+          "Referencias B y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Acceso, colas, recorrido interior y apertura del jardín pendientes; no estimar duración sin datos."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P05-04",
+      "title": "Navidad con Burberry",
+      "relationshipToItinerary": "Condicionado a parada panorámica V&A y acceso efectivo",
+      "subjectLocation": {
+        "name": "V&A — vestíbulo principal, por verificar",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria+and+Albert+Museum+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "De pie junto al árbol, abrigo y manos en bolsillos; fotógrafo a 3–5 m, vertical 1x.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P05-04-A",
+          "directUrl": "https://www.justfresh.co/articles/burberry-va-christmas-tree-ann-carrington.jpg",
+          "sourcePageUrl": "https://www.vam.ac.uk/articles/christmas-tree-installations/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P05-04-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Entrada al museo y acceso al recinto específico pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Exposición al frío durante acceso o colas; condiciones exactas pendientes",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.justfresh.co/articles/burberry-va-christmas-tree-ann-carrington.jpg",
+          "https://www.vam.ac.uk/articles/christmas-tree-installations/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo libre no confirmados.",
+          "Ubicación exacta de cada retrato, posiciones del fotógrafo y sujeto, orientación y distancias pendientes de certificación.",
+          "01: vinculación de sesión de moda al lugar exacto pendiente de cotejo.",
+          "02 y 03: página original exacta, autor y licencia pendientes de recuperar.",
+          "04: excepción navideña aprobada sin retrato masculino; fecha, instalación, ubicación y acceso el 22 de diciembre pendientes de cotejo con fuente oficial; confirmar identidad de imagen mostrada y enlazada.",
+          "Referencias B y licencias pendientes; no almacenar imágenes sin permiso.",
+          "Acceso, colas, recorrido interior y apertura del jardín pendientes; no estimar duración sin datos."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Parada del autobús y tiempo libre no confirmados.",
+    "Ubicación exacta de cada retrato, posiciones del fotógrafo y sujeto, orientación y distancias pendientes de certificación.",
+    "01: vinculación de sesión de moda al lugar exacto pendiente de cotejo.",
+    "02 y 03: página original exacta, autor y licencia pendientes de recuperar.",
+    "04: excepción navideña aprobada sin retrato masculino; fecha, instalación, ubicación y acceso el 22 de diciembre pendientes de cotejo con fuente oficial; confirmar identidad de imagen mostrada y enlazada.",
+    "Referencias B y licencias pendientes; no almacenar imágenes sin permiso.",
+    "Acceso, colas, recorrido interior y apertura del jardín pendientes; no estimar duración sin datos."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
