@@ -123,13 +123,30 @@
       "images": {
         "target": {
           "id": "PS-D03-P15-02-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://www.kirstyhamiltonphotography.com/blog/2024/5/29/personalised-portrait-photoshoot-in-london",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/597610d6d2b85704bb5e4f8a/1718716656696-L7JYMUKVLKFW0VW6878P/London%2BPortrait%2BPhotographer",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P15-02-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval of batch 05",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P15-02-B",
@@ -202,13 +219,30 @@
       "images": {
         "target": {
           "id": "PS-D03-P15-03-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://uk.pinterest.com/pin/london-photographer-on-instagram-photoshoot-in-london-capture-stunning-moments-at-iconic-spots-like-big-ben-the-london-eye-and-westminster-bridge-bo-in-2025--5911043261148582/",
+          "directUrl": "https://i.pinimg.com/736x/b1/90/0d/b1900df2cce47b50cf050ab7f3be083d.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P15-03-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval of batch 05",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P15-03-B",
@@ -362,13 +396,30 @@
       "images": {
         "target": {
           "id": "PS-D03-P15-06-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
+          "sourcePageUrl": "https://uk.pinterest.com/pin/london-photo-in-2025--63754150968690943/",
+          "directUrl": "https://i.pinimg.com/736x/c0/61/8a/c0618a2291a6f2f690b720e33019e106.jpg",
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P15-06-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": null,
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval of batch 05",
+            "technicalAvailability": "pending",
+            "portalLoad": "pending"
+          }
         },
         "realLocation": {
           "id": "PS-D03-P15-06-B",
