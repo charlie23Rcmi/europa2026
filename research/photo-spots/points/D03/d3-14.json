@@ -1,0 +1,517 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-14",
+    "name": "Big Ben",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P15-01",
+      "title": "Vista contemplativa",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "South Bank",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=South%20Bank%20Big%20Ben%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Sentado mirando horizonte; cámara 1x incluyendo Big Ben y puente.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P15-01-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/66b895184f56d14c5be2c7df/ec853cdf-6619-42f1-8400-bf4cea544d76/Shot-By-Andrew-8.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P15-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público permitido; parada pendiente",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/66b895184f56d14c5be2c7df/ec853cdf-6619-42f1-8400-bf4cea544d76/Shot-By-Andrew-8.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+          "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P15-02",
+      "title": "Frente a Big Ben",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Westminster Bridge",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%20Big%20Ben%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Sujetar abrigo, sonrisa natural; vertical 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P15-02-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P15-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público permitido; parada pendiente",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+          "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P15-03",
+      "title": "Cinemática sobre Westminster Bridge",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Westminster Bridge",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%20Big%20Ben%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar naturalmente, mirada lateral; cámara vertical incluyendo torre.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P15-03-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P15-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público permitido; parada pendiente",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+          "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P15-04",
+      "title": "Big Ben + cabina roja",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Cabina roja, ubicación pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabina%20roja%2C%20ubicaci%C3%B3n%20pendiente%20Big%20Ben%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, abrigo cerrado; vertical 1x. Complementa PS-D03-P13-02 y 03.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P15-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/sites/default/files/uploads/images/2_13.png",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P15-04-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público permitido; parada pendiente",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://uwaterloo.ca/conrad-school-entrepreneurship-business/sites/default/files/uploads/images/2_13.png"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+          "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P15-06",
+      "title": "Caballero británico",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Westminster Bridge",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%20Big%20Ben%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo, otra en barandilla; perspectiva ligeramente baja.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P15-06-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P15-06-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público permitido; parada pendiente",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+          "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P15-07",
+      "title": "Recuerdo de Londres",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Entorno Big Ben, ubicación pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Entorno%20Big%20Ben%2C%20ubicaci%C3%B3n%20pendiente%20Big%20Ben%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Fotografiar paisaje con teléfono; cámara diagonal con Big Ben de fondo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P15-07-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.frasershospitality.com/en/united-kingdom/london/fraser-suites-kensington-london/city-guide/london-travel-guide-tips/_jcr_content/root/container/column_controller/column-1-wrapper/image_1492123234_cop.coreimg.jpeg/1723644689234/explore-london-banner.jpeg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P15-07-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Espacio público permitido; parada pendiente",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.frasershospitality.com/en/united-kingdom/london/fraser-suites-kensington-london/city-guide/london-travel-guide-tips/_jcr_content/root/container/column_controller/column-1-wrapper/image_1492123234_cop.coreimg.jpeg/1723644689234/explore-london-banner.jpeg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+          "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+          "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingSpots": [
+    {
+      "id": "PS-D03-P15-05",
+      "title": "Navidad bajo las luces",
+      "userApproval": {
+        "status": "pending",
+        "decidedAt": null
+      },
+      "reason": "Sin referencia masculina navideña adecuada en Big Ben; excluida del filtro visual."
+    }
+  ],
+  "pendingIssues": [
+    "Parada del autobús, tiempo disponible, distancias y coordenadas exactas pendientes.",
+    "Recuperación exacta de referencias, autoría, licencias y correspondencia entre encuadre y ubicación pendientes de cotejo. No almacenar imágenes sin permiso.",
+    "Acceso exterior únicamente desde espacios públicos permitidos; respetar restricciones.",
+    "PS-D03-P15-05 Navidad bajo las luces: sin decisión, no se encontró referencia adecuada en Big Ben; no computar como rechazo ni aprobación. Las referencias 02,03,06 carecen de enlace exacto; no sustituir sin cotejo. La investigación de Westminster Bridge deberá evitar duplicidades."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
