@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d4-0",
+    "name": "Londres",
+    "visitType": "Salida hacia Oxford; no nueva visita turística",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "hi-west",
+      "document": "research/photo-spots/points/D02/hi-west.json",
+      "hotelName": "Holiday Inn London West",
+      "condition": "Solo si es el hotel asignado y existe tiempo antes de salida",
+      "spotIds": [
+        "PS-D02-HIW-01",
+        "PS-D02-HIW-02",
+        "PS-D02-HIW-03"
+      ]
+    },
+    {
+      "inventoryId": "pp-royal",
+      "document": "research/photo-spots/points/D02/pp-royal.json",
+      "hotelName": "Park Plaza London Park Royal",
+      "condition": "Solo si es el hotel asignado y existe tiempo antes de salida",
+      "spotIds": [
+        "PS-D02-PPR-01",
+        "PS-D02-PPR-02"
+      ]
+    }
+  ],
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Cierre sin nuevas fotografías y reutilización de referencias de hoteles, sin duplicar oportunidades ni aprobaciones."
+  },
+  "pendingIssues": [
+    "Hotel asignado y horario de salida pendientes; reutilización condicionada a tiempo disponible.",
+    "Conservar pendientes técnicos y de recuperación de las referencias originales, incluida Corrección Fotográfica 01."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
