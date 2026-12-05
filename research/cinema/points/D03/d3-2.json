@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "d3-2",
+    "name": "Albert Memorial",
+    "researchStatus": "closed_with_pending_verification"
+  },
+  "titles": [
+    {
+      "id": "CIN-D03-P03-01",
+      "originalTitle": "Argylle",
+      "year": 2024,
+      "type": "movie",
+      "relationshipToLocation": "Albert Memorial, Kensington Gardens",
+      "relationshipType": "real_filming_location",
+      "userInterestStatus": "previously_approved",
+      "sources": [
+        "https://www.sceen-it.com/movie/1874/Argylle",
+        "https://www.setjett.com/movie-location/argylle-2/",
+        "https://www.thetrainline.com/en-us/via/europe/where-was-argylle-filmed-and-how-to-get-around-by-train"
+      ],
+      "scenes": [
+        {
+          "id": "CIN-D03-P03-01-S01",
+          "description": "Conversación de Elly Conway y Aidan Wilde junto al Albert Memorial",
+          "referenceType": "film_still",
+          "timestamp": null,
+          "timestampEstimate": "00:38–00:40, not certified",
+          "subjectLocation": {
+            "name": "Albert Memorial, Kensington Gardens, London, United Kingdom",
+            "latitude": null,
+            "longitude": null
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Albert+Memorial+Kensington+Gardens+London",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Comparar rejas, esculturas y base del monumento con fotograma original desde la explanada accesible. No afirmar coincidencia exacta."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P03-01-S01-A",
+              "historicalReference": "05",
+              "directUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+              "sourcePageUrl": "https://www.sceen-it.com/movie/1874/Argylle",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "portal_url_recovered_access_pending",
+              "approvalStatus": "previously_approved",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P03-01-S01-B",
+              "historicalReference": "06",
+              "directUrl": "https://www.guidelondon.org.uk/wp-content/uploads/2021/06/Albert-Memorial.png",
+              "sourcePageUrl": null,
+              "portalListedPlaceSource": "https://commons.wikimedia.org/wiki/File:Albert_Memorial,_Londres,_Inglaterra,_2022-11-25,_DD_93-95_HDR.jpg",
+              "sourceAttributionNote": "Portal lists Wikimedia source separately from actual Guide London image URL; do not infer same photograph or license.",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "portal_url_recovered_prior_access_verified",
+              "approvalStatus": "previously_approved",
+              "noSubstitution": true
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutesEstimate": [
+              5,
+              10
+            ],
+            "access": "Exterior de Kensington Gardens; sujeto a horario y restricciones vigentes."
+          },
+          "verification": {
+            "confidence": "partial",
+            "verifiedAt": null,
+            "pendingIssues": [
+              "Historical image 05 and 06 URLs match index.html cinemaImageRefs.argylle at blob edc53f5794457ee22677b46cff4b9fde470e4156; exact identity of earlier chat previews not independently established.",
+              "Image 05 direct access pending; image 06 access reported verified in previous research, not re-tested during closure.",
+              "Exact timestamp, camera and subject coordinates, viewing direction and frame match pending. Minute 38–40 is prior research estimate, not certified.",
+              "Portal integration not modified; preservation of historical approvals expressly authorized."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "comments": "Conservar 05 y 06 sin modificación; cierre documental autorizado."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    }
+  ],
+  "rejectedTitles": [
+    {
+      "historicalFilterId": "CIN-D03-P03-01",
+      "originalTitle": "Greystoke",
+      "userInterestStatus": "rejected",
+      "idNote": "Historical filter ID collides with approved Argylle ID; preserve original rejection identifier as historicalFilterId only."
+    },
+    {
+      "historicalFilterId": "CIN-D03-P03-02",
+      "originalTitle": "Mujhse Dosti Karoge!",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "historicalFilterId": "CIN-D03-P03-03",
+      "originalTitle": "Agatha Christie Poirot",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "historicalFilterId": "CIN-D03-P03-04",
+      "originalTitle": "Spooks",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "historicalFilterId": "CIN-D03-P03-05",
+      "originalTitle": "McMafia",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "historicalFilterId": "CIN-D03-P03-06",
+      "originalTitle": "The Victorians",
+      "userInterestStatus": "rejected"
+    }
+  ],
+  "legacyReferences": [
+    {
+      "title": "Argylle",
+      "status": "previously_approved",
+      "preserveOriginalImages": true,
+      "portalSource": "index.html",
+      "portalBlobSha": "edc53f5794457ee22677b46cff4b9fde470e4156",
+      "sceneImage": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+      "placeImage": "https://www.guidelondon.org.uk/wp-content/uploads/2021/06/Albert-Memorial.png"
+    }
+  ],
+  "pendingIssues": [
+    "Historical image 05 and 06 URLs match index.html cinemaImageRefs.argylle at blob edc53f5794457ee22677b46cff4b9fde470e4156; exact identity of earlier chat previews not independently established.",
+    "Image 05 direct access pending; image 06 access reported verified in previous research, not re-tested during closure.",
+    "Exact timestamp, camera and subject coordinates, viewing direction and frame match pending. Minute 38–40 is prior research estimate, not certified.",
+    "Portal integration not modified; preservation of historical approvals expressly authorized."
+  ],
+  "pointApprovalStatus": "approved",
+  "technicalCertificationStatus": "pending",
+  "integrationStatus": "pending",
+  "counts": {
+    "titlesFound": 7,
+    "titlesApproved": 1,
+    "titlesRejected": 6,
+    "titlesWithSelectedNewReferences": 0,
+    "legacyReferencesPreserved": 1,
+    "scenesApproved": 1,
+    "scenesRejected": 0,
+    "imagesApproved": 2,
+    "exactImagePairsCertified": 0
+  }
+}
