@@ -54,12 +54,79 @@
         "comments": "Explicit visual approval in second review, lot 01."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P03-02",
+      "title": "Retrato universitario clásico",
+      "subjectLocation": {
+        "name": "Radcliffe Square, University Church of St Mary, Oxford",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Radcliffe%20Square%2C%20University%20Church%20of%20St%20Mary%2C%20Oxford"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Retrato frontal vertical, manos juntas, abrigo elegante; iglesia visible a la derecha y Radcliffe Camera a la izquierda; no afirmar que la iglesia domina la composición.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P03-02-A",
+          "sourcePageUrl": "https://x.com/Joe_Bloomfield",
+          "directUrl": "https://pbs.twimg.com/media/GyBSuYUXQAIEqEp.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "URL directa abierta e imagen inspeccionada el 2026-12-05. Iglesia visible; publicación individual original no localizada; perfil citado solo como pista.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Exterior; respetar zonas peatonales y circulación.",
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://pbs.twimg.com/media/GyBSuYUXQAIEqEp.jpg",
+          "https://x.com/Joe_Bloomfield"
+        ],
+        "verifiedAt": "2026-12-05",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Coordenadas de fotógrafo y persona, licencia, tiempo disponible y carga en portal pendientes."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Aprobación explícita del director, corrección auditoría 01."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
-    "Second review remains open: only one approved reference; church secondary to Radcliffe Camera.",
+    "Dos referencias aprobadas; la iglesia comparte protagonismo con Radcliffe Camera, sigue pendiente el encuadre exclusivo solicitado por auditoría.",
+    "Publicación individual de PS-D04-P03-02, coordenadas exactas, licencia y carga portal pendientes.",
     "Exact elevated viewpoint, public access, camera coordinates, source page, license and portal load pending."
   ],
   "researchSources": [
@@ -72,6 +139,6 @@
     "lot": 1,
     "date": "2026-12-05",
     "status": "additional_research_required",
-    "newVisualApprovals": 1
+    "newVisualApprovals": 2
   }
 }
