@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-9",
+    "name": "Mayfair",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P10-01",
+      "title": "Caballero de Savile Row",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Savile Row",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Savile%20Row%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar naturalmente junto al rótulo; vertical 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P10-01-A",
+          "sourcePageUrl": "https://thecheshiremagazine.co.uk/features/autumn-winter-tailoring-tips",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/5b105551b27e39cee568415e/1730476086029-PMEUGVJPERCJTDRZKMCG/Fielding%2B%26%2BNicholson%2Bnavy%2Bgrey%2Bcheck%2Bthree%2Bpiece%2Bsuit%2C%2Bfrom%2B%C2%A31200%2C%2Bshirt%2Bfrom%2B%C2%A3195%2C%2Bwww.fieldingandnicholson.com.JPG",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P10-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/5b105551b27e39cee568415e/1730476086029-PMEUGVJPERCJTDRZKMCG/Fielding%2B%26%2BNicholson%2Bnavy%2Bgrey%2Bcheck%2Bthree%2Bpiece%2Bsuit%2C%2Bfrom%2B%C2%A31200%2C%2Bshirt%2Bfrom%2B%C2%A3195%2C%2Bwww.fieldingandnicholson.com.JPG",
+          "https://thecheshiremagazine.co.uk/features/autumn-winter-tailoring-tips"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P10-02",
+      "title": "Elegancia de invierno",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Mayfair, calle pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mayfair%2C%20calle%20pendiente%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Mano en bolsillo, abrigo abierto, mirada lateral; 1x o 2x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P10-02-A",
+          "sourcePageUrl": "https://www.huntsmansavilerow.com/blogs/journal/introducing-the-autumn-winter-2025-collection",
+          "directUrl": "https://cdn.shopify.com/s/files/1/0685/7418/3739/files/Shot3_1485-copy_2048x2048.jpg?v=1756716938",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P10-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0685/7418/3739/files/Shot3_1485-copy_2048x2048.jpg?v=1756716938",
+          "https://www.huntsmansavilerow.com/blogs/journal/introducing-the-autumn-winter-2025-collection"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P10-03",
+      "title": "Estilo cinematográfico británico",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Mayfair, ubicación pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mayfair%2C%20ubicaci%C3%B3n%20pendiente%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado contra muro, piernas cruzadas, mirada hacia arriba; vertical cuerpo completo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P10-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.huntsmansavilerow.com/cdn/shop/files/Shot1_0698-copy.jpg?v=1761566195&width=1920",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P10-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.huntsmansavilerow.com/cdn/shop/files/Shot1_0698-copy.jpg?v=1761566195&width=1920"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P10-04",
+      "title": "Navidad en The Connaught",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal cercano",
+      "subjectLocation": {
+        "name": "Carlos Place, Mount Street",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Carlos%20Place%2C%20Mount%20Street%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo cerrado, mirada lateral, árbol iluminado de fondo.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P10-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://sagebrown.co.uk/cdn/shop/articles/gladstone_6cbd6cf6-d2a8-4ab2-b4f5-38220f3697a1.jpg?v=1698405990",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P10-04-B",
+          "sourcePageUrl": "https://www.maybourne.com/en/hotels/the-connaught/about/christmas-tree-archive",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Parada y acera segura pendientes",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://sagebrown.co.uk/cdn/shop/articles/gladstone_6cbd6cf6-d2a8-4ab2-b4f5-38220f3697a1.jpg?v=1698405990",
+          "https://www.maybourne.com/en/hotels/the-connaught/about/christmas-tree-archive"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+          "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+          "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+          "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones.",
+          "Adaptación a otra ubicación; árbol de referencia 2025, decoración 2026 pendiente."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Parada del autobús, tiempo disponible y distancias a pie sin confirmar; priorizar caminatas cortas.",
+    "Posiciones exactas de fotógrafo y viajero, orientación y cotejo de ubicación pendientes.",
+    "Recuperación exacta, fuente original, autor y licencia de imágenes pendientes donde no constan. No almacenar imágenes sin permiso.",
+    "Decoración navideña e iluminación de 2026 pendientes de verificar; referencias de otras temporadas o lugares son adaptaciones, no certificaciones."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
