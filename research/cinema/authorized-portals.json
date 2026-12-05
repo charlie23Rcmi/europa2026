@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "3.0",
+  "date": "2026-12-05",
+  "status": "five_portals_authorized_by_user",
+  "portals": [
+    {
+      "name": "Sceen It",
+      "url": "https://www.sceen-it.com/",
+      "role": "scene_stills",
+      "authorized": true
+    },
+    {
+      "name": "ReelStreets",
+      "url": "https://www.reelstreets.com/",
+      "role": "then_now_pairs",
+      "authorized": true
+    },
+    {
+      "name": "MovieMaps",
+      "url": "https://moviemaps.org/",
+      "role": "location_index_and_stills",
+      "authorized": true
+    },
+    {
+      "name": "The Worldwide Guide to Movie Locations",
+      "url": "https://www.movie-locations.com/",
+      "role": "location_photographs",
+      "authorized": true
+    },
+    {
+      "name": "SceneFound",
+      "url": "https://www.scenefound.com/",
+      "role": "scene_index_and_stills_location_requires_corroboration",
+      "authorized": true
+    }
+  ],
+  "userValidation": {
+    "testLinks": "all_worked_as_reported_by_user",
+    "chatImageRendering": "none_loaded_as_reported_by_user",
+    "reelStreetsExample": "technical_test_not_itinerary_selection"
+  },
+  "rules": [
+    "Restrict new discovery to authorized portals; linked image CDN permitted when traced to a specific source entry.",
+    "Retain all historic approvals; do not replace without authorization.",
+    "Record source page and individual image URL before requesting approval.",
+    "Chat preview rendering is not evidence of availability; use direct links and user confirmation when needed.",
+    "Portal rendering and reuse permissions remain separate checks.",
+    "New locations remain blocked during correction 01."
+  ],
+  "additionalPortals": "pending user approval"
+}
