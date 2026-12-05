@@ -135,6 +135,20 @@
       "pendingImageReverification": 4,
       "pendingCameraCoordinates": 4,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d3-6",
+      "day": 3,
+      "name": "Hyde Park",
+      "document": "research/photo-spots/points/D03/d3-6.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 4,
+      "approved": 4,
+      "rejected": 0,
+      "pendingImageReverification": 4,
+      "pendingCameraCoordinates": 4,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -154,8 +168,8 @@
       "day": 3,
       "status": "in_progress",
       "applicablePoints": 28,
-      "reviewedPoints": 6,
-      "pendingPoints": 22,
+      "reviewedPoints": 7,
+      "pendingPoints": 21,
       "fullyVerified": 0
     }
   ],
@@ -259,17 +273,29 @@
         "Referencias B pendientes; no almacenar imágenes sin permiso.",
         "03: confirmar ubicación del árbol, acceso y tiempo requerido."
       ]
+    },
+    {
+      "inventoryId": "d3-6",
+      "issues": [
+        "Descenso del autobús y tiempo disponible no confirmados.",
+        "Distancias peatonales desde punto real de descenso sin medir; no se garantiza caminata corta.",
+        "Posiciones exactas del fotógrafo y viajero, orientación y encuadres pendientes de certificación.",
+        "02 y 04: referencias atribuidas a Getty Images en la presentación, página original y URL directa exacta pendientes; no sustituir por otras fotografías.",
+        "01 y 03: cotejo de URL, autor y licencia pendientes; no almacenar imágenes sin permiso.",
+        "03 y 04: decoración y disposición de atracciones de años anteriores no garantizan mismo encuadre en 2026; entrada, disponibilidad y precio de atracción pendientes de verificar.",
+        "Referencias B pendientes."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 9,
-    "pendingInitialReview": 141,
+    "reviewed": 10,
+    "pendingInitialReview": 140,
     "fullyVerified": 0,
-    "opportunities": 45,
-    "approved": 34,
+    "opportunities": 49,
+    "approved": 38,
     "rejected": 11
   },
   "methodology": {
