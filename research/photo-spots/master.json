@@ -433,6 +433,20 @@
       "pendingImageReverification": 2,
       "pendingCameraCoordinates": 2,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d3-proposal-2",
+      "day": 3,
+      "name": "London Eye",
+      "document": "research/photo-spots/points/D03/extra-d3-proposal-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 4,
+      "approved": 4,
+      "rejected": 0,
+      "pendingImageReverification": 4,
+      "pendingCameraCoordinates": 4,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -450,10 +464,10 @@
     },
     {
       "day": 3,
-      "status": "in_progress",
+      "status": "reviewed_pending_verification",
       "applicablePoints": 28,
-      "reviewedPoints": 27,
-      "pendingPoints": 1,
+      "reviewedPoints": 28,
+      "pendingPoints": 0,
       "fullyVerified": 0
     }
   ],
@@ -749,17 +763,26 @@
         "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
         "Referencias anteriores retiradas por exceso de parejas; 03,04,05 sin decisión explícita, no contabilizar como rechazo. No se halló referencia navideña entre dos hombres suficientemente adecuada. Evitar duplicidades con Big Ben y Parlamento."
       ]
+    },
+    {
+      "inventoryId": "extra-d3-proposal-2",
+      "issues": [
+        "Coordenadas exactas de persona y fotógrafo, distancias y tiempo disponible pendientes.",
+        "Correspondencia exacta de imágenes, poses, autoría y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+        "Iluminación de referencias anteriores no garantiza colores navideños de 2026; anuncio de iluminación comunicado anteriormente pendiente de recuperar fuente oficial.",
+        "No se encontró referencia adecuada entre hermanos; no computar como rechazo. Evitar duplicidades con Westminster Bridge."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 30,
-    "pendingInitialReview": 120,
+    "reviewed": 31,
+    "pendingInitialReview": 119,
     "fullyVerified": 0,
-    "opportunities": 148,
-    "approved": 136,
+    "opportunities": 152,
+    "approved": 140,
     "rejected": 12
   },
   "methodology": {
