@@ -470,42 +470,48 @@
       "document": "research/photo-spots/points/D04/d4-1.json",
       "researchStatus": "reviewed_pending_verification",
       "pointApprovalStatus": "approved",
-      "opportunities": 3,
-      "approved": 2,
+      "opportunities": 7,
+      "approved": 6,
       "rejected": 1,
-      "pendingImageReverification": 2,
-      "pendingCameraCoordinates": 2,
-      "integrationStatus": "pending"
+      "pendingImageReverification": 6,
+      "pendingCameraCoordinates": 6,
+      "integrationStatus": "pending",
+      "secondReviewStatus": "visual_review_complete_technical_pending",
+      "pendingDirectUrl": 0
     },
     {
       "inventoryId": "d4-2",
       "day": 4,
       "name": "University Church of St Mary Oxford",
       "document": "research/photo-spots/points/D04/d4-2.json",
-      "researchStatus": "reviewed_no_suitable_reference",
+      "researchStatus": "reviewed_pending_verification",
       "pointApprovalStatus": "pending",
-      "opportunities": 0,
-      "approved": 0,
+      "opportunities": 1,
+      "approved": 1,
       "rejected": 0,
       "preselected": 0,
-      "pendingImageReverification": 0,
-      "pendingCameraCoordinates": 0,
-      "integrationStatus": "pending"
+      "pendingImageReverification": 1,
+      "pendingCameraCoordinates": 1,
+      "integrationStatus": "pending",
+      "secondReviewStatus": "additional_research_required",
+      "pendingDirectUrl": 0
     },
     {
       "inventoryId": "d4-3",
       "day": 4,
       "name": "Cornmarket Street Oxford",
       "document": "research/photo-spots/points/D04/d4-3.json",
-      "researchStatus": "reviewed_no_suitable_reference",
+      "researchStatus": "reviewed_pending_verification",
       "pointApprovalStatus": "pending",
-      "opportunities": 0,
-      "approved": 0,
+      "opportunities": 1,
+      "approved": 1,
       "rejected": 0,
       "preselected": 0,
-      "pendingImageReverification": 0,
-      "pendingCameraCoordinates": 0,
-      "integrationStatus": "pending"
+      "pendingImageReverification": 1,
+      "pendingCameraCoordinates": 1,
+      "integrationStatus": "pending",
+      "secondReviewStatus": "additional_research_required",
+      "pendingDirectUrl": 1
     },
     {
       "inventoryId": "d4-4",
@@ -625,7 +631,8 @@
       "applicablePoints": 10,
       "reviewedPoints": 10,
       "pendingPoints": 0,
-      "fullyVerified": 0
+      "fullyVerified": 0,
+      "secondReviewStatus": "reopened_lot_01_pending_audit"
     }
   ],
   "pendingIssues": [
@@ -940,21 +947,24 @@
     {
       "inventoryId": "d4-1",
       "issues": [
-        "Exact camera coordinates and tour time pending.",
-        "No suitable Christmas or two-men reference verified in this search.",
-        "Author, redistribution licence and portal load pending; no files copied."
+        "Exact camera coordinates, safe positioning and tour time pending.",
+        "Two-person reference now approved; Christmas reference not verified.",
+        "Source pages, author, license and portal load pending; LinkedIn CDN may expire."
       ]
     },
     {
       "inventoryId": "d4-2",
       "issues": [
-        "No se halló retrato masculino verificable con la iglesia como fondo; Radcliffe Camera es otro monumento y se registra en centro histórico."
+        "Second review remains open: only one approved reference; church secondary to Radcliffe Camera.",
+        "Exact elevated viewpoint, public access, camera coordinates, source page, license and portal load pending."
       ]
     },
     {
       "inventoryId": "d4-3",
       "issues": [
-        "Resultados de stock o transeúntes sin pose y localización inequívoca; no seleccionar."
+        "Second review remains open: one approved pose reference; exact direct URL and source pending recovery.",
+        "Carfax Tower telephone box match not certified; do not present as exact location or substitute image.",
+        "Golden Cross and St Michael at the North Gate: no suitable reference found in initial targeted searches."
       ]
     },
     {
@@ -1005,8 +1015,8 @@
     "reviewed": 41,
     "pendingInitialReview": 109,
     "fullyVerified": 0,
-    "opportunities": 157,
-    "approved": 142,
+    "opportunities": 163,
+    "approved": 148,
     "rejected": 13,
     "preselected": 2
   },
