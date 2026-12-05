@@ -97,12 +97,184 @@
         "comments": "Decisión explícita del director; filtro visual único."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P02-04",
+      "title": "Estilo universitario británico",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Retrato de pie bajo arco, cámara ligeramente ascendente; recrear desde zona peatonal segura.",
+        "orientation": "horizontal"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-04-A",
+          "sourcePageUrl": "https://x.com/FulhamYT/status/1684194647961116672",
+          "directUrl": "https://pbs.twimg.com/media/F192GKeXgAEdw_H.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct image opened and inspected 2026-12-05; source page, exact camera position and portal load not certified.",
+          "approvalStatus": "approved"
+        }
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Explicit visual approval in second review, lot 01."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P02-05",
+      "title": "Retrato bajo el arco",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Medio cuerpo frontal, arco detrás; no situarse en calzada activa.",
+        "orientation": "vertical"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-05-A",
+          "sourcePageUrl": "https://topecontutor.co.uk/",
+          "directUrl": "https://img1.wsimg.com/isteam/ip/12948190-3cf2-4f45-8bc5-664876b59c39/headshot.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct image opened and inspected 2026-12-05; source page, exact camera position and portal load not certified.",
+          "approvalStatus": "approved"
+        }
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Explicit visual approval in second review, lot 01."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P02-06",
+      "title": "Elegancia entre calles históricas",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, puente y Sheldonian al fondo; adaptar a zona peatonal segura.",
+        "orientation": "vertical"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-06-A",
+          "sourcePageUrl": "https://anthonyegraham.com/oxford-university.html",
+          "directUrl": "https://anthonyegraham.com/oxford-images/breezeway-on-campus.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct image opened and inspected 2026-12-05; source page, exact camera position and portal load not certified.",
+          "approvalStatus": "approved"
+        }
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Explicit visual approval in second review, lot 01."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P02-07",
+      "title": "Recuerdo entre hermanos",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Selfie de dos personas, arco visible detrás; enlace CDN firmado sujeto a caducidad.",
+        "orientation": "horizontal"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-07-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://media.licdn.com/dms/image/v2/D4E22AQHtKGbScFa2CQ/feedshare-shrink_800/feedshare-shrink_800/0/1724605480921?e=2147483647&t=mN7CVfySDNVnHtXXX2TzF8kT27zuncOY5doWCtGvZSc&v=beta",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct image opened and inspected 2026-12-05; source page, exact camera position and portal load not certified.",
+          "approvalStatus": "approved"
+        }
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Explicit visual approval in second review, lot 01."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "pendingIssues": [
-    "Exact camera coordinates and tour time pending.",
-    "No suitable Christmas or two-men reference verified in this search.",
-    "Author, redistribution licence and portal load pending; no files copied."
+    "Exact camera coordinates, safe positioning and tour time pending.",
+    "Two-person reference now approved; Christmas reference not verified.",
+    "Source pages, author, license and portal load pending; LinkedIn CDN may expire."
   ],
   "pointApprovalStatus": "approved",
   "integrationStatus": "pending",
@@ -149,5 +321,11 @@
       },
       "integrationStatus": "pending"
     }
-  ]
+  ],
+  "secondReview": {
+    "lot": 1,
+    "date": "2026-12-05",
+    "status": "visual_review_complete_technical_pending",
+    "newVisualApprovals": 4
+  }
 }
