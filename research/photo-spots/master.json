@@ -793,5 +793,30 @@
     "presentation": "Visual, concisa, con acción de aprobación clara.",
     "christmas": "Priorizar referencias masculinas reales de temporada navideña cuando existan; no inventar decoración ni garantizar que se repita en 2026.",
     "approval": "Un único filtro visual: Aprobada significa que el usuario intentará replicar la foto; Rechazada significa que no interesa; Pendiente requiere más referencias. Registrar directamente decisiones definitivas en GitHub sin solicitar segunda aprobación; separar de certificación técnica."
+  },
+  "photographicCorrection01": {
+    "document": "research/photo-spots/correction-01.json",
+    "status": "partial",
+    "date": "2026-12-04",
+    "approvedPreserved": 140,
+    "missingDirectUrls": 28,
+    "existingUrlsTested": 25,
+    "existingUrlsUntested": 87,
+    "exactRecoveriesConfirmed": 0,
+    "candidateSpots": 4,
+    "policy": {
+      "required": [
+        "spotId",
+        "directUrl",
+        "sourcePageUrl",
+        "authorIfAvailable",
+        "licenseIfAvailable",
+        "verificationDate",
+        "retrievalResult",
+        "exactImageIdentityEvidence"
+      ],
+      "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
+      "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
+    }
   }
 }
