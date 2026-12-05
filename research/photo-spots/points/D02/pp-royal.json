@@ -49,13 +49,19 @@
       "images": {
         "target": {
           "id": "PS-D02-PPR-01-A",
-          "directUrl": null,
+          "directUrl": "https://static.dayuse.com/hotels/18621/ec13ed192c75c8751eab2481a3d2daf4-park-plaza-london-royal-pphe-group.jpg",
           "sourcePageUrl": "https://www.dayuse.co.uk/hotels/united-kingdom/park-plaza-london-royal-pphe-group",
           "repositoryFile": null,
           "author": null,
           "license": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "recovered_identity_confirmed_by_user",
+          "approvalStatus": "approved",
+          "identityVerification": {
+            "status": "confirmed_original",
+            "date": "2026-12-04",
+            "method": "Explicit director confirmation, CF01 batch 02",
+            "technicalAvailability": "Direct opening previously failed; portal availability and HTTP/MIME pending"
+          }
         },
         "realLocation": {
           "id": "PS-D02-PPR-01-B",
