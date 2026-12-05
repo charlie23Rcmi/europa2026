@@ -11,25 +11,39 @@
   "imageRenderedIdentityPending": 17,
   "toolAccessError": 8,
   "existingUrlsUntested": 87,
-  "exactRecoveriesConfirmed": 2,
-  "directUrlsChanged": 2,
+  "exactRecoveriesConfirmed": 3,
+  "directUrlsChanged": 3,
   "candidateSpots": 4,
   "missingCases": [
     {
       "id": "PS-D02-PPR-01",
-      "status": "exact_image_not_recovered",
+      "status": "recovered_identity_confirmed_by_user",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
-      "candidates": [],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "candidates": [
+        {
+          "url": "https://static.dayuse.com/hotels/18621/ec13ed192c75c8751eab2481a3d2daf4-park-plaza-london-royal-pphe-group.jpg",
+          "evidence": "Presentada como candidata en lote 02; apertura directa no certificada."
+        }
+      ],
+      "reason": "Original confirmada por director; disponibilidad técnica pendiente.",
+      "identityConfirmedAt": "2026-12-04",
+      "selectedUrl": "https://static.dayuse.com/hotels/18621/ec13ed192c75c8751eab2481a3d2daf4-park-plaza-london-royal-pphe-group.jpg"
     },
     {
       "id": "PS-D03-P02-A",
-      "status": "exact_image_not_recovered",
+      "status": "candidate_rejected_search_again",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Director solicitó buscar otra fotografía; aprobación histórica conservada.",
+      "candidateDecisions": [
+        {
+          "url": "https://static.toiimg.com/thumb/imgsize-23456%2Cmsid-107263944%2Cwidth-600%2Cresizemode-4/107263944.jpg",
+          "decision": "search_again",
+          "date": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "PS-D03-P02-B",
@@ -48,7 +62,7 @@
     },
     {
       "id": "PS-D03-P02-C",
-      "status": "candidate_retrieved_identity_pending",
+      "status": "candidate_rejected_search_again",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [
@@ -57,11 +71,18 @@
           "evidence": "Imagen abierta; hombre de pie frente a fachada del Royal Albert Hall; crédito editorial Konstantinos Argiros/Instagram."
         }
       ],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Director solicitó buscar otra fotografía; aprobación histórica conservada.",
+      "candidateDecisions": [
+        {
+          "url": "https://www.instyle.gr/wp-content/uploads/2024/09/argiros_albert_royal_hall_fb.jpg",
+          "decision": "search_again",
+          "date": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "PS-D03-P04-05",
-      "status": "candidate_retrieved_identity_pending",
+      "status": "candidate_rejected_search_again",
       "sourcePagePresent": true,
       "sourcePageOpened": true,
       "candidates": [
@@ -70,7 +91,14 @@
           "evidence": "Imagen principal abierta, dinosaurio con suéter navideño; crédito Trustees of the Natural History Museum."
         }
       ],
-      "reason": "Página accesible; no se conserva captura/identificador inequívoco de imagen aprobada."
+      "reason": "Director solicitó buscar otra fotografía; aprobación histórica conservada.",
+      "candidateDecisions": [
+        {
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/press-office/dinosaur%20resized%202026.jpg",
+          "decision": "search_again",
+          "date": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "PS-D03-P06-01",
@@ -389,6 +417,6 @@
     "exceptions": "Advertir antes de aprobación; conservar identificador de activo o evidencia recuperable; no copiar sin licencia ni eludir restricciones.",
     "replacement": "Preservar aprobación original; sustitución solo con nueva autorización."
   },
-  "remainingMissingDirectUrls": 26,
-  "remainingCandidateSpots": 2
+  "remainingMissingDirectUrls": 25,
+  "remainingCandidateSpots": 0
 }
