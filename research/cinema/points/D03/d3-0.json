@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "1.0",
+  "category": "cinema",
+  "researcher": "Alfred Cine",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "United Kingdom",
+  "city": "London",
+  "point": {
+    "inventoryId": "d3-0",
+    "name": "South Kensington",
+    "researchStatus": "closed_with_pending_verification"
+  },
+  "titles": [
+    {
+      "id": "CIN-D03-P01-01",
+      "originalTitle": "Kingsman: The Secret Service",
+      "year": 2014,
+      "type": "movie",
+      "relationshipToLocation": "Imperial College",
+      "userInterestStatus": "approved",
+      "finalSelectionStatus": "no_approved_new_scenes",
+      "scenes": []
+    },
+    {
+      "id": "CIN-D03-P01-09",
+      "originalTitle": "You",
+      "year": 2018,
+      "type": "series",
+      "relationshipToLocation": "Cornwall Gardens",
+      "relationshipType": "real_filming_location",
+      "sources": [
+        "https://www.megforit.com/you-season-4-film-locations/",
+        "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+        "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+        "https://www.capitalfm.com/news/tv-film/you/season-4-where-joe-apartment-filming-location-london/",
+        "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg"
+      ],
+      "userInterestStatus": "approved",
+      "scenes": [
+        {
+          "id": "CIN-D03-P01-09-S01",
+          "description": "Joe caminando por Cornwall Gardens",
+          "season": 4,
+          "episode": null,
+          "timestamp": null,
+          "referenceType": "film_still",
+          "subjectLocation": {
+            "name": "Frente al 21 Cornwall Gardens, London SW7 4AW, United Kingdom",
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "user_identified_candidate_address"
+          },
+          "cameraLocation": {
+            "latitude": null,
+            "longitude": null,
+            "accuracy": "pending",
+            "address": null,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=21+Cornwall+Gardens+London+SW7+4AW",
+            "streetViewUrl": null
+          },
+          "personLocation": {
+            "latitude": null,
+            "longitude": null
+          },
+          "photography": {
+            "cameraDirection": null,
+            "bearingDegrees": null,
+            "orientation": null,
+            "instructions": "Comparar fachadas, columnas y acera con fotograma; permanecer en vía pública, respetar residentes."
+          },
+          "images": {
+            "originalScene": {
+              "id": "CIN-D03-P01-09-S01-A",
+              "directUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+              "sourcePageUrl": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "scene_approved_image_not_individually_certified",
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D03-P01-09-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "approvalStatus": "pending",
+              "retrievalStatus": "pending_exact_image"
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "walkingMinutesEstimate": [
+              15,
+              20
+            ],
+            "photoMinutes": null,
+            "access": "Vía pública; no entrar a propiedades privadas.",
+            "restrictions": [
+              "Respetar residentes"
+            ],
+            "hotelDependency": null
+          },
+          "verification": {
+            "sources": [
+              "https://www.megforit.com/you-season-4-film-locations/",
+              "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+              "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+              "https://www.capitalfm.com/news/tv-film/you/season-4-where-joe-apartment-filming-location-london/",
+              "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg"
+            ],
+            "verifiedAt": "2026-12-05",
+            "confidence": "partial",
+            "pendingIssues": [
+              "Meg For It identifies 21 Cornwall Gardens as Kate's flat exterior, not exact position of walking shot; director supplies exact candidate address. Country & Town House identifies walking sequence on Cornwall Gardens, but exact frame match remains unverified.",
+              "Exact camera and subject GPS, bearing, timestamp and image B pending. A URL retained; identity of dynamic preview not certified.",
+              "Kingsman historical images preserved by reference; exact URLs not recovered in this closure."
+            ]
+          },
+          "feasibility": "conditional",
+          "userApproval": {
+            "status": "approved",
+            "comments": "Única escena nueva aprobada; director aporta dirección y autoriza cierre documental."
+          },
+          "integrationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D03-P01-10",
+      "originalTitle": "Ted Lasso",
+      "year": 2020,
+      "type": "series",
+      "relationshipToLocation": "Daquise",
+      "userInterestStatus": "approved",
+      "finalSelectionStatus": "no_approved_scenes",
+      "scenes": []
+    },
+    {
+      "id": "CIN-D03-P01-11",
+      "originalTitle": "Killing Eve",
+      "year": 2018,
+      "type": "series",
+      "relationshipToLocation": "The Bentley Hotel",
+      "userInterestStatus": "approved",
+      "finalSelectionStatus": "no_approved_scenes",
+      "scenes": []
+    },
+    {
+      "id": "CIN-D03-P01-12",
+      "originalTitle": "Killing Eve",
+      "year": 2018,
+      "type": "series",
+      "relationshipToLocation": "Albert Hall Mansions",
+      "userInterestStatus": "approved",
+      "finalSelectionStatus": "no_approved_scenes",
+      "scenes": []
+    }
+  ],
+  "rejectedTitles": [
+    {
+      "id": "CIN-D03-P01-02",
+      "originalTitle": "Layer Cake",
+      "year": 2004,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-03",
+      "originalTitle": "The Bank Job",
+      "year": 2008,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-04",
+      "originalTitle": "A Fish Called Wanda",
+      "year": 1988,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-05",
+      "originalTitle": "An American Werewolf in London",
+      "year": 1981,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-06",
+      "originalTitle": "Tinker Tailor Soldier Spy",
+      "year": 2011,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-07",
+      "originalTitle": "The Parent Trap",
+      "year": 1998,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-08",
+      "originalTitle": "Who Dares Wins",
+      "year": 1982,
+      "type": "movie",
+      "userInterestStatus": "rejected"
+    }
+  ],
+  "rejectedScenes": [
+    {
+      "id": "CIN-D03-P01-01-S01",
+      "description": "Kingsman — Profesor Arnold",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-09-S02",
+      "description": "You — Apartamento de Kate",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-10-S01",
+      "description": "Ted Lasso — Restaurante",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-10-S02",
+      "description": "Ted Lasso — Adquisición",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-11-S01",
+      "description": "Killing Eve — Ámsterdam",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-11-S02",
+      "description": "Killing Eve — Reunión",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-11-S03",
+      "description": "Killing Eve — Rumanía",
+      "status": "rejected"
+    },
+    {
+      "id": "CIN-D03-P01-12-S01",
+      "description": "Killing Eve — Contador",
+      "status": "rejected"
+    }
+  ],
+  "legacyReferences": [
+    {
+      "title": "Kingsman: The Secret Service",
+      "year": 2014,
+      "location": "11 Stanhope Mews South",
+      "status": "previously_approved",
+      "preserveOriginalImages": true,
+      "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house"
+    }
+  ],
+  "pendingIssues": [
+    "Meg For It identifies 21 Cornwall Gardens as Kate's flat exterior, not exact position of walking shot; director supplies exact candidate address. Country & Town House identifies walking sequence on Cornwall Gardens, but exact frame match remains unverified.",
+    "Exact camera and subject GPS, bearing, timestamp and image B pending. A URL retained; identity of dynamic preview not certified.",
+    "Kingsman historical images preserved by reference; exact URLs not recovered in this closure."
+  ],
+  "pointApprovalStatus": "approved",
+  "technicalCertificationStatus": "pending",
+  "integrationStatus": "pending",
+  "counts": {
+    "titlesFound": 12,
+    "titlesApproved": 5,
+    "titlesRejected": 7,
+    "titlesWithSelectedNewReferences": 1,
+    "legacyReferencesPreserved": 1,
+    "scenesApproved": 1,
+    "scenesRejected": 8,
+    "imagesApproved": 0,
+    "exactImagePairsCertified": 0
+  }
+}
