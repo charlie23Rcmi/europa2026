@@ -1,0 +1,517 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "extra-d3-pdf-1",
+    "name": "Palacio de Westminster y Parlamento",
+    "visitType": "punto adicional; acceso no confirmado",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P24-01",
+      "title": "Elegancia frente al Parlamento",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Westminster Bridge",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado ligeramente en barandilla, una mano en bolsillo, sonrisa; fotógrafo 1x, persona a la derecha para destacar fachada.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P24-01-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.imperial.ac.uk/stories/my-imperial-story-jared/assets/IVXnoUNM9F/20211113_131442-3024x4032.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P24-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público, sujeto a restricciones y obras; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.imperial.ac.uk/stories/my-imperial-story-jared/assets/IVXnoUNM9F/20211113_131442-3024x4032.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+          "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+          "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P24-02",
+      "title": "Caballero británico",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Westminster Bridge, sector próximo al Palacio",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%2C%20sector%20pr%C3%B3ximo%20al%20Palacio%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo cerrado, postura firme y mirada directa; vertical 1x medio cuerpo con arquitectura gótica.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P24-02-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://img.watchcrunch.com/QcZ2SkplHfxh6mzO3yns_K1Iu5yrpg0BuTJfC9-AsAQ/w%3A2560/h%3A2560/rt%3Afill/g%3Ace%3A0%3A0/dpr%3A1/aW1nOi8vMjAyNC8xMi8yMy9iNTljOGIzNC0yYzg3LTQxNDQtYTg0NC1mZjc5YjI5MDc5OWEuanBn.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P24-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público, sujeto a restricciones y obras; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://img.watchcrunch.com/QcZ2SkplHfxh6mzO3yns_K1Iu5yrpg0BuTJfC9-AsAQ/w%3A2560/h%3A2560/rt%3Afill/g%3Ace%3A0%3A0/dpr%3A1/aW1nOi8vMjAyNC8xMi8yMy9iNTljOGIzNC0yYzg3LTQxNDQtYTg0NC1mZjc5YjI5MDc5OWEuanBn.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+          "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+          "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P24-03",
+      "title": "Retrato ejecutivo",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Westminster Bridge",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en barandilla y mirada seria; cámara 1x ligeramente diagonal.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P24-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://static.billygraham.org/cms-uploads/2026/1/UK_1920x1280_b72d88aa6b.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P24-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público, sujeto a restricciones y obras; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://static.billygraham.org/cms-uploads/2026/1/UK_1920x1280_b72d88aa6b.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+          "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+          "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P24-04",
+      "title": "Atardecer en Westminster",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Westminster Bridge",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, lentes oscuros, mirada lateral; vertical 1x aprovechando luz del atardecer.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P24-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://res-ins.pumpsoul.com/ins_image/1715272491359819396.jpg__op__resize%2Cm_mfit%2Cw_500%2Ch_500__op__format%2Cf_webp",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P24-04-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público, sujeto a restricciones y obras; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://res-ins.pumpsoul.com/ins_image/1715272491359819396.jpg__op__resize%2Cm_mfit%2Cw_500%2Ch_500__op__format%2Cf_webp"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+          "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+          "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P24-05",
+      "title": "Retrato en los jardines",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Entorno Victoria Tower Gardens, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Entorno%20Victoria%20Tower%20Gardens%2C%20ubicaci%C3%B3n%20exacta%20pendiente%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, sonrisa, postura relajada; vertical 1x cuerpo completo.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P24-05-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://c.ndtvimg.com/2026-02/oelg7gbs_new-income-tax-rules-2026-hra-claims-under-scrutiny-if-you-pay-rent-to-relatives_625x300_27_February_26.jpg?downsize=420%3A%2A",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P24-05-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público, sujeto a restricciones y obras; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://c.ndtvimg.com/2026-02/oelg7gbs_new-income-tax-rules-2026-hra-claims-under-scrutiny-if-you-pay-rent-to-relatives_625x300_27_February_26.jpg?downsize=420%3A%2A"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+          "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+          "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P24-06",
+      "title": "Paseo navideño entre hermanos",
+      "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
+      "subjectLocation": {
+        "name": "Albert Embankment",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Albert%20Embankment%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos caminando juntos con abrigos y gorros navideños, mirando ligeramente hacia un lado; tercera persona, horizontal 1x con Parlamento al fondo. Referencia mixta de 28 diciembre 2020 según investigación previa, por cotejar.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P24-06-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P24-06-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público, sujeto a restricciones y obras; respetar circulación peatonal",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+          "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+          "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+          "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "groupLogistics": {
+    "estimatedPhotoMinutes": [
+      15,
+      20
+    ],
+    "accuracy": "unverified_estimate"
+  },
+  "pendingIssues": [
+    "Posiciones exactas de persona y fotógrafo, trayecto, distancia y tiempo disponible pendientes.",
+    "Recuperación de imágenes exactas, correspondencia de ubicación y pose, autores y licencias pendientes de cotejo; no almacenar imágenes sin permiso.",
+    "06: enlace individual Getty pendiente. 05: ubicación exacta y afectación por restauración Victoria Tower pendientes de confirmar.",
+    "Comparar con Big Ben y Westminster Bridge para evitar duplicación; priorizar fachada completa."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
