@@ -9,49 +9,9 @@
   "point": {
     "inventoryId": "d4-1",
     "name": "Bridge of Sighs Oxford",
-    "researchStatus": "candidates_pending_approval"
+    "researchStatus": "reviewed_pending_verification"
   },
   "spots": [
-    {
-      "id": "PS-D04-P02-01",
-      "title": "Panorámica casual",
-      "subjectLocation": {
-        "name": "Hertford Bridge, New College Lane",
-        "latitude": null,
-        "longitude": null
-      },
-      "cameraLocation": {
-        "latitude": null,
-        "longitude": null,
-        "accuracy": "pending"
-      },
-      "personLocation": {
-        "latitude": null,
-        "longitude": null
-      },
-      "photography": {
-        "instructions": "Desde lado Catte Street hacia New College Lane; persona cerca de acera, manos en bolsillos; cámara 1x, encuadre amplio.",
-        "orientation": "square"
-      },
-      "images": {
-        "target": {
-          "id": "PS-D04-P02-01-A",
-          "sourcePageUrl": "https://www.sbs.ox.ac.uk/oxford-experience/blogs/kalpana-chauhan/my-journey-through-cybersecurity-business-leaders-programme",
-          "directUrl": "https://www.sbs.ox.ac.uk/sites/default/files/styles/col_xs_9_1x_1by1/public/shayan%20bridge%20of%20sighs.jpeg?h=d318f057&itok=JVTUBM-i",
-          "author": null,
-          "license": null,
-          "repositoryFile": null,
-          "retrievalStatus": "image_opened_visual_match",
-          "verifiedAt": "2026-12-05",
-          "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
-          "approvalStatus": "pending"
-        }
-      },
-      "userApproval": {
-        "status": "pending"
-      },
-      "integrationStatus": "pending"
-    },
     {
       "id": "PS-D04-P02-02",
       "title": "Señalando el puente",
@@ -84,11 +44,14 @@
           "retrievalStatus": "image_opened_visual_match",
           "verifiedAt": "2026-12-05",
           "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
-          "approvalStatus": "pending"
+          "approvalStatus": "approved"
         }
       },
       "userApproval": {
-        "status": "pending"
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director; filtro visual único."
       },
       "integrationStatus": "pending"
     },
@@ -124,11 +87,14 @@
           "retrievalStatus": "image_opened_visual_match",
           "verifiedAt": "2026-12-05",
           "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
-          "approvalStatus": "pending"
+          "approvalStatus": "approved"
         }
       },
       "userApproval": {
-        "status": "pending"
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director; filtro visual único."
       },
       "integrationStatus": "pending"
     }
@@ -138,6 +104,50 @@
     "No suitable Christmas or two-men reference verified in this search.",
     "Author, redistribution licence and portal load pending; no files copied."
   ],
-  "pointApprovalStatus": "pending",
-  "integrationStatus": "pending"
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending",
+  "rejectedSpots": [
+    {
+      "id": "PS-D04-P02-01",
+      "title": "Panorámica casual",
+      "subjectLocation": {
+        "name": "Hertford Bridge, New College Lane",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Desde lado Catte Street hacia New College Lane; persona cerca de acera, manos en bolsillos; cámara 1x, encuadre amplio.",
+        "orientation": "square"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P02-01-A",
+          "sourcePageUrl": "https://www.sbs.ox.ac.uk/oxford-experience/blogs/kalpana-chauhan/my-journey-through-cybersecurity-business-leaders-programme",
+          "directUrl": "https://www.sbs.ox.ac.uk/sites/default/files/styles/col_xs_9_1x_1by1/public/shayan%20bridge%20of%20sighs.jpeg?h=d318f057&itok=JVTUBM-i",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct URL opened as image and visually compared with indexed photograph; portal load not tested.",
+          "approvalStatus": "rejected"
+        }
+      },
+      "userApproval": {
+        "status": "rejected",
+        "decidedAt": "2026-12-05",
+        "comments": "Decisión explícita del director; filtro visual único."
+      },
+      "integrationStatus": "pending"
+    }
+  ]
 }
