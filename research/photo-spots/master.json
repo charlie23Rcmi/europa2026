@@ -853,6 +853,7 @@
     "replacementsApproved": 21,
     "visualCorrectionCompletedAt": "2026-12-04",
     "technicalAuditClosed": false,
-    "day04Authorized": false
+    "day04Authorized": true,
+    "day04AuthorizationNote": "Autorización expresa del director en conversación posterior al cierre visual CF01; auditoría técnica permanece abierta."
   }
 }
