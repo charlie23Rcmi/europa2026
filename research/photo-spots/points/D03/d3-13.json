@@ -1,0 +1,520 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-13",
+    "name": "Westminster Abbey",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P14-01",
+      "title": "Elegancia entre torres góticas",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal público cercano",
+      "subjectLocation": {
+        "name": "Fachada occidental Westminster Abbey",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Great%20West%20Door%20Westminster%20Abbey%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Una mano en bolsillo, teléfono en otra, mirada a torres; cámara bajo altura de pecho, hacia arriba.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P14-01-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": "AzmanJaka, Getty Images, octubre 2024 (atribución presentada, pendiente cotejo)",
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P14-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no posar en calzada ni depender de entrada",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+          "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+          "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P14-02",
+      "title": "Caminata cinematográfica",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal público cercano",
+      "subjectLocation": {
+        "name": "Fachada norte Westminster Abbey",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=North%20Green%20Westminster%20Abbey%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar sujetando correa de mochila, mirada lateral; vertical 1x con rosetón.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P14-02-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": "AzmanJaka, Getty Images, mayo 2022 (atribución presentada, pendiente cotejo)",
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P14-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no posar en calzada ni depender de entrada",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+          "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+          "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P14-03",
+      "title": "Caballero frente a la abadía",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal público cercano",
+      "subjectLocation": {
+        "name": "Fachada occidental Westminster Abbey",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Great%20West%20Door%20Westminster%20Abbey%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo, bufanda, manos en bolsillos, mirada directa; vertical cuerpo completo y torres desde acera segura.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P14-03-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://www.pelago.com/img/products/GB-United%20Kingdom/gorgeous-influencer-photography-experience-trip-in-london/7299f58e-f158-4f12-a2b9-fe6555c6b307_gorgeous-influencer-photography-experience-trip-in-london.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P14-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no posar en calzada ni depender de entrada",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.pelago.com/img/products/GB-United%20Kingdom/gorgeous-influencer-photography-experience-trip-in-london/7299f58e-f158-4f12-a2b9-fe6555c6b307_gorgeous-influencer-photography-experience-trip-in-london.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+          "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+          "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P14-04",
+      "title": "Retrato monumental",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal público cercano",
+      "subjectLocation": {
+        "name": "Fachada occidental Westminster Abbey",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Great%20West%20Door%20Westminster%20Abbey%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Postura frontal, brazos relajados, mirada directa; vertical 1x simétrico con torres.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P14-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://cdn.tripster.ru/thumbs2/759ce9d8-59ef-11ef-893b-0ae948a171db.1080x1440.jpeg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P14-04-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no posar en calzada ni depender de entrada",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://cdn.tripster.ru/thumbs2/759ce9d8-59ef-11ef-893b-0ae948a171db.1080x1440.jpeg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+          "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+          "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P14-05",
+      "title": "Explorador de Westminster",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal público cercano",
+      "subjectLocation": {
+        "name": "Exterior occidental Westminster Abbey",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Great%20West%20Door%20Westminster%20Abbey%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Sonrisa natural, mirada lateral, teléfono en mano; vertical 1x con arquitectura.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P14-05-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": "Getty Images (atribución presentada, pendiente cotejo)",
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P14-05-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no posar en calzada ni depender de entrada",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+          "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+          "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P14-06",
+      "title": "Navidad gótica",
+      "relationshipToItinerary": "Condicionado a parada panorámica y acceso peatonal público cercano",
+      "subjectLocation": {
+        "name": "Fachada norte Westminster Abbey",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=North%20Green%20Westminster%20Abbey%20London%20United%20Kingdom",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo cerrado, mirada lateral, árbol de fondo; vertical 1x con rosetón. Alternativa juntos.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P14-06-A",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved",
+          "referenceSpotId": "PS-D03-P14-02"
+        },
+        "realLocation": {
+          "id": "PS-D03-P14-06-B",
+          "sourcePageUrl": "https://x.com/wabbey/status/1870147033387999504",
+          "directUrl": "https://pbs.twimg.com/media/GfQYz8kXoCgfjPU.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Exterior público permitido; no posar en calzada ni depender de entrada",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Frío, viento y lluvia posibles; no pronóstico confirmado",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://pbs.twimg.com/media/GfQYz8kXoCgfjPU.jpg",
+          "https://x.com/wabbey/status/1870147033387999504"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+          "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+          "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+          "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "groupLogistics": {
+    "estimatedWalkingMeters": [
+      100,
+      250
+    ],
+    "estimatedPhotoMinutes": [
+      12,
+      18
+    ],
+    "walkingExcluded": true,
+    "accuracy": "unverified_estimate"
+  },
+  "pendingIssues": [
+    "Parada del autobús y tiempo disponible no confirmados; acceso exterior sujeto a restricciones.",
+    "Coordenadas exactas de persona y fotógrafo, distancias y orientación pendientes.",
+    "Referencias Getty sin enlace individual; recuperación exacta, autoría y licencia pendientes de cotejo. No almacenar imágenes sin permiso.",
+    "06 adapta pose de 02 y fotografía navideña de temporada anterior; instalación y encuadre 2026 pendientes de confirmar."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
