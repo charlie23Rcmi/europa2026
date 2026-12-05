@@ -533,15 +533,16 @@
       "day": 4,
       "name": "Windsor Castle",
       "document": "research/photo-spots/points/D04/d4-5.json",
-      "researchStatus": "reviewed_pending_user_validation",
+      "researchStatus": "reviewed_pending_verification",
       "pointApprovalStatus": "pending",
-      "opportunities": 1,
-      "approved": 0,
+      "opportunities": 3,
+      "approved": 2,
       "rejected": 0,
       "preselected": 1,
-      "pendingImageReverification": 0,
-      "pendingCameraCoordinates": 1,
-      "integrationStatus": "pending"
+      "pendingImageReverification": 2,
+      "pendingCameraCoordinates": 3,
+      "integrationStatus": "pending",
+      "pendingDirectUrl": 0
     },
     {
       "inventoryId": "d4-6",
@@ -596,15 +597,16 @@
       "day": 4,
       "name": "Plaza central de Windsor",
       "document": "research/photo-spots/points/D04/extra-d4-pdf-3.json",
-      "researchStatus": "reviewed_no_suitable_reference",
-      "pointApprovalStatus": "pending",
-      "opportunities": 0,
-      "approved": 0,
-      "rejected": 0,
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 6,
+      "approved": 3,
+      "rejected": 3,
       "preselected": 0,
-      "pendingImageReverification": 0,
-      "pendingCameraCoordinates": 0,
-      "integrationStatus": "pending"
+      "pendingImageReverification": 3,
+      "pendingCameraCoordinates": 3,
+      "integrationStatus": "pending",
+      "pendingDirectUrl": 1
     }
   ],
   "days": [
@@ -635,7 +637,7 @@
       "reviewedPoints": 10,
       "pendingPoints": 0,
       "fullyVerified": 0,
-      "secondReviewStatus": "reopened_lot_01_pending_audit"
+      "secondReviewStatus": "visual_review_pending_coordinator_audit"
     }
   ],
   "pendingIssues": [
@@ -1018,9 +1020,9 @@
     "reviewed": 41,
     "pendingInitialReview": 109,
     "fullyVerified": 0,
-    "opportunities": 177,
-    "approved": 161,
-    "rejected": 15,
+    "opportunities": 185,
+    "approved": 166,
+    "rejected": 18,
     "preselected": 1
   },
   "methodology": {
