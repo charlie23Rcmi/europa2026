@@ -9,9 +9,341 @@
   "point": {
     "inventoryId": "extra-d4-pdf-1",
     "name": "Centro histórico de Oxford",
-    "researchStatus": "reviewed_pending_user_validation"
+    "researchStatus": "reviewed_pending_verification"
   },
   "spots": [
+    {
+      "id": "PS-D04-P08-02",
+      "title": "Elegancia universitaria",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Oxford, ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Oxford%2C%20ubicaci%C3%B3n%20exacta%20pendiente"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo oscuro, sonrisa natural y arquitectura histórica.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-02-A",
+          "directUrl": "https://www.practicalethics.ox.ac.uk/sites/default/files/practicalethics/images/person/frank_uoi_photo_0.jpg",
+          "sourcePageUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "verifiedAt": null,
+          "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Condiciones y decoración de la fecha no certificadas."
+      },
+      "verification": {
+        "sources": [
+          "https://www.practicalethics.ox.ac.uk/sites/default/files/practicalethics/images/person/frank_uoi_photo_0.jpg"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Confirmar identidad de la imagen y URL directa, página original individual, ubicación exacta, acceso, licencia y carga en portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P08-03",
+      "title": "Recuerdo entre hermanos",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Centro histórico de Oxford, monumento exacto pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Centro%20hist%C3%B3rico%20de%20Oxford%2C%20monumento%20exacto%20pendiente"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar pose de dos viajeros de cuerpo completo con monumento reconocible.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-03-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.smileadventures.co.uk/oxford/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Condiciones y decoración de la fecha no certificadas."
+      },
+      "verification": {
+        "sources": [
+          "https://www.smileadventures.co.uk/oxford/"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Confirmar identidad de la imagen y URL directa, página original individual, ubicación exacta, acceso, licencia y carga en portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P08-05",
+      "title": "Selfie entre hermanos",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Radcliffe Square, Oxford (correspondencia pendiente)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Radcliffe%20Square%2C%20Oxford%20(correspondencia%20pendiente)"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos con lentes oscuros y sonrisa, cúpula detrás.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-05-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.bestpriceoxfordtours.com/products/dining-halls-in-oxford-university",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 1,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Condiciones y decoración de la fecha no certificadas."
+      },
+      "verification": {
+        "sources": [
+          "https://www.bestpriceoxfordtours.com/products/dining-halls-in-oxford-university"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Confirmar identidad de la imagen y URL directa, página original individual, ubicación exacta, acceso, licencia y carga en portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P08-06",
+      "title": "Postal de Navidad",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Broad Street, Oxford (ubicación y edición pendientes)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Broad%20Street%2C%20Oxford%20(ubicaci%C3%B3n%20y%20edici%C3%B3n%20pendientes)"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Posar juntos frente a árbol y luces; referencia de ambiente, no pose original.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-06-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.oxfordchristmasmarket.co.uk/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": null,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Condiciones y decoración de la fecha no certificadas."
+      },
+      "verification": {
+        "sources": [
+          "https://www.oxfordchristmasmarket.co.uk/"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Confirmar identidad de la imagen y URL directa, página original individual, ubicación exacta, acceso, licencia y carga en portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P08-07",
+      "title": "Paseo navideño británico",
+      "referenceType": "environment_reference",
+      "subjectLocation": {
+        "name": "Covered Market, Oxford",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Covered%20Market%2C%20Oxford"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar juntos bajo las luces; referencia de ambiente y encuadre, no pose original.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-07-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://gortscott.com/news/a-masterplan-for-oxfords-grade-ii-listed-covered-market",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
+          "approvalStatus": "approved"
+        }
+      },
+      "logistics": {
+        "photoMinutes": null,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Condiciones y decoración de la fecha no certificadas."
+      },
+      "verification": {
+        "sources": [
+          "https://gortscott.com/news/a-masterplan-for-oxfords-grade-ii-listed-covered-market"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Confirmar identidad de la imagen y URL directa, página original individual, ubicación exacta, acceso, licencia y carga en portal."
+        ]
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [
     {
       "id": "PS-D04-P08-01",
       "title": "Retrato universitario frente a Radcliffe Camera",
@@ -47,7 +379,7 @@
           "retrievalStatus": "image_opened_visual_match",
           "verifiedAt": "2026-12-05",
           "verificationEvidence": "Direct URL opened and matched indexed visual in this session; portal rendering not tested.",
-          "approvalStatus": "pending"
+          "approvalStatus": "rejected"
         }
       },
       "logistics": {
@@ -72,25 +404,97 @@
           "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
         ]
       },
-      "selectionStatus": "preselected_by_alfred",
+      "selectionStatus": "rejected_by_user",
       "userApproval": {
-        "status": "pending",
-        "comments": "Validación posterior en página del coordinador."
+        "status": "rejected",
+        "decidedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P08-04",
+      "title": "Camaradería navideña",
+      "referenceType": "pose_reference",
+      "subjectLocation": {
+        "name": "Mercado navideño de Oxford, caseta exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercado%20navide%C3%B1o%20de%20Oxford%2C%20caseta%20exacta%20pendiente"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hombres sonrientes con pulgares arriba; adaptar desde zona pública.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P08-04-A",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.dailyinfo.co.uk/feature/16006/oxford-christmas-market",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "verifiedAt": null,
+          "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
+          "approvalStatus": "rejected"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": null,
+        "entryCost": null,
+        "currency": "GBP",
+        "winterConditions": "Condiciones y decoración de la fecha no certificadas."
+      },
+      "verification": {
+        "sources": [
+          "https://www.dailyinfo.co.uk/feature/16006/oxford-christmas-market"
+        ],
+        "confidence": "pending",
+        "pendingIssues": [
+          "Confirmar identidad de la imagen y URL directa, página original individual, ubicación exacta, acceso, licencia y carga en portal."
+        ]
+      },
+      "userApproval": {
+        "status": "rejected",
+        "decidedAt": "2026-12-05",
+        "comments": "Decisión explícita del director: evaluación Centro histórico de Oxford."
       },
       "integrationStatus": "pending"
     }
   ],
-  "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
     "Referencia complementaria próxima a St Mary; no confundir biblioteca con iglesia.",
     "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
-    "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros."
+    "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros.",
+    "Cuatro de cinco nuevas referencias aprobadas carecen de URL directa; recuperar las imágenes exactas sin sustituir. PS-D04-P08-02 tiene URL directa pero página original individual pendiente. Las referencias 06 y 07 son de ambiente; no garantizan decoración o evento de diciembre de 2026."
   ],
   "researchSources": [
-    "https://oxfordvisit.com/places-to-see/places-to-see-oxford/parks-meadows/radcliffesquare/"
+    "https://oxfordvisit.com/places-to-see/places-to-see-oxford/parks-meadows/radcliffesquare/",
+    "https://www.practicalethics.ox.ac.uk/sites/default/files/practicalethics/images/person/frank_uoi_photo_0.jpg",
+    "https://www.smileadventures.co.uk/oxford/",
+    "https://www.dailyinfo.co.uk/feature/16006/oxford-christmas-market",
+    "https://www.bestpriceoxfordtours.com/products/dining-halls-in-oxford-university",
+    "https://www.oxfordchristmasmarket.co.uk/",
+    "https://gortscott.com/news/a-masterplan-for-oxfords-grade-ii-listed-covered-market"
   ],
   "selectionMode": "autonomous_preselection",
-  "pointApprovalStatus": "pending",
+  "pointApprovalStatus": "approved",
   "integrationStatus": "pending"
 }
