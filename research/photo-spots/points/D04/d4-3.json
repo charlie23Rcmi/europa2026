@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 4,
+  "date": "2026-12-23",
+  "country": "Reino Unido",
+  "city": "Oxford",
+  "point": {
+    "inventoryId": "d4-3",
+    "name": "Cornmarket Street Oxford",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Resultados de stock o transeúntes sin pose y localización inequívoca; no seleccionar."
+  ],
+  "researchSources": [
+    "https://www.oxfordlocal.org/places/streets/cornmarket-street/"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending"
+}
