@@ -462,6 +462,20 @@
       "pendingImageReverification": 0,
       "pendingCameraCoordinates": 0,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d4-1",
+      "day": 4,
+      "name": "Bridge of Sighs Oxford",
+      "document": "research/photo-spots/points/D04/d4-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "approved",
+      "opportunities": 3,
+      "approved": 2,
+      "rejected": 1,
+      "pendingImageReverification": 2,
+      "pendingCameraCoordinates": 2,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -489,8 +503,8 @@
       "day": 4,
       "status": "in_progress",
       "applicablePoints": 10,
-      "reviewedPoints": 1,
-      "pendingPoints": 9,
+      "reviewedPoints": 2,
+      "pendingPoints": 8,
       "fullyVerified": 0
     }
   ],
@@ -802,18 +816,26 @@
         "Hotel asignado y horario de salida pendientes; reutilización condicionada a tiempo disponible.",
         "Conservar pendientes técnicos y de recuperación de las referencias originales, incluida Corrección Fotográfica 01."
       ]
+    },
+    {
+      "inventoryId": "d4-1",
+      "issues": [
+        "Exact camera coordinates and tour time pending.",
+        "No suitable Christmas or two-men reference verified in this search.",
+        "Author, redistribution licence and portal load pending; no files copied."
+      ]
     }
   ],
   "summary": {
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 32,
-    "pendingInitialReview": 118,
+    "reviewed": 33,
+    "pendingInitialReview": 117,
     "fullyVerified": 0,
-    "opportunities": 152,
-    "approved": 140,
-    "rejected": 12
+    "opportunities": 155,
+    "approved": 142,
+    "rejected": 13
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
