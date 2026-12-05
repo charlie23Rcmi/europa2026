@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots",
+  "day": 3,
+  "date": "2026-12-22",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d3-5",
+    "name": "Harrods",
+    "visitType": "panorámica; parada no confirmada",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D03-P06-01",
+      "title": "Elegancia navideña",
+      "relationshipToItinerary": "Condicionado a parada panorámica Harrods y acceso efectivo",
+      "subjectLocation": {
+        "name": "Harrods — exterior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Harrods+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo cerrado, manos detrás, mirada lateral; fotógrafo desde acera segura, cámara ligeramente baja 1x.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P06-01-A",
+          "sourcePageUrl": "https://culted.com/fashion/loro-pianas-harrods-pop-up-you-know-we-head-down-with-thomas-meacock/",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P06-01-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            5,
+            8
+          ]
+        },
+        "access": "Descenso del autobús y acera segura",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío y lluvia posibles; iluminación navideña sujeta a horario",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://culted.com/fashion/loro-pianas-harrods-pop-up-you-know-we-head-down-with-thomas-meacock/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados.",
+          "Posiciones exactas de fotógrafo y sujetos, orientación y distancias peatonales pendientes de certificación.",
+          "01–03: páginas de referencia conservadas; URL directa exacta, autor, licencia y cotejo visual pendientes.",
+          "04: republicación Pinterest; publicación original, autor y licencia pendientes. Requiere tercera persona.",
+          "Decoración de años anteriores no garantiza mismo encuadre en 2026; comprobar campaña y luz efectiva el 22 de diciembre.",
+          "Referencias B pendientes; no almacenar imágenes sin permiso.",
+          "03: confirmar ubicación del árbol, acceso y tiempo requerido."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P06-02",
+      "title": "Estilo londinense",
+      "relationshipToItinerary": "Condicionado a parada panorámica Harrods y acceso efectivo",
+      "subjectLocation": {
+        "name": "Harrods — exterior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Harrods+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyado junto a entrada, manos en bolsillos, mirada lateral; fotógrafo a 2–3 m, vertical 1x.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P06-02-A",
+          "sourcePageUrl": "https://www.samsoe.com/en-US/our-space/stories/harrods",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P06-02-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            3,
+            5
+          ]
+        },
+        "access": "Descenso del autobús y acera segura",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío y lluvia posibles; iluminación navideña sujeta a horario",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.samsoe.com/en-US/our-space/stories/harrods"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados.",
+          "Posiciones exactas de fotógrafo y sujetos, orientación y distancias peatonales pendientes de certificación.",
+          "01–03: páginas de referencia conservadas; URL directa exacta, autor, licencia y cotejo visual pendientes.",
+          "04: republicación Pinterest; publicación original, autor y licencia pendientes. Requiere tercera persona.",
+          "Decoración de años anteriores no garantiza mismo encuadre en 2026; comprobar campaña y luz efectiva el 22 de diciembre.",
+          "Referencias B pendientes; no almacenar imágenes sin permiso.",
+          "03: confirmar ubicación del árbol, acceso y tiempo requerido."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P06-03",
+      "title": "Retrato frente al árbol navideño",
+      "relationshipToItinerary": "Condicionado a parada panorámica Harrods y acceso efectivo",
+      "subjectLocation": {
+        "name": "Harrods — ubicación exacta pendiente",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Harrods+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo completo, abrigo y sonrisa natural; fotógrafo enfrente incluyendo árbol y luces.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P06-03-A",
+          "sourcePageUrl": "https://www.twentyfirstcenturygent.com/2017/11/christmas-at-harrods-the-dolce-gabbana-takeover.html",
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "exact_direct_url_pending",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P06-03-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": null
+        },
+        "access": "Acceso y ubicación del árbol pendientes",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío y lluvia posibles; iluminación navideña sujeta a horario",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.twentyfirstcenturygent.com/2017/11/christmas-at-harrods-the-dolce-gabbana-takeover.html"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados.",
+          "Posiciones exactas de fotógrafo y sujetos, orientación y distancias peatonales pendientes de certificación.",
+          "01–03: páginas de referencia conservadas; URL directa exacta, autor, licencia y cotejo visual pendientes.",
+          "04: republicación Pinterest; publicación original, autor y licencia pendientes. Requiere tercera persona.",
+          "Decoración de años anteriores no garantiza mismo encuadre en 2026; comprobar campaña y luz efectiva el 22 de diciembre.",
+          "Referencias B pendientes; no almacenar imágenes sin permiso.",
+          "03: confirmar ubicación del árbol, acceso y tiempo requerido."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D03-P06-04",
+      "title": "Navidad entre hermanos",
+      "relationshipToItinerary": "Condicionado a parada panorámica Harrods y acceso efectivo",
+      "subjectLocation": {
+        "name": "Harrods — exterior",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Harrods+London",
+        "streetViewUrl": null
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos en acera segura frente a fachada iluminada; tercera persona toma foto, 1x, modo nocturno si necesario.",
+        "orientation": null,
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P06-04-A",
+          "sourcePageUrl": null,
+          "directUrl": "https://i.pinimg.com/736x/b0/34/1a/b0341ad6bb335a546de88cca0d3fe629.jpg",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending_reverification",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P06-04-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "estimates": {
+          "additionalMinutesRoundTripRange": [
+            5,
+            10
+          ]
+        },
+        "access": "Descenso del autobús y acera segura",
+        "entryCost": null,
+        "currency": null,
+        "winterConditions": "Frío y lluvia posibles; iluminación navideña sujeta a horario",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://i.pinimg.com/736x/b0/34/1a/b0341ad6bb335a546de88cca0d3fe629.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": null,
+        "pendingIssues": [
+          "Parada del autobús y tiempo disponible no confirmados.",
+          "Posiciones exactas de fotógrafo y sujetos, orientación y distancias peatonales pendientes de certificación.",
+          "01–03: páginas de referencia conservadas; URL directa exacta, autor, licencia y cotejo visual pendientes.",
+          "04: republicación Pinterest; publicación original, autor y licencia pendientes. Requiere tercera persona.",
+          "Decoración de años anteriores no garantiza mismo encuadre en 2026; comprobar campaña y luz efectiva el 22 de diciembre.",
+          "Referencias B pendientes; no almacenar imágenes sin permiso.",
+          "03: confirmar ubicación del árbol, acceso y tiempo requerido."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "decidedAt": "2026-12-04",
+        "comments": "Aprobación explícita en filtro único; no certificación técnica."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "pendingIssues": [
+    "Parada del autobús y tiempo disponible no confirmados.",
+    "Posiciones exactas de fotógrafo y sujetos, orientación y distancias peatonales pendientes de certificación.",
+    "01–03: páginas de referencia conservadas; URL directa exacta, autor, licencia y cotejo visual pendientes.",
+    "04: republicación Pinterest; publicación original, autor y licencia pendientes. Requiere tercera persona.",
+    "Decoración de años anteriores no garantiza mismo encuadre en 2026; comprobar campaña y luz efectiva el 22 de diciembre.",
+    "Referencias B pendientes; no almacenar imágenes sin permiso.",
+    "03: confirmar ubicación del árbol, acceso y tiempo requerido."
+  ],
+  "pointApprovalStatus": "approved",
+  "integrationStatus": "pending"
+}
