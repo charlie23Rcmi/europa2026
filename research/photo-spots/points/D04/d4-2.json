@@ -9,18 +9,69 @@
   "point": {
     "inventoryId": "d4-2",
     "name": "University Church of St Mary Oxford",
-    "researchStatus": "reviewed_no_suitable_reference"
+    "researchStatus": "reviewed_pending_verification"
   },
-  "spots": [],
+  "spots": [
+    {
+      "id": "PS-D04-P03-01",
+      "title": "Elegancia universitaria",
+      "subjectLocation": {
+        "name": "Radcliffe Camera y University Church of St Mary (iglesia secundaria)",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Retrato sentado sobre pretil de piedra elevado; acceso al punto exacto no confirmado, no asumir acceso público ni subir a muros.",
+        "orientation": "vertical"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P03-01-A",
+          "sourcePageUrl": "https://uk.linkedin.com/company/st-antony%27s-college",
+          "directUrl": "https://media.licdn.com/dms/image/v2/D4E22AQGcD3ro-aUUJA/feedshare-shrink_800/B4EZzRrtd6IEAc-/0/1773044425608?e=2147483647&t=m_nrVyk_I0tGyqfShBSWvItVnPSebKMn-yxvrh_P49Q&v=beta",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-05",
+          "verificationEvidence": "Direct image opened and inspected 2026-12-05; source page, exact camera position and portal load not certified.",
+          "approvalStatus": "approved"
+        }
+      },
+      "userApproval": {
+        "status": "approved",
+        "decidedAt": "2026-12-05",
+        "approvedAt": "2026-12-05",
+        "comments": "Explicit visual approval in second review, lot 01."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
   "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
-    "No se halló retrato masculino verificable con la iglesia como fondo; Radcliffe Camera es otro monumento y se registra en centro histórico."
+    "Second review remains open: only one approved reference; church secondary to Radcliffe Camera.",
+    "Exact elevated viewpoint, public access, camera coordinates, source page, license and portal load pending."
   ],
   "researchSources": [
     "https://www.cabinet.ox.ac.uk/south-porch-university-church-st-mary-virgin-oxford-1637-0"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
-  "integrationStatus": "pending"
+  "integrationStatus": "pending",
+  "secondReview": {
+    "lot": 1,
+    "date": "2026-12-05",
+    "status": "additional_research_required",
+    "newVisualApprovals": 1
+  }
 }
