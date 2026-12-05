@@ -380,13 +380,31 @@
       "images": {
         "target": {
           "id": "PS-D03-P14-05-A",
-          "sourcePageUrl": null,
-          "directUrl": null,
-          "author": "Getty Images (atribución presentada, pendiente cotejo)",
+          "sourcePageUrl": "https://uceap.universityofcalifornia.edu/programs/summer-at-queen-mary-london",
+          "directUrl": "https://uceap.universityofcalifornia.edu/sites/default/files/marketing-images/program-page-images/summer-at-queen-mary-gallery-2.jpg",
+          "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "exact_direct_url_pending",
-          "approvalStatus": "approved"
+          "retrievalStatus": "replacement_approved_technical_verification_pending",
+          "approvalStatus": "approved",
+          "originalReferenceBeforeCF01": {
+            "id": "PS-D03-P14-05-A",
+            "sourcePageUrl": null,
+            "directUrl": null,
+            "author": "Getty Images (atribución presentada, pendiente cotejo)",
+            "license": null,
+            "repositoryFile": null,
+            "retrievalStatus": "exact_direct_url_pending",
+            "approvalStatus": "approved"
+          },
+          "identityVerification": {
+            "status": "replacement_approved_by_user",
+            "date": "2026-12-04",
+            "method": "Explicit approval lote 08 corregido",
+            "technicalAvailability": "previously_reported_open_not_revalidated",
+            "portalLoad": "pending",
+            "note": "Original historical approval retained; source/URL as presented in prior turn. No independent revalidation in this turn."
+          }
         },
         "realLocation": {
           "id": "PS-D03-P14-05-B",
