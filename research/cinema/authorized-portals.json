@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "date": "2026-12-05",
-  "status": "thirteen_portals_authorized_eight_partial",
+  "status": "sixteen_portals_authorized_eleven_partial",
   "portals": [
     {
       "name": "Sceen It",
@@ -132,6 +132,60 @@
       },
       "featureScope": "provisional researcher classification based on prior tests; user approved portal partially, not individual features",
       "photoUse": "individual validation required"
+    },
+    {
+      "name": "SetJetters",
+      "url": "https://setjetters.com/",
+      "authorized": true,
+      "approval": "partial",
+      "role": "titles_filmStill",
+      "features": {
+        "titles": true,
+        "gps": false,
+        "filmStill": true,
+        "realPhoto": false,
+        "pair": false,
+        "timestamp": false,
+        "routes": false
+      },
+      "featureScope": "explicit user approval lot 03",
+      "photoUse": "authorized for discovery of A; individual URL, identity and availability verification required; not certification of actual coverage"
+    },
+    {
+      "name": "Where Was The Movie",
+      "url": "https://wherewasthemovie.com/",
+      "authorized": true,
+      "approval": "partial",
+      "role": "titles_gps_filmStill",
+      "features": {
+        "titles": true,
+        "gps": true,
+        "filmStill": true,
+        "realPhoto": false,
+        "pair": false,
+        "timestamp": false,
+        "routes": false
+      },
+      "featureScope": "explicit user approval lot 03",
+      "photoUse": "authorized for discovery of A; individual URL, identity and availability verification required; not certification of actual coverage"
+    },
+    {
+      "name": "CineTrotter",
+      "url": "https://cinetrotter.com/",
+      "authorized": true,
+      "approval": "partial",
+      "role": "titles_filmStill_timestamp",
+      "features": {
+        "titles": true,
+        "gps": false,
+        "filmStill": true,
+        "realPhoto": false,
+        "pair": false,
+        "timestamp": true,
+        "routes": false
+      },
+      "featureScope": "explicit user approval lot 03",
+      "photoUse": "authorized for discovery of A; individual URL, identity and availability verification required; not certification of actual coverage"
     }
   ],
   "userValidation": {
@@ -147,7 +201,7 @@
     "Portal rendering and reuse permissions remain separate checks.",
     "New locations remain blocked during correction 01."
   ],
-  "additionalPortals": "lot_03_pending",
+  "additionalPortals": "lot_03_evaluated",
   "evaluations": [
     {
       "lot": 1,
@@ -158,6 +212,27 @@
       "lot": 2,
       "decision": "all_three_partial",
       "note": "Explicit user text takes precedence over prior UI selection. Feature scope provisional."
+    },
+    {
+      "lot": 3,
+      "decision": "explicit_feature_approvals",
+      "features": {
+        "SetJetters": [
+          "titles",
+          "filmStill"
+        ],
+        "Where Was The Movie": [
+          "titles",
+          "gps",
+          "filmStill"
+        ],
+        "CineTrotter": [
+          "titles",
+          "filmStill",
+          "timestamp"
+        ]
+      },
+      "note": "Where Was The Movie and CineTrotter direct still availability not yet demonstrated; SetJetters test was composite screenshot."
     }
   ],
   "futureEvaluation": {
