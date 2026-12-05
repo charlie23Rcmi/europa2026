@@ -54,6 +54,26 @@
       "titlesRejected": 7,
       "scenesApproved": 0,
       "imagesApproved": 0
+    },
+    {
+      "inventoryId": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "file": "research/cinema/points/D03/d3-1.json",
+      "researchStatus": "closed_with_pending_verification",
+      "pointApprovalStatus": "approved",
+      "technicalCertificationStatus": "pending",
+      "integrationStatus": "pending",
+      "titlesFound": 11,
+      "titlesApproved": 2,
+      "titlesRejected": 9,
+      "titlesWithSelectedNewReferences": 1,
+      "legacyReferencesPreserved": 1,
+      "scenesApproved": 1,
+      "scenesRejected": 4,
+      "imagesApproved": 1,
+      "imagesRejected": 2,
+      "exactImagePairsCertified": 0
     }
   ],
   "days": [
@@ -65,6 +85,14 @@
       "pointsTechnicallyCertified": 0,
       "nextPoint": null,
       "pointsClosedNoSelection": 1
+    },
+    {
+      "day": 3,
+      "status": "in_progress",
+      "pointsApplicable": 28,
+      "pointsDocumented": 1,
+      "pointsTechnicallyCertified": 0,
+      "nextPoint": "d3-0"
     }
   ],
   "pendingIssues": [
@@ -75,6 +103,10 @@
     {
       "inventoryId": "hi-west",
       "description": "Three exact user-selected attachments fingerprinted; B01 public URL visually verified, A01/A02 public URLs and technical coordinates pending; no substitution."
+    },
+    {
+      "inventoryId": "d3-1",
+      "description": "Skyfall original only by user decision; no image B; exact historical camera position pending. No Time to Die legacy unchanged, photo 03 integration pending; historical image URLs not recovered."
     }
   ],
   "legacyReferences": [
@@ -96,19 +128,20 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "pointsDocumented": 3,
-    "pointsNotYetDocumented": 147,
+    "pointsDocumented": 4,
+    "pointsNotYetDocumented": 146,
     "pointsTechnicallyCertified": 0,
-    "titlesFound": 70,
-    "titlesApproved": 8,
-    "titlesRejected": 62,
-    "scenesApproved": 13,
-    "scenesRejected": 0,
-    "imagesApproved": 27,
+    "titlesFound": 81,
+    "titlesApproved": 10,
+    "titlesRejected": 71,
+    "scenesApproved": 14,
+    "scenesRejected": 4,
+    "imagesApproved": 28,
     "exactImagePairsCertified": 0,
     "scenesNotSelected": 1,
     "exactPublicImageUrlsVerifiedHiWest": 1,
-    "pointsClosedNoSelection": 1
+    "pointsClosedNoSelection": 1,
+    "imagesRejected": 2
   },
   "nextPoint": "d3-0"
 }
