@@ -539,10 +539,11 @@
       "approved": 2,
       "rejected": 0,
       "preselected": 1,
-      "pendingImageReverification": 2,
+      "pendingImageReverification": 1,
       "pendingCameraCoordinates": 3,
       "integrationStatus": "pending",
-      "pendingDirectUrl": 0
+      "pendingDirectUrl": 0,
+      "autonomousReviewDate": "2026-12-06"
     },
     {
       "inventoryId": "d4-6",
@@ -573,7 +574,8 @@
       "pendingImageReverification": 5,
       "pendingCameraCoordinates": 5,
       "integrationStatus": "pending",
-      "pendingDirectUrl": 4
+      "pendingDirectUrl": 4,
+      "autonomousReviewDate": "2026-12-06"
     },
     {
       "inventoryId": "extra-d4-pdf-2",
