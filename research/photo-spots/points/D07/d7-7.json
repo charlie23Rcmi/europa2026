@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-7",
+    "name": "Heineken Experience",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-HEI-01",
+      "title": "Dos viajeros frente a la antigua fábrica",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Stadhouderskade 78, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadhouderskade%2078%2C%20Amsterdam"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos juntos de pie, abrigo, sonrisa natural, rótulo visible; permanecer fuera de puertas y circulación. Adaptar grupo de tres.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-HEI-01-A",
+          "directUrl": "https://2.bp.blogspot.com/-RDaQy5EgH9s/UbSAeHW0CZI/AAAAAAAADP8/goUyPD4rxBE/s1600/16%2BHeineken%2BExperience%2B%281b%29.JPG",
+          "sourcePageUrl": "https://vivereviajar2012.blogspot.com/2013/06/amsterdam-heineken-experience.html",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta: tres hombres frente a entrada con número 78 y rótulo. Fecha impresa 17 junio 2012. Página del blog no accesible mediante herramienta; dirección actual corroborada por establecimiento.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público sujeto a parada, circulación y permiso cuando proceda.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://2.bp.blogspot.com/-RDaQy5EgH9s/UbSAeHW0CZI/AAAAAAAADP8/goUyPD4rxBE/s1600/16%2BHeineken%2BExperience%2B%281b%29.JPG",
+          "https://vivereviajar2012.blogspot.com/2013/06/amsterdam-heineken-experience.html",
+          "https://www.heinekenexperience.com/en/service-and-contact"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, licencia, fuente original individual y carga portal pendientes.",
+          "Referencia histórica: rótulo y carro de barriles pueden haber cambiado; no garantizar encuadre idéntico. No requiere visita interior."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Referencia histórica: rótulo y carro de barriles pueden haber cambiado; no garantizar encuadre idéntico. No requiere visita interior."
+  ],
+  "researchSources": [
+    "https://www.heinekenexperience.com/en/service-and-contact",
+    "https://vivereviajar2012.blogspot.com/2013/06/amsterdam-heineken-experience.html"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
