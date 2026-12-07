@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Alemania",
+  "city": "Frankfurt",
+  "point": {
+    "inventoryId": "d8-4",
+    "name": "Römerberg Frankfurt",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D08-ROM-01",
+      "title": "Selfie masculina con casas entramadas",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Römerberg, Frankfurt am Main, Germany",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=R%C3%B6merberg%2C%20Frankfurt%20am%20Main%2C%20Germany"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Selfie a altura de ojos, abrigo y casas entramadas protagonistas; repetir individualmente o con ambos hermanos juntos.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D08-ROM-01-A",
+          "directUrl": "https://media.licdn.com/dms/image/v2/D4D22AQEUcng1fo3hXw/feedshare-shrink_800/B4DZ0KnVjOIYAg-/0/1773999583166?e=2147483647&t=r0bMmE5blBYnpe7TqJVmzQEDgxe3uIruHPKgGkOE9vc&v=beta",
+          "sourcePageUrl": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7440693551950209024/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta e inspeccionada: hombre solo y fachadas reconocibles de Römerberg; publicación indexada, apertura independiente pendiente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Espacio público condicionado a tiempo disponible y condiciones invernales.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://media.licdn.com/dms/image/v2/D4D22AQEUcng1fo3hXw/feedshare-shrink_800/B4DZ0KnVjOIYAg-/0/1773999583166?e=2147483647&t=r0bMmE5blBYnpe7TqJVmzQEDgxe3uIruHPKgGkOE9vc&v=beta",
+          "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7440693551950209024/",
+          "https://frankfurtly.de/en/roemerberg-frankfurt/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancia, licencia y carga portal pendientes.",
+          "URL de red social puede caducar; GPS exacto y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "URL de red social puede caducar; GPS exacto y carga portal pendientes."
+  ],
+  "researchSources": [
+    "https://frankfurtly.de/en/roemerberg-frankfurt/",
+    "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7440693551950209024/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
