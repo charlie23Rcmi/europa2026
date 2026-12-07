@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Alemania",
+  "city": "Frankfurt",
+  "point": {
+    "inventoryId": "messe",
+    "name": "Frankfurt Messe affiliated by Meliá",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Galería oficial de hotel exacto muestra interiores sin referencia masculina adecuada. No confundir con Meliá Frankfurt City; asignación pendiente."
+  ],
+  "researchSources": [
+    "https://www.melia.com/en/hotels/germany/frankfurt/hotel-frankfurt-messe-by-melia/gallery"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
