@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-4",
+    "name": "Atomium",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No promover candidata hasta abrir imagen individual; parada exterior no garantizada."
+  ],
+  "researchSources": [
+    "https://www.theworldmappers.com/post/map-city-bruxelles"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Dos hermanos frente al Atomium",
+      "candidateUrl": "https://static.wixstatic.com/media/7754d3_d1b3e7c0bbb84d9293b1e15664cafbf4~mv2.jpg/v1/fill/w_2500%2Ch_1719%2Cal_c/7754d3_d1b3e7c0bbb84d9293b1e15664cafbf4~mv2.jpg",
+      "sourcePageUrl": "https://www.theworldmappers.com/post/map-city-bruxelles",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Ambos de pie con brazos cruzados, mirándose y sonriendo; Atomium centrado detrás. Adaptar ropa de verano a abrigos.",
+      "evidence": "Imagen indexada visible; apertura de URL base falló. Posición exacta pendiente."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1
+  }
+}
