@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 9,
+  "date": "2026-12-28",
+  "country": "Francia",
+  "city": "Verdún",
+  "point": {
+    "inventoryId": "d9-1",
+    "name": "Verdún región",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Itinerario indica paso por región, no parada. No se realizó búsqueda de retratos de memoriales ni se propone desvío."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
