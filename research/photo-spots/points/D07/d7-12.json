@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-12",
+    "name": "Museo Marítimo Ámsterdam",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Itinerario contempla exterior; no se selecciona referencia del muelle hasta confirmar acceso e imagen directa. No duplicar en futura locación Réplica del galeón Amsterdam."
+  ],
+  "researchSources": [
+    "https://www.hetscheepvaartmuseum.com/visit",
+    "https://www.hetscheepvaartmuseum.com/whats-on/the-ships/east-indiaman-amsterdam",
+    "https://www.hetscheepvaartmuseum.com/visit/faq",
+    "https://www.hetscheepvaartmuseum.com/visit/address-and-route"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Caminata cinematográfica junto a la réplica Amsterdam",
+      "candidateUrl": "https://www.hetscheepvaartmuseum.com/sites/default/files/2024-02/20240130_HSM_011_1373.jpg",
+      "sourcePageUrl": "https://www.hetscheepvaartmuseum.com/over-ons/nieuws/VOC-schip_onderhoud",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Adaptar fotografía de adulto y niño caminando de espaldas a dos hermanos con abrigos, barco y mástiles detrás; solo desde zona autorizada.",
+      "evidence": "Imagen indexada visible; apertura directa devolvió error de herramienta. Fotografía en muelle del museo; no confirmar acceso gratuito ni parada. La visita al barco requiere entrada."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1
+  }
+}
