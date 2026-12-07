@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Francia",
+  "city": "Coquelles",
+  "point": {
+    "inventoryId": "d5-2",
+    "name": "Coquelles Eurotunnel",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Sin parada de llegada confirmada; no se encontró pose replicable con ubicación exacta. No sugerir bajar del autocar fuera de zonas autorizadas."
+  ],
+  "researchSources": [
+    "https://www.leshuttle.com/uk-en/our-terminals/calais-terminal/terminal-map-and-amenities",
+    "https://www.leshuttle.com/uk-en/travelling-with-us/before-you-go/on-the-day"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "authorization": "Director 2026-12-06; no individual approval required; preserve technical gates"
+  }
+}
