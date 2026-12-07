@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Reino Unido",
+  "city": "Folkestone",
+  "point": {
+    "inventoryId": "d5-1",
+    "name": "Folkestone Eurotunnel",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Imagen de grupo junto a Flexiplus no seleccionada: acceso de grupo de autocar no confirmado. Fotos de pasajeros en coche no replicables en autocar; no usar vías ni zonas de control."
+  ],
+  "researchSources": [
+    "https://www.leshuttle.com/uk-en/our-terminals/folkestone-terminal",
+    "https://www.leshuttle.com/uk-en/travelling-with-us/before-you-go/on-the-day",
+    "https://www.leshuttle.com/uk-en/trade/coach-operators/advance-passenger-information-%28api%29",
+    "https://www.leshuttle.com/nl-nl/onze-terminal/terminal-in-folkestone/flexiplus-lounge-folkestone"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "authorization": "Director 2026-12-06; no individual approval required; preserve technical gates"
+  }
+}
