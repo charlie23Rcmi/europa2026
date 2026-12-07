@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 12,
+  "date": "2026-12-31",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d12-3",
+    "name": "Heathrow",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "lhr",
+      "document": "research/photo-spots/points/D02/lhr.json",
+      "condition": "Solo referencias históricas aprobadas compatibles con filtro masculino estricto y acceso efectivo; no duplicar catálogo."
+    }
+  ],
+  "pendingIssues": [
+    "Escala prevista 7 h 55 min; priorizar equipaje, controles y embarque. Reutilizar únicamente referencias históricas compatibles con filtro masculino y terminal autorizada, sin alterar aprobaciones del día 02. No se certifica acceso ni se propone salir del aeropuerto."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
