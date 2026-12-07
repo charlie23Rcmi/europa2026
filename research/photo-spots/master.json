@@ -1567,7 +1567,7 @@
         "newSelections": 12,
         "conditionalHotelPoints": 1,
         "status": "completed_with_technical_pending",
-        "handoff": "pending_coordinator_audit"
+        "handoff": "coordinator_approved_filtered_portal_review"
       }
     },
     {
@@ -1582,7 +1582,7 @@
         "block": 5,
         "newSelections": 14,
         "unverifiedCandidates": 5,
-        "handoff": "deferred_until_60_percent",
+        "handoff": "coordinator_approved_filtered_portal_review",
         "status": "completed_with_technical_pending"
       }
     },
@@ -1598,7 +1598,7 @@
         "block": 3,
         "newSelections": 7,
         "unverifiedCandidates": 3,
-        "handoff": "60_percent_milestone_pending_coordinator_audit"
+        "handoff": "coordinator_approved_filtered_portal_review"
       }
     }
   ],
@@ -2041,8 +2041,33 @@
     "scopeReviewed": 49,
     "scopeSelections": 33,
     "scopeCandidates": 13,
-    "status": "pending_coordinator_audit",
+    "status": "coordinator_approved_documentary_technical_pending",
     "day7Remaining": 7,
-    "day4PendingDirectUrls": 11
+    "day4PendingDirectUrls": 11,
+    "coordinatorAudit": {
+      "date": "2026-12-07",
+      "deliveryCommit": "73ef9c15c94489d7dff87b0f1dd071a51f3bddde",
+      "status": "documentary_approved_filtered_portal_review",
+      "coverageVerified": 90,
+      "applicable": 150,
+      "scopeDocumentsRead": 49,
+      "scopeSelectionsWithDirectUrl": 33,
+      "scopeSelectionsWithSourcePage": 33,
+      "scopeCandidatesExcluded": 13,
+      "scopeNewApproved": 0,
+      "day4PendingDirectUrls": 11,
+      "day7Remaining": 7,
+      "portalVersion": "V0.7.54m",
+      "portalDeploymentOfDelivery": "success",
+      "portalWorkflowRun": "47817186481",
+      "notes": [
+        "Compared delivery master to previous coordinator audit 8213e0f: all master point records through day 04 unchanged.",
+        "Read all 49 new point documents at delivery commit. IDs and per-day selections/candidates match inventory and master; no repeated exact URLs within new block observed.",
+        "All 33 new selections are pending user approval, have direct URLs and source pages, and researcher reports visual match. Coordinator did not independently open all 33 images or certify actual browser rendering, exact geographic positions, licensing, distances or access.",
+        "Portal currently dynamically includes approved and pending spots and excludes candidate-only records, rejected spots, missing/failed images and URL duplicates; pixel duplicate check conditional on browser CORS.",
+        "Preserve 11 historical missing URLs day 04 and all historical decisions. Do not force photos at transit or memorial sites; check hotel dependency, winter access, and actual stops.",
+        "Authorized next seven day 07 points; technical verification remains open."
+      ]
+    }
   }
 }
