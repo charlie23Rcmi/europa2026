@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-8",
+    "name": "Manneken Pis",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-MAN-01",
+      "title": "Selfie frente a Manneken Pis",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Rue de l'Étuve / Rue du Chêne, Brussels, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Rue%20de%20l'%C3%89tuve%20%2F%20Rue%20du%20Ch%C3%AAne%2C%20Brussels%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar selfie de tres amigas a dos hermanos; hombros juntos, teléfono ligeramente elevado y estatua visible sobre la reja. Permanecer fuera de la reja.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-MAN-01-A",
+          "directUrl": "https://www.visit.brussels/content/dam/visitbrussels/images/b2c/plan-your-trip/trois-jours-bruxelles-entre-amis/Manneken-Pis-42000--c-visit.brussels-Antoine_Rassart.jpg",
+          "sourcePageUrl": "https://www.visit.brussels/en/visitors/plan-your-trip/itineraries",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta: tres viajeras ante la fuente correcta; fuente turística oficial.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Sujeto a recorrido, afluencia y acceso permitido.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.visit.brussels/content/dam/visitbrussels/images/b2c/plan-your-trip/trois-jours-bruxelles-entre-amis/Manneken-Pis-42000--c-visit.brussels-Antoine_Rassart.jpg",
+          "https://www.visit.brussels/en/visitors/plan-your-trip/itineraries",
+          "https://www.brussels.be/manneken-pis"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada, sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No confundir con Jeanneke Pis; se descartó un resultado erróneamente etiquetado. Vestuario de estatua el 25 pendiente."
+  ],
+  "researchSources": [
+    "https://www.brussels.be/manneken-pis",
+    "https://www.visit.brussels/en/visitors/plan-your-trip/itineraries",
+    "https://sbsem.ulb.be/international/incoming-students"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Selfie masculina informal",
+      "candidateUrl": "https://sbsem.ulb.be/medias/photo/silvia_1551451729772-jpg_crop?ID_FICHE=18938",
+      "sourcePageUrl": "https://sbsem.ulb.be/international/incoming-students",
+      "status": "indexed_visual_inspected_direct_access_error"
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 1
+  }
+}
