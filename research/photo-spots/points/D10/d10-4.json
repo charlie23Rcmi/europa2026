@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d10-4",
+    "name": "Saint Germain des Prés",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D10-SGP-01",
+      "title": "Retrato frente al café literario",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Les Deux Magots, Saint-Germain-des-Prés, Paris, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Les%20Deux%20Magots%2C%20Saint-Germain-des-Pr%C3%A9s%2C%20Paris%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio frontal con abrigo, sonrisa natural y rótulo dorado del café visible. Desde espacio público sin bloquear entrada.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D10-SGP-01-A",
+          "directUrl": "https://actualitte.com/uploads/images/drieu-la-rochelle-et-colette-jeramec-l-histoire-d-un-couple-impossible-6abfe84dd741b072428866.png",
+          "sourcePageUrl": "https://actualitte.com/article/134354/interviews/drieu-la-rochelle-et-colette-jeramec-l-histoire-d-un-couple-impossible",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa y artículo abiertos: retrato de un hombre solo, rótulo Les Deux Magots inequívoco. Clientes incidentales al fondo.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada, circulación y clima.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://actualitte.com/uploads/images/drieu-la-rochelle-et-colette-jeramec-l-histoire-d-un-couple-impossible-6abfe84dd741b072428866.png",
+          "https://actualitte.com/article/134354/interviews/drieu-la-rochelle-et-colette-jeramec-l-histoire-d-un-couple-impossible"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancia, licencia, paradas y carga portal pendientes.",
+          "No requiere consumo si se realiza desde espacio público."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No requiere consumo si se realiza desde espacio público."
+  ],
+  "researchSources": [
+    "https://actualitte.com/article/134354/interviews/drieu-la-rochelle-et-colette-jeramec-l-histoire-d-un-couple-impossible"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
