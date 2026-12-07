@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "opt-11-1",
+    "name": "Sacré-Cœur París",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D11-SAC-01",
+      "title": "Retrato monumental mirando de perfil",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Parvis du Sacré-Cœur, Montmartre, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Parvis%20du%20Sacr%C3%A9-C%C5%93ur%2C%20Montmartre%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio lateral con abrigo, cámara ligeramente baja; cúpulas y estatuas dominantes. No bloquear escaleras.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D11-SAC-01-A",
+          "directUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2023/07/20230726_Instagram-Paris_JWaller-3.jpg",
+          "sourcePageUrl": "https://thepointsguy.com/travel/best-places-to-take-instagram-photos-paris/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta en herramienta web y examinada: sujeto masculino individual, monumento o entorno descrito visible. Fuente localizada por índice de imágenes; ubicación precisa y licencia pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a entrada, recorrido, clima y circulación.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://runway-media-production.global.ssl.fastly.net/us/originals/2023/07/20230726_Instagram-Paris_JWaller-3.jpg",
+          "https://thepointsguy.com/travel/best-places-to-take-instagram-photos-paris/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia y carga portal pendientes.",
+          "Exterior; excursión opcional, acceso y posición exacta pendientes. Fuente indexada, apertura independiente pendiente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Exterior; excursión opcional, acceso y posición exacta pendientes. Fuente indexada, apertura independiente pendiente."
+  ],
+  "researchSources": [
+    "https://thepointsguy.com/travel/best-places-to-take-instagram-photos-paris/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
