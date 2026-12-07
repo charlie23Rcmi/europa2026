@@ -145,17 +145,86 @@
         "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D05-DIJ-03",
+      "title": "Retrato de invierno junto a Dijver",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "De Dijver Park",
+        "address": "De Dijver Park, Brugge, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=De%20Dijver%20Park%2C%20Brugge%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo largo, cuerpo entero, sonrisa o mirada lateral. Fotógrafo en sendero, persona alejada del borde sin protección; canal y edificios detrás. Adaptar retrato femenino.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-DIJ-03-A",
+          "directUrl": "https://www.kirstiewilltravel.com/wp-content/uploads/2025/08/dijver-park-bruges-autumn-768x1024.jpg",
+          "sourcePageUrl": "https://www.kirstiewilltravel.com/best-instagram-spots-in-bruges/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen abierta desde enlace 28 del artículo original; el pie identifica De Dijver Park, con viajera de abrigo junto al canal. Imagen de otoño, no navideña.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Espacio público; sujeto al recorrido, clima y afluencia. Mantener distancia del agua y no bloquear paso.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.kirstiewilltravel.com/best-instagram-spots-in-bruges/",
+          "https://www.kirstiewilltravel.com/wp-content/uploads/2025/08/dijver-park-bruges-autumn-768x1024.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia y carga portal pendientes; vegetación de diciembre puede diferir de la imagen."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; adaptación de pose, no aprobación individual."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
     "Tiempo de parada, posición exacta y carga portal pendientes. No replicar poses sobre parapetos.",
-    "Ambas referencias corresponden al mirador Rozenhoedkaai próximo a Dijver, no al tramo exacto del canal. No duplicar en Canales y puentes."
+    "Ambas referencias corresponden al mirador Rozenhoedkaai próximo a Dijver, no al tramo exacto del canal. No duplicar en Canales y puentes.",
+    "P03 corresponde a De Dijver Park, distinto de las dos referencias previas de Rozenhoedkaai; conservar margen seguro del agua."
   ],
   "researchSources": [
     "https://yogictravel.in/2023/05/12/first-taste-of-bruges-belgium-netherlands-family-trip-part-1/",
-    "https://www.visitbruges.be/nl/wat-te-doen/cultuur-en-erfgoed/rozenhoedkaai"
+    "https://www.visitbruges.be/nl/wat-te-doen/cultuur-en-erfgoed/rozenhoedkaai",
+    "https://www.kirstiewilltravel.com/best-instagram-spots-in-bruges/"
   ],
   "researchCandidates": [],
   "selectionMode": "autonomous_preselection",
@@ -163,7 +232,7 @@
   "integrationStatus": "pending",
   "autonomousReview": {
     "date": "2026-12-06",
-    "newSelections": 2,
+    "newSelections": 3,
     "unverifiedCandidates": 0
   }
 }
