@@ -47,7 +47,12 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastSourceCheck": {
+            "date": "2026-12-06",
+            "status": "source_opened_identity_unconfirmed",
+            "note": "No se certificó identidad de fotografía original ni URL directa; conservar aprobación."
+          }
         }
       },
       "logistics": {
@@ -112,7 +117,12 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastSourceCheck": {
+            "date": "2026-12-06",
+            "status": "tool_access_error",
+            "note": "No se certificó identidad de fotografía original ni URL directa; conservar aprobación."
+          }
         }
       },
       "logistics": {
@@ -177,7 +187,12 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastSourceCheck": {
+            "date": "2026-12-06",
+            "status": "source_opened_identity_unconfirmed",
+            "note": "No se certificó identidad de fotografía original ni URL directa; conservar aprobación."
+          }
         }
       },
       "logistics": {
@@ -307,7 +322,12 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastSourceCheck": {
+            "date": "2026-12-06",
+            "status": "source_opened_identity_unconfirmed",
+            "note": "No se certificó identidad de fotografía original ni URL directa; conservar aprobación."
+          }
         }
       },
       "logistics": {
@@ -372,7 +392,12 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Aprobación visual explícita en conversación; identidad técnica y apertura directa no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastSourceCheck": {
+            "date": "2026-12-06",
+            "status": "tool_access_error",
+            "note": "No se certificó identidad de fotografía original ni URL directa; conservar aprobación."
+          }
         }
       },
       "logistics": {
@@ -413,7 +438,8 @@
   ],
   "pendingIssues": [
     "Church Street ya registrado con vista al castillo; reutilizar sin duplicar.",
-    "Cinco referencias aprobadas sin URL directa registrada; recuperar imágenes exactas, no sustituir. La sexta URL no está certificada. No garantizar decoración de 2026."
+    "Cinco referencias aprobadas sin URL directa registrada; recuperar imágenes exactas, no sustituir. La sexta URL no está certificada. No garantizar decoración de 2026.",
+    "Revisión autónoma final: fuentes Walking Tours, Airial Peascod Street y Macdonald Hotels accesibles, sin identificación inequívoca de originales; Windsor Carriages y Windsor English no accesibles mediante herramienta. Cinco URLs siguen pendientes; P09-04 no se revalidó en esta revisión."
   ],
   "researchSources": [
     "https://www.windsor.gov.uk/visitor-information/history-of-windsor",
@@ -426,5 +452,12 @@
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "approved",
-  "integrationStatus": "pending"
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "sourcePagesOpened": 3,
+    "sourceAccessErrors": 2,
+    "certifiedRecoveries": 0
+  }
 }
