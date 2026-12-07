@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "extra-d6-pdf-2",
+    "name": "Casas de los gremios",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-GRE-01",
+      "title": "Selfie de invierno con fachadas doradas",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Grand Place, fachadas gremiales, Brussels, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grand%20Place%2C%20fachadas%20gremiales%2C%20Brussels%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos con chaquetas, hombro con hombro, sonrisa natural; teléfono a altura de ojos, incluir fachadas doradas detrás.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-GRE-01-A",
+          "directUrl": "https://twogayexpats.com/wp-content/uploads/2025/01/two-gay-expats-gay-brussels-la-grand-place-andy-and-trai.jpg",
+          "sourcePageUrl": "https://twogayexpats.com/gay-brussels",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta: dos viajeros de abrigo frente a casas gremiales reconocibles.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Sujeto a recorrido, afluencia y acceso permitido.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://twogayexpats.com/wp-content/uploads/2025/01/two-gay-expats-gay-brussels-la-grand-place-andy-and-trai.jpg",
+          "https://twogayexpats.com/gay-brussels"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada, sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Punto exacto de cámara pendiente."
+  ],
+  "researchSources": [
+    "https://twogayexpats.com/gay-brussels"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
