@@ -2498,6 +2498,78 @@
       "researchCandidates": 0,
       "reusedReferences": 0,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d12-0",
+      "day": 12,
+      "name": "París",
+      "document": "research/photo-spots/points/D12/d12-0.json",
+      "researchStatus": "reviewed_reuse_existing",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 0,
+      "reusedReferences": 1,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d12-1",
+      "day": 12,
+      "name": "Aeropuerto Charles de Gaulle",
+      "document": "research/photo-spots/points/D12/d12-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 1,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d12-2",
+      "day": 12,
+      "name": "Aeropuerto Ginebra",
+      "document": "research/photo-spots/points/D12/d12-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 1,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d12-3",
+      "day": 12,
+      "name": "Heathrow",
+      "document": "research/photo-spots/points/D12/d12-3.json",
+      "researchStatus": "reviewed_reuse_existing",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 0,
+      "reusedReferences": 1,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -2672,6 +2744,22 @@
         "newSelections": 6,
         "unverifiedCandidates": 1,
         "handoff": "deferred_until_100_percent"
+      }
+    },
+    {
+      "day": 12,
+      "status": "reviewed_pending_verification",
+      "applicablePoints": 4,
+      "reviewedPoints": 4,
+      "pendingPoints": 0,
+      "fullyVerified": 0,
+      "autonomousReview": {
+        "date": "2026-12-07",
+        "block": 1,
+        "status": "completed_with_technical_pending",
+        "newSelections": 0,
+        "unverifiedCandidates": 2,
+        "handoff": "pending_coordinator_final_audit"
       }
     }
   ],
@@ -3052,8 +3140,8 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 146,
-    "pendingInitialReview": 4,
+    "reviewed": 150,
+    "pendingInitialReview": 0,
     "fullyVerified": 0,
     "opportunities": 256,
     "approved": 166,
@@ -3148,6 +3236,21 @@
     "goalReviewed": 150,
     "goalPercent": 100,
     "profile": "Hombres solos o grupos masculinos fraternales documentados; excluir poses románticas y mujeres posando. No inferir relación por apariencia; conservar decisiones previas.",
-    "audit": "deferred_until_100_percent"
+    "audit": "deferred_until_100_percent",
+    "status": "coverage_complete_pending_final_audit"
+  },
+  "milestone100": {
+    "date": "2026-12-07",
+    "coverageReviewed": 150,
+    "coverageApplicable": 150,
+    "coveragePercent": 100,
+    "scopeDocuments": 60,
+    "scopeSelections": 35,
+    "scopeCandidates": 11,
+    "excluded": 7,
+    "status": "pending_coordinator_final_audit",
+    "inventoryUniqueIdsVerified": true,
+    "technicalCertification": "pending",
+    "previousAuditCommit": "36e1398f6154b0689f790d4a578aacb70b94f77a"
   }
 }
