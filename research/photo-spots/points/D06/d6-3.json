@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-3",
+    "name": "Parlamento Europeo Bruselas",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No asumir que el marco de 2021 permanece instalado; no seleccionar hasta recuperar URL y confirmar viabilidad exterior en Navidad."
+  ],
+  "researchSources": [
+    "https://www.europarl.europa.eu/topics/en/article/20210628STO07261/the-european-parliament-is-open-for-visitors",
+    "https://www.visit.brussels/en/visitors/plan-your-trip/the-european-quarter-brussels-cosmopolitan-and-cultural-district"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Selfie de dos viajeros frente al Parlamento",
+      "candidateUrl": "https://www.europarl.europa.eu/resources/library/images/20210702PHT07608/20210702PHT07608_original.jpg",
+      "sourcePageUrl": "https://www.europarl.europa.eu/topics/en/article/20210628STO07261/the-european-parliament-is-open-for-visitors",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Dos personas hombro con hombro dentro del marco azul y amarillo, fachada detrás. Marco de 2021 no confirmado para 2026.",
+      "evidence": "Imagen indexada visible; URL directa y página original devuelven verificación JavaScript antirrobot. No certificar como enlace roto."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "unverifiedCandidates": 1
+  }
+}
