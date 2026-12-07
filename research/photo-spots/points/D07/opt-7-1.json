@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Volendam",
+  "point": {
+    "inventoryId": "opt-7-1",
+    "name": "Volendam Países Bajos",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-VOL-01",
+      "title": "Retrato masculino en el puerto",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Haven, Volendam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Haven%2C%20Volendam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, codo apoyado en poste, abrigo y barcos detrás; adaptar desde paseo público si muelle restringido.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-VOL-01-A",
+          "directUrl": "https://images0.persgroep.net/rcs/Va-h2DmCVPlgujTg2L8b5QpJCts/diocontent/233598289/_fitwidth/694/?appId=21791a8992982cd8da851550a453bd7f&quality=0.8",
+          "sourcePageUrl": "https://www.ad.nl/nederlands-voetbal/fc-volendam-vertrouwt-op-benjamin-van-de-eredivisie-leeftijd-maakt-helemaal-niets-uit~aa5b56bf/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen abierta; fuente indexada, página bloqueada. Puerto exacto y muelle pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a recorrido, acceso público autorizado y clima; no asumir ingreso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://images0.persgroep.net/rcs/Va-h2DmCVPlgujTg2L8b5QpJCts/diocontent/233598289/_fitwidth/694/?appId=21791a8992982cd8da851550a453bd7f&quality=0.8",
+          "https://www.ad.nl/nederlands-voetbal/fc-volendam-vertrouwt-op-benjamin-van-de-eredivisie-leeftijd-maakt-helemaal-niets-uit~aa5b56bf/",
+          "https://www.dutch-guide.com/attractions/historic-harbor-de-dijk"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia, acceso y carga portal pendientes.",
+          "Excursión opcional, suelo húmedo y acceso a muelles pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma, filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D07-VOL-02",
+      "title": "Retrato con brazos cruzados ante barcos tradicionales",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "De Dijk, Volendam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=De%20Dijk%2C%20Volendam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio, brazos cruzados, abrigo y barcos de pesca detrás, desde paseo permitido.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-VOL-02-A",
+          "directUrl": "https://vriendenvanvolendamserfgoed.nl/site-vriendenvan/storage/files/1595/wim_keijzer_op_zijn_dijk_in_volendammer_dracht.jpg",
+          "sourcePageUrl": "https://vriendenvanvolendamserfgoed.nl/archief-artikelen/wim-keizer-onderkoning-van-volendam-ook-als-je-veel-goed-doet-krijg-je-vijanden/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen y fuente abiertas; artículo local ubica De Dijk.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a recorrido, acceso público autorizado y clima; no asumir ingreso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://vriendenvanvolendamserfgoed.nl/site-vriendenvan/storage/files/1595/wim_keijzer_op_zijn_dijk_in_volendammer_dracht.jpg",
+          "https://vriendenvanvolendamserfgoed.nl/archief-artikelen/wim-keizer-onderkoning-van-volendam-ook-als-je-veel-goed-doet-krijg-je-vijanden/",
+          "https://www.dutch-guide.com/attractions/historic-harbor-de-dijk"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia, acceso y carga portal pendientes.",
+          "Excursión opcional, suelo húmedo y acceso a muelles pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma, filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Excursión opcional, suelo húmedo y acceso a muelles pendientes."
+  ],
+  "researchSources": [
+    "https://www.dutch-guide.com/attractions/historic-harbor-de-dijk",
+    "https://www.ad.nl/nederlands-voetbal/fc-volendam-vertrouwt-op-benjamin-van-de-eredivisie-leeftijd-maakt-helemaal-niets-uit~aa5b56bf/",
+    "https://vriendenvanvolendamserfgoed.nl/archief-artikelen/wim-keizer-onderkoning-van-volendam-ook-als-je-veel-goed-doet-krijg-je-vijanden/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 2,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
