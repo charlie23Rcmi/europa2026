@@ -896,6 +896,78 @@
       "reusedReferences": 1,
       "researchCandidates": 0,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d6-0",
+      "day": 6,
+      "name": "Brujas",
+      "document": "research/photo-spots/points/D06/d6-0.json",
+      "researchStatus": "reviewed_reuse_existing",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 0,
+      "reusedReferences": 3,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d6-1",
+      "day": 6,
+      "name": "Sablon Bruselas",
+      "document": "research/photo-spots/points/D06/d6-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "researchCandidates": 0,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d6-2",
+      "day": 6,
+      "name": "Palacio de Justicia Bruselas",
+      "document": "research/photo-spots/points/D06/d6-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "researchCandidates": 0,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d6-3",
+      "day": 6,
+      "name": "Parlamento Europeo Bruselas",
+      "document": "research/photo-spots/points/D06/d6-3.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 1,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -974,6 +1046,21 @@
         "conditionalHotelPoints": 1,
         "status": "completed_with_technical_pending",
         "handoff": "pending_coordinator_audit"
+      }
+    },
+    {
+      "day": 6,
+      "status": "research_in_progress",
+      "applicablePoints": 20,
+      "reviewedPoints": 4,
+      "pendingPoints": 16,
+      "fullyVerified": 0,
+      "autonomousReview": {
+        "date": "2026-12-06",
+        "block": 1,
+        "newSelections": 2,
+        "unverifiedCandidates": 1,
+        "handoff": "deferred_until_60_percent"
       }
     }
   ],
@@ -1354,13 +1441,13 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 57,
-    "pendingInitialReview": 93,
+    "reviewed": 61,
+    "pendingInitialReview": 89,
     "fullyVerified": 0,
-    "opportunities": 200,
+    "opportunities": 202,
     "approved": 166,
     "rejected": 18,
-    "preselected": 16
+    "preselected": 18
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
