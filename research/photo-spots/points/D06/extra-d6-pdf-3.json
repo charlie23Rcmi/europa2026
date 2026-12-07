@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "extra-d6-pdf-3",
+    "name": "Casa del Rey",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-REY-01",
+      "title": "Postal navideña de dos viajeros",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Grand Place, Maison du Roi, Brussels, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grand%20Place%2C%20Maison%20du%20Roi%2C%20Brussels%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos de pie, mirándose y sonriendo, manos en bolsillos o relajadas; cuerpo entero, árbol y fachada de Casa del Rey detrás. Adaptar pose original sin gesto romántico.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-REY-01-A",
+          "directUrl": "https://www.viajandoporelmundomundial.com/wp-content/uploads/2023/11/navidad-en-bruselas.jpg",
+          "sourcePageUrl": "https://www.viajandoporelmundomundial.com/bruselas-en-navidad/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta: dos personas, árbol y fachada neogótica de Maison du Roi. Referencia de Navidad anterior.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Sujeto a recorrido, afluencia y acceso permitido.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.viajandoporelmundomundial.com/wp-content/uploads/2023/11/navidad-en-bruselas.jpg",
+          "https://www.viajandoporelmundomundial.com/bruselas-en-navidad/",
+          "https://www.brussels.be/winter-wonders",
+          "https://www.brussels.be/christmas-tree"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada, sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Solo exterior; no depender de museo abierto ni de ubicación idéntica del árbol."
+  ],
+  "researchSources": [
+    "https://www.brussels.be/winter-wonders",
+    "https://www.brussels.be/christmas-tree",
+    "https://www.viajandoporelmundomundial.com/bruselas-en-navidad/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
