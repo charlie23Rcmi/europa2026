@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d10-3",
+    "name": "Arc de Triomphe",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D10-ARC-01",
+      "title": "Retrato elegante de invierno",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Place Charles de Gaulle, acera exterior, Paris, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20Charles%20de%20Gaulle%2C%20acera%20exterior%2C%20Paris%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano tres cuartos, abrigo camel y bufanda, mirada lateral, mano en bolsillo; arco detrás. Permanecer en acera, no cruzar glorieta.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D10-ARC-01-A",
+          "directUrl": "https://img.tv100.com/rcman/Cw640h800q95gc/storage/files/images/2023/01/03/320373748-904813677186736-807756884-khDk.jpg",
+          "sourcePageUrl": "https://www.tv100.com/imdb-demet-ozdemir-ayca-aysin-turan-hande-ercel-esra-bilgic-serenay-sarikaya-damla-sonmez-burak-deniz-hazal-subasi-afra-saracoglu-listede-galeri-644787",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta: hombre solo con abrigo, arco y rótulo Place Charles de Gaulle. Fuente editorial indexada; publicación primaria pendiente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada, circulación y clima.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://img.tv100.com/rcman/Cw640h800q95gc/storage/files/images/2023/01/03/320373748-904813677186736-807756884-khDk.jpg",
+          "https://www.tv100.com/imdb-demet-ozdemir-ayca-aysin-turan-hande-ercel-esra-bilgic-serenay-sarikaya-damla-sonmez-burak-deniz-hazal-subasi-afra-saracoglu-listede-galeri-644787"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancia, licencia, paradas y carga portal pendientes.",
+          "Punto exacto de acera pendiente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Punto exacto de acera pendiente."
+  ],
+  "researchSources": [
+    "https://www.tv100.com/imdb-demet-ozdemir-ayca-aysin-turan-hande-ercel-esra-bilgic-serenay-sarikaya-damla-sonmez-burak-deniz-hazal-subasi-afra-saracoglu-listede-galeri-644787"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
