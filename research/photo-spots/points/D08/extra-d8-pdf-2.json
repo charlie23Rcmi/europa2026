@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Alemania",
+  "city": "Valle del Rin",
+  "point": {
+    "inventoryId": "extra-d8-pdf-2",
+    "name": "Castillos y pueblos del Rin",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Cubierta y crucero sujetos a operador, clima y seguridad; no asumir mismo castillo."
+  ],
+  "researchSources": [
+    "https://www.tourmygermany.com/16-federal-states-of-germany.html"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato masculino contemplando el Rin desde cubierta",
+      "candidateUrl": "https://www.tourmygermany.com/images/eran-rhine-web.jpg",
+      "sourcePageUrl": "https://www.tourmygermany.com/16-federal-states-of-germany.html",
+      "status": "direct_image_opened_route_match_pending",
+      "pose": "Perfil lateral con abrigo, manos relajadas, castillo y río al fondo desde cubierta autorizada.",
+      "evidence": "Imagen directa y página original abiertas. Pie de foto identifica crucero Bacharach–St Goar, distinto del tramo previsto Boppard–St Goar. Castillo exacto no confirmado; no promover como referencia geográfica."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
