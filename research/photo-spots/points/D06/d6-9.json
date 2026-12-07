@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-9",
+    "name": "Grand Place",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "extra-d6-pdf-1",
+      "spotIds": [
+        "PS-D06-AYU-01"
+      ],
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-1.json",
+      "condition": "Reutilizar sin duplicar."
+    },
+    {
+      "inventoryId": "extra-d6-pdf-2",
+      "spotIds": [
+        "PS-D06-GRE-01"
+      ],
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-2.json",
+      "condition": "Reutilizar sin duplicar."
+    },
+    {
+      "inventoryId": "extra-d6-pdf-3",
+      "spotIds": [
+        "PS-D06-REY-01"
+      ],
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-3.json",
+      "condition": "Reutilizar sin duplicar."
+    }
+  ],
+  "pendingIssues": [
+    "Las tres composiciones de la plaza se asignan a sus fachadas específicas para evitar duplicados. Árbol confirmado hasta 3 enero 2027; decoración y posición exacta pueden variar."
+  ],
+  "researchSources": [
+    "https://www.brussels.be/winter-wonders",
+    "https://www.brussels.be/christmas-tree"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0
+  }
+}
