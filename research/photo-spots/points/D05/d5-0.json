@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "point": {
+    "inventoryId": "d5-0",
+    "name": "Londres",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "hi-west",
+      "document": "research/photo-spots/points/D02/hi-west.json",
+      "hotelName": "Holiday Inn London West",
+      "condition": "Solo si es el hotel asignado y existe tiempo antes de salida",
+      "spotIds": [
+        "PS-D02-HIW-01",
+        "PS-D02-HIW-02",
+        "PS-D02-HIW-03"
+      ]
+    },
+    {
+      "inventoryId": "pp-royal",
+      "document": "research/photo-spots/points/D02/pp-royal.json",
+      "hotelName": "Park Plaza London Park Royal",
+      "condition": "Solo si es el hotel asignado y existe tiempo antes de salida",
+      "spotIds": [
+        "PS-D02-PPR-01",
+        "PS-D02-PPR-02"
+      ]
+    }
+  ],
+  "pendingIssues": [
+    "Salida sin nueva parada turística; reutilizar exclusivamente hotel asignado y tiempo permitido."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "authorization": "Director 2026-12-06; no individual approval required; preserve technical gates"
+  }
+}
