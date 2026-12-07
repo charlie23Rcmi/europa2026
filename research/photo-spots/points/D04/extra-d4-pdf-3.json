@@ -47,7 +47,12 @@
           "retrievalStatus": "pending_reverification",
           "verifiedAt": null,
           "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastAccessCheck": {
+            "date": "2026-12-06",
+            "status": "tool_access_error",
+            "note": "No implica enlace roto."
+          }
         }
       },
       "logistics": {
@@ -61,7 +66,8 @@
       },
       "verification": {
         "sources": [
-          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/f3/a6/46/caption.jpg?h=900&s=1&w=1200"
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/f3/a6/46/caption.jpg?h=900&s=1&w=1200",
+          "https://www.windsor.gov.uk/ideas-and-inspiration/top-ideas/sculptures-and-artefacts/1000"
         ],
         "confidence": "pending",
         "pendingIssues": [
@@ -111,7 +117,12 @@
           "retrievalStatus": "pending_reverification",
           "verifiedAt": null,
           "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastAccessCheck": {
+            "date": "2026-12-06",
+            "status": "tool_access_error",
+            "note": "No implica enlace roto."
+          }
         }
       },
       "logistics": {
@@ -175,7 +186,15 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "recoveryCandidates": [
+            {
+              "url": "https://static.wixstatic.com/media/da1895_e9171fd9bc1441b9830908028e9730b1~mv2.jpeg/v1/fill/w_980%2Ch_700%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/da1895_e9171fd9bc1441b9830908028e9730b1~mv2.jpeg",
+              "date": "2026-12-06",
+              "status": "source_image_link_found_access_error",
+              "evidence": "Primer enlace de imagen del artículo original de 26 julio 2024. Apertura individual falló; identidad visual sin confirmar."
+            }
+          ]
         }
       },
       "logistics": {
@@ -402,13 +421,15 @@
   "reusedReferences": [],
   "pendingIssues": [
     "No se confirmó pose con localización exacta en plaza central; imagen de dos hombres ante columnata no certificada como esta plaza.",
-    "Segunda revisión: 3 aprobadas y 3 rechazadas; plaza exacta y parada no especificadas en itinerario. P10-06 sin URL directa; P10-04 y P10-05 sin página original individual. No certificar acceso ni integración."
+    "Segunda revisión: 3 aprobadas y 3 rechazadas; plaza exacta y parada no especificadas en itinerario. P10-06 sin URL directa; P10-04 y P10-05 sin página original individual. No certificar acceso ni integración.",
+    "Revisión autónoma final: Visit Windsor confirma estatua de Victoria en cruce High Street y Castle Hill, no la posición exacta del retrato. P10-04 y P10-05: acceso directo falló. P10-06: fuente original accesible, primer enlace individual localizado pero no abrió; no asignar directUrl sin cotejo. Nuevas imágenes de grupos dentro del recinto o sin acceso exterior confirmado no seleccionadas."
   ],
   "researchSources": [
     "https://www.windsor.gov.uk/things-to-do/walking-tours-in-windsor-p2220971",
     "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/f3/a6/46/caption.jpg?h=900&s=1&w=1200",
     "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/f3/cb/54/caption.jpg?h=446&s=1&w=674",
-    "https://chadwickworldcruise.wixsite.com/my-site/post/july-26-2024-windsor-castle-england"
+    "https://chadwickworldcruise.wixsite.com/my-site/post/july-26-2024-windsor-castle-england",
+    "https://www.windsor.gov.uk/ideas-and-inspiration/top-ideas/sculptures-and-artefacts/1000"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "approved",
@@ -418,5 +439,12 @@
     "date": "2026-12-05",
     "newVisualApprovals": 3,
     "newVisualRejections": 3
+  },
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "directAccessErrors": 2,
+    "recoveryCandidates": 1,
+    "certifiedRecoveries": 0
   }
 }
