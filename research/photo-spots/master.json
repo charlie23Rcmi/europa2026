@@ -4,8 +4,8 @@
   "category": "photo_spots",
   "inventory": "research/inventory.json",
   "itineraryVersion": "0.7.54i",
-  "researchStatus": "in_progress",
-  "handoffStatus": "pending",
+  "researchStatus": "coverage_complete_technical_pending",
+  "handoffStatus": "coordinator_approved_filtered_portal_review",
   "points": [
     {
       "inventoryId": "lhr",
@@ -3237,7 +3237,7 @@
     "goalPercent": 100,
     "profile": "Hombres solos o grupos masculinos fraternales documentados; excluir poses románticas y mujeres posando. No inferir relación por apariencia; conservar decisiones previas.",
     "audit": "deferred_until_100_percent",
-    "status": "coverage_complete_pending_final_audit"
+    "status": "coverage_complete_coordinator_audited"
   },
   "milestone100": {
     "date": "2026-12-07",
@@ -3248,9 +3248,34 @@
     "scopeSelections": 35,
     "scopeCandidates": 11,
     "excluded": 7,
-    "status": "pending_coordinator_final_audit",
+    "status": "coordinator_approved_documentary_technical_pending",
     "inventoryUniqueIdsVerified": true,
     "technicalCertification": "pending",
-    "previousAuditCommit": "36e1398f6154b0689f790d4a578aacb70b94f77a"
+    "previousAuditCommit": "36e1398f6154b0689f790d4a578aacb70b94f77a",
+    "coordinatorAudit": {
+      "date": "2026-12-07",
+      "deliveryCommit": "5fe5e456b595c4192685ee3668ec14b2b26cf653",
+      "status": "documentary_complete_filtered_review_technical_pending",
+      "coverage": 150,
+      "excluded": 7,
+      "scopeDocumentsRead": 60,
+      "scopeNewSelections": 35,
+      "scopeCandidatesExcluded": 11,
+      "totalPreselected": 72,
+      "historicalApproved": 166,
+      "historicalRejected": 18,
+      "day4PendingDirectUrls": 11,
+      "portalVersion": "V0.7.54m",
+      "deliveryDeployment": "success",
+      "workflowRun": "47921156765",
+      "notes": [
+        "Inventory and master coverage and counters match; previous 90 master point records unchanged. All 60 new files read at delivery commit; 35 pending references have direct URL and source; 11 candidate-only records excluded.",
+        "New masculine-only profile reflected in researcher descriptions; exact image pixels and gender/pose suitability not independently verified by coordinator. Prior 37 preselected records need review under stricter criterion; preserve historical approvals and rejections.",
+        "Geographic correspondence documented with explicit uncertainty for inferred positions; source pages not necessarily original publication. Camera coordinates, permissions, distance, access and winter feasibility not fully certified.",
+        "No exact repeated URLs observed in latest 35 references; cross-catalog and visual duplicates not independently certified. Existing portal filters invalid or failed images and exact URLs, pixel duplicates only when possible.",
+        "Portal includes pending selections for director evaluation; not all can be guaranteed to load. Delivery deployment confirmed; no UI changes. Historical 11 missing URLs remain open.",
+        "Research coverage complete, technical certification and director visual evaluation pending."
+      ]
+    }
   }
 }
