@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-2",
+    "name": "Palacio de Justicia Bruselas",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-JUS-01",
+      "title": "Dos hermanos frente al horizonte de Bruselas",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Mirador Place Poelaert, junto al Palacio de Justicia",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mirador%20Place%20Poelaert%2C%20junto%20al%20Palacio%20de%20Justicia%2C%20Brussels%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar retrato de dos personas al contraluz: ambos de pie sobre pavimento, de espaldas y mirando ligeramente uno al otro, abrigo y horizonte al fondo. No sentarse ni subirse a la balaustrada. Luz de atardecer no garantizada.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-JUS-01-A",
+          "directUrl": "https://everythingbrussels.be/user/pages/03.brussels/01.must-see-places-in-brussels/sunset-on-place-poelaert/BE-brussels-sights-place-poelaert-4.jpg",
+          "sourcePageUrl": "https://everythingbrussels.be/en/brussels/must-see-places-in-brussels/sunset-on-place-poelaert",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen directa abierta e inspeccionada; fuente identifica Place Poelaert. Original muestra dos personas sentadas ante horizonte al atardecer; se propone adaptación segura de pie. No muestra fachada del Palacio.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada del autocar, acceso y tiempo disponible.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://everythingbrussels.be/en/brussels/must-see-places-in-brussels/sunset-on-place-poelaert",
+          "https://everythingbrussels.be/user/pages/03.brussels/01.must-see-places-in-brussels/sunset-on-place-poelaert/BE-brussels-sights-place-poelaert-4.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "Posición GPS, acceso en Navidad, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; no aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Mirador complementario junto al Palacio, no retrato frente a su fachada. No se seleccionó retrato sentado en el pavimento frente al Palacio por escasa adecuación; no certificar obras ni accesos actuales."
+  ],
+  "researchSources": [
+    "https://everythingbrussels.be/en/brussels/must-see-places-in-brussels/sunset-on-place-poelaert",
+    "https://www.entreleslignes.be/humeurs/en-suivant-rene-a-travers-les-marolles/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
