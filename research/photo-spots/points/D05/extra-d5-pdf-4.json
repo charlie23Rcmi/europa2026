@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Flandes",
+  "point": {
+    "inventoryId": "extra-d5-pdf-4",
+    "name": "Región de Flandes",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "d5-3",
+      "document": "research/photo-spots/points/D05/d5-3.json",
+      "condition": "Brujas es el destino confirmado en Flandes; no duplicar."
+    }
+  ],
+  "pendingIssues": [
+    "Referencia regional sin parada adicional confirmada. No añadir Gante, otras ciudades ni paisajes desde autocar como Photo Spots exactos."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0
+  }
+}
