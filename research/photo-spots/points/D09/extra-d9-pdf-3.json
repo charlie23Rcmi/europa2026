@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 9,
+  "date": "2026-12-28",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "extra-d9-pdf-3",
+    "name": "Iluminaciones de París",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D09-ILU-01",
+      "title": "Retrato invernal nocturno desde Trocadéro",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Esplanade du Trocadéro, Paris, Francia",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Esplanade%20du%20Trocad%C3%A9ro%2C%20Paris%2C%20Francia"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio con abrigo, de frente y sonrisa natural, torre iluminada detrás. Desde pavimento público, sin subir a muros. Ajustar exposición para luces y rostro.",
+        "orientation": "square",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D09-ILU-01-A",
+          "directUrl": "https://blog.metu.edu.tr/e265438/files/2025/03/Yavuz.jpeg",
+          "sourcePageUrl": "https://blog.metu.edu.tr/e265438/ekip-uyeleri/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa y página universitaria abiertas; torre, jardines y perspectiva elevada visibles. Ubicación inferida visualmente; coordenadas de cámara pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada, horario, clima y acceso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://blog.metu.edu.tr/e265438/files/2025/03/Yavuz.jpeg",
+          "https://blog.metu.edu.tr/e265438/ekip-uyeleri/",
+          "https://www.photographers-paris.com/guide/solo-portrait-session-at-the-eiffel-tower-spots-timing-what-to-know/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancias, licencia y carga portal pendientes.",
+          "Actividad incluida según itinerario; paradas concretas no confirmadas. Licencias de fotografías e iluminación nocturna pendientes; no asumir permiso de republicación."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D09-ILU-02",
+      "title": "Retrato frontal monumental nocturno",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Alrededores de la Tour Eiffel, Paris, Francia",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Alrededores%20de%20la%20Tour%20Eiffel%2C%20Paris%2C%20Francia"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano de tres cuartos desde ángulo ligeramente bajo, brazos relajados, abrigo, torre centrada. Usar sendero permitido, no césped restringido.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D09-ILU-02-A",
+          "directUrl": "https://uploads.promoview.com.br/2026/05/Marcelo-Carrieri-Credito_-Circulo-Films_Divulgacao-450x562.png",
+          "sourcePageUrl": "https://www.promoview.com.br/danone-master-2025-befour-paris-amsterdam/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa y artículo abiertos; retrato individual masculino y torre iluminada claramente visibles. Punto preciso de cámara no certificado.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada, horario, clima y acceso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://uploads.promoview.com.br/2026/05/Marcelo-Carrieri-Credito_-Circulo-Films_Divulgacao-450x562.png",
+          "https://www.promoview.com.br/danone-master-2025-befour-paris-amsterdam/",
+          "https://www.photographers-paris.com/guide/solo-portrait-session-at-the-eiffel-tower-spots-timing-what-to-know/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancias, licencia y carga portal pendientes.",
+          "Actividad incluida según itinerario; paradas concretas no confirmadas. Licencias de fotografías e iluminación nocturna pendientes; no asumir permiso de republicación."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Actividad incluida según itinerario; paradas concretas no confirmadas. Licencias de fotografías e iluminación nocturna pendientes; no asumir permiso de republicación."
+  ],
+  "researchSources": [
+    "https://www.photographers-paris.com/guide/solo-portrait-session-at-the-eiffel-tower-spots-timing-what-to-know/",
+    "https://blog.metu.edu.tr/e265438/ekip-uyeleri/",
+    "https://www.promoview.com.br/danone-master-2025-befour-paris-amsterdam/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 2,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
