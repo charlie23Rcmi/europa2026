@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "opt-11-0",
+    "name": "Montmartre París",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D11-MON-01",
+      "title": "Caminata cinematográfica entre cafés",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Place du Tertre, Montmartre (ubicación inferida), France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20du%20Tertre%2C%20Montmartre%20(ubicaci%C3%B3n%20inferida)%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, abrigo oscuro, mirada hacia escaparates, cúpula detrás. Desde zona peatonal, sin bloquear paso.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D11-MON-01-A",
+          "directUrl": "https://a0.muscache.com/im/pictures/Mt/MtTemplate-1247005/original/ef079ef9-c70c-4ada-9edb-2dc3b4f428a1.jpeg",
+          "sourcePageUrl": "https://www.airbnb.com/experiences/1247005",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta en herramienta web y examinada: sujeto masculino individual, monumento o entorno descrito visible. Fuente localizada por índice de imágenes; ubicación precisa y licencia pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a entrada, recorrido, clima y circulación.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://a0.muscache.com/im/pictures/Mt/MtTemplate-1247005/original/ef079ef9-c70c-4ada-9edb-2dc3b4f428a1.jpeg",
+          "https://www.airbnb.com/experiences/1247005"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia y carga portal pendientes.",
+          "Excursión opcional. Plaza exacta inferida por cafés y basílica; confirmar antes de replicar. Fuente indexada, página no abierta independientemente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Excursión opcional. Plaza exacta inferida por cafés y basílica; confirmar antes de replicar. Fuente indexada, página no abierta independientemente."
+  ],
+  "researchSources": [
+    "https://www.airbnb.com/experiences/1247005"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
