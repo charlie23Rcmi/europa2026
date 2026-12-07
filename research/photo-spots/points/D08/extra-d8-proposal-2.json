@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Alemania",
+  "city": "Frankfurt",
+  "point": {
+    "inventoryId": "extra-d8-proposal-2",
+    "name": "Distrito financiero de Frankfurt",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D08-FIN-01",
+      "title": "Retrato de invierno ante el skyline",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Eiserner Steg, Frankfurt am Main, Germany",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Eiserner%20Steg%2C%20Frankfurt%20am%20Main%2C%20Germany"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Perfil lateral con gorro, bufanda y abrigo, manos en baranda, mirar skyline. Fotógrafo desde paso peatonal sin obstruir circulación.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D08-FIN-01-A",
+          "directUrl": "https://losviajesdedomi.com/wp-content/uploads/2022/01/que_ver_en_frankfurt_en_un_dia-10-700x525.jpg",
+          "sourcePageUrl": "https://losviajesdedomi.com/que-ver-en-frankfurt-en-un-dia/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa y artículo abiertos. Sección Puente Eiserner Steg confirma ubicación; hombre solo con ropa de invierno y skyline reconocible.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Espacio público condicionado a tiempo disponible y condiciones invernales.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://losviajesdedomi.com/wp-content/uploads/2022/01/que_ver_en_frankfurt_en_un_dia-10-700x525.jpg",
+          "https://losviajesdedomi.com/que-ver-en-frankfurt-en-un-dia/",
+          "https://losviajesdedomi.com/que-ver-en-frankfurt-en-un-dia/",
+          "https://www.visitfrankfurt.travel/en/experience/discover/highlights"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancia, licencia y carga portal pendientes.",
+          "Mirador del distrito desde puente, no dentro del distrito financiero; propuesta no confirmada. Distancia peatonal exacta y tiempo libre pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Mirador del distrito desde puente, no dentro del distrito financiero; propuesta no confirmada. Distancia peatonal exacta y tiempo libre pendientes."
+  ],
+  "researchSources": [
+    "https://losviajesdedomi.com/que-ver-en-frankfurt-en-un-dia/",
+    "https://www.visitfrankfurt.travel/en/experience/discover/highlights"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
