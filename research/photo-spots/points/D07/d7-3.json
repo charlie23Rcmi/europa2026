@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-3",
+    "name": "Rijksmuseum",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-RIJ-01",
+      "title": "Retrato masculino con abrigo ante Rijksmuseum",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Rijksmuseum, Museumstraat, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Rijksmuseum%2C%20Museumstraat%2C%20Amsterdam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio, manos en bolsillos, abrigo oscuro y gorro; fachada y torres centradas. Adaptar a dos hermanos lado a lado. Elegir pavimento peatonal fuera de circulación ciclista.",
+        "orientation": "square",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-RIJ-01-A",
+          "directUrl": "https://profile-images.xing.com/images/96e88f4914cebaf7d8697086d06013b4-1/yasser-soliman.1024x1024.jpg",
+          "sourcePageUrl": "https://www.xing.com/profile/Yasser-Soliman",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta y cotejada visualmente con fachada y cartel Rijksmuseum. Fuente indexada; página individual no abierta en esta revisión.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior condicionado a parada.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://profile-images.xing.com/images/96e88f4914cebaf7d8697086d06013b4-1/yasser-soliman.1024x1024.jpg",
+          "https://www.xing.com/profile/Yasser-Soliman"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Descartada referencia histórica con letras I amsterdam de Museumplein retiradas en 2018; no asumir cartel de invierno idéntico."
+  ],
+  "researchSources": [
+    "https://www.xing.com/profile/Yasser-Soliman"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
