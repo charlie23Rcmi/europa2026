@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Alemania",
+  "city": "Colonia",
+  "point": {
+    "inventoryId": "d8-1",
+    "name": "Catedral de Colonia",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No seleccionar hasta verificar URL individual. No asumir acceso interior."
+  ],
+  "researchSources": [
+    "https://www.pexels.com/photo/man-with-a-digital-camera-standing-near-entrance-to-the-cologne-cathedral-germany-17614280/",
+    "https://www.appleartsstudios.com/post/apple-arts-studios-at-gamescom-2025-strengthening-global-motion-capture-connections"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato masculino de cuerpo entero ante la fachada gótica",
+      "candidateUrl": "https://static.wixstatic.com/media/5d1e0f_a0051d93df2d47ad9fc3b6ed15bbe11a~mv2.jpg/v1/fill/w_980%2Ch_1307%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/5d1e0f_a0051d93df2d47ad9fc3b6ed15bbe11a~mv2.jpg",
+      "sourcePageUrl": "https://www.appleartsstudios.com/post/apple-arts-studios-at-gamescom-2025-strengthening-global-motion-capture-connections",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "evidence": "Imagen indexada muestra hombre de pie ante fachada de catedral. Apertura de URL base devolvió error; variante indexada no certificada.",
+      "pose": "De pie con manos en bolsillos, abrigo, fachada dominante; encuadre vertical desde plaza pública."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
