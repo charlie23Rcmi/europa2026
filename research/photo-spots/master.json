@@ -651,8 +651,27 @@
         "rejected": 6,
         "preselected": 4,
         "pendingDirectUrl": 11,
-        "handoff": "pending_coordinator_audit",
+        "handoff": "coordinator_approved_for_filtered_portal_review",
         "note": "Revisión complementaria finalizada; no equivale a certificación ni integración. Conservar decisiones históricas."
+      },
+      "coordinatorAudit": {
+        "date": "2026-12-06",
+        "deliveryCommit": "a199790d2a1bb8c35ffe17ee3d0efac1315cc3a7",
+        "status": "approved_for_filtered_portal_review",
+        "inventoryCoverage": 10,
+        "approved": 26,
+        "preselected": 4,
+        "rejected": 6,
+        "pendingDirectUrl": 11,
+        "eligibleWithDirectUrl": 19,
+        "duplicateDirectUrls": 0,
+        "notes": [
+          "All ten point documents and master counts matched; no duplicate active IDs or exact direct URLs within day 04.",
+          "Existing portal V0.7.54m dynamically includes approved and pending records, filters missing and failed images and exact URL duplicates; visual fingerprint only when browser permits.",
+          "New St Mary references confirmed by original page captions; direct image requests unavailable to coordinator tool. Laird Hatters direct image opened and address confirmed.",
+          "Historical decisions unchanged; no technical certification of all images, coordinates or live portal rendering. High Street has no suitable reference.",
+          "Approved for filtered display and director review, not full technical closure."
+        ]
       }
     }
   ],
