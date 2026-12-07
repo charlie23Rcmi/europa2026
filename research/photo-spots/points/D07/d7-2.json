@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-2",
+    "name": "Museumplein",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-MUS-01",
+      "title": "Diversión de invierno entre hermanos",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Museumplein, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Museumplein%2C%20Amsterdam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar la escena de dos viajeros a dos hermanos sobre hielo, juntos y sonriendo, con Rijksmuseum detrás. No usar ayudas infantiles sin permiso; preferir pose estable junto a la baranda si se permite.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-MUS-01-A",
+          "directUrl": "https://assets.lovers.nl/Museum-Square_Ice-skating_1000_750px.jpg",
+          "sourcePageUrl": "https://www.lovers.nl/nl/blog/7-leuke-weetjes-over-kerstmis-in-nederland/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta; pareja con patines y decoración de invierno, Rijksmuseum detrás. Operador confirma temporada 2026.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicional: entrada a pista, tiempo libre, guantes obligatorios y habilidad suficiente; si no, foto desde zona pública exterior.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://assets.lovers.nl/Museum-Square_Ice-skating_1000_750px.jpg",
+          "https://www.lovers.nl/nl/blog/7-leuke-weetjes-over-kerstmis-in-nederland/",
+          "https://www.schaatsbaanmuseumplein.nl/en/skating/",
+          "https://www.iamsterdam.com/en/whats-on/christmas-markets"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Pista activa del 24 oct 2026 al 16 ene 2027; mercado navideño del 3 al 27 dic 2026. No garantizar parada ni ingreso."
+  ],
+  "researchSources": [
+    "https://www.schaatsbaanmuseumplein.nl/en/skating/",
+    "https://www.iamsterdam.com/en/whats-on/christmas-markets",
+    "https://www.lovers.nl/nl/blog/7-leuke-weetjes-over-kerstmis-in-nederland/",
+    "https://www.schaatsbaanmuseumplein.nl/en/news/new-organization/"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Grupo de amigos en pista de hielo",
+      "candidateUrl": "https://www.schaatsbaanmuseumplein.nl/uploads/def70660-db7a-4eb6-9efd-a7cb75ac8eaf-min_hu128de04ea4dad5ba906c82f8cde4d1b8_740442_1200x630_fit_q75_box.jpg",
+      "sourcePageUrl": "https://www.schaatsbaanmuseumplein.nl/en/news/new-organization/",
+      "status": "indexed_visual_inspected_direct_access_error"
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 1
+  }
+}
