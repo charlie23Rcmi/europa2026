@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Marken",
+  "point": {
+    "inventoryId": "opt-7-0",
+    "name": "Marken Países Bajos",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-MAR-01",
+      "title": "Retrato junto a casas tradicionales",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Marken, Waterland, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Marken%2C%20Waterland%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Apoyar suavemente manos en baranda pública, abrigo oscuro, sonrisa y casas de madera detrás. No entrar a propiedad privada.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-MAR-01-A",
+          "directUrl": "https://storage.pubble.nl/648e3015/content/2022/3/222f3057-908a-4a21-a154-e4682a44e3e3_thumb1920.jpg",
+          "sourcePageUrl": "https://www.rodi.nl/waterland/289569/-oma-s-for-future-marken-in-de-zon",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual y fuente abiertas; hombre solo, casas tradicionales y canal. Calle exacta pendiente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a recorrido, acceso público autorizado y clima; no asumir ingreso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://storage.pubble.nl/648e3015/content/2022/3/222f3057-908a-4a21-a154-e4682a44e3e3_thumb1920.jpg",
+          "https://www.rodi.nl/waterland/289569/-oma-s-for-future-marken-in-de-zon"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia, acceso y carga portal pendientes.",
+          "Excursión opcional; no confirmar visita ni acceso a la baranda."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma, filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Excursión opcional; no confirmar visita ni acceso a la baranda."
+  ],
+  "researchSources": [
+    "https://www.rodi.nl/waterland/289569/-oma-s-for-future-marken-in-de-zon"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
