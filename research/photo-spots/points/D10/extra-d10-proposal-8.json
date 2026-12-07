@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "extra-d10-proposal-8",
+    "name": "Louvre exterior",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D10-LOU-01",
+      "title": "Retrato invernal con pirámide",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Cour Napoléon, Louvre, Paris, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cour%20Napol%C3%A9on%2C%20Louvre%2C%20Paris%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Abrigo camel, gorro, manos en bolsillos, sonrisa; pirámide y palacio detrás, desde pavimento autorizado.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D10-LOU-01-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/5daa779296eb39346c5893f9/703c7d12-5ae2-4a5c-a95f-a904ff5fedb7/IMG_20211219_111229.jpg",
+          "sourcePageUrl": "https://powderblue.media/stories/mateo",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen y artículo abiertos; hombre solo, pirámide y alas del palacio claramente reconocibles.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a itinerario y acceso autorizado.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/5daa779296eb39346c5893f9/703c7d12-5ae2-4a5c-a95f-a904ff5fedb7/IMG_20211219_111229.jpg",
+          "https://powderblue.media/stories/mateo"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, licencia, distancia y carga portal pendientes.",
+          "Exterior únicamente; acceso y tiempo disponible pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Exterior únicamente; acceso y tiempo disponible pendientes."
+  ],
+  "researchSources": [
+    "https://powderblue.media/stories/mateo"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
