@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 9,
+  "date": "2026-12-28",
+  "country": "Alemania",
+  "city": "Frankfurt",
+  "point": {
+    "inventoryId": "d9-0",
+    "name": "Frankfurt",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "d8-4",
+      "document": "research/photo-spots/points/D08/d8-4.json",
+      "condition": "Solo si tiempo disponible; no nueva parada confirmada."
+    },
+    {
+      "inventoryId": "extra-d8-proposal-2",
+      "document": "research/photo-spots/points/D08/extra-d8-proposal-2.json",
+      "condition": "Solo si tiempo disponible; no nueva parada confirmada."
+    }
+  ],
+  "pendingIssues": [
+    "Salida a primera hora; no nueva visita confirmada."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
