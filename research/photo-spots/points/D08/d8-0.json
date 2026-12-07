@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d8-0",
+    "name": "Ámsterdam",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "extra-d7-pdf-5",
+      "document": "research/photo-spots/points/D07/extra-d7-pdf-5.json",
+      "condition": "Solo si tiempo disponible; no nueva parada confirmada."
+    }
+  ],
+  "pendingIssues": [
+    "Salida tras desayuno; no nueva parada turística confirmada. Conservar referencias masculinas del Día 07 sin duplicarlas."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
