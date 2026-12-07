@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "Versalles",
+  "point": {
+    "inventoryId": "extra-d11-pdf-1",
+    "name": "Galería de los Espejos",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D11-ESP-01",
+      "title": "Retrato formal bajo las lámparas de cristal",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Galerie des Glaces, Versailles, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Galerie%20des%20Glaces%2C%20Versailles%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, postura frontal y brazos relajados, abrigo elegante o chaqueta; conservar eje de galería. No usar trípode, flash ni palo selfie; no bloquear accesos.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D11-ESP-01-A",
+          "directUrl": "https://club10.co/creators/app/webp-express/webp-images/uploads/2024/04/koficase-011-800x1000.jpg.webp",
+          "sourcePageUrl": "https://club10.co/creators/artists/kofi-case/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta en herramienta web y examinada: sujeto masculino individual, monumento o entorno descrito visible. Fuente localizada por índice de imágenes; ubicación precisa y licencia pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a entrada, recorrido, clima y circulación.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://club10.co/creators/app/webp-express/webp-images/uploads/2024/04/koficase-011-800x1000.jpg.webp",
+          "https://club10.co/creators/artists/kofi-case/",
+          "https://en.chateauversailles.fr/rules-visit",
+          "https://bienvenue.chateauversailles.fr/en/palace/to-see"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia y carga portal pendientes.",
+          "No asumir galería vacía como en foto profesional; fuente indexada, apertura independiente pendiente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No asumir galería vacía como en foto profesional; fuente indexada, apertura independiente pendiente."
+  ],
+  "researchSources": [
+    "https://en.chateauversailles.fr/rules-visit",
+    "https://bienvenue.chateauversailles.fr/en/palace/to-see",
+    "https://club10.co/creators/artists/kofi-case/",
+    "https://uwaterloo.ca/co-operative-education/blog/post/blueprints-baguettes-designing-buildings-in-paris"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato casual mirando las lámparas",
+      "candidateUrl": "https://uwaterloo.ca/co-operative-education/sites/default/files/uploads/images/michael_look_up_in_a_museum.jpg",
+      "sourcePageUrl": "https://uwaterloo.ca/co-operative-education/blog/post/blueprints-baguettes-designing-buildings-in-paris",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Manos en bolsillos, mirada al techo, plano medio.",
+      "evidence": "Miniatura visible con hombre como sujeto principal; URL individual no accesible."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
