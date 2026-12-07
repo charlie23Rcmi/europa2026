@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "Versalles",
+  "point": {
+    "inventoryId": "extra-d11-pdf-2",
+    "name": "Capilla Real de Versalles",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Búsqueda no encontró retrato masculino adecuado en la capilla exacta. Acceso interior mediante visita guiada según sitio oficial; no asumir incluida."
+  ],
+  "researchSources": [
+    "https://bienvenue.chateauversailles.fr/en/palace/welcome/261_royal-chapel"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
