@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 9,
+  "date": "2026-12-28",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d9-3",
+    "name": "París",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Llegada y alojamiento; referencias nocturnas asignadas exclusivamente a Iluminaciones de París; recorrido diurno se investigará Día 10."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
