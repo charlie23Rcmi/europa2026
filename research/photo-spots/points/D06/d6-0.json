@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "d6-0",
+    "name": "Brujas",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "d5-3",
+      "document": "research/photo-spots/points/D05/d5-3.json",
+      "condition": "Solo si hay tiempo antes de salida; no nueva visita confirmada."
+    },
+    {
+      "inventoryId": "ibis-brugge",
+      "document": "research/photo-spots/points/D05/ibis-brugge.json",
+      "condition": "Solo hotel asignado."
+    },
+    {
+      "inventoryId": "green-brugge",
+      "document": "research/photo-spots/points/D05/green-brugge.json",
+      "condition": "Solo hotel asignado."
+    }
+  ],
+  "pendingIssues": [
+    "Salida tras desayuno; no duplicar catálogo Día 05."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "unverifiedCandidates": 0
+  }
+}
