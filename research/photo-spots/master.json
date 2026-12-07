@@ -701,6 +701,57 @@
       "reusedReferences": 0,
       "integrationStatus": "pending",
       "researchCandidates": 0
+    },
+    {
+      "inventoryId": "ibis-brugge",
+      "day": 5,
+      "name": "Ibis Styles Brugge Centrum",
+      "document": "research/photo-spots/points/D05/ibis-brugge.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "green-brugge",
+      "day": 5,
+      "name": "Green Park Hotel Brugge",
+      "document": "research/photo-spots/points/D05/green-brugge.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 2,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 2,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 2,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "brussels-hotel",
+      "day": 5,
+      "name": "Bruselas — hotel pendiente",
+      "document": "research/photo-spots/points/D05/brussels-hotel.json",
+      "researchStatus": "reviewed_pending_hotel_assignment",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -768,14 +819,15 @@
       "day": 5,
       "status": "research_in_progress",
       "applicablePoints": 16,
-      "reviewedPoints": 5,
-      "pendingPoints": 11,
+      "reviewedPoints": 8,
+      "pendingPoints": 8,
       "fullyVerified": 0,
       "autonomousReview": {
         "date": "2026-12-06",
-        "block": 1,
+        "block": 2,
         "unverifiedCandidates": 2,
-        "newSelections": 0
+        "newSelections": 3,
+        "conditionalHotelPoints": 1
       }
     }
   ],
@@ -1156,13 +1208,13 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 46,
-    "pendingInitialReview": 104,
+    "reviewed": 49,
+    "pendingInitialReview": 101,
     "fullyVerified": 0,
-    "opportunities": 188,
+    "opportunities": 191,
     "approved": 166,
     "rejected": 18,
-    "preselected": 4
+    "preselected": 7
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
