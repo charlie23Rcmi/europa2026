@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "d5-3",
+    "name": "Brujas Markt",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D05-P04-01",
+      "title": "Dos hermanos frente al campanario",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Markt, frente al Belfort; apoyo de piedra exacto pendiente",
+        "address": "Markt, 8000 Brugge, Bélgica",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Markt%2C%208000%20Brugge%2C%20B%C3%A9lgica"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos apoyados con antebrazos cruzados, mirando cámara; campanario entre los dos, horizontal y cámara baja. Adaptar de pie si no se localiza apoyo seguro.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-P04-01-A",
+          "directUrl": "https://images.hln.be/Mjc2YWE2MzI3YzFhYTFjNmFhYjIvZGlvLzIxNjM5OTE2OS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/klaas-lannoy-en-roel-van-eyghen-van-urban-hunt",
+          "sourcePageUrl": "https://www.hln.be/brugge/verken-brugge-met-gloednieuw-stadsspel-urban-hunt-de-koffiezet-award-gaat-naar-het-team-dat-het-langst-heeft-getalmd-tussen-twee-opdrachten~a302943d/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen directa abierta e inspeccionada visualmente; coincide con resultado indexado. No certifica GPS, permiso ni carga portal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público; mercado puede modificar encuadre.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://images.hln.be/Mjc2YWE2MzI3YzFhYTFjNmFhYjIvZGlvLzIxNjM5OTE2OS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/klaas-lannoy-en-roel-van-eyghen-van-urban-hunt",
+          "https://www.hln.be/brugge/verken-brugge-met-gloednieuw-stadsspel-urban-hunt-de-koffiezet-award-gaat-naar-het-team-dat-het-langst-heeft-getalmd-tussen-twee-opdrachten~a302943d/",
+          "https://www.visitbruges.be/en/winter-glow/christmas-markets",
+          "https://www.visitbruges.be/en/winter-glow/programme"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia, disponibilidad Nochebuena y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Tiempo de parada no confirmado; coordenadas de cámara y persona pendientes.",
+    "Candidata indexada inspeccionada pero apertura directa falló incluso con URL base; no promover a spot hasta verificar.",
+    "Mercado oficial 20 nov 2026–3 ene 2027; día 24 previsto concurrido. Decoración exacta y ubicación del apoyo de piedra no confirmadas."
+  ],
+  "researchSources": [
+    "https://www.visitbruges.be/en/winter-glow/christmas-markets",
+    "https://www.visitbruges.be/en/winter-glow/programme",
+    "https://www.hln.be/brugge/verken-brugge-met-gloednieuw-stadsspel-urban-hunt-de-koffiezet-award-gaat-naar-het-team-dat-het-langst-heeft-getalmd-tussen-twee-opdrachten~a302943d/",
+    "https://urbanhunt.be/nl-BE/speel-stadsspel-in-brugge"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato de Nochebuena con campanario y árboles iluminados",
+      "candidateUrl": "https://cdn.urbanhunt.be/assets/f0372175-2034-458e-bd4d-6ecaa3fe2c37?enlarge=0&quality=75&width=3840",
+      "sourcePageUrl": "https://urbanhunt.be/nl-BE/speel-stadsspel-in-brugge",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Adaptar grupo a dos hermanos de pie con abrigo, campanario centrado; edición de Navidad no confirmada."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 1,
+    "unverifiedCandidates": 1
+  }
+}
