@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 8,
+  "date": "2026-12-27",
+  "country": "Alemania",
+  "city": "Boppard",
+  "point": {
+    "inventoryId": "d8-2",
+    "name": "Boppard",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D08-BOP-01",
+      "title": "Retrato masculino junto al Rin",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Rheinpromenade, Boppard, Alemania",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Rheinpromenade%2C%20Boppard%2C%20Alemania"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "De pie, una mano en barandilla y otra en cadera; abrigo de invierno, río y montañas visibles. Mantenerse en paseo autorizado.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D08-BOP-01-A",
+          "directUrl": "https://profirouten.de/images/berichte/091/galerie/007-Auf%20dem%20Rheinburgenweg%20an%20der%20Rheinpromenade%20in%20Boppard.jpg",
+          "sourcePageUrl": "https://profirouten.de/rheintal/rheinburgenweg-6-etappe-bad-salzig-rhens",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta e inspeccionada: hombre solo, paseo junto al Rin; nombre de archivo y fuente indexada identifican Boppard.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a itinerario, clima y acceso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://profirouten.de/images/berichte/091/galerie/007-Auf%20dem%20Rheinburgenweg%20an%20der%20Rheinpromenade%20in%20Boppard.jpg",
+          "https://profirouten.de/rheintal/rheinburgenweg-6-etappe-bad-salzig-rhens",
+          "https://choosewhere.com/boppard-visitor-guide"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "Página original indexada, apertura independiente pendiente; GPS, licencia, distancia y portal pendientes.",
+          "Tiempo previo al crucero, muelle y acceso efectivo pendientes; no agregar caminata obligatoria."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma con filtro masculino estricto."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Tiempo previo al crucero, muelle y acceso efectivo pendientes; no agregar caminata obligatoria."
+  ],
+  "researchSources": [
+    "https://choosewhere.com/boppard-visitor-guide",
+    "https://profirouten.de/rheintal/rheinburgenweg-6-etappe-bad-salzig-rhens",
+    "https://www.fokkebok.com/post/weekend-getaway-middle-rhine-valley-germany-boppard"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato casual ante Römerburg",
+      "candidateUrl": "https://static.wixstatic.com/media/a42022_797d075162c045fa9da8e4b2a49868f2~mv2_d_5400_4320_s_4_2.jpg/v1/fill/w_980%2Ch_784%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a42022_797d075162c045fa9da8e4b2a49868f2~mv2_d_5400_4320_s_4_2.jpg",
+      "sourcePageUrl": "https://www.fokkebok.com/post/weekend-getaway-middle-rhine-valley-germany-boppard",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "evidence": "Imagen indexada muestra hombre solo frente a edificio con rótulo Römerburg; apertura base fallida.",
+      "pose": "Cuerpo entero, manos en bolsillos y mirada lateral; cámara baja desde espacio permitido."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
