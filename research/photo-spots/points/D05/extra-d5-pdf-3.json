@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "extra-d5-pdf-3",
+    "name": "Canales y puentes de Brujas",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D05-CAN-01",
+      "title": "Dos viajeros contemplando el canal",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Koningsbrug, Jan van Eyckplein",
+        "address": "Koningsbrug, Jan van Eyckplein, Brugge, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Koningsbrug%2C%20Jan%20van%20Eyckplein%2C%20Brugge%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar retrato individual a dos hermanos de espaldas, abrigos, sobre pavimento detrás del parapeto, mirando hacia Jan van Eyckplein; cámara centrada, arquitectura simétrica, sin subirse al muro.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-CAN-01-A",
+          "directUrl": "https://www.kirstiewilltravel.com/wp-content/uploads/2025/08/koningsbrug-bruges-view-768x1024.jpg",
+          "sourcePageUrl": "https://www.kirstiewilltravel.com/best-instagram-spots-in-bruges/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen abierta desde enlace 36 del artículo original; fuente identifica Koningsbrug y dirección hacia Jan van Eyckplein; Visit Bruges confirma el puente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Espacio público; sujeto al recorrido, clima y afluencia. Mantener distancia del agua y no bloquear paso.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.kirstiewilltravel.com/best-instagram-spots-in-bruges/",
+          "https://www.kirstiewilltravel.com/wp-content/uploads/2025/08/koningsbrug-bruges-view-768x1024.jpg"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia y carga portal pendientes; vegetación de diciembre puede diferir de la imagen."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; adaptación de pose, no aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "extra-d5-pdf-2",
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-2.json",
+      "condition": "Reutilizar referencias Dijver/Rozenhoedkaai sin duplicar."
+    },
+    {
+      "inventoryId": "opt-5-2",
+      "document": "research/photo-spots/points/D05/opt-5-2.json",
+      "condition": "Reutilizar San Bonifacio sin duplicar."
+    }
+  ],
+  "pendingIssues": [
+    "Puente no es parada expresa; incluir solo si tiempo y recorrido permiten. Galería Flytographer Minnewater–Meebrug no seleccionada: ubicación de imagen individual ambigua y posible duplicación de Bonifaciusbrug."
+  ],
+  "researchSources": [
+    "https://www.kirstiewilltravel.com/best-instagram-spots-in-bruges/",
+    "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/koningsbrug-kings-bridge",
+    "https://www.visitbruges.be/en/things-to-do/sightseeing/on-foot/discover-bruges-your-own/walk-romantic-hotspots",
+    "https://www.flytographer.com/destinations/bruges/routes/minnewater-park-to-meebrug-bridge/galleries/93820/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 1
+  }
+}
