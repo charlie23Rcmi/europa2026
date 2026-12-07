@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 9,
+  "date": "2026-12-28",
+  "country": "Francia",
+  "city": "Reims",
+  "point": {
+    "inventoryId": "d9-2",
+    "name": "Catedral de Reims",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D09-REI-01",
+      "title": "Retrato de espaldas ante la fachada gótica",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Parvis de la Cathédrale Notre-Dame de Reims, Francia",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Parvis%20de%20la%20Cath%C3%A9drale%20Notre-Dame%20de%20Reims%2C%20Francia"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "De espaldas, brazos ligeramente extendidos, abrigo, encuadre vertical con fachada dominante. Desde plaza peatonal sin bloquear acceso.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D09-REI-01-A",
+          "directUrl": "https://ignewsimg.s3.ap-northeast-1.wasabisys.com/CxvKOUjIa0S",
+          "sourcePageUrl": "https://instagrammernews.com/detail/3201822834802521821",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta e inspeccionada; página secundaria abierta menciona viaje a Reims en septiembre de 2023. Fachada reconocible. Publicación primaria Instagram pendiente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada, horario, clima y acceso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://ignewsimg.s3.ap-northeast-1.wasabisys.com/CxvKOUjIa0S",
+          "https://instagrammernews.com/detail/3201822834802521821",
+          "https://instagrammernews.com/detail/3201822834802521821",
+          "https://cookcookeateat.com/2024/08/07/national-lampoons-european-vacation-2024/amp/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancias, licencia y carga portal pendientes.",
+          "No asumir entrada o acceso a terraza. Fuente primaria del retrato individual pendiente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No asumir entrada o acceso a terraza. Fuente primaria del retrato individual pendiente."
+  ],
+  "researchSources": [
+    "https://instagrammernews.com/detail/3201822834802521821",
+    "https://cookcookeateat.com/2024/08/07/national-lampoons-european-vacation-2024/amp/"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Brindis de dos viajeros con la catedral detrás",
+      "candidateUrl": "https://i0.wp.com/cookcookeateat.com/wp-content/uploads/2025/11/IMG_0369.jpg?resize=768%2C1024&ssl=1",
+      "sourcePageUrl": "https://cookcookeateat.com/2024/08/07/national-lampoons-european-vacation-2024/amp/",
+      "status": "direct_image_opened_terrace_access_pending",
+      "evidence": "Imagen y relato de viaje abiertos; dos viajeros con copa ante fachada desde terraza elevada. Relación personal no certificada; acceso y establecimiento exacto no confirmados.",
+      "pose": "Adaptar solo si terraza accesible y relación no romántica documentada; dos hermanos con abrigo mirando cámara."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
