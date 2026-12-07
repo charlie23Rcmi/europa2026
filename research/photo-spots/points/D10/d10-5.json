@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d10-5",
+    "name": "Grands Boulevards París",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No promover hasta recuperar imagen directa y confirmar tramo exacto."
+  ],
+  "researchSources": [
+    "https://jeffreycagnes.fr/"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato cinematográfico en Passage des Panoramas",
+      "candidateUrl": "https://jeffreycagnes.fr/cdn/shop/files/portrait-jeffrey-cagnes-passage-panoramas-paris.webp?v=1783879561&width=1500",
+      "sourcePageUrl": "https://jeffreycagnes.fr/",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Perfil, brazos cruzados, chaqueta oscura, tiendas históricas detrás.",
+      "evidence": "Miniatura indexada visible y página del establecimiento abierta; URL directa no accesible."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
