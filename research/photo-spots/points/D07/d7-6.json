@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-6",
+    "name": "Leidseplein",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Fuente original abierta; enlace individual no accesible mediante herramienta. No promover hasta verificar."
+  ],
+  "researchSources": [
+    "https://www.cbre.nl/en-gb/amsterdam-750-years/leidseplein"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato elegante en Leidseplein",
+      "candidateUrl": "https://media.ceros.com/cbre/images/2025/09/29/39ec9693bccd8ed5f703c80c56a82d98/rick-van-schaik-leidseplein-amsterdam-50.jpg?imageOpt=1",
+      "sourcePageUrl": "https://www.cbre.nl/en-gb/amsterdam-750-years/leidseplein",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Plano medio masculino, mirada lateral, sonrisa, abrigo y teatro al fondo; desde pavimento peatonal."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1
+  }
+}
