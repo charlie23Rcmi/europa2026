@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "extra-d7-pdf-1",
+    "name": "Concertgebouw",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No seleccionar hasta recuperar publicación original."
+  ],
+  "researchSources": [
+    "https://www.concertgebouw.nl/en/contact-en/",
+    "https://x.com/torukaku"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Selfie masculina frente al Concertgebouw",
+      "candidateUrl": "https://pbs.twimg.com/media/HE1CLC3bAAApTyD.jpg",
+      "sourcePageUrl": "https://x.com/torukaku",
+      "status": "direct_image_opened_source_post_pending",
+      "pose": "Selfie de traje o abrigo desde Museumplein con fachada detrás; invertir imagen para corregir espejo.",
+      "evidence": "Imagen directa abierta, fachada reconocible; perfil bloqueado y publicación individual no localizada."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
