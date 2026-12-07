@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Países Bajos",
+  "city": "Badhoevedorp",
+  "point": {
+    "inventoryId": "ibis-schiphol",
+    "name": "Ibis Schiphol Amsterdam Airport",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Galería y búsqueda visual muestran principalmente espacios vacíos; no se encontró pose verificable en hotel exacto. No confundir con ibis budget. Hotel asignado pendiente."
+  ],
+  "researchSources": [
+    "https://www.ibisschipholamsterdamairport.com/the-hotel/gallery/",
+    "https://all.accor.com/hotel/0649/index.en.shtml"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0
+  }
+}
