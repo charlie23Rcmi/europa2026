@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "extra-d6-pdf-1",
+    "name": "Ayuntamiento de Bruselas",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-AYU-01",
+      "title": "Conversación cinematográfica frente al Ayuntamiento",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Grand Place, Hôtel de Ville, Brussels, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grand%20Place%2C%20H%C3%B4tel%20de%20Ville%2C%20Brussels%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos en abrigo conversando y sonriendo, plano medio horizontal, fachada gótica detrás. Adaptar encuadre a tránsito y decoración.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-AYU-01-A",
+          "directUrl": "https://d2iltjk184xms5.cloudfront.net/uploads/photo/file/489199/large_9999a8d44aaa0af1124dac6d5b9dc9a2-sist2.jpg",
+          "sourcePageUrl": "https://www.moviezine.se/nyheter/biorekord-den-sista-resan-storsta-dokumentaren-genom-tiderna",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Fotograma abierto directamente; dos hombres conversan ante fachada del Ayuntamiento, con estructura de madera y árbol detrás.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Sujeto a recorrido, afluencia y acceso permitido.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://d2iltjk184xms5.cloudfront.net/uploads/photo/file/489199/large_9999a8d44aaa0af1124dac6d5b9dc9a2-sist2.jpg",
+          "https://www.moviezine.se/nyheter/biorekord-den-sista-resan-storsta-dokumentaren-genom-tiderna",
+          "https://www.brussels.be/winter-wonders"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada, sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Referencia cinematográfica de pose; no garantizar reproducción de estructuras temporales."
+  ],
+  "researchSources": [
+    "https://www.brussels.be/winter-wonders",
+    "https://www.moviezine.se/nyheter/biorekord-den-sista-resan-storsta-dokumentaren-genom-tiderna"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
