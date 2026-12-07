@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "extra-d10-proposal-2",
+    "name": "Trocadéro",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D10-TRO-01",
+      "title": "Caminata elegante con la torre completa",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Jardins du Trocadéro, Paris, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jardins%20du%20Trocad%C3%A9ro%2C%20Paris%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar hacia cámara, manos en bolsillos, mirada lateral, abrigo oscuro; torre centrada. Mantener sendero libre.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D10-TRO-01-A",
+          "directUrl": "https://theparisianphotographers.com/wp-content/uploads/2021/04/25-4689-post/Eiffel-Tower-solo-portrait-photoshoot.jpg",
+          "sourcePageUrl": "https://theparisianphotographers.com/eiffel-tower-couple-photo-session/eiffel-tower-solo-portrait-photoshoot-2/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta; hombre solo y perspectiva desde jardines del lado Trocadéro, inferida visualmente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior condicionado a parada, tránsito y clima.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://theparisianphotographers.com/wp-content/uploads/2021/04/25-4689-post/Eiffel-Tower-solo-portrait-photoshoot.jpg",
+          "https://theparisianphotographers.com/eiffel-tower-couple-photo-session/eiffel-tower-solo-portrait-photoshoot-2/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "Propuesta no confirmada como parada; GPS exacto, distancias, acceso invernal, fuente individual y licencia de publicación pendientes. No confundir apertura de imagen con certificación geográfica o permiso de uso."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Propuesta no confirmada como parada; GPS exacto, distancias, acceso invernal, fuente individual y licencia de publicación pendientes. No confundir apertura de imagen con certificación geográfica o permiso de uso."
+  ],
+  "researchSources": [
+    "https://theparisianphotographers.com/eiffel-tower-couple-photo-session/eiffel-tower-solo-portrait-photoshoot-2/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
