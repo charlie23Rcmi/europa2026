@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "extra-d10-proposal-1",
+    "name": "Torre Eiffel",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D10-EIF-01",
+      "title": "Retrato con abrigo camel",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Alrededores de la Torre Eiffel, Paris, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Alrededores%20de%20la%20Torre%20Eiffel%2C%20Paris%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Manos en bolsillos, abrigo camel, cámara vertical ligeramente baja; torre detrás. No subir a plataformas no autorizadas.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D10-EIF-01-A",
+          "directUrl": "https://images.unsplash.com/photo-1575409385935-858d8275b2dd?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEzfHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=60&w=3000",
+          "sourcePageUrl": "https://unsplash.com/fr/photos/homme-portant-un-manteau-marron-debout-pres-de-la-tour-eiffel-a-paris-en-france-pendant-la-journee-9b5nvjVJ7J0",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta; hombre solo con abrigo y torre. Punto exacto no certificado.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior condicionado a parada, tránsito y clima.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://images.unsplash.com/photo-1575409385935-858d8275b2dd?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEzfHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=60&w=3000",
+          "https://unsplash.com/fr/photos/homme-portant-un-manteau-marron-debout-pres-de-la-tour-eiffel-a-paris-en-france-pendant-la-journee-9b5nvjVJ7J0"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "Propuesta no confirmada como parada; GPS exacto, distancias, acceso invernal, fuente individual y licencia de publicación pendientes. No confundir apertura de imagen con certificación geográfica o permiso de uso."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Propuesta no confirmada como parada; GPS exacto, distancias, acceso invernal, fuente individual y licencia de publicación pendientes. No confundir apertura de imagen con certificación geográfica o permiso de uso."
+  ],
+  "researchSources": [
+    "https://unsplash.com/fr/photos/homme-portant-un-manteau-marron-debout-pres-de-la-tour-eiffel-a-paris-en-france-pendant-la-journee-9b5nvjVJ7J0"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
