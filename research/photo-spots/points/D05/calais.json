@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Francia",
+  "city": "Calais",
+  "point": {
+    "inventoryId": "calais",
+    "name": "Puerto de Calais, Francia",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Alternativa ferry únicamente. No hay desembarque peatonal o parada turística confirmada; las imágenes de cubierta se investigan en Dover y no se duplican. No se encontró referencia exacta de llegada a Calais."
+  ],
+  "researchSources": [
+    "https://www.poferries.com/en/routes/dover-to-calais/deals",
+    "https://www.poferries.com/en/travel-information/travelling-as-a-foot-passenger"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "authorization": "Director 2026-12-06; no individual approval required; preserve technical gates"
+  }
+}
