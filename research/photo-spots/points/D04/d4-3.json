@@ -125,6 +125,73 @@
         "comments": "Aprobación explícita del director, corrección auditoría 01."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P04-03",
+      "title": "Sombrerero británico",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Laird Hatters, 28 Cornmarket Street, Oxford OX1 3EY",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=28+Cornmarket+Street+Oxford"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Medio cuerpo frente al escaparate, sombrero estilo inglés, sonrisa natural; adaptar las manos sosteniendo el sombrero propio en lugar de la caja de la tienda. Mantener rótulo visible; fotógrafo desde acera sin bloquear entrada.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P04-03-A",
+          "directUrl": "https://independentoxford.com/wp-content/uploads/bfi_thumb/laird-hatters-oxford-1400-pf3fbvys2d2uyyq3rpxg665bfwh9qp50496f2rc9pw.jpg",
+          "sourcePageUrl": "https://independentoxford.com/portfolio/laird-hatters/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "URL directa abierta visualmente: hombre con sombrero y caja de sombreros delante del rótulo Laird Hatters; directorio Independent Oxford confirma dirección 28 Cornmarket Street. Autor y carga portal pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior desde acera pública; no requiere entrar ni comprar.",
+        "entryCost": 0,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://independentoxford.com/portfolio/laird-hatters/",
+          "https://independentoxford.com/wp-content/uploads/bfi_thumb/laird-hatters-oxford-1400-pf3fbvys2d2uyyq3rpxg665bfwh9qp50496f2rc9pw.jpg",
+          "https://oxfordhistory.oxfordhistory.org.uk/cornmarket/east/28.html"
+        ],
+        "verifiedAt": "2026-12-06",
+        "confidence": "partial",
+        "pendingIssues": [
+          "Confirmar GPS de persona y fotógrafo, tiempo del tour, licencia y carga portal."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada por director 2026-12-06; sin revisión individual."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "rejectedSpots": [],
@@ -132,10 +199,12 @@
   "pendingIssues": [
     "Identidad visual de PS-D04-P04-01 confirmada por director; URL y fuente exactas no recuperadas.",
     "Carfax Tower telephone box match not certified; do not present as exact location or substitute image.",
-    "Golden Cross and St Michael at the North Gate: no suitable reference found in initial targeted searches."
+    "Golden Cross and St Michael at the North Gate: no suitable reference found in initial targeted searches.",
+    "P04-01: búsqueda adicional 2026-12-06 encontró dos variantes indexadas de la sesión atribuida a ozgurcankaya, ambas tituladas Young Man Walking along Oxford, UK (24 marzo 2025), sin página individual ni URL directa recuperable. No sustituir ni certificar cabina exacta."
   ],
   "researchSources": [
-    "https://www.oxfordlocal.org/places/streets/cornmarket-street/"
+    "https://www.oxfordlocal.org/places/streets/cornmarket-street/",
+    "https://independentoxford.com/portfolio/laird-hatters/"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
@@ -143,7 +212,7 @@
   "secondReview": {
     "lot": 1,
     "date": "2026-12-05",
-    "status": "additional_research_required",
+    "status": "visual_research_extended_technical_pending",
     "newVisualApprovals": 2
   }
 }
