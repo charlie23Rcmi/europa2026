@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 9,
+  "date": "2026-12-28",
+  "country": "Francia",
+  "city": "Nanterre",
+  "point": {
+    "inventoryId": "bb-nanterre",
+    "name": "B&B Nanterre Rueil Malmaison",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Resultados visuales de fachada, habitación y desayuno sin personas posando; no seleccionar. Asignación y distancias pendientes."
+  ],
+  "researchSources": [
+    "https://www.hotel-bb.com/en/hotel/nanterre-rueil-malmaison",
+    "https://www.hotelaparis.com/hotel-charme-paris/nanterre/bb-hotel-nanterre-rueil-malmaison.html"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
