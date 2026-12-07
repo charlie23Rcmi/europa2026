@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d10-1",
+    "name": "Opéra Garnier",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No promover hasta recuperar imagen directa."
+  ],
+  "researchSources": [
+    "https://fr.linkedin.com/posts/eric-grebille-090433142_on-attend-plus-que-vous-fier-de-ce-film-activity-6993125696864722944-zz0U"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato casual ante la Ópera",
+      "candidateUrl": "https://media.licdn.com/dms/image/D4E05AQFSbWQyk3-9Eg/feedshare-thumbnail_720_1280/0/1667235939869?e=2147483647&t=L8P5wbmYEm6A2ck43wvm-eD9tmdEm5HWIIOzB_hAdm0&v=beta",
+      "sourcePageUrl": "https://fr.linkedin.com/posts/eric-grebille-090433142_on-attend-plus-que-vous-fier-de-ce-film-activity-6993125696864722944-zz0U",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Plano medio, cuerpo ligeramente girado, abrigo, fachada dorada detrás; desde acera autorizada.",
+      "evidence": "Miniatura indexada visible; URL directa no accesible por herramienta."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
