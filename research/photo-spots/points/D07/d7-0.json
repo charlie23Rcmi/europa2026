@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-0",
+    "name": "Riekermolen Ámsterdam",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-RIE-01",
+      "title": "Dos hermanos ante el molino neerlandés",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Riekermolen, Amstelpark, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Riekermolen%2C%20Amstelpark%2C%20Amsterdam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar la foto familiar a dos hermanos de pie, hombro con hombro, abrigo y sonrisa natural. Molino dominante, cámara horizontal ligeramente baja; permanecer en zona pública fuera de setos y maquinaria.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-RIE-01-A",
+          "directUrl": "https://www.irishexaminer.com/cms_media/module_img/8582/4291450_4_seoimage4x3_De_Riekermolen_Windmill_on_the_Amstel_River_1_.jpg",
+          "sourcePageUrl": "https://www.irishexaminer.com/lifestyle/travel/arid-41475559.html",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta; nombre de archivo identifica De Riekermolen y artículo confirma viaje familiar en Países Bajos. Punto exacto de cámara pendiente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Breve parada prevista; acceso público y posición exacta pendientes.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.irishexaminer.com/cms_media/module_img/8582/4291450_4_seoimage4x3_De_Riekermolen_Windmill_on_the_Amstel_River_1_.jpg",
+          "https://www.irishexaminer.com/lifestyle/travel/arid-41475559.html",
+          "https://www.molendatabase.nl/molens/ten-bruggencate-nr-06912"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No confundir con molinos de Zaanse Schans; foto original de verano."
+  ],
+  "researchSources": [
+    "https://www.molendatabase.nl/molens/ten-bruggencate-nr-06912",
+    "https://www.irishexaminer.com/lifestyle/travel/arid-41475559.html"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
