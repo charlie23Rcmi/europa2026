@@ -115,7 +115,12 @@
           "retrievalStatus": "pending_reverification",
           "verifiedAt": null,
           "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "lastAccessCheck": {
+            "date": "2026-12-06",
+            "status": "tool_access_error",
+            "note": "No implica que la URL esté rota."
+          }
         }
       },
       "logistics": {
@@ -143,7 +148,8 @@
         "approvedAt": "2026-12-05",
         "comments": "Aprobación visual explícita del director."
       },
-      "integrationStatus": "pending"
+      "integrationStatus": "pending",
+      "feasibility": "conditional_public_exterior_only"
     },
     {
       "id": "PS-D04-P06-03",
@@ -177,9 +183,9 @@
           "author": null,
           "license": null,
           "repositoryFile": null,
-          "retrievalStatus": "pending_reverification",
-          "verifiedAt": null,
-          "verificationEvidence": "Decisión visual explícita en conversación; URL y correspondencia técnica no comprobadas en esta escritura.",
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "URL exacta registrada abierta el 2026-12-06: mujer de pie, chaqueta vaquera y gafas, Long Walk y castillo al fondo; adaptación de pose aprobada. Carga portal no comprobada.",
           "approvalStatus": "approved"
         }
       },
@@ -197,10 +203,11 @@
           "https://3428097a79.clvaw-cdnwnd.com/7d94e8272ca0914d046c808326ff05c0/200037877-087fa087fe/Castelo%20de%20Windsor%20Inglaterra%20Blog%20da%20Ana%20Cassiano-edit-20240227202833.jpg",
           "https://www.anacassiano.com/windsor-reino-unido/"
         ],
-        "confidence": "pending",
+        "confidence": "partial",
         "pendingIssues": [
           "Verificar imagen exacta, fuente individual, posición, acceso exterior, licencia, duplicados y carga portal."
-        ]
+        ],
+        "verifiedAt": "2026-12-06"
       },
       "userApproval": {
         "status": "approved",
@@ -208,7 +215,8 @@
         "approvedAt": "2026-12-05",
         "comments": "Aprobación visual explícita del director."
       },
-      "integrationStatus": "pending"
+      "integrationStatus": "pending",
+      "feasibility": "conditional_walking_distance"
     }
   ],
   "rejectedSpots": [],
@@ -217,7 +225,8 @@
     "El programa contempla exterior; descartar referencias dentro del castillo. Decoración de banderas de la foto no garantizada en diciembre.",
     "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
     "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros.",
-    "P06-02 y P06-03 aprobadas explícitamente; P06-01 sigue pendiente de aprobación. Verificar acceso exterior, distancia de Long Walk y URLs."
+    "P06-02 y P06-03 aprobadas explícitamente; P06-01 sigue pendiente de aprobación. Verificar acceso exterior, distancia de Long Walk y URLs.",
+    "2026-12-06: Royal Collection Trust confirma cierre habitual martes/miércoles; el 23 diciembre 2026 es miércoles. Solo considerar posiciones exteriores públicas, sin asumir acceso a recinto. P06-02: apertura directa falló; arco exacto no confirmado. P06-03: imagen directa abierta, muestra retrato de mujer en Long Walk con castillo detrás; distancia desde ruta y acceso pendientes."
   ],
   "researchSources": [
     "https://www.windsor.gov.uk/food-and-drink/fortescues-of-windsor-p1855711",
@@ -227,9 +236,17 @@
     "https://cdn-imgix.headout.com/media/images/18b07b77-c6df-4302-b764-84a87b7a4d1a-1774029601164-363293.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=50&w=3840",
     "https://www.london-tickets.co.uk/windsor-castle-tickets/",
     "https://3428097a79.clvaw-cdnwnd.com/7d94e8272ca0914d046c808326ff05c0/200037877-087fa087fe/Castelo%20de%20Windsor%20Inglaterra%20Blog%20da%20Ana%20Cassiano-edit-20240227202833.jpg",
-    "https://www.anacassiano.com/windsor-reino-unido/"
+    "https://www.anacassiano.com/windsor-reino-unido/",
+    "https://www.rct.uk/visit/windsor-castle/practical-information-for-visiting-windsor-castle"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
-  "integrationStatus": "pending"
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "directImagesOpened": 1,
+    "accessErrors": 1,
+    "closureSource": "https://www.rct.uk/visit/windsor-castle/practical-information-for-visiting-windsor-castle"
+  }
 }
