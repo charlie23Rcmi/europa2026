@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-1",
+    "name": "RAI Amsterdam",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Winterparadijs confirmado del 17 dic al 2 ene; evento con entrada, sin parada ni acceso interior previstos. Selfie de feria comercial descartada por señalización temporal y escaso valor turístico."
+  ],
+  "researchSources": [
+    "https://www.hetamsterdamsewinterparadijs.nl/en/information/general-information/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0
+  }
+}
