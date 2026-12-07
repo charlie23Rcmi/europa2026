@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Reino Unido",
+  "city": "Dover",
+  "point": {
+    "inventoryId": "dover",
+    "name": "Puerto de Dover, Reino Unido",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Solo si opera alternativa ferry. Dos referencias oficiales inspeccionadas en índice visual: accesos directos devolvieron error de herramienta; no promover a spots hasta verificar. Cubierta de pasajeros solo si abierta, tiempo y meteorología permiten."
+  ],
+  "researchSources": [
+    "https://www.dfds.com/en-gb/passenger-ferries/blog/5-places-in-europe-to-visit-in-off-peak-season",
+    "https://www.poferries.com/en/routes/dover-to-calais/deals",
+    "https://www.poferries.com/en/travel-information/travelling-as-a-foot-passenger"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Selfie entre hermanos frente a acantilados blancos",
+      "sourcePageUrl": "https://www.dfds.com/en-gb/passenger-ferries/blog/5-places-in-europe-to-visit-in-off-peak-season",
+      "candidateUrl": "https://images.ctfassets.net/z860498abl84/7H7e8f85StABo7LEeAcWSV/aeee54dc5155923434b5e27b213f8db9/Tips_for_travel.jpg",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Dos personas juntas, abrigo y sonrisa, mar y acantilados detrás. Adaptar grupo de cuatro.",
+      "location": "Cubierta exterior del ferry cerca de Dover; buque exacto no confirmado"
+    },
+    {
+      "title": "Selfie con bebida caliente en cubierta",
+      "sourcePageUrl": "https://www.poferries.com/en/routes/dover-to-calais/deals",
+      "candidateUrl": "https://po-ecom-prod-xp-93-113810-cd-cdn.azureedge.net/-/media/poferries/feature/by-webpage/assets/friends_ouside_click_through_deals.png?h=675&hash=4E94F314CD83106582A4B127C1ACCE0B&iar=0&rev=14f1d3d541be4dbda20e0c83a7bf6eb4&w=900",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Adaptar grupo a dos personas con bebidas calientes; mar al fondo.",
+      "location": "Cubierta de ferry ruta Dover-Calais; posición exacta no confirmada"
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "authorization": "Director 2026-12-06; no individual approval required; preserve technical gates"
+  }
+}
