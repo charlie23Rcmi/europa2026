@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "extra-d7-pdf-5",
+    "name": "Canales de Ámsterdam",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-CAN-01",
+      "title": "Retrato cinematográfico sobre puente",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Pieter Goemansbrug, Leidsegracht/Prinsengracht, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pieter%20Goemansbrug%2C%20Leidsegracht%2FPrinsengracht%2C%20Amsterdam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, mirada lateral, manos en baranda, tobillos cruzados, canal y casas al fondo; abrigo y botas. Mantener circulación libre.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-CAN-01-A",
+          "directUrl": "https://media.rudenko-photography.com/wp-content/uploads/2026/11/man-bridge-railing-canal-view-gabled-houses.jpg",
+          "sourcePageUrl": "https://rudenko-photography.com/en/portraits-sunglasses-may/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen y fuente abiertas; fotógrafo identifica puente en cruce Leidsegracht y Prinsengracht.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a recorrido, acceso público autorizado y clima; no asumir ingreso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://media.rudenko-photography.com/wp-content/uploads/2026/11/man-bridge-railing-canal-view-gabled-houses.jpg",
+          "https://rudenko-photography.com/en/portraits-sunglasses-may/",
+          "https://rudenko-photography.com/en/portraits-sunglasses-may/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia, acceso y carga portal pendientes.",
+          "Puente exacto identificado, GPS de cámara y distancia a parada pendientes. No añadir caminata obligatoria; excursión de canales no garantiza parada en puente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma, filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D07-CAN-02",
+      "title": "Retrato frontal con canal y casas",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Pieter Goemansbrug, Leidsegracht/Prinsengracht, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pieter%20Goemansbrug%2C%20Leidsegracht%2FPrinsengracht%2C%20Amsterdam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio frontal, brazos relajados, abrigo, nombre del puente y canal visibles; encuadre opuesto a CAN-01.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-CAN-02-A",
+          "directUrl": "https://media.rudenko-photography.com/wp-content/uploads/2026/11/man-sunglasses-pieter-goemansbrug-canal-boat.jpg",
+          "sourcePageUrl": "https://rudenko-photography.com/en/portraits-sunglasses-may/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen y fuente abiertas; rótulo del puente visible, perspectiva distinta.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a recorrido, acceso público autorizado y clima; no asumir ingreso.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://media.rudenko-photography.com/wp-content/uploads/2026/11/man-sunglasses-pieter-goemansbrug-canal-boat.jpg",
+          "https://rudenko-photography.com/en/portraits-sunglasses-may/",
+          "https://rudenko-photography.com/en/portraits-sunglasses-may/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia, acceso y carga portal pendientes.",
+          "Puente exacto identificado, GPS de cámara y distancia a parada pendientes. No añadir caminata obligatoria; excursión de canales no garantiza parada en puente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma, filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Puente exacto identificado, GPS de cámara y distancia a parada pendientes. No añadir caminata obligatoria; excursión de canales no garantiza parada en puente."
+  ],
+  "researchSources": [
+    "https://rudenko-photography.com/en/portraits-sunglasses-may/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 2,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
