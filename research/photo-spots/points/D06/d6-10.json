@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Países Bajos",
+  "city": "La Haya",
+  "point": {
+    "inventoryId": "d6-10",
+    "name": "Palacio de la Paz La Haya",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-PAZ-01",
+      "title": "Retrato individual ante el Palacio de la Paz",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Carnegieplein, Peace Palace, Den Haag, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Carnegieplein%2C%20Peace%20Palace%2C%20Den%20Haag%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio con abrigo, bufanda y gafas, sonrisa natural, torre y fachada detrás; permanecer en espacio público fuera de la reja.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-PAZ-01-A",
+          "directUrl": "https://www.justpeacethehague.org/files/stories/2023/04/Scherm-afbeelding-2023-04-04-om-10-04-13.png",
+          "sourcePageUrl": "https://www.justpeacethehague.org/story/the-hague-the-first-shelter-city-for-human-rights-defenders-at-risk",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "URL individual abierta e inspeccionada visualmente en búsqueda del 2026-12-07; coincide con monumento y pose descritos. No certifica acceso, GPS ni carga portal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público sujeto a recorrido y restricciones locales; no invadir zonas restringidas.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.justpeacethehague.org/files/stories/2023/04/Scherm-afbeelding-2023-04-04-om-10-04-13.png",
+          "https://www.justpeacethehague.org/story/the-hague-the-first-shelter-city-for-human-rights-defenders-at-risk",
+          "https://www.peacepalace.org/en/visit-the-peace-palace/visitors-centre"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso efectivo el 25 de diciembre y carga portal pendientes.",
+          "Exterior únicamente; parada y acceso el 25 de diciembre pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación visual individual."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D06-PAZ-02",
+      "title": "Selfie de dos viajeros ante el Palacio de la Paz",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Carnegieplein, Peace Palace, Den Haag, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Carnegieplein%2C%20Peace%20Palace%2C%20Den%20Haag%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar selfie de tres viajeras a dos hermanos, hombros juntos, teléfono elevado, torre al fondo; no bloquear ciclistas ni acceso.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-PAZ-02-A",
+          "directUrl": "https://denhaag.com/sites/default/files/styles/keyvisual_1220x640/public/e89a5058-7b63-47a8-91de-4f0a66fdb547.jpg?h=ea38c1ac&itok=rmJ8NVUh",
+          "sourcePageUrl": "https://denhaag.com/en/peace-palace",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "URL individual abierta e inspeccionada visualmente en búsqueda del 2026-12-07; coincide con monumento y pose descritos. No certifica acceso, GPS ni carga portal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público sujeto a recorrido y restricciones locales; no invadir zonas restringidas.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://denhaag.com/sites/default/files/styles/keyvisual_1220x640/public/e89a5058-7b63-47a8-91de-4f0a66fdb547.jpg?h=ea38c1ac&itok=rmJ8NVUh",
+          "https://denhaag.com/en/peace-palace",
+          "https://www.peacepalace.org/en/visit-the-peace-palace/visitors-centre"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso efectivo el 25 de diciembre y carga portal pendientes.",
+          "Exterior únicamente; parada y acceso el 25 de diciembre pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación visual individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Exterior únicamente; parada y acceso el 25 de diciembre pendientes."
+  ],
+  "researchSources": [
+    "https://www.peacepalace.org/en/visit-the-peace-palace/visitors-centre",
+    "https://www.justpeacethehague.org/story/the-hague-the-first-shelter-city-for-human-rights-defenders-at-risk",
+    "https://denhaag.com/en/peace-palace"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 2,
+    "unverifiedCandidates": 0
+  }
+}
