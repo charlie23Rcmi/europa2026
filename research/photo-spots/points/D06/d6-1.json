@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-1",
+    "name": "Sablon Bruselas",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-SAB-01",
+      "title": "Retrato masculino en jardín simétrico",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Square du Petit Sablon",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Square%20du%20Petit%20Sablon%2C%20Brussels%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero de pie en sendero central frente a setos en V, estatua detrás; abrigo, sonrisa ligera y mano a la altura del pecho. No pisar jardineras. Adaptable a dos personas juntas.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-SAB-01-A",
+          "directUrl": "https://brusselsjazzalert.be/eliott-knuets/images/eliottknuets2.jpg",
+          "sourcePageUrl": "https://brusselsjazzalert.be/eliott-knuets/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen abierta directamente: retrato masculino de cuerpo entero, setos y monumento. Página original menciona Petit Sablon como lugar inspirador; fuente turística confirma jardín. Posición exacta por certificar.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada del autocar, acceso y tiempo disponible.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://brusselsjazzalert.be/eliott-knuets/",
+          "https://brusselsjazzalert.be/eliott-knuets/images/eliottknuets2.jpg",
+          "https://www.visit.brussels/en/visitors/venue-details.Square-du-Petit-Sablon.260227"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "Posición GPS, acceso en Navidad, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; no aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "El jardín puede tener horario de acceso; parada panorámica no garantizada."
+  ],
+  "researchSources": [
+    "https://brusselsjazzalert.be/eliott-knuets/",
+    "https://www.visit.brussels/en/visitors/venue-details.Square-du-Petit-Sablon.260227"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
