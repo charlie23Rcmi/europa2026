@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "brussels-hotel",
+    "name": "Bruselas — hotel pendiente",
+    "researchStatus": "reviewed_pending_hotel_assignment",
+    "visitType": "Hotel alternativo; no confirmado"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No hay nombre ni dirección del hotel asignado; no investigar hoteles arbitrarios. Retomar al confirmarse."
+  ],
+  "researchSources": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0
+  }
+}
