@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d11-3",
+    "name": "París",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "extra-d10-proposal-8",
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-8.json",
+      "condition": "Solo si tiempo disponible; no nueva parada confirmada."
+    }
+  ],
+  "pendingIssues": [
+    "Regreso a París; referencias de excursión opcional se registran en Montmartre y Sacré-Cœur, no duplicar."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
