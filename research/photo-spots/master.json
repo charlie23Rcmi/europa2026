@@ -486,14 +486,14 @@
       "document": "research/photo-spots/points/D04/d4-2.json",
       "researchStatus": "reviewed_pending_verification",
       "pointApprovalStatus": "pending",
-      "opportunities": 2,
+      "opportunities": 4,
       "approved": 2,
       "rejected": 0,
-      "preselected": 0,
+      "preselected": 2,
       "pendingImageReverification": 2,
-      "pendingCameraCoordinates": 2,
+      "pendingCameraCoordinates": 4,
       "integrationStatus": "pending",
-      "secondReviewStatus": "additional_research_required",
+      "secondReviewStatus": "visual_research_extended_technical_pending",
       "pendingDirectUrl": 0
     },
     {
@@ -1020,10 +1020,10 @@
     "reviewed": 41,
     "pendingInitialReview": 109,
     "fullyVerified": 0,
-    "opportunities": 185,
+    "opportunities": 187,
     "approved": 166,
     "rejected": 18,
-    "preselected": 1
+    "preselected": 3
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
