@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "green-brugge",
+    "name": "Green Park Hotel Brugge",
+    "researchStatus": "reviewed_pending_verification",
+    "visitType": "Hotel alternativo; no confirmado"
+  },
+  "spots": [
+    {
+      "id": "PS-D05-GREEN-01",
+      "title": "Llegada de dos viajeros",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Entrada bajo marquesina con rótulo Green Park Hotel",
+        "address": "Chartreuseweg 20, 8200 Sint-Michiels, Bélgica",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chartreuseweg%2020%2C%208200%20Sint-Michiels%2C%20B%C3%A9lgica"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos caminando con maletas hacia entrada, uno mira al otro, abrigo de invierno; horizontal con rótulo completo. Fotógrafo en zona peatonal, no en trayectoria de vehículos.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-GREEN-01-A",
+          "directUrl": "https://bynder.onthebeach.co.uk/m/2e621856871accef/original/Green-Park-Hotel-Brugge-Belgium-BRUGGE-General-view-5.jpg",
+          "sourcePageUrl": "https://www.onthebeach.ie/hotels/belgium/bruges/green-park-hotel-brugge",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen individual abierta mediante web y cotejada visualmente con resultado indexado y página del establecimiento; no es foto navideña ni prueba de apertura el 24 diciembre.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Solo hotel asignado; acceso peatonal seguro y luz disponible.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://bynder.onthebeach.co.uk/m/2e621856871accef/original/Green-Park-Hotel-Brugge-Belgium-BRUGGE-General-view-5.jpg",
+          "https://www.onthebeach.ie/hotels/belgium/bruges/green-park-hotel-brugge",
+          "https://www.visitbruges.be/en/eat-and-sleep/accommodation/green-park-hotel-brugge"
+        ],
+        "verifiedAt": "2026-12-06",
+        "confidence": "partial",
+        "pendingIssues": [
+          "GPS exacto de cámara y persona, licencia, horarios Nochebuena y carga portal no certificados."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D05-GREEN-02",
+      "title": "Conversación en terraza",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Terraza exterior del restaurante, hotel y árboles detrás",
+        "address": "Chartreuseweg 20, 8200 Sint-Michiels, Bélgica",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chartreuseweg%2020%2C%208200%20Sint-Michiels%2C%20B%C3%A9lgica"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar escena familiar a dos hermanos sentados frente a frente, abrigo, sonrisa natural, tazas calientes; encuadre horizontal a altura de mesa.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-GREEN-02-A",
+          "directUrl": "https://www.prem-hospitality.com/wp-content/uploads/2023/08/Green-Park-Brugge-al-fresco-terrace-dining-with-family.jpg",
+          "sourcePageUrl": "https://www.prem-hospitality.com/en/properties/belgium/green-park-hotel-brugge",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen individual abierta mediante web y cotejada visualmente con resultado indexado y página del establecimiento; no es foto navideña ni prueba de apertura el 24 diciembre.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Solo hotel asignado; terraza abierta, clima adecuado, permiso cuando proceda. Foto original en tiempo soleado, no referencia navideña.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.prem-hospitality.com/wp-content/uploads/2023/08/Green-Park-Brugge-al-fresco-terrace-dining-with-family.jpg",
+          "https://www.prem-hospitality.com/en/properties/belgium/green-park-hotel-brugge",
+          "https://www.visitbruges.be/en/eat-and-sleep/accommodation/green-park-hotel-brugge"
+        ],
+        "verifiedAt": "2026-12-06",
+        "confidence": "partial",
+        "pendingIssues": [
+          "GPS exacto de cámara y persona, licencia, horarios Nochebuena y carga portal no certificados."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Hotel definitivo y horario de llegada pendientes; no garantizar decoración navideña. No realizar desplazamientos adicionales solo para estas fotos."
+  ],
+  "researchSources": [
+    "https://www.visitbruges.be/en/eat-and-sleep/accommodation/green-park-hotel-brugge",
+    "https://www.onthebeach.ie/hotels/belgium/bruges/green-park-hotel-brugge",
+    "https://www.prem-hospitality.com/en/properties/belgium/green-park-hotel-brugge"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 2
+  }
+}
