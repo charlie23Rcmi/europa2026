@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 12,
+  "date": "2026-12-31",
+  "country": "Suiza",
+  "city": "Ginebra",
+  "point": {
+    "inventoryId": "d12-2",
+    "name": "Aeropuerto Ginebra",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Escala prevista 100 min; no salir del área de conexión para fotografiar. No se identificó referencia masculina interior verificable. Respetar privacidad, restricciones y señalización."
+  ],
+  "researchSources": [
+    "https://www.gva.ch/en/passengers/travel-preparation/faq",
+    "https://www.gva.ch/en/professionals/services-for-professionals/filming-visits-and-interview-requests",
+    "https://www.thehourglass.com/ja-JP/story/watches-and-wonders-geneva-2026-%E9%96%8B%E5%82%AC%E5%89%8D%E6%97%A5"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato masculino con equipaje y rótulo Genève Aéroport",
+      "candidateUrl": "https://img.thehourglass.com/tachyon/sites/9/2026/04/3B5F5484-4762-4CF8-94F5-384E50CBE646-rotated.jpg",
+      "sourcePageUrl": "https://www.thehourglass.com/ja-JP/story/watches-and-wonders-geneva-2026-%E9%96%8B%E5%82%AC%E5%89%8D%E6%97%A5",
+      "status": "indexed_visual_inspected_direct_and_access_pending",
+      "evidence": "Imagen indexada muestra hombre solo con equipaje junto al rótulo del aeropuerto en exterior de terminal. No se abrió directamente ni se confirmó acceso durante tránsito.",
+      "pose": "Retrato con maleta junto a señal autorizada; no salir de tránsito para replicar."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
