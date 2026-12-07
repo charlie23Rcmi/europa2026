@@ -592,7 +592,8 @@
       "pendingCameraCoordinates": 6,
       "integrationStatus": "pending",
       "pendingDirectUrl": 5,
-      "reusedReferences": 1
+      "reusedReferences": 1,
+      "autonomousReviewDate": "2026-12-06"
     },
     {
       "inventoryId": "extra-d4-pdf-3",
@@ -608,7 +609,8 @@
       "pendingImageReverification": 3,
       "pendingCameraCoordinates": 3,
       "integrationStatus": "pending",
-      "pendingDirectUrl": 1
+      "pendingDirectUrl": 1,
+      "autonomousReviewDate": "2026-12-06"
     }
   ],
   "days": [
@@ -639,7 +641,19 @@
       "reviewedPoints": 10,
       "pendingPoints": 0,
       "fullyVerified": 0,
-      "secondReviewStatus": "visual_review_pending_coordinator_audit"
+      "secondReviewStatus": "visual_review_pending_coordinator_audit",
+      "autonomousReview": {
+        "date": "2026-12-06",
+        "status": "completed_with_technical_pending",
+        "reviewedPoints": 7,
+        "newSelections": 3,
+        "approved": 26,
+        "rejected": 6,
+        "preselected": 4,
+        "pendingDirectUrl": 11,
+        "handoff": "pending_coordinator_audit",
+        "note": "Revisión complementaria finalizada; no equivale a certificación ni integración. Conservar decisiones históricas."
+      }
     }
   ],
   "pendingIssues": [
