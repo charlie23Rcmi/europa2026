@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Países Bajos",
+  "city": "La Haya",
+  "point": {
+    "inventoryId": "d6-12",
+    "name": "Palacio Noordeinde",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D06-NOO-01",
+      "title": "Selfie real entre hermanos",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Noordeinde Palace, Den Haag, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Noordeinde%20Palace%2C%20Den%20Haag%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar selfie de dos viajeras a dos hermanos, hombro con hombro y sonrisa, teléfono extendido, fachada y estatua ecuestre visibles. Desde espacio público, fuera de rejas.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D06-NOO-01-A",
+          "directUrl": "https://denhaag.com/sites/default/files/styles/og_image/public/2021-08/Koninklijk%20-%20So%20Me%20-%201%20-%20kopie_1.jpg?h=b6c26829&itok=kFPh1p60",
+          "sourcePageUrl": "https://denhaag.com/en/en/royal-spring",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "URL individual abierta e inspeccionada visualmente en búsqueda del 2026-12-07; coincide con monumento y pose descritos. No certifica acceso, GPS ni carga portal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público sujeto a recorrido y restricciones locales; no invadir zonas restringidas.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://denhaag.com/sites/default/files/styles/og_image/public/2021-08/Koninklijk%20-%20So%20Me%20-%201%20-%20kopie_1.jpg?h=b6c26829&itok=kFPh1p60",
+          "https://denhaag.com/en/en/royal-spring",
+          "https://denhaag.com/de/noordeinde"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso efectivo el 25 de diciembre y carga portal pendientes.",
+          "No asumir acceso interior ni decoración navideña; tiempo disponible pendiente."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación visual individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No asumir acceso interior ni decoración navideña; tiempo disponible pendiente."
+  ],
+  "researchSources": [
+    "https://denhaag.com/de/noordeinde",
+    "https://denhaag.com/en/en/royal-spring"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
