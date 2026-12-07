@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 12,
+  "date": "2026-12-31",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d12-0",
+    "name": "París",
+    "researchStatus": "reviewed_reuse_existing"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [
+    {
+      "inventoryId": "extra-d10-proposal-1",
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-1.json",
+      "condition": "Solo referencia histórica, no plan de visita el día 12."
+    }
+  ],
+  "pendingIssues": [
+    "Salida temprana, vuelo previsto 09:55; no nueva visita urbana. No añadir desplazamientos ni duplicar fotografías del día 10."
+  ],
+  "researchSources": [],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
