@@ -120,6 +120,138 @@
         "comments": "Aprobación explícita del director, corrección auditoría 01."
       },
       "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P03-03",
+      "title": "Retrato cinematográfico",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Exterior University Church of St Mary the Virgin, Oxford",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=University+Church+of+St+Mary+the+Virgin+Oxford"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar el giro de la graduada a un paso natural con abrigo largo; cámara vertical ligeramente baja, ventana gótica centrada; no bloquear paso.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P03-03-A",
+          "directUrl": "https://oxfordportraits.co.uk/wp-content/uploads/2026/06/oxford-graduation-photoshoot-university-church-st-marys-twirl.webp",
+          "sourcePageUrl": "https://oxfordportraits.co.uk/graduation-photography/",
+          "author": "Oxford Portraits",
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen abierta mediante enlace individual de la página original; pie de foto identifica University Church of St Mary the Virgin y se inspeccionó visualmente. Adaptación de retrato de graduación; carga portal no comprobada.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 3,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Exterior; acceso a patio y tiempo del tour por confirmar.",
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://oxfordportraits.co.uk/graduation-photography/",
+          "https://oxfordportraits.co.uk/wp-content/uploads/2026/06/oxford-graduation-photoshoot-university-church-st-marys-twirl.webp"
+        ],
+        "verifiedAt": "2026-12-06",
+        "confidence": "partial",
+        "pendingIssues": [
+          "GPS exacto, acceso, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Autorización general de selección y traslado sin revisión individual del director, 2026-12-06; no equivale a aprobación visual individual."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D04-P03-04",
+      "title": "Recuerdo entre hermanos",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Exterior University Church of St Mary the Virgin, Oxford",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=University+Church+of+St+Mary+the+Virgin+Oxford"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos viajeros hombro con hombro, sonrisa mirando ligeramente fuera de cámara; encuadre vertical de tres cuartos, ventana gótica detrás.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D04-P03-04-A",
+          "directUrl": "https://oxfordportraits.co.uk/wp-content/uploads/2026/06/oxford-graduation-photoshoot-university-church-st-marys-with-friend-682x1024.webp",
+          "sourcePageUrl": "https://oxfordportraits.co.uk/graduation-photography/",
+          "author": "Oxford Portraits",
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen abierta mediante enlace individual de la página original; pie de foto identifica University Church of St Mary the Virgin y se inspeccionó visualmente. Adaptación de retrato de graduación; carga portal no comprobada.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Exterior; acceso a patio y tiempo del tour por confirmar.",
+        "entryCost": null,
+        "currency": "GBP"
+      },
+      "verification": {
+        "sources": [
+          "https://oxfordportraits.co.uk/graduation-photography/",
+          "https://oxfordportraits.co.uk/wp-content/uploads/2026/06/oxford-graduation-photoshoot-university-church-st-marys-with-friend-682x1024.webp"
+        ],
+        "verifiedAt": "2026-12-06",
+        "confidence": "partial",
+        "pendingIssues": [
+          "GPS exacto, acceso, licencia y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Autorización general de selección y traslado sin revisión individual del director, 2026-12-06; no equivale a aprobación visual individual."
+      },
+      "integrationStatus": "pending"
     }
   ],
   "rejectedSpots": [],
@@ -127,10 +259,12 @@
   "pendingIssues": [
     "Dos referencias aprobadas; la iglesia comparte protagonismo con Radcliffe Camera, sigue pendiente el encuadre exclusivo solicitado por auditoría.",
     "Publicación individual de PS-D04-P03-02, coordenadas exactas, licencia y carga portal pendientes.",
-    "Exact elevated viewpoint, public access, camera coordinates, source page, license and portal load pending."
+    "Exact elevated viewpoint, public access, camera coordinates, source page, license and portal load pending.",
+    "Dos nuevas referencias con fachada de iglesia dominante, abiertas desde la fuente original; adaptación de poses, acceso y validación final pendientes."
   ],
   "researchSources": [
-    "https://www.cabinet.ox.ac.uk/south-porch-university-church-st-mary-virgin-oxford-1637-0"
+    "https://www.cabinet.ox.ac.uk/south-porch-university-church-st-mary-virgin-oxford-1637-0",
+    "https://oxfordportraits.co.uk/graduation-photography/"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
@@ -138,7 +272,7 @@
   "secondReview": {
     "lot": 1,
     "date": "2026-12-05",
-    "status": "additional_research_required",
+    "status": "visual_research_extended_technical_pending",
     "newVisualApprovals": 2
   }
 }
