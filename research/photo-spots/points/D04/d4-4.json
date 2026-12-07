@@ -15,12 +15,20 @@
   "rejectedSpots": [],
   "reusedReferences": [],
   "pendingIssues": [
-    "Retrato indexado sin URL directa ni punto exacto confirmado; no seleccionar."
+    "Retrato indexado sin URL directa ni punto exacto confirmado; no seleccionar.",
+    "Revisión autónoma 2026-12-06: retratos indexados Getty del paseo por Oxford sin URL individual ni ubicación exacta comprobada; otros resultados corresponden a monumentos distintos o fotografías arquitectónicas. No se seleccionan."
   ],
   "researchSources": [
-    "https://www.oxfordlocal.org/places/streets/high-street/"
+    "https://www.oxfordlocal.org/places/streets/high-street/",
+    "https://www.snapshire.com/locations/oxford",
+    "https://www.gettyimages.co.uk/detail/photo/oxford-university-students-going-to-graduation-royalty-free-image/488601476"
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "pending",
-  "integrationStatus": "pending"
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "status": "reviewed_no_suitable_reference",
+    "newSelections": 0
+  }
 }
