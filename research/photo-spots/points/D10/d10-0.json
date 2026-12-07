@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "d10-0",
+    "name": "Place de la Concorde",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D10-CON-01",
+      "title": "Retrato de invierno junto a la fuente",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Place de la Concorde, Paris, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20de%20la%20Concorde%2C%20Paris%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, mano en cabello y otra en abrigo; fuente dominante a un lado, cámara ligeramente baja desde pavimento público.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D10-CON-01-A",
+          "directUrl": "https://www.sdpnoticias.com/resizer/v2/QWGKLWS5NZEKDPZB6SMZ7WGG3I.jpg?auth=49e80cd0e44a4ff457f585475a52bc537f45fa9d78a74a5f93f83e67db765832&height=1350&smart=true&width=1080",
+          "sourcePageUrl": "https://www.sdpnoticias.com/estilo-de-vida/quien-es-el-fotografo-uriel-santana-hizo-un-trabajo-espectacular-con-silvia-pinal-que-pocos-han-visto/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta: hombre solo, chaqueta oscura y fuente monumental reconocible. Fuente editorial indexada; publicación original del fotógrafo pendiente.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público condicionado a parada, circulación y clima.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.sdpnoticias.com/resizer/v2/QWGKLWS5NZEKDPZB6SMZ7WGG3I.jpg?auth=49e80cd0e44a4ff457f585475a52bc537f45fa9d78a74a5f93f83e67db765832&height=1350&smart=true&width=1080",
+          "https://www.sdpnoticias.com/estilo-de-vida/quien-es-el-fotografo-uriel-santana-hizo-un-trabajo-espectacular-con-silvia-pinal-que-pocos-han-visto/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS, distancia, licencia, paradas y carga portal pendientes.",
+          "No asumir fuente operativa en invierno; plaza en transformación, encuadre y acceso actuales pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No asumir fuente operativa en invierno; plaza en transformación, encuadre y acceso actuales pendientes."
+  ],
+  "researchSources": [
+    "https://www.sdpnoticias.com/estilo-de-vida/quien-es-el-fotografo-uriel-santana-hizo-un-trabajo-espectacular-con-silvia-pinal-que-pocos-han-visto/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
