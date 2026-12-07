@@ -806,6 +806,60 @@
       "researchCandidates": 1,
       "reusedReferences": 0,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "opt-5-2",
+      "day": 5,
+      "name": "Puente de San Bonifacio Brujas",
+      "document": "research/photo-spots/points/D05/opt-5-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "researchCandidates": 0,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d5-pdf-1",
+      "day": 5,
+      "name": "Minnewater (Lago del Amor)",
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-1.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "researchCandidates": 1,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "extra-d5-pdf-2",
+      "day": 5,
+      "name": "Canal Dijver",
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-2.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 2,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 2,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 2,
+      "researchCandidates": 0,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -873,14 +927,14 @@
       "day": 5,
       "status": "research_in_progress",
       "applicablePoints": 16,
-      "reviewedPoints": 11,
-      "pendingPoints": 5,
+      "reviewedPoints": 14,
+      "pendingPoints": 2,
       "fullyVerified": 0,
       "autonomousReview": {
         "date": "2026-12-06",
-        "block": 3,
-        "unverifiedCandidates": 4,
-        "newSelections": 6,
+        "block": 4,
+        "unverifiedCandidates": 5,
+        "newSelections": 10,
         "conditionalHotelPoints": 1
       }
     }
@@ -1262,13 +1316,13 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 52,
-    "pendingInitialReview": 98,
+    "reviewed": 55,
+    "pendingInitialReview": 95,
     "fullyVerified": 0,
-    "opportunities": 194,
+    "opportunities": 198,
     "approved": 166,
     "rejected": 18,
-    "preselected": 10
+    "preselected": 14
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
