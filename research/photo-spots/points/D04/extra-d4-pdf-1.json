@@ -114,7 +114,15 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "recoveryCandidates": [
+            {
+              "url": "https://wp3-fatsomasites.imgix.net/uploads/sites/599/2020/01/58376300_641428952962871_8927459862586064896_o-1.jpg?auto=format%2Ccompress",
+              "date": "2026-12-06",
+              "status": "indexed_visual_match_direct_access_error",
+              "evidence": "Índice muestra dos mujeres de cuerpo completo frente a Radcliffe Camera; misma fuente histórica Smile Adventures y descripción compatible; enlace individual de galería localizado, apertura independiente falló."
+            }
+          ]
         }
       },
       "logistics": {
@@ -129,7 +137,8 @@
       },
       "verification": {
         "sources": [
-          "https://www.smileadventures.co.uk/oxford/"
+          "https://www.smileadventures.co.uk/oxford/",
+          "https://wp3-fatsomasites.imgix.net/uploads/sites/599/2020/01/58376300_641428952962871_8927459862586064896_o-1.jpg?auto=format%2Ccompress"
         ],
         "confidence": "pending",
         "pendingIssues": [
@@ -180,7 +189,15 @@
           "retrievalStatus": "exact_direct_url_pending",
           "verifiedAt": null,
           "verificationEvidence": "Referencia presentada en conversación y evaluada por el director; apertura directa y coincidencia técnica no certificadas.",
-          "approvalStatus": "approved"
+          "approvalStatus": "approved",
+          "recoveryCandidates": [
+            {
+              "url": "https://img.youtube.com/vi/a-y-C2jlOWA/maxresdefault.jpg",
+              "date": "2026-12-06",
+              "status": "indexed_visual_match_direct_access_error",
+              "evidence": "Índice vincula imagen a fuente histórica Best Price Oxford Tours; dos personas con gafas oscuras, Radcliffe Camera al fondo. Apertura directa falló. La página contiene además imágenes Shopify no inspeccionables; identidad original no certificada."
+            }
+          ]
         }
       },
       "logistics": {
@@ -195,7 +212,8 @@
       },
       "verification": {
         "sources": [
-          "https://www.bestpriceoxfordtours.com/products/dining-halls-in-oxford-university"
+          "https://www.bestpriceoxfordtours.com/products/dining-halls-in-oxford-university",
+          "https://img.youtube.com/vi/a-y-C2jlOWA/maxresdefault.jpg"
         ],
         "confidence": "pending",
         "pendingIssues": [
@@ -483,7 +501,8 @@
     "Referencia complementaria próxima a St Mary; no confundir biblioteca con iglesia.",
     "Coordenadas exactas de cámara y persona y tiempo de parada no confirmados.",
     "Licencia de redistribución y carga en portal pendientes; no copiar archivos de terceros.",
-    "Cuatro de cinco nuevas referencias aprobadas carecen de URL directa; recuperar las imágenes exactas sin sustituir. PS-D04-P08-02 tiene URL directa pero página original individual pendiente. Las referencias 06 y 07 son de ambiente; no garantizan decoración o evento de diciembre de 2026."
+    "Cuatro de cinco nuevas referencias aprobadas carecen de URL directa; recuperar las imágenes exactas sin sustituir. PS-D04-P08-02 tiene URL directa pero página original individual pendiente. Las referencias 06 y 07 son de ambiente; no garantizan decoración o evento de diciembre de 2026.",
+    "Revisión 2026-12-06: P08-03 y P08-05 tienen candidatas indexadas compatibles con las descripciones y fuentes históricas; apertura directa falló e identidad exacta no certificada, por lo que directUrl sigue null. P08-06: sitio original no accesible por herramienta. P08-07: página original presenta verificación de acceso. No sustituir aprobaciones."
   ],
   "researchSources": [
     "https://oxfordvisit.com/places-to-see/places-to-see-oxford/parks-meadows/radcliffesquare/",
@@ -496,5 +515,15 @@
   ],
   "selectionMode": "autonomous_preselection",
   "pointApprovalStatus": "approved",
-  "integrationStatus": "pending"
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 0,
+    "recoveryCandidates": 2,
+    "certifiedRecoveries": 0,
+    "blockedSources": [
+      "https://www.oxfordchristmasmarket.co.uk/",
+      "https://gortscott.com/news/a-masterplan-for-oxfords-grade-ii-listed-covered-market"
+    ]
+  }
 }
