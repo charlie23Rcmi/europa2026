@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 12,
+  "date": "2026-12-31",
+  "country": "Francia",
+  "city": "Roissy-en-France",
+  "point": {
+    "inventoryId": "d12-1",
+    "name": "Aeropuerto Charles de Gaulle",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No se localizó retrato masculino suficientemente verificable en la terminal probable 2F. No recomendar desplazamiento a 2E. Priorizar check-in y seguridad."
+  ],
+  "researchSources": [
+    "https://thepilotwhoexplores.com/definitive-3-7-hour-paris-cdg-airport-layover-guide/",
+    "https://mediacenter.groupe-adp.com/fr/CDG",
+    "https://flyteam.jp/en/flightnumber/LX4605"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Selfie masculina con escultura del gato",
+      "candidateUrl": "https://thepilotwhoexplores.com/wp-content/uploads/2022/11/img_4364-edited-1024x640.jpg",
+      "sourcePageUrl": "https://thepilotwhoexplores.com/definitive-3-7-hour-paris-cdg-airport-layover-guide/",
+      "status": "direct_image_opened_terminal_access_pending",
+      "evidence": "Imagen individual abierta e inspeccionada: hombre solo, escultura y puertas L35/L36; artículo original abierto. ADP identifica instalación en terminal 2E hall L. Horarios publicados de LX4605 indican 2F en fechas anteriores al viaje; terminal del 31 dic no confirmada.",
+      "pose": "Selfie frontal con escultura al fondo, únicamente si ya se encuentra en área autorizada; no cambiar terminal para foto."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
