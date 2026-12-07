@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 10,
+  "date": "2026-12-29",
+  "country": "Francia",
+  "city": "París",
+  "point": {
+    "inventoryId": "extra-d10-proposal-6",
+    "name": "Pont de Bir-Hakeim",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Propuesta no confirmada como parada; GPS exacto, distancias, acceso invernal, fuente individual y licencia de publicación pendientes. No confundir apertura de imagen con certificación geográfica o permiso de uso."
+  ],
+  "researchSources": [
+    "https://www.getyourguide.com/en-gb/paris-l16/eiffel-tower-privat-photoshoot-t821847/"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato formal junto a columna metálica",
+      "candidateUrl": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D450%2Cheight%3D450%2Cdpr%3D2/tour_img/fbd313a713c401d1a6deb52f317e0db483075cac71a11a3b351464efd13e5263.jpg",
+      "sourcePageUrl": "https://www.getyourguide.com/en-gb/paris-l16/eiffel-tower-privat-photoshoot-t821847/",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Apoyar hombro en columna, mano en bolsillo, mirada lateral; torre detrás, desde zona peatonal.",
+      "evidence": "Miniatura visible con hombre solo y estructura metálica, apertura directa falló."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
