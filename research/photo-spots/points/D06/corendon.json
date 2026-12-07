@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Países Bajos",
+  "city": "Badhoevedorp",
+  "point": {
+    "inventoryId": "corendon",
+    "name": "Corendon Plaza Amsterdam Schiphol Airport",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Jardín con Boeing 747 confirmado por hotel y artista; decoración artística aplicada en 2025. Acceso el 25 de diciembre y hotel asignado pendientes. Imagen indexada de retrato masculino, apertura directa fallida; no seleccionar."
+  ],
+  "researchSources": [
+    "https://www.corendonhotels.com/corendon-amsterdam-schiphol-airport/hotel-garden/",
+    "https://therealvangogh.com/video/28-the-iconic-corendon-boeing-747-is-the-canvas/",
+    "https://www.corendonhotels.com/blog/boeing-747-by-corendon-becomes-the-canvas-for-artist-lieuwe-van-goghs-mega-project/"
+  ],
+  "researchCandidates": [
+    {
+      "title": "Retrato con Boeing 747 artístico",
+      "candidateUrl": "https://artlogic-res.cloudinary.com/w_1200%2Ch_630%2Cc_fill%2Cf_auto%2Cfl_lossy%2Cq_auto/ws-artlogicwebsite0618/usr/images/video_entries/main_image/28/img_7174.jpg",
+      "sourcePageUrl": "https://therealvangogh.com/video/28-the-iconic-corendon-boeing-747-is-the-canvas/",
+      "status": "indexed_visual_inspected_direct_access_error",
+      "pose": "Plano medio con fuselaje decorado detrás, adaptar a selfie de dos hermanos desde sendero permitido.",
+      "evidence": "Imagen indexada muestra hombre junto a aeronave; página original y hotel confirman instalación; apertura URL individual falló. GPS y acceso pendientes."
+    }
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 1
+  }
+}
