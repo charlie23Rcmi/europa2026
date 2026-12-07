@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "Versalles",
+  "point": {
+    "inventoryId": "d11-1",
+    "name": "Palacio de Versalles",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D11-PAL-01",
+      "title": "Retrato simétrico en el Patio de Mármol",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Cour de Marbre, Versailles, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cour%20de%20Marbre%2C%20Versailles%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, manos en bolsillos del abrigo y reloj dorado centrado; adaptar a dos hermanos lado a lado. Cámara vertical, desde área autorizada.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D11-PAL-01-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/661b0d815b6f6f4cb2470a4a/28b978c7-4e55-4a5f-b72c-9eb7a61be994/Baptiste%2BVersailles%2BPortrait.JPG",
+          "sourcePageUrl": "https://www.thefrenchmanguide.com/about",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta en herramienta web y examinada: sujeto masculino individual, monumento o entorno descrito visible. Fuente localizada por índice de imágenes; ubicación precisa y licencia pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a entrada, recorrido, clima y circulación.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://images.squarespace-cdn.com/content/v1/661b0d815b6f6f4cb2470a4a/28b978c7-4e55-4a5f-b72c-9eb7a61be994/Baptiste%2BVersailles%2BPortrait.JPG",
+          "https://www.thefrenchmanguide.com/about",
+          "https://en.chateauversailles.fr/rules-visit",
+          "https://en.chateauversailles.fr/plan-your-visit"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia y carga portal pendientes.",
+          "Acceso al patio concreto y tiempo con grupo pendientes; foto original de verano."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Acceso al patio concreto y tiempo con grupo pendientes; foto original de verano."
+  ],
+  "researchSources": [
+    "https://en.chateauversailles.fr/rules-visit",
+    "https://en.chateauversailles.fr/plan-your-visit",
+    "https://www.thefrenchmanguide.com/about"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
