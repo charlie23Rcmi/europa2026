@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 6,
+  "date": "2026-12-25",
+  "country": "Bélgica",
+  "city": "Bruselas",
+  "point": {
+    "inventoryId": "d6-7",
+    "name": "Plaza de España Bruselas",
+    "researchStatus": "reviewed_no_suitable_reference"
+  },
+  "spots": [],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Estatua de Don Quijote y Sancho identificada; resultados sin retratos útiles. No incorporar arquitectura sola."
+  ],
+  "researchSources": [
+    "https://www.photohound.co/spot/don-quixote-and-sancho-panza-statue-1000848",
+    "https://www.erasmusenflandes.com/un-pedacito-de-espana-en-bruselas/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 0,
+    "unverifiedCandidates": 0
+  }
+}
