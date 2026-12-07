@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-11",
+    "name": "NEMO Science Museum",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-NEM-01",
+      "title": "Dos hermanos explorando la terraza de NEMO",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Rooftop Square, NEMO Science Museum, Oosterdok 2, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=NEMO+Science+Museum+Oosterdok+2+Amsterdam"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Adaptar la escena de tres visitantes a dos hermanos de pie, uno observando el horizonte y otro conversando, abrigo de invierno, agua y horizonte de Ámsterdam detrás. Fotógrafo desde sendero autorizado, sin bloquear paso ni pisar jardines.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-NEM-01-A",
+          "directUrl": "https://cdn.sanity.io/images/49fr30wg/production/89049595dffb03562aa21c8b0ebd3ec15a2a0c35-2000x1334.jpg?auto=format&fit=crop&h=1800&rect=111%2C0%2C1779%2C1334&w=2400",
+          "sourcePageUrl": "https://www.nemosciencemuseum.nl/en/press/rooftop-square-nemo-open-to-the-public",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "URL directa abierta e inspeccionada: tres personas junto a panel y jardineras, panorama de Oosterdok detrás. Página oficial de prensa abierta, confirma reapertura de terraza en mayo 2025; atribución individual pendiente, no asumir licencia de redistribución.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Terraza gratuita por escaleras orientales; horario habitual sábado 10:00–17:30. Solo si tiempo de parada, acceso efectivo y clima permiten subir.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://cdn.sanity.io/images/49fr30wg/production/89049595dffb03562aa21c8b0ebd3ec15a2a0c35-2000x1334.jpg?auto=format&fit=crop&h=1800&rect=111%2C0%2C1779%2C1334&w=2400",
+          "https://www.nemosciencemuseum.nl/en/press/rooftop-square-nemo-open-to-the-public",
+          "https://www.nemosciencemuseum.nl/en/to-do/exhibition/rooftop-square"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, fotógrafo individual, condiciones de uso de imagen, acceso efectivo el 26 de diciembre y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; no aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "La foto original no muestra fachada verde; corresponde a terraza del mismo museo. Subida solo si tiempo disponible; no asumir parada. No afirmar licencia libre."
+  ],
+  "researchSources": [
+    "https://www.nemosciencemuseum.nl/en/press/rooftop-square-nemo-open-to-the-public",
+    "https://www.nemosciencemuseum.nl/en/to-do/exhibition/rooftop-square"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
