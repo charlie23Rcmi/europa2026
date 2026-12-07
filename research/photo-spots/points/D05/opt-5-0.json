@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "opt-5-0",
+    "name": "Basílica de la Santa Sangre Brujas",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D05-BLOOD-01",
+      "title": "Llegada cinematográfica a la basílica",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Exterior de la entrada gótica de la basílica",
+        "address": "Burg 13, 8000 Brugge, Bélgica",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Burg%2013%2C%208000%20Brugge%2C%20B%C3%A9lgica"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Caminar juntos hacia el portal, de perfil o tres cuartos de espaldas, sin detenerse en escaleras; encuadre vertical con farol y fachada.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-BLOOD-01-A",
+          "directUrl": "https://imgcp.aacdn.jp/img-a/800/auto/aa/gm/article/4/3/8/4/5/0/800__basilica.jpg",
+          "sourcePageUrl": "https://allabout.co.jp/gm/gc/438450/2/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen directa abierta e inspeccionada visualmente; coincide con resultado indexado. No certifica GPS, permiso ni carga portal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público; respetar entrada y culto.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://imgcp.aacdn.jp/img-a/800/auto/aa/gm/article/4/3/8/4/5/0/800__basilica.jpg",
+          "https://allabout.co.jp/gm/gc/438450/2/",
+          "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/basiliek-van-het-heilig-bloed-basilica-holy-blood"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia, disponibilidad Nochebuena y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D05-BLOOD-02",
+      "title": "Subiendo juntos a la capilla",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Escalera interior Steegheere",
+        "address": "Burg 13, 8000 Brugge, Bélgica",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Burg%2013%2C%208000%20Brugge%2C%20B%C3%A9lgica"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos subiendo de espaldas, sin posar detenidos, fotógrafo desde zona permitida; bóvedas visibles y composición horizontal.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-BLOOD-02-A",
+          "directUrl": "https://www.visitbruges.be/sites/default/files/styles/full_width_desktop/public/media/tdms/332/images/210825_JAN2150%C2%A9jandarthet.jpg.webp?itok=6Akstks2",
+          "sourcePageUrl": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/basiliek-van-het-heilig-bloed-basilica-holy-blood",
+          "author": "Jan Darthet",
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen directa abierta e inspeccionada visualmente; coincide con resultado indexado. No certifica GPS, permiso ni carga portal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicional: acceso interior, permiso de fotografía, ausencia de ceremonia y circulación libre. No usar flash.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.visitbruges.be/sites/default/files/styles/full_width_desktop/public/media/tdms/332/images/210825_JAN2150%C2%A9jandarthet.jpg.webp?itok=6Akstks2",
+          "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/basiliek-van-het-heilig-bloed-basilica-holy-blood",
+          "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/basiliek-van-het-heilig-bloed-basilica-holy-blood"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia, disponibilidad Nochebuena y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Tiempo de parada no confirmado; coordenadas de cámara y persona pendientes."
+  ],
+  "researchSources": [
+    "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/basiliek-van-het-heilig-bloed-basilica-holy-blood",
+    "https://allabout.co.jp/gm/gc/438450/2/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 2,
+    "unverifiedCandidates": 0
+  }
+}
