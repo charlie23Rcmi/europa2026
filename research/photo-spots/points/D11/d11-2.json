@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 11,
+  "date": "2026-12-30",
+  "country": "Francia",
+  "city": "Versalles",
+  "point": {
+    "inventoryId": "d11-2",
+    "name": "Jardines de Versalles",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D11-JAR-01",
+      "title": "Retrato sobre los jardines geométricos",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Terrasse de l’Orangerie, Versailles, France",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Terrasse%20de%20l%E2%80%99Orangerie%2C%20Versailles%2C%20France"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Plano medio, manos sobre borde autorizado sin apoyarse peligrosamente, abrigo, parterres y estanque detrás. No cruzar barreras.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D11-JAR-01-A",
+          "directUrl": "https://www.bizmakebiz.co.il/Media/Blogs/0/ff24a23a51.jpg",
+          "sourcePageUrl": "https://www.bizmakebiz.co.il/Members/7b0ea231-0666-405d-baf3-f621860db79e/Blog/35976/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen individual abierta en herramienta web y examinada: sujeto masculino individual, monumento o entorno descrito visible. Fuente localizada por índice de imágenes; ubicación precisa y licencia pendientes.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Condicionado a entrada, recorrido, clima y circulación.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.bizmakebiz.co.il/Media/Blogs/0/ff24a23a51.jpg",
+          "https://www.bizmakebiz.co.il/Members/7b0ea231-0666-405d-baf3-f621860db79e/Blog/35976/",
+          "https://bienvenue.chateauversailles.fr/en/gardens/welcome"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, distancias, licencia y carga portal pendientes.",
+          "Perspectiva corresponde visualmente a Orangerie y Pièce d’Eau des Suisses, no Gran Canal. Coordenadas exactas pendientes. Jardines horario habitual invierno 8–18; vegetación y macetas pueden cambiar."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Filtro masculino estricto; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Perspectiva corresponde visualmente a Orangerie y Pièce d’Eau des Suisses, no Gran Canal. Coordenadas exactas pendientes. Jardines horario habitual invierno 8–18; vegetación y macetas pueden cambiar."
+  ],
+  "researchSources": [
+    "https://bienvenue.chateauversailles.fr/en/gardens/welcome",
+    "https://www.bizmakebiz.co.il/Members/7b0ea231-0666-405d-baf3-f621860db79e/Blog/35976/"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0,
+    "profile": "male_solo_or_documented_nonromantic_male_group_only"
+  }
+}
