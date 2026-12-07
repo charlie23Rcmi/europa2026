@@ -1454,6 +1454,42 @@
       "researchCandidates": 0,
       "reusedReferences": 0,
       "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d7-11",
+      "day": 7,
+      "name": "NEMO Science Museum",
+      "document": "research/photo-spots/points/D07/d7-11.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 1,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 1,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 1,
+      "researchCandidates": 0,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
+    },
+    {
+      "inventoryId": "d7-12",
+      "day": 7,
+      "name": "Museo Marítimo Ámsterdam",
+      "document": "research/photo-spots/points/D07/d7-12.json",
+      "researchStatus": "reviewed_pending_verification",
+      "pointApprovalStatus": "pending",
+      "opportunities": 0,
+      "approved": 0,
+      "rejected": 0,
+      "preselected": 0,
+      "pendingDirectUrl": 0,
+      "pendingImageReverification": 0,
+      "pendingCameraCoordinates": 0,
+      "researchCandidates": 1,
+      "reusedReferences": 0,
+      "integrationStatus": "pending"
     }
   ],
   "days": [
@@ -1554,15 +1590,15 @@
       "day": 7,
       "status": "research_in_progress",
       "applicablePoints": 20,
-      "reviewedPoints": 11,
-      "pendingPoints": 9,
+      "reviewedPoints": 13,
+      "pendingPoints": 7,
       "fullyVerified": 0,
       "autonomousReview": {
         "date": "2026-12-07",
-        "block": 2,
-        "newSelections": 6,
-        "unverifiedCandidates": 2,
-        "handoff": "deferred_until_60_percent"
+        "block": 3,
+        "newSelections": 7,
+        "unverifiedCandidates": 3,
+        "handoff": "60_percent_milestone_pending_coordinator_audit"
       }
     }
   ],
@@ -1943,13 +1979,13 @@
     "inventoryTotal": 157,
     "excluded": 7,
     "applicable": 150,
-    "reviewed": 88,
-    "pendingInitialReview": 62,
+    "reviewed": 90,
+    "pendingInitialReview": 60,
     "fullyVerified": 0,
-    "opportunities": 220,
+    "opportunities": 221,
     "approved": 166,
     "rejected": 18,
-    "preselected": 36
+    "preselected": 37
   },
   "methodology": {
     "hotelAlternatives": "Evaluar conjuntamente todas las alternativas del mismo día; registrar dependencias por hotel y documentos independientes.",
@@ -1991,5 +2027,22 @@
     "technicalAuditClosed": false,
     "day04Authorized": true,
     "day04AuthorizationNote": "Autorización expresa del director en conversación posterior al cierre visual CF01; auditoría técnica permanece abierta."
+  },
+  "milestone60": {
+    "date": "2026-12-07",
+    "coverageReviewed": 90,
+    "coverageApplicable": 150,
+    "coveragePercent": 60,
+    "scopeDays": [
+      5,
+      6,
+      7
+    ],
+    "scopeReviewed": 49,
+    "scopeSelections": 33,
+    "scopeCandidates": 13,
+    "status": "pending_coordinator_audit",
+    "day7Remaining": 7,
+    "day4PendingDirectUrls": 11
   }
 }
