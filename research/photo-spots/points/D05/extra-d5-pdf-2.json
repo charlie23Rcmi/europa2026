@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "extra-d5-pdf-2",
+    "name": "Canal Dijver",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D05-DIJ-01",
+      "title": "Retrato de cuerpo entero ante el canal",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Rozenhoedkaai, mirador próximo a Dijver; no atribuir al tramo exacto de Dijver",
+        "address": "Dijver / Rozenhoedkaai, Brugge, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dijver%20%2F%20Rozenhoedkaai%2C%20Brugge%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos hermanos de pie, juntos, mirando cámara; encuadre vertical de cuerpo entero con torres y canal. No sentarse sobre muro del canal.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-DIJ-01-A",
+          "directUrl": "https://i0.wp.com/yogictravel.in/wp-content/uploads/2023/05/yog_6612.jpg?resize=840%2C1260&ssl=1",
+          "sourcePageUrl": "https://yogictravel.in/2023/05/12/first-taste-of-bruges-belgium-netherlands-family-trip-part-1/",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen individual abierta; pie de foto identifica famoso mirador del canal, composición coincide con Rozenhoedkaai oficial.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público sujeto a recorrido, afluencia y condiciones; mantener distancia segura del agua.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://i0.wp.com/yogictravel.in/wp-content/uploads/2023/05/yog_6612.jpg?resize=840%2C1260&ssl=1",
+          "https://yogictravel.in/2023/05/12/first-taste-of-bruges-belgium-netherlands-family-trip-part-1/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia, horario de visita y carga portal pendientes; decoración navideña no confirmada."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    },
+    {
+      "id": "PS-D05-DIJ-02",
+      "title": "Conversación casual junto al canal",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Rozenhoedkaai, mirador próximo a Dijver",
+        "address": "Dijver / Rozenhoedkaai, Brugge, Belgium",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dijver%20%2F%20Rozenhoedkaai%2C%20Brugge%2C%20Belgium"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Ambos de pie en pavimento público, uno muestra mapa al otro, mirada natural, canal y campanario como fondo; adaptar pose sentada original a posición segura. Horizontal amplio.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-DIJ-02-A",
+          "directUrl": "https://www.visitbruges.be/sites/default/files/styles/og_image/public/media/tdms/431/card/web_jandhondt_515_romantiek-rozenhoedkaai.jpg.webp?itok=QTLfJrsL",
+          "sourcePageUrl": "https://www.visitbruges.be/nl/wat-te-doen/cultuur-en-erfgoed/rozenhoedkaai",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen individual abierta; portal oficial identifica Rozenhoedkaai; dos personas consultan mapa junto al canal.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior público sujeto a recorrido, afluencia y condiciones; mantener distancia segura del agua.",
+        "entryCost": 0,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.visitbruges.be/sites/default/files/styles/og_image/public/media/tdms/431/card/web_jandhondt_515_romantiek-rozenhoedkaai.jpg.webp?itok=QTLfJrsL",
+          "https://www.visitbruges.be/nl/wat-te-doen/cultuur-en-erfgoed/rozenhoedkaai"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-06",
+        "pendingIssues": [
+          "GPS exacto, licencia, horario de visita y carga portal pendientes; decoración navideña no confirmada."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Tiempo de parada, posición exacta y carga portal pendientes. No replicar poses sobre parapetos.",
+    "Ambas referencias corresponden al mirador Rozenhoedkaai próximo a Dijver, no al tramo exacto del canal. No duplicar en Canales y puentes."
+  ],
+  "researchSources": [
+    "https://yogictravel.in/2023/05/12/first-taste-of-bruges-belgium-netherlands-family-trip-part-1/",
+    "https://www.visitbruges.be/nl/wat-te-doen/cultuur-en-erfgoed/rozenhoedkaai"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 2,
+    "unverifiedCandidates": 0
+  }
+}
