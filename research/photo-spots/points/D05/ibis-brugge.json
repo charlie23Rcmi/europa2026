@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 5,
+  "date": "2026-12-24",
+  "country": "Bélgica",
+  "city": "Brujas",
+  "point": {
+    "inventoryId": "ibis-brugge",
+    "name": "Ibis Styles Brugge Centrum",
+    "researchStatus": "reviewed_pending_verification",
+    "visitType": "Hotel alternativo; no confirmado"
+  },
+  "spots": [
+    {
+      "id": "PS-D05-IBIS-01",
+      "title": "Conversación entre hermanos",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Bar compartido Novotel frente al Ibis, mismo patio",
+        "address": "Katelijnestraat 65A, Brugge, Bélgica",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Katelijnestraat%2065A%2C%20Brugge%2C%20B%C3%A9lgica"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Dos personas sentadas en taburetes junto a barra verde, de perfil conversando; encuadre horizontal, acercar cámara para dar protagonismo a ambos. Bebida caliente opcional; respetar privacidad de otros huéspedes.",
+        "orientation": "horizontal",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D05-IBIS-01-A",
+          "directUrl": "https://www.ahstatic.com/photos/1047_bab001_00_p_2048x1536.jpg",
+          "sourcePageUrl": "https://all.accor.com/hotel/1047/index.en.shtml",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-06",
+          "verificationEvidence": "Imagen individual abierta mediante web y cotejada visualmente con resultado indexado y página del establecimiento; no es foto navideña ni prueba de apertura el 24 diciembre.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "walkingMinutes": null,
+        "distanceMeters": null,
+        "access": "Solo si hotel asignado y bar abierto; permiso del personal cuando corresponda.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://www.ahstatic.com/photos/1047_bab001_00_p_2048x1536.jpg",
+          "https://all.accor.com/hotel/1047/index.en.shtml",
+          "https://www.visitbruges.be/en/eat-and-sleep/accommodation/ibis-styles-brugge-centrum"
+        ],
+        "verifiedAt": "2026-12-06",
+        "confidence": "partial",
+        "pendingIssues": [
+          "GPS exacto de cámara y persona, licencia, horarios Nochebuena y carga portal no certificados."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; revisión individual posterior en portal."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "Hotel definitivo y horario de llegada pendientes; no garantizar decoración navideña. No realizar desplazamientos adicionales solo para estas fotos."
+  ],
+  "researchSources": [
+    "https://www.visitbruges.be/en/eat-and-sleep/accommodation/ibis-styles-brugge-centrum",
+    "https://all.accor.com/hotel/1047/index.en.shtml"
+  ],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-06",
+    "newSelections": 1
+  }
+}
