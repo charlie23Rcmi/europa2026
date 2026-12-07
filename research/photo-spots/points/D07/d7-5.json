@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "category": "photo_spots",
+  "researcher": "Alfred Photo Spots 2",
+  "day": 7,
+  "date": "2026-12-26",
+  "country": "Países Bajos",
+  "city": "Ámsterdam",
+  "point": {
+    "inventoryId": "d7-5",
+    "name": "Van Gogh Museum",
+    "researchStatus": "reviewed_pending_verification"
+  },
+  "spots": [
+    {
+      "id": "PS-D07-VAN-01",
+      "title": "Retrato casual ante el rótulo Van Gogh",
+      "referenceType": "pose_reference_adaptation",
+      "subjectLocation": {
+        "name": "Van Gogh Museum, Museumplein, Amsterdam, Netherlands",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": null,
+        "longitude": null,
+        "accuracy": "pending",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Van%20Gogh%20Museum%2C%20Museumplein%2C%20Amsterdam%2C%20Netherlands"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Cuerpo entero, abrigo, manos en bolsillos, sonrisa natural; rótulo de museo junto al sujeto. Adaptar a dos hermanos sin bloquear puertas.",
+        "orientation": "vertical",
+        "bearingDegrees": null,
+        "cameraDirection": null
+      },
+      "images": {
+        "target": {
+          "id": "PS-D07-VAN-01-A",
+          "directUrl": "https://static.naewna.com/uploads/files2017/images/1%2810963%29.jpg",
+          "sourcePageUrl": "https://www.naewna.com/politic/960340",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "image_opened_visual_match",
+          "verifiedAt": "2026-12-07",
+          "verificationEvidence": "Imagen directa abierta; rótulo Van Gogh Museum Amsterdam visible en cristal. Fuente indexada; página individual no abierta en esta revisión.",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "photoMinutes": 2,
+        "estimate": true,
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "access": "Exterior de acceso/salida; respetar circulación y confirmar punto.",
+        "entryCost": null,
+        "currency": "EUR"
+      },
+      "verification": {
+        "sources": [
+          "https://static.naewna.com/uploads/files2017/images/1%2810963%29.jpg",
+          "https://www.naewna.com/politic/960340"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-07",
+        "pendingIssues": [
+          "GPS exacto, licencia, acceso y carga portal pendientes."
+        ]
+      },
+      "selectionStatus": "preselected_by_alfred",
+      "userApproval": {
+        "status": "pending",
+        "comments": "Selección autónoma autorizada; sin aprobación individual."
+      },
+      "integrationStatus": "pending"
+    }
+  ],
+  "rejectedSpots": [],
+  "reusedReferences": [],
+  "pendingIssues": [
+    "No asumir entrada al museo."
+  ],
+  "researchSources": [
+    "https://www.naewna.com/politic/960340"
+  ],
+  "researchCandidates": [],
+  "selectionMode": "autonomous_preselection",
+  "pointApprovalStatus": "pending",
+  "integrationStatus": "pending",
+  "autonomousReview": {
+    "date": "2026-12-07",
+    "newSelections": 1,
+    "unverifiedCandidates": 0
+  }
+}
