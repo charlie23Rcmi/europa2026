@@ -1,0 +1,131 @@
+{
+  "methodology": "V3.1",
+  "day": 2,
+  "date": "2026-12-21",
+  "evaluationDate": "2026-12-07",
+  "status": "user_evaluation_confirmed",
+  "autonomous": false,
+  "counts": {
+    "evaluated": 8,
+    "kept": 7,
+    "discarded": 1,
+    "pending": 0
+  },
+  "rules": [
+    "Current selection supersedes historical inclusion for Day 02 only; preserve historical records and approvals for audit.",
+    "Do not advance to Day 03 without authorization.",
+    "No new scene or photo research; correction 01 remains open.",
+    "Distance and popularity figures are not certified by this selection."
+  ],
+  "rows": [
+    {
+      "id": "CIN-D02-P01-03",
+      "title": "Edge of Tomorrow",
+      "year": 2014,
+      "type": "movie",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P01-03-S01"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    },
+    {
+      "id": "CIN-D02-P01-02",
+      "title": "Love Actually",
+      "year": 2003,
+      "type": "movie",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P01-02-S01",
+        "CIN-D02-P01-02-S02"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    },
+    {
+      "id": "CIN-D02-P01-40",
+      "title": "Ted Lasso",
+      "year": 2020,
+      "type": "series",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P01-40-S01"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    },
+    {
+      "id": "CIN-D02-P02-01",
+      "title": "The Gentlemen",
+      "year": 2019,
+      "type": "movie",
+      "sector": "hi-west",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P02-01-S01"
+      ],
+      "historicalSource": "research/cinema/points/D02/hi-west.json"
+    },
+    {
+      "id": "CIN-D02-P01-01",
+      "title": "Die Another Day",
+      "year": 2002,
+      "type": "movie",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P01-01-S01"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    },
+    {
+      "id": "CIN-D02-P01-06",
+      "title": "Bend It Like Beckham",
+      "year": 2002,
+      "type": "movie",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "discard",
+      "sceneIds": [
+        "CIN-D02-P01-06-S01",
+        "CIN-D02-P01-06-S02"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    },
+    {
+      "id": "CIN-D02-P01-04",
+      "title": "The Counselor",
+      "year": 2013,
+      "type": "movie",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P01-04-S01"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    },
+    {
+      "id": "CIN-D02-P01-05",
+      "title": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "type": "movie",
+      "sector": "lhr",
+      "historicalApproval": "approved",
+      "decision": "keep",
+      "sceneIds": [
+        "CIN-D02-P01-05-S01",
+        "CIN-D02-P01-05-S02",
+        "CIN-D02-P01-05-S03",
+        "CIN-D02-P01-05-S04"
+      ],
+      "historicalSource": "research/cinema/points/D02/lhr.json"
+    }
+  ]
+}
