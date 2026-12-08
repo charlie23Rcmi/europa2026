@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "date": "2026-12-05",
-  "status": "nineteen_portals_authorized_thirteen_partial",
+  "status": "twenty_portals_authorized_fourteen_partial",
   "portals": [
     {
       "name": "Sceen It",
@@ -240,6 +240,25 @@
       },
       "featureScope": "explicit user approval lot 04",
       "photoUse": "individual URL, identity, access and rights verification required; authorization does not certify actual coverage"
+    },
+    {
+      "name": "007 Travelers",
+      "url": "https://www.007travelers.com/",
+      "authorized": true,
+      "approval": "partial",
+      "role": "specialized_james_bond_titles_locations_film_stills_real_location_comparisons",
+      "features": {
+        "titles": true,
+        "gps": false,
+        "filmStill": true,
+        "realPhoto": true,
+        "pair": true,
+        "timestamp": false,
+        "routes": false
+      },
+      "featureScope": "User explicitly authorized specialist source for James Bond on Dec 8 2026; addresses and named locations allowed, precise GPS/timestamps/routes require separate verification. A/B candidates must be verified individually.",
+      "sourceExample": "https://www.007travelers.com/filming-location/007-filming-location-big-ben-die/",
+      "photoUse": "Links and metadata only; no copying protected images; individual verification required."
     }
   ],
   "userValidation": {
@@ -334,5 +353,12 @@
   },
   "selectionStatus": "closed",
   "methodology": "V3.0",
-  "closedDate": "2026-12-07"
+  "closedDate": "2026-12-07",
+  "specialistAddendum": {
+    "date": "2026-12-08",
+    "source": "007 Travelers",
+    "scope": "James Bond only",
+    "authorization": "explicit user approval",
+    "note": "No reopening general portal selection."
+  }
 }
