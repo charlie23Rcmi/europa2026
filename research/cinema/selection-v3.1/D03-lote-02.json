@@ -1,0 +1,86 @@
+{
+  "methodology": "V3.1",
+  "day": 3,
+  "lot": 2,
+  "status": "user_additional_productions_approved",
+  "autonomous": false,
+  "rows": [
+    {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    },
+    {
+      "title": "Thor: The Dark World",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    },
+    {
+      "title": "Sherlock Holmes",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    },
+    {
+      "title": "Paddington 2",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    },
+    {
+      "title": "Men in Black: International",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    },
+    {
+      "title": "Killing Eve",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    },
+    {
+      "title": "The Batman",
+      "decision": "keep",
+      "scope": "production_interest_only"
+    }
+  ],
+  "amendments": [
+    {
+      "title": "Die Another Day",
+      "year": 2002,
+      "decision": "keep_existing_no_duplicate",
+      "sector": "Big Ben",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-big-ben-die/",
+      "sourceScope": "user_supplied_reference_only_not_global_allowlist",
+      "description": "Bond heads toward secret entrance",
+      "sceneCountMinimum": 1,
+      "distanceMeters": null,
+      "cameraPosition": null
+    }
+  ],
+  "researchCandidates": {
+    "title": "The Batman",
+    "year": 2022,
+    "locations": [
+      "Two Temple Place",
+      "Holborn Tram Tunnel",
+      "Lethaby Building",
+      "Printworks London",
+      "Millennium Mills",
+      "The O2 Arena"
+    ],
+    "sources": [
+      "https://www.movie-locations.com/movies/b/The-Batman-2022.php",
+      "https://www.movie-locations.com/movies/b/The-Batman-2022-2.php",
+      "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html"
+    ],
+    "distanceMeters": null,
+    "scope": "candidate filming sites; itinerary proximity pending"
+  },
+  "counts": {
+    "newKept": 7,
+    "existingTitleAmendments": 1
+  },
+  "rules": [
+    "No photos or scene approval implied",
+    "Preserve historical scene rejections",
+    "No advance to lot 03 without authorization"
+  ]
+}
