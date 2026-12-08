@@ -1,0 +1,76 @@
+{
+  "version": "4.1",
+  "day": 4,
+  "sceneId": "CIN-D04-V4-BS-03",
+  "pointId": "d4-1",
+  "production": "X-Men: First Class",
+  "year": 2011,
+  "sceneDescription": "Elevated establishing view of Oxford, Sheldonian Theatre represents New Cavendish Lab",
+  "location": "Sheldonian Theatre, Broad Street, Oxford",
+  "sourceUrls": [
+    "https://moviemaps.org/locations/tb",
+    "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
+    "https://moviemaps.org/images/1rva",
+    "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
+    "source": "https://moviemaps.org/images/1rva",
+    "opened": true
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Sheldonian_from_across_Broad_Street.jpg/960px-The_Sheldonian_from_across_Broad_Street.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+      "author": "Ozeye",
+      "license": "CC BY-SA 3.0",
+      "cameraCoordinates": [
+        51.754444,
+        -1.254722
+      ],
+      "opened": true,
+      "match": "partial_non_equivalent"
+    }
+  ],
+  "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": 76,
+  "distanceMethod": "MovieMaps marker distance, not pedestrian or camera distance",
+  "accessStatus": "Exterior only; visitor closure Dec 21–Jan 18",
+  "orientation": "Toward theatre facade from Broad Street",
+  "subjectPose": "Optional portrait on public pavement; no character in frame",
+  "status": "proposed_partial_pending_director_review",
+  "limitations": [
+    "A is aerial; B ground-level, non-equivalent",
+    "No original camera GPS or character position",
+    "Not exact replication"
+  ],
+  "userApproval": {
+    "status": "pending"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_director_review",
+    "primaryImage": "A01",
+    "realPhotos": [
+      "B01"
+    ],
+    "displayDirectLinks": true,
+    "showMapPins": [
+      {
+        "label": "Photographer B01",
+        "coordinates": [
+          51.754444,
+          -1.254722
+        ],
+        "accuracy": "published photo GPS, not film camera"
+      }
+    ],
+    "videoStatus": "pending Alfred Cine Videos",
+    "replicationNote": "A is aerial; B ground-level, non-equivalent; No original camera GPS or character position; Not exact replication",
+    "portalStatus": "not approved for integration"
+  }
+}
