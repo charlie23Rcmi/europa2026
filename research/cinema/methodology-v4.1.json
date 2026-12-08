@@ -1,0 +1,33 @@
+{
+  "version": "4.1",
+  "status": "authorized_recovery_only",
+  "parent": "research/cinema/methodology-v4.0.json",
+  "scope": "Oxford five existing scenes first, then London eleven, then historical references",
+  "coverageExpansion": false,
+  "masterScene": "CIN-D04-V4-BS-01",
+  "presentation": {
+    "embeddedImages": false,
+    "directImageLinksRequired": true,
+    "sourcePageLinksRequired": true,
+    "userApprovalOfMasterRequired": true
+  },
+  "certification": [
+    "scene",
+    "location",
+    "A",
+    "B",
+    "subjectGPS",
+    "cameraGPS",
+    "orientation",
+    "distance",
+    "access",
+    "video"
+  ],
+  "rules": [
+    "Separate published photo camera GPS from film camera GPS",
+    "Do not certify approximate coordinates",
+    "No new scenes until recovery gate resolved",
+    "Preserve historical records",
+    "Video research separate chat"
+  ]
+}
