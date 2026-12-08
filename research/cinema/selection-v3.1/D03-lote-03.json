@@ -1,0 +1,82 @@
+{
+  "methodology": "V3.1",
+  "day": 3,
+  "lot": 3,
+  "evaluationDate": "2026-12-08",
+  "status": "user_evaluation_confirmed_day_open",
+  "autonomous": false,
+  "counts": {
+    "evaluated": 10,
+    "kept": 8,
+    "discarded": 2,
+    "pending": 0
+  },
+  "rows": [
+    {
+      "number": 41,
+      "title": "V for Vendetta",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 42,
+      "title": "Children of Men",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 43,
+      "title": "Doctor Who",
+      "decision": "discard",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 44,
+      "title": "Bridget Jones's Diary",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 45,
+      "title": "Sense8",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 46,
+      "title": "Elementary",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 47,
+      "title": "The Core",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 48,
+      "title": "Doomsday",
+      "decision": "discard",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 49,
+      "title": "Get Him to the Greek",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 50,
+      "title": "Run, Fatboy, Run",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    }
+  ],
+  "rules": [
+    "Preserve historical scene decisions; production interest does not certify locations, distances, popularity or scenes.",
+    "No photo research, no portal modification, no automatic location exclusion.",
+    "Day 03 remains open; next lot requires authorization."
+  ],
+  "sourceRegistryNote": "007 Travelers formal registration remains separate from this evaluation."
+}
