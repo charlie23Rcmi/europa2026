@@ -253,9 +253,10 @@
     "Record source page and individual image URL before requesting approval.",
     "Chat preview rendering is not evidence of availability; use direct links and user confirmation when needed.",
     "Portal rendering and reuse permissions remain separate checks.",
-    "New locations remain blocked during correction 01."
+    "New locations remain blocked during correction 01.",
+    "Use stable source entry IDs and exact image links; no dynamic chat image approval. Prior links outside allowlist remain historical only; no automatic substitution."
   ],
-  "additionalPortals": "lot_04_evaluated",
+  "additionalPortals": "closed_by_user",
   "evaluations": [
     {
       "lot": 1,
@@ -330,5 +331,8 @@
       "routes"
     ],
     "showDirectLinksBeforeApproval": true
-  }
+  },
+  "selectionStatus": "closed",
+  "methodology": "V3.0",
+  "closedDate": "2026-12-07"
 }
