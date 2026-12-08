@@ -1,0 +1,43 @@
+{
+  "methodology": "V3.2",
+  "day": 3,
+  "status": "production_discovery_closed_by_director",
+  "date": "2026-12-08",
+  "autonomous": false,
+  "counts": {
+    "evaluated": 62,
+    "kept": 55,
+    "discarded": 6,
+    "pending": 1
+  },
+  "pending": [
+    "Closed Circuit"
+  ],
+  "lotFiles": [
+    "research/cinema/selection-v3.1/D03-lote-01.json",
+    "research/cinema/selection-v3.1/D03-lote-02.json",
+    "research/cinema/selection-v3.1/D03-lote-03.json",
+    "research/cinema/selection-v3.1/D03-lote-04.json"
+  ],
+  "nextDay": 4,
+  "policy": {
+    "singleCuratedLotPerDay": true,
+    "prioritize": [
+      "James Bond",
+      "Mission Impossible",
+      "Batman/DC/Marvel",
+      "action and espionage",
+      "science fiction",
+      "popular adventure and internationally recognized series",
+      "near itinerary"
+    ],
+    "popularity": "IMDb votes where verified; otherwise provisional",
+    "distances": "verified or explicitly approximate straight-line; unknown stays null",
+    "noExhaustiveFilmography": true,
+    "noPhotoResearch": true,
+    "noAutomaticLocationExclusions": true,
+    "retainHistoricalApprovals": true,
+    "approvalPerDay": true
+  },
+  "limitations": "Closure is director-approved scope decision, not exhaustive coverage or technical certification. Correction 01 remains open."
+}
