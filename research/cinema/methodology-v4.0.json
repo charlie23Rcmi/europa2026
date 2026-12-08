@@ -1,0 +1,130 @@
+{
+  "version": "4.0",
+  "date": "2026-12-08",
+  "status": "authorized",
+  "scope": "all applicable itinerary locations",
+  "autonomous": true,
+  "approval": "user explicitly approved integral V4.0 with exact replication geometry and separate video researcher",
+  "checkpoints": [
+    25,
+    50,
+    75,
+    100
+  ],
+  "denominator": {
+    "applicableLocations": 150,
+    "excluded": 7,
+    "coverageDefinition": "processed locations, distinct from verified scenes and complete A/B pairs"
+  },
+  "preserve": [
+    "historical scene approvals and rejections",
+    "production decisions",
+    "authorized portals",
+    "original image references"
+  ],
+  "workflow": [
+    "curate productions",
+    "identify actual filming or clearly labeled commemorative/VFX reference",
+    "identify scene and timestamp when verified",
+    "verify replication geometry",
+    "verify A/B links and source",
+    "document access and distance",
+    "publish research records for coordinator audit and video handoff"
+  ],
+  "geometry": {
+    "requiredFields": [
+      "itineraryPointId",
+      "filmingLocationAddress",
+      "filmingLocationCoordinates",
+      "subjectPositionCoordinates",
+      "cameraPositionCoordinates",
+      "cameraBearing",
+      "cameraDirectionDescription",
+      "framing",
+      "subjectPose",
+      "mapsSubjectUrl",
+      "mapsCameraUrl",
+      "streetViewUrl",
+      "distanceMeters",
+      "distanceMethod",
+      "access",
+      "evidenceSources",
+      "accuracyStatus"
+    ],
+    "accuracyStatuses": [
+      "verified",
+      "approximate",
+      "pending",
+      "not_replicable"
+    ],
+    "rules": [
+      "Never substitute building centroid for camera coordinates",
+      "No invented timestamps or distances",
+      "Separate subject, photographer, and itinerary point",
+      "Record evidence and uncertainty; do not mark approximate positions exact"
+    ]
+  },
+  "videoHandoff": {
+    "role": "Alfred Cine Videos",
+    "owner": "separate chat initiated by user",
+    "inputDirectory": "research/cinema/",
+    "proposedOutputDirectory": "research/cinema/video/",
+    "schema": [
+      "sceneId",
+      "day",
+      "pointId",
+      "production",
+      "year",
+      "seasonEpisode",
+      "sceneDescription",
+      "characters",
+      "timestampStart",
+      "timestampEnd",
+      "timestampStatus",
+      "filmStillUrl",
+      "filmingLocation",
+      "sourceUrls",
+      "videoSearchHints"
+    ],
+    "videoResearcherOutput": [
+      "sceneId",
+      "videoUrl",
+      "provider",
+      "clipStart",
+      "clipEnd",
+      "matchStatus",
+      "accessStatus",
+      "evidence",
+      "limitations"
+    ],
+    "rules": [
+      "Use stable scene IDs; no changes to original research",
+      "Prefer official or authorized publicly available clips",
+      "Distinguish exact clip from trailer, fan edit or partial match",
+      "Do not invent links or timestamps",
+      "No downloading copyrighted footage",
+      "No video search by Alfred Cine; record search handoff metadata only"
+    ],
+    "status": "interface authorized; separate chat not launched"
+  },
+  "repositoryRestrictions": [
+    "write only research/cinema/",
+    "no portal or itinerary edits",
+    "no copyrighted image binaries"
+  ],
+  "priority": {
+    "preferredDistanceMeters": 250,
+    "considerDistanceMeters": 500,
+    "exceptions": "high value only",
+    "minimumProductionYear": 1980,
+    "genres": [
+      "James Bond",
+      "Mission Impossible",
+      "Batman/DC/Marvel",
+      "action",
+      "espionage",
+      "science fiction",
+      "popular adventure and series"
+    ]
+  }
+}
