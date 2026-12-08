@@ -1,0 +1,74 @@
+{
+  "version": "4.1",
+  "day": 4,
+  "sceneId": "CIN-D04-V4-BS-02",
+  "pointId": "d4-1",
+  "production": "The Saint",
+  "year": 1997,
+  "sceneDescription": "Men running towards the iron gates with Bridge of Sighs behind",
+  "location": "Clarendon precinct facing Catte Street, Oxford",
+  "sourceUrls": [
+    "https://moviemaps.org/locations/ta",
+    "https://moviemaps.org/images/1rn0",
+    "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+    "source": "https://moviemaps.org/images/1rn0",
+    "opened": true
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg/960px-Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+      "author": "Ozeye",
+      "license": "CC BY-SA 3.0",
+      "cameraCoordinates": [
+        51.754444,
+        -1.254444
+      ],
+      "opened": true,
+      "match": "partial_non_equivalent"
+    }
+  ],
+  "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "distanceMethod": null,
+  "accessStatus": "Precinct access on Dec 23 unverified",
+  "orientation": "Toward Catte Street and bridge, approximately east",
+  "subjectPose": "Walk away from camera toward gate on gravel path if public access permitted",
+  "status": "proposed_partial_pending_director_review",
+  "limitations": [
+    "Gate, pillars and bridge match; B wider and temporary construction in 2009",
+    "Exact film camera and subject coordinates pending"
+  ],
+  "userApproval": {
+    "status": "pending"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_director_review",
+    "primaryImage": "A01",
+    "realPhotos": [
+      "B01"
+    ],
+    "displayDirectLinks": true,
+    "showMapPins": [
+      {
+        "label": "Photographer B01",
+        "coordinates": [
+          51.754444,
+          -1.254444
+        ],
+        "accuracy": "published photo GPS, not film camera"
+      }
+    ],
+    "videoStatus": "pending Alfred Cine Videos",
+    "replicationNote": "Gate, pillars and bridge match; B wider and temporary construction in 2009; Exact film camera and subject coordinates pending",
+    "portalStatus": "not approved for integration"
+  }
+}
