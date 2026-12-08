@@ -1,0 +1,98 @@
+{
+  "methodology": "V3.1",
+  "day": 3,
+  "lot": 4,
+  "evaluationDate": "2026-12-08",
+  "status": "user_evaluation_confirmed_day_open",
+  "autonomous": false,
+  "counts": {
+    "evaluated": 12,
+    "kept": 10,
+    "discarded": 2,
+    "pending": 0
+  },
+  "rows": [
+    {
+      "number": 51,
+      "title": "The Dark Knight",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 52,
+      "title": "The Dark Knight Rises",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 53,
+      "title": "Batman Begins",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 54,
+      "title": "Justice League",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 55,
+      "title": "Fast & Furious 6",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 56,
+      "title": "28 Days Later",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 57,
+      "title": "Black Mirror",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 58,
+      "title": "The Crown",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 59,
+      "title": "The Imaginarium of Doctor Parnassus",
+      "decision": "discard",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 60,
+      "title": "A Good Year",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 61,
+      "title": "What a Girl Wants",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 62,
+      "title": "Bones",
+      "decision": "discard",
+      "scope": "day_03_production_interest_only"
+    }
+  ],
+  "rules": [
+    "Preserve historical scene and location approvals and rejections; production interest does not certify scenes, distances or popularity.",
+    "No new photo research, no automatic location exclusions, no portal modification.",
+    "Day 03 remains open; next lot requires authorization."
+  ],
+  "sourceRegistry": {
+    "path": "research/cinema/authorized-portals.json",
+    "specialist": "007 Travelers",
+    "registrationCommit": "4f3ad4b83a33d0613a3c7b76bbd3adb0a17a4264"
+  }
+}
