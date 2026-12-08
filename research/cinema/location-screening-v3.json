@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "phase": "location_screening_only",
-  "status": "partial_second_pass",
+  "status": "partial_third_pass",
   "inventorySha": "42788033c82c8397b04521b9fe9a26fd1e7c15d3",
   "sourceRegistry": "research/cinema/authorized-portals.json",
   "rules": [
@@ -14,9 +14,9 @@
   ],
   "counts": {
     "excluded_previously": 7,
-    "positive_source_hit": 70,
-    "pending_review": 12,
-    "not_yet_individually_screened": 68
+    "positive_source_hit": 85,
+    "pending_review": 23,
+    "not_yet_individually_screened": 42
   },
   "rows": [
     {
@@ -137,10 +137,14 @@
       "id": "d3-5",
       "day": 3,
       "name": "Harrods",
-      "status": "pending_review",
+      "status": "positive_source_hit",
       "evidence": {
-        "source": "https://moviemaps.org/locations/bia",
-        "note": "Only Rick Steves travel show; complementary portals needed"
+        "source": "https://www.sceen-it.com/sceen/209/Peter-Rabbit/Harrods",
+        "title": "Peter Rabbit",
+        "year": 2018,
+        "note": "Portal identifies Harrods; exterior/interior distinction pending",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
       },
       "screeningAttempts": [
         {
@@ -148,7 +152,11 @@
           "source": "https://movie-locations.com/movies/t/Theatre-Of-Blood.php",
           "note": "1973 scene opposite Harrods, not store itself; no eligible hit in targeted searches."
         }
-      ]
+      ],
+      "previousScreening": {
+        "source": "https://moviemaps.org/locations/bia",
+        "note": "Only Rick Steves travel show; complementary portals needed"
+      }
     },
     {
       "id": "d3-6",
@@ -183,10 +191,14 @@
       "id": "d3-8",
       "day": 3,
       "name": "Belgravia",
-      "status": "pending_review",
+      "status": "positive_source_hit",
       "evidence": {
-        "source": "https://moviemaps.org/locations/6s7",
-        "note": "Columbo pre-1980; complementary portals needed"
+        "source": "https://findthatlocation.com/television-show/downton-abbey/location/1131",
+        "title": "Downton Abbey",
+        "year": 2012,
+        "note": "Belgrave Square exterior",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
       },
       "screeningAttempts": [
         {
@@ -194,7 +206,11 @@
           "source": "https://www.movie-locations.com/movies/m/Million-Pound-Note.php",
           "note": "Old titles only in targeted results; Sherlock episode title not evidence of actual neighborhood filming."
         }
-      ]
+      ],
+      "previousScreening": {
+        "source": "https://moviemaps.org/locations/6s7",
+        "note": "Columbo pre-1980; complementary portals needed"
+      }
     },
     {
       "id": "d3-9",
@@ -262,6 +278,11 @@
           "batch": 2,
           "source": "https://www.atlasofwonders.com/2024/02/where-was-skyfall-filmed-casino-house-island.html",
           "note": "Skyfall: Big Ben background from Whitehall Place, not shooting at monument itself; Doctor Who result filmed Cardiff."
+        },
+        {
+          "batch": 3,
+          "source": "https://www.sceen-it.com/sceen/152/Spectre/Westminster-Bridge-Big-Ben",
+          "note": "Bridge filming with landmark; keep pending exact point distinction"
         }
       ]
     },
@@ -514,15 +535,23 @@
       "id": "extra-d4-pdf-2",
       "day": 4,
       "name": "Centro histórico de Windsor",
-      "status": "pending_review",
-      "evidence": null,
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://findthatlocation.com/film-title/the-critic/location/1426",
+        "title": "The Critic",
+        "year": 2023,
+        "note": "Theatre Royal Thames Street within central Windsor",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
       "screeningAttempts": [
         {
           "batch": 2,
           "source": "https://movie-locations.com/movies/c/Carry-On-Loving.php",
           "note": "1970 town centre evidence only in this search; not eligible."
         }
-      ]
+      ],
+      "previousScreening": null
     },
     {
       "id": "extra-d4-pdf-3",
@@ -553,15 +582,29 @@
       "id": "d5-1",
       "day": 5,
       "name": "Folkestone Eurotunnel",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted search Find That Location, Movie Locations, Atlas of Wonders no relevant exact Eurotunnel hit"
+        }
+      ]
     },
     {
       "id": "d5-2",
       "day": 5,
       "name": "Coquelles Eurotunnel",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted CineTrotter Coquelles search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "d5-3",
@@ -620,22 +663,43 @@
       "id": "opt-5-0",
       "day": 5,
       "name": "Basílica de la Santa Sangre Brujas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": "https://www.movie-locations.com/movies/i/In-Bruges.php",
+          "note": "In Bruges used Jerusalem Church instead; explicit negative for that title only"
+        }
+      ]
     },
     {
       "id": "opt-5-1",
       "day": 5,
       "name": "Burg Brujas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted search Sceen It Burg Bruges no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "opt-5-2",
       "day": 5,
       "name": "Puente de San Bonifacio Brujas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted search Sceen It and CineTrotter Bonifacius Bridge no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "extra-d5-pdf-1",
@@ -656,8 +720,15 @@
       "id": "extra-d5-pdf-2",
       "day": 5,
       "name": "Canal Dijver",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": "https://www.movie-locations.com/movies/i/In-Bruges.php",
+          "note": "Groeninge Museum at Dijver 12, not proof of canal filming"
+        }
+      ]
     },
     {
       "id": "extra-d5-pdf-3",
@@ -729,15 +800,31 @@
       "id": "d6-4",
       "day": 6,
       "name": "Atomium",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/mortelle-randonnee-1983-vagvct52cmgkcbnlzm4a",
+        "title": "Deadly Circuit",
+        "year": 1983,
+        "note": "At foot of Atomium",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d6-5",
       "day": 6,
       "name": "Parque del Cincuentenario",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/mortelle-randonnee-1983-vagvct52cmgkcbnlzm4a",
+        "title": "Deadly Circuit",
+        "year": 1983,
+        "note": "Royal Army Museum facade in Cinquantenaire complex",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d6-6",
@@ -764,8 +851,16 @@
       "id": "d6-9",
       "day": 6,
       "name": "Grand Place",
-      "status": "pending_review",
+      "status": "positive_source_hit",
       "evidence": {
+        "source": "https://cinetrotter.com/en/movies/les-anges-gardiens-1995-fvclx4isy2vejxdwqfpa",
+        "title": "Guardian Angels",
+        "year": 1995,
+        "note": "Restaurant on Grand Place; not necessarily open square",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": {
         "source": "https://moviemaps.org/locations/7tp",
         "note": "Only Hier zijn de Van Rossems; complementary portals needed"
       }
@@ -781,8 +876,15 @@
       "id": "d6-11",
       "day": 6,
       "name": "Binnenhof La Haya",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": "https://www.sceen-it.com/sceen/5903/Soldier-of-Orange/Hofvijver",
+          "note": "1977 title outside date criterion; adjacent pond"
+        }
+      ]
     },
     {
       "id": "d6-12",
@@ -827,8 +929,16 @@
       "id": "extra-d6-pdf-2",
       "day": 6,
       "name": "Casas de los gremios",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/les-anges-gardiens-1995-fvclx4isy2vejxdwqfpa",
+        "title": "Guardian Angels",
+        "year": 1995,
+        "note": "Baroque guildhall restaurant; not all guild houses",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d6-pdf-3",
@@ -841,8 +951,16 @@
       "id": "extra-d6-pdf-4",
       "day": 6,
       "name": "Centro histórico de Bruselas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/les-anges-gardiens-1995-fvclx4isy2vejxdwqfpa",
+        "title": "Guardian Angels",
+        "year": 1995,
+        "note": "Grand Place within historic centre, shared evidence",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d7-0",
@@ -862,8 +980,16 @@
       "id": "d7-2",
       "day": 7,
       "name": "Museumplein",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.sceen-it.com/sceen/4345/Life-as-It-Should-Be/Museum-Square",
+        "title": "Life as It Should Be",
+        "year": 2020,
+        "note": "Museum Square",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d7-3",
@@ -894,8 +1020,16 @@
       "id": "d7-6",
       "day": 7,
       "name": "Leidseplein",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.sceen-it.com/sceen/5342/Family-Way/Caf-Am-rican",
+        "title": "Family Way",
+        "year": 2012,
+        "note": "Café Américain on Leidseplein",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d7-7",
@@ -915,15 +1049,29 @@
       "id": "d7-9",
       "day": 7,
       "name": "Sinagoga Portuguesa Ámsterdam",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted Sceen It Portuguese Synagogue search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "d7-10",
       "day": 7,
       "name": "Waterlooplein",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted Sceen It Waterlooplein search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "d7-11",
@@ -936,29 +1084,58 @@
       "id": "d7-12",
       "day": 7,
       "name": "Museo Marítimo Ámsterdam",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted Sceen It Maritime Museum search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "opt-7-0",
       "day": 7,
       "name": "Marken Países Bajos",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted Sceen It Marken search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "opt-7-1",
       "day": 7,
       "name": "Volendam Países Bajos",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted Sceen It Volendam search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "extra-d7-pdf-1",
       "day": 7,
       "name": "Concertgebouw",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.sceen-it.com/sceen/5891/The-Conductor/The-concertgebouw",
+        "title": "The Conductor",
+        "year": 2018,
+        "note": "Concertgebouw",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d7-pdf-2",
@@ -1007,15 +1184,30 @@
       "id": "d8-1",
       "day": 8,
       "name": "Catedral de Colonia",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/itineraire-d-un-enfant-gate-1988-3p2b3sxlesk453fqpp7a",
+        "title": "Itinerary of a Spoiled Child",
+        "year": 1988,
+        "note": "At foot of cathedral; not interior",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d8-2",
       "day": 8,
       "name": "Boppard",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted FilmingMap Boppard search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "d8-3",
@@ -1028,8 +1220,15 @@
       "id": "d8-4",
       "day": 8,
       "name": "Römerberg Frankfurt",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted CineTrotter Römerberg search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "novotel",
@@ -1070,8 +1269,16 @@
       "id": "extra-d8-proposal-1",
       "day": 8,
       "name": "Centro histórico de Colonia",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/itineraire-d-un-enfant-gate-1988-3p2b3sxlesk453fqpp7a",
+        "title": "Itinerary of a Spoiled Child",
+        "year": 1988,
+        "note": "Cathedral precinct within historic centre, shared evidence",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d8-proposal-2",
@@ -1322,15 +1529,30 @@
       "id": "extra-d10-proposal-4",
       "day": 10,
       "name": "Rue de l’Université",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 3,
+          "source": null,
+          "note": "Targeted Sceen It and CineTrotter search no relevant exact hit"
+        }
+      ]
     },
     {
       "id": "extra-d10-proposal-5",
       "day": 10,
       "name": "Avenue de Camoëns",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/en/movies/the-extraordinary-journey-of-the-fakir-2018-uzyvgy7f33wltyp2cegq",
+        "title": "The Extraordinary Journey of the Fakir",
+        "year": 2018,
+        "note": "Avenue de Camoëns stairs",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d10-proposal-6",
@@ -1472,8 +1694,16 @@
       "id": "extra-d11-pdf-4",
       "day": 11,
       "name": "Calles de Montmartre",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://cinetrotter.com/es/movies/the-extraordinary-journey-of-the-fakir-2018-uzyvgy7f33wltyp2cegq",
+        "title": "The Extraordinary Journey of the Fakir",
+        "year": 2018,
+        "note": "Rue Paul Albert and Rue du Chevalier de la Barre",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 3
+      },
+      "previousScreening": null
     },
     {
       "id": "d12-0",
@@ -1560,6 +1790,24 @@
         "Atlas of Wonders"
       ],
       "limitations": "Targeted web queries restricted to authorized domains; no complete 19-portal negative review; no exclusions; no photographs."
+    },
+    {
+      "number": 3,
+      "date": "2026-12-07",
+      "newPositiveHits": 15,
+      "additionalTargetedPending": 16,
+      "portalsSearched": [
+        "MovieMaps",
+        "The Worldwide Guide to Movie Locations",
+        "Atlas of Wonders",
+        "Sceen It",
+        "Find That Location",
+        "CineTrotter",
+        "FilmingMap",
+        "Filmaps",
+        "ReelStreets"
+      ],
+      "limitations": "Targeted domain-restricted indexed search, not exhaustive portal-by-portal review. Broad locations share evidence; no final exclusions; no photo research."
     }
   ]
 }
