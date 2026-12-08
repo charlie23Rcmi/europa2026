@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "date": "2026-12-05",
-  "status": "sixteen_portals_authorized_eleven_partial",
+  "status": "nineteen_portals_authorized_thirteen_partial",
   "portals": [
     {
       "name": "Sceen It",
@@ -186,6 +186,60 @@
       },
       "featureScope": "explicit user approval lot 03",
       "photoUse": "authorized for discovery of A; individual URL, identity and availability verification required; not certification of actual coverage"
+    },
+    {
+      "name": "Find That Location",
+      "url": "https://findthatlocation.com/",
+      "authorized": true,
+      "approval": "complete",
+      "role": "titles_gps_filmStill_realPhoto_pair_timestamp_routes",
+      "features": {
+        "titles": true,
+        "gps": true,
+        "filmStill": true,
+        "realPhoto": true,
+        "pair": true,
+        "timestamp": true,
+        "routes": true
+      },
+      "featureScope": "explicit user approval lot 04",
+      "photoUse": "individual URL, identity, access and rights verification required; authorization does not certify actual coverage"
+    },
+    {
+      "name": "Beyond The Movies — Tokyo Fox",
+      "url": "https://tokyofoxbeyondthemovies.wordpress.com/",
+      "authorized": true,
+      "approval": "partial",
+      "role": "titles_filmStill_realPhoto_pair_timestamp",
+      "features": {
+        "titles": true,
+        "gps": false,
+        "filmStill": true,
+        "realPhoto": true,
+        "pair": true,
+        "timestamp": true,
+        "routes": false
+      },
+      "featureScope": "explicit user approval lot 04",
+      "photoUse": "individual URL, identity, access and rights verification required; authorization does not certify actual coverage"
+    },
+    {
+      "name": "On the Set of New York",
+      "url": "https://onthesetofnewyork.com/",
+      "authorized": true,
+      "approval": "partial",
+      "role": "titles_filmStill_realPhoto_pair",
+      "features": {
+        "titles": true,
+        "gps": false,
+        "filmStill": true,
+        "realPhoto": true,
+        "pair": true,
+        "timestamp": false,
+        "routes": false
+      },
+      "featureScope": "explicit user approval lot 04",
+      "photoUse": "individual URL, identity, access and rights verification required; authorization does not certify actual coverage"
     }
   ],
   "userValidation": {
@@ -201,7 +255,7 @@
     "Portal rendering and reuse permissions remain separate checks.",
     "New locations remain blocked during correction 01."
   ],
-  "additionalPortals": "lot_03_evaluated",
+  "additionalPortals": "lot_04_evaluated",
   "evaluations": [
     {
       "lot": 1,
@@ -233,6 +287,35 @@
         ]
       },
       "note": "Where Was The Movie and CineTrotter direct still availability not yet demonstrated; SetJetters test was composite screenshot."
+    },
+    {
+      "lot": 4,
+      "decision": "explicit_feature_approvals",
+      "features": {
+        "Find That Location": [
+          "titles",
+          "gps",
+          "filmStill",
+          "realPhoto",
+          "pair",
+          "timestamp",
+          "routes"
+        ],
+        "Beyond The Movies — Tokyo Fox": [
+          "titles",
+          "filmStill",
+          "realPhoto",
+          "pair",
+          "timestamp"
+        ],
+        "On the Set of New York": [
+          "titles",
+          "filmStill",
+          "realPhoto",
+          "pair"
+        ]
+      },
+      "note": "Find That Location image URLs not extracted in prior test; Tokyo Fox A and otsoNY sample images did not open in prior tool tests. User authorization is distinct from technical certification."
     }
   ],
   "futureEvaluation": {
