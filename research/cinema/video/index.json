@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "4.1",
+  "updatedAt": "2026-12-08",
+  "assignedUniqueScenes": 16,
+  "records": [
+    {
+      "sceneId": "CIN-D04-V4-BS-01",
+      "path": "research/cinema/video/CIN-D04-V4-BS-01.json",
+      "revision": "60ea404529205a60875d092156390b9cfa5e2278",
+      "commitSha": "def48b7ccf78a12d4e0d1ec8bfd06cb131bd4d90",
+      "researchStatus": "review_ready_partial",
+      "directorApproval": "approved",
+      "matchStatus": "partial",
+      "technicalCertification": "pending"
+    }
+  ],
+  "counts": {
+    "documented": 1,
+    "undocumented": 15,
+    "reviewReady": 1,
+    "closed": 0,
+    "approval": {
+      "approved": 1,
+      "rejected": 0,
+      "pending": 0
+    },
+    "match": {
+      "exact": 0,
+      "partial": 1,
+      "alternative": 0,
+      "not_located": 0,
+      "pending": 0
+    },
+    "certification": {
+      "verified": 0,
+      "partial": 0,
+      "pending": 1,
+      "failed": 0,
+      "not_applicable": 0
+    },
+    "videos": 3,
+    "videoAuthorization": {
+      "verified_authorized": 0,
+      "verified_unauthorized": 0,
+      "unknown": 3
+    }
+  },
+  "coveragePercent": 6.25,
+  "certifiedPercent": 0,
+  "notes": "Denominator 16 unique assigned scenes; four enrichments not additional scenes. No automatic continuation."
+}
