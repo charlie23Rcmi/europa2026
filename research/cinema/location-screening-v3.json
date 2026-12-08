@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": "3.0",
+  "phase": "location_screening_only",
+  "status": "partial_first_pass",
+  "inventorySha": "42788033c82c8397b04521b9fe9a26fd1e7c15d3",
+  "sourceRegistry": "research/cinema/authorized-portals.json",
+  "rules": [
+    "No exclusions without user approval",
+    "Positive hit stops negative screening; no need to search remaining portals for existence",
+    "Pre-1980 and nonfiction do not qualify",
+    "Do not equate nearby or represented location with exact filming site",
+    "No photo research, no new scene approvals, no portal integration",
+    "Correction 01 remains open; screening only authorized, not full research"
+  ],
+  "counts": {
+    "excluded_previously": 7,
+    "positive_source_hit": 53,
+    "pending_review": 6,
+    "not_yet_individually_screened": 91
+  },
+  "rows": [
+    {
+      "id": "gua-start",
+      "day": 1,
+      "name": "Punto privado — excluir investigación",
+      "status": "excluded_previously",
+      "evidence": null
+    },
+    {
+      "id": "gua",
+      "day": 1,
+      "name": "B — Aeropuerto Internacional La Aurora",
+      "status": "excluded_previously",
+      "evidence": null
+    },
+    {
+      "id": "bog",
+      "day": 1,
+      "name": "C — Aeropuerto Internacional El Dorado",
+      "status": "excluded_previously",
+      "evidence": null
+    },
+    {
+      "id": "guadeloupe",
+      "day": 1,
+      "name": "D — Guadalupe",
+      "status": "excluded_previously",
+      "evidence": null
+    },
+    {
+      "id": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/8j",
+        "title": "Love Actually",
+        "note": null
+      }
+    },
+    {
+      "id": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "status": "pending_review",
+      "evidence": {
+        "source": "research/cinema/points/D02/hi-west.json",
+        "note": "Previously approved nearby The Gentlemen; not hotel itself; preserve"
+      }
+    },
+    {
+      "id": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "status": "pending_review",
+      "evidence": {
+        "source": "research/cinema/points/D02/pp-royal.json",
+        "note": "Previously rejected nearby candidates; no new exclusion authorized"
+      }
+    },
+    {
+      "id": "d3-0",
+      "day": 3,
+      "name": "South Kensington",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/dlp",
+        "title": "Ted Lasso",
+        "note": "Daquise within South Kensington"
+      }
+    },
+    {
+      "id": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/6s6",
+        "title": "If Only",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/744",
+        "title": "If Only",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/8el",
+        "title": "Paddington",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-4",
+      "day": 3,
+      "name": "Victoria and Albert Museum",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/7dh",
+        "title": "The Four Feathers",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-5",
+      "day": 3,
+      "name": "Harrods",
+      "status": "pending_review",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/bia",
+        "note": "Only Rick Steves travel show; complementary portals needed"
+      }
+    },
+    {
+      "id": "d3-6",
+      "day": 3,
+      "name": "Hyde Park",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/6de",
+        "title": "28 Weeks Later",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-7",
+      "day": 3,
+      "name": "Chelsea",
+      "status": "pending_review",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/9l3",
+        "note": "1963 The Servant; outside >=1980 criterion; complementary portals needed"
+      }
+    },
+    {
+      "id": "d3-8",
+      "day": 3,
+      "name": "Belgravia",
+      "status": "pending_review",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/6s7",
+        "note": "Columbo pre-1980; complementary portals needed"
+      }
+    },
+    {
+      "id": "d3-9",
+      "day": 3,
+      "name": "Mayfair",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/52x",
+        "title": "101 Dalmatians",
+        "note": "Burlington Arcade within Mayfair"
+      }
+    },
+    {
+      "id": "d3-10",
+      "day": 3,
+      "name": "Piccadilly Circus",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/48a",
+        "title": "Mission: Impossible - Rogue Nation",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-11",
+      "day": 3,
+      "name": "Trafalgar Square",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/1nz",
+        "title": "Captain America: The First Avenger",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-12",
+      "day": 3,
+      "name": "Downing Street",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/4fo",
+        "title": "Mission: Impossible - Rogue Nation",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-13",
+      "day": 3,
+      "name": "Westminster Abbey",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/607",
+        "title": "The Da Vinci Code",
+        "note": null
+      }
+    },
+    {
+      "id": "d3-14",
+      "day": 3,
+      "name": "Big Ben",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d3-15",
+      "day": 3,
+      "name": "Buckingham Palace",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/2hd",
+        "title": "The BFG",
+        "note": null
+      }
+    },
+    {
+      "id": "opt-3-0",
+      "day": 3,
+      "name": "British Museum",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/8e1",
+        "title": "Wonder Woman",
+        "note": null
+      }
+    },
+    {
+      "id": "opt-3-1",
+      "day": 3,
+      "name": "Covent Garden",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-3-2",
+      "day": 3,
+      "name": "Soho Londres",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/5fk",
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "note": "Shaftesbury Avenue within Soho"
+      }
+    },
+    {
+      "id": "opt-3-3",
+      "day": 3,
+      "name": "Leicester Square",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/bf3",
+        "title": "If Only",
+        "note": null
+      }
+    },
+    {
+      "id": "opt-3-4",
+      "day": 3,
+      "name": "Tower of London",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/2de",
+        "title": "Spider-Man: Far From Home",
+        "note": null
+      }
+    },
+    {
+      "id": "opt-3-5",
+      "day": 3,
+      "name": "Tower Bridge",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/1x3",
+        "title": "Spider-Man: Far From Home",
+        "note": null
+      }
+    },
+    {
+      "id": "opt-3-6",
+      "day": 3,
+      "name": "St Paul's Cathedral",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/9w",
+        "title": "Mission: Impossible - Fallout",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d3-pdf-1",
+      "day": 3,
+      "name": "Palacio de Westminster y Parlamento",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/9aw",
+        "title": "Darkest Hour",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d3-pdf-2",
+      "day": 3,
+      "name": "Río Támesis",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/br8",
+        "title": "Closed Circuit",
+        "note": "River Thames near Westminster Bridge"
+      }
+    },
+    {
+      "id": "extra-d3-pdf-3",
+      "day": 3,
+      "name": "City de Londres",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/bx4",
+        "title": "Brave New World",
+        "note": "20 Fenchurch Street within City"
+      }
+    },
+    {
+      "id": "extra-d3-proposal-1",
+      "day": 3,
+      "name": "Westminster Bridge",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/1o9",
+        "title": "Spectre",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d3-proposal-2",
+      "day": 3,
+      "name": "London Eye",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/1oa",
+        "title": "Fantastic Four: Rise of the Silver Surfer",
+        "note": null
+      }
+    },
+    {
+      "id": "d4-0",
+      "day": 4,
+      "name": "Londres",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/4",
+        "title": "Love Actually",
+        "note": "Broad city point; reuse specific location evidence from lhr"
+      }
+    },
+    {
+      "id": "d4-1",
+      "day": 4,
+      "name": "Bridge of Sighs Oxford",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/ta",
+        "title": "X-Men: First Class",
+        "note": "New College Lane & Catte Street"
+      }
+    },
+    {
+      "id": "d4-2",
+      "day": 4,
+      "name": "University Church of St Mary Oxford",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d4-3",
+      "day": 4,
+      "name": "Cornmarket Street Oxford",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d4-4",
+      "day": 4,
+      "name": "High Street Oxford",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d4-5",
+      "day": 4,
+      "name": "Windsor Castle",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/c3o",
+        "title": "King Ralph",
+        "note": "Exterior; address in portal inconsistent, verify later"
+      }
+    },
+    {
+      "id": "d4-6",
+      "day": 4,
+      "name": "Londres",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/4",
+        "title": "Love Actually",
+        "note": "Broad city point; reuse specific location evidence from lhr"
+      }
+    },
+    {
+      "id": "extra-d4-pdf-1",
+      "day": 4,
+      "name": "Centro histórico de Oxford",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/ta",
+        "title": "X-Men: First Class",
+        "note": "Same evidence as d4-1, broad area"
+      }
+    },
+    {
+      "id": "extra-d4-pdf-2",
+      "day": 4,
+      "name": "Centro histórico de Windsor",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d4-pdf-3",
+      "day": 4,
+      "name": "Plaza central de Windsor",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d5-0",
+      "day": 5,
+      "name": "Londres",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/4",
+        "title": "Love Actually",
+        "note": "Broad city point; reuse specific location evidence from lhr"
+      }
+    },
+    {
+      "id": "d5-1",
+      "day": 5,
+      "name": "Folkestone Eurotunnel",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d5-2",
+      "day": 5,
+      "name": "Coquelles Eurotunnel",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d5-3",
+      "day": 5,
+      "name": "Brujas Markt",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/30v",
+        "title": "In Bruges",
+        "note": null
+      }
+    },
+    {
+      "id": "dover",
+      "day": 5,
+      "name": "Puerto de Dover, Reino Unido",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "calais",
+      "day": 5,
+      "name": "Puerto de Calais, Francia",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "ibis-brugge",
+      "day": 5,
+      "name": "Ibis Styles Brugge Centrum",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "green-brugge",
+      "day": 5,
+      "name": "Green Park Hotel Brugge",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "brussels-hotel",
+      "day": 5,
+      "name": "Bruselas — hotel pendiente",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-5-0",
+      "day": 5,
+      "name": "Basílica de la Santa Sangre Brujas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-5-1",
+      "day": 5,
+      "name": "Burg Brujas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-5-2",
+      "day": 5,
+      "name": "Puente de San Bonifacio Brujas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d5-pdf-1",
+      "day": 5,
+      "name": "Minnewater (Lago del Amor)",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d5-pdf-2",
+      "day": 5,
+      "name": "Canal Dijver",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d5-pdf-3",
+      "day": 5,
+      "name": "Canales y puentes de Brujas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d5-pdf-4",
+      "day": 5,
+      "name": "Región de Flandes",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-0",
+      "day": 6,
+      "name": "Brujas",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/30v",
+        "title": "In Bruges",
+        "note": "Same evidence as d5-3"
+      }
+    },
+    {
+      "id": "d6-1",
+      "day": 6,
+      "name": "Sablon Bruselas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-2",
+      "day": 6,
+      "name": "Palacio de Justicia Bruselas",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/movies/4hw",
+        "title": "The Strange Color of Your Body's Tears",
+        "note": null
+      }
+    },
+    {
+      "id": "d6-3",
+      "day": 6,
+      "name": "Parlamento Europeo Bruselas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-4",
+      "day": 6,
+      "name": "Atomium",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-5",
+      "day": 6,
+      "name": "Parque del Cincuentenario",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-6",
+      "day": 6,
+      "name": "Laeken Bruselas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-7",
+      "day": 6,
+      "name": "Plaza de España Bruselas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-8",
+      "day": 6,
+      "name": "Manneken Pis",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-9",
+      "day": 6,
+      "name": "Grand Place",
+      "status": "pending_review",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/7tp",
+        "note": "Only Hier zijn de Van Rossems; complementary portals needed"
+      }
+    },
+    {
+      "id": "d6-10",
+      "day": 6,
+      "name": "Palacio de la Paz La Haya",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-11",
+      "day": 6,
+      "name": "Binnenhof La Haya",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-12",
+      "day": 6,
+      "name": "Palacio Noordeinde",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d6-13",
+      "day": 6,
+      "name": "Ámsterdam",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/3a",
+        "title": "Amsterdamned",
+        "note": "Broad city point; reuse specific location evidence from d7-3"
+      }
+    },
+    {
+      "id": "corendon",
+      "day": 6,
+      "name": "Corendon Plaza Amsterdam Schiphol Airport",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "ibis-schiphol",
+      "day": 6,
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d6-pdf-1",
+      "day": 6,
+      "name": "Ayuntamiento de Bruselas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d6-pdf-2",
+      "day": 6,
+      "name": "Casas de los gremios",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d6-pdf-3",
+      "day": 6,
+      "name": "Casa del Rey",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d6-pdf-4",
+      "day": 6,
+      "name": "Centro histórico de Bruselas",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-0",
+      "day": 7,
+      "name": "Riekermolen Ámsterdam",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-1",
+      "day": 7,
+      "name": "RAI Amsterdam",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-2",
+      "day": 7,
+      "name": "Museumplein",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-3",
+      "day": 7,
+      "name": "Rijksmuseum",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/movies/1ow",
+        "title": "Amsterdamned",
+        "note": null
+      }
+    },
+    {
+      "id": "d7-4",
+      "day": 7,
+      "name": "Stedelijk Museum",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-5",
+      "day": 7,
+      "name": "Van Gogh Museum",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-6",
+      "day": 7,
+      "name": "Leidseplein",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-7",
+      "day": 7,
+      "name": "Heineken Experience",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-8",
+      "day": 7,
+      "name": "Holocaust Names Monument",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-9",
+      "day": 7,
+      "name": "Sinagoga Portuguesa Ámsterdam",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-10",
+      "day": 7,
+      "name": "Waterlooplein",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-11",
+      "day": 7,
+      "name": "NEMO Science Museum",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d7-12",
+      "day": 7,
+      "name": "Museo Marítimo Ámsterdam",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-7-0",
+      "day": 7,
+      "name": "Marken Países Bajos",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-7-1",
+      "day": 7,
+      "name": "Volendam Países Bajos",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d7-pdf-1",
+      "day": 7,
+      "name": "Concertgebouw",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d7-pdf-2",
+      "day": 7,
+      "name": "Barrio judío",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d7-pdf-3",
+      "day": 7,
+      "name": "Puerto de Ámsterdam",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d7-pdf-4",
+      "day": 7,
+      "name": "Réplica del galeón Amsterdam",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d7-pdf-5",
+      "day": 7,
+      "name": "Canales de Ámsterdam",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/7sz",
+        "title": "Killing Eve",
+        "note": "Leidsegracht & Herengracht; see episode https://moviemaps.org/episodes/63v"
+      }
+    },
+    {
+      "id": "d8-0",
+      "day": 8,
+      "name": "Ámsterdam",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/3a",
+        "title": "Amsterdamned",
+        "note": "Broad city point; reuse specific location evidence from d7-3"
+      }
+    },
+    {
+      "id": "d8-1",
+      "day": 8,
+      "name": "Catedral de Colonia",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d8-2",
+      "day": 8,
+      "name": "Boppard",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d8-3",
+      "day": 8,
+      "name": "St Goar",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d8-4",
+      "day": 8,
+      "name": "Römerberg Frankfurt",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "novotel",
+      "day": 8,
+      "name": "Novotel Frankfurt City",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "messe",
+      "day": 8,
+      "name": "Frankfurt Messe affiliated by Meliá",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "mercure",
+      "day": 8,
+      "name": "Mercure Frankfurt Langen Airport",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d8-pdf-1",
+      "day": 8,
+      "name": "Valle de Loreley",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d8-pdf-2",
+      "day": 8,
+      "name": "Castillos y pueblos del Rin",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d8-proposal-1",
+      "day": 8,
+      "name": "Centro histórico de Colonia",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d8-proposal-2",
+      "day": 8,
+      "name": "Distrito financiero de Frankfurt",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d9-0",
+      "day": 9,
+      "name": "Frankfurt",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d9-1",
+      "day": 9,
+      "name": "Verdún región",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d9-2",
+      "day": 9,
+      "name": "Catedral de Reims",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d9-3",
+      "day": 9,
+      "name": "París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/7",
+        "title": "The Devil Wears Prada",
+        "note": "Broad city point; reuse specific location evidence from d10-0"
+      }
+    },
+    {
+      "id": "ibis-nanterre",
+      "day": 9,
+      "name": "Ibis Nanterre",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "ibis-defense",
+      "day": 9,
+      "name": "Ibis Paris La Défense Courbevoie",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "bb-nanterre",
+      "day": 9,
+      "name": "B&B Nanterre Rueil Malmaison",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d9-pdf-1",
+      "day": 9,
+      "name": "Centro histórico de Reims",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d9-pdf-2",
+      "day": 9,
+      "name": "Región de Champagne",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d9-pdf-3",
+      "day": 9,
+      "name": "Iluminaciones de París",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d10-0",
+      "day": 10,
+      "name": "Place de la Concorde",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/5cu",
+        "title": "The Devil Wears Prada",
+        "note": null
+      }
+    },
+    {
+      "id": "d10-1",
+      "day": 10,
+      "name": "Opéra Garnier",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/2my",
+        "title": "The Smurfs 2",
+        "note": null
+      }
+    },
+    {
+      "id": "d10-2",
+      "day": 10,
+      "name": "Champs Élysées",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d10-3",
+      "day": 10,
+      "name": "Arc de Triomphe",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/9fc",
+        "title": "Mission: Impossible - Fallout",
+        "note": null
+      }
+    },
+    {
+      "id": "d10-4",
+      "day": 10,
+      "name": "Saint Germain des Prés",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d10-5",
+      "day": 10,
+      "name": "Grands Boulevards París",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-10-0",
+      "day": 10,
+      "name": "Bateaux Mouches París",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "opt-10-1",
+      "day": 10,
+      "name": "Barrio Latino París",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d10-pdf-1",
+      "day": 10,
+      "name": "Río Sena",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d10-proposal-1",
+      "day": 10,
+      "name": "Torre Eiffel",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/192",
+        "title": "Monte Carlo",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d10-proposal-2",
+      "day": 10,
+      "name": "Trocadéro",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/9xn",
+        "title": "Mission: Impossible - Fallout",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d10-proposal-3",
+      "day": 10,
+      "name": "Champ de Mars",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/3wk",
+        "title": "Tomorrowland",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d10-proposal-4",
+      "day": 10,
+      "name": "Rue de l’Université",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d10-proposal-5",
+      "day": 10,
+      "name": "Avenue de Camoëns",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d10-proposal-6",
+      "day": 10,
+      "name": "Pont de Bir-Hakeim",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/5ok",
+        "title": "Blindspot",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d10-proposal-7",
+      "day": 10,
+      "name": "Notre-Dame de París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/5iu",
+        "title": "Trouble Every Day",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d10-proposal-8",
+      "day": 10,
+      "name": "Louvre exterior",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/movies/4px",
+        "title": "Smoke & Mirrors",
+        "note": "Museum listed; exterior specifically pending"
+      }
+    },
+    {
+      "id": "d11-0",
+      "day": 11,
+      "name": "París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/7",
+        "title": "The Devil Wears Prada",
+        "note": "Broad city point; reuse specific location evidence from d10-0"
+      }
+    },
+    {
+      "id": "d11-1",
+      "day": 11,
+      "name": "Palacio de Versalles",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d11-2",
+      "day": 11,
+      "name": "Jardines de Versalles",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d11-3",
+      "day": 11,
+      "name": "París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/7",
+        "title": "The Devil Wears Prada",
+        "note": "Broad city point; reuse specific location evidence from d10-0"
+      }
+    },
+    {
+      "id": "opt-11-0",
+      "day": 11,
+      "name": "Montmartre París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/194",
+        "title": "Monte Carlo",
+        "note": "Sacré-Cœur within Montmartre"
+      }
+    },
+    {
+      "id": "opt-11-1",
+      "day": 11,
+      "name": "Sacré-Cœur París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/194",
+        "title": "Monte Carlo",
+        "note": null
+      }
+    },
+    {
+      "id": "extra-d11-pdf-1",
+      "day": 11,
+      "name": "Galería de los Espejos",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d11-pdf-2",
+      "day": 11,
+      "name": "Capilla Real de Versalles",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d11-pdf-3",
+      "day": 11,
+      "name": "Aposentos visitables",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "extra-d11-pdf-4",
+      "day": 11,
+      "name": "Calles de Montmartre",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d12-0",
+      "day": 12,
+      "name": "París",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/cities/7",
+        "title": "The Devil Wears Prada",
+        "note": "Broad city point; reuse specific location evidence from d10-0"
+      }
+    },
+    {
+      "id": "d12-1",
+      "day": 12,
+      "name": "Aeropuerto Charles de Gaulle",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d12-2",
+      "day": 12,
+      "name": "Aeropuerto Ginebra",
+      "status": "not_yet_individually_screened",
+      "evidence": null
+    },
+    {
+      "id": "d12-3",
+      "day": 12,
+      "name": "Heathrow",
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/locations/8j",
+        "title": "Love Actually",
+        "note": null
+      }
+    },
+    {
+      "id": "d12-bog",
+      "day": 12,
+      "name": "Bogotá — llegada el día 13",
+      "status": "excluded_previously",
+      "evidence": null
+    },
+    {
+      "id": "d13-0",
+      "day": 13,
+      "name": "Aeropuerto El Dorado Bogotá",
+      "status": "excluded_previously",
+      "evidence": null
+    },
+    {
+      "id": "d13-1",
+      "day": 13,
+      "name": "Aeropuerto La Aurora Guatemala",
+      "status": "excluded_previously",
+      "evidence": null
+    }
+  ]
+}
