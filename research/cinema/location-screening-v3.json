@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "phase": "location_screening_only",
-  "status": "partial_fourth_pass",
+  "status": "initial_inventory_triage_complete_negative_review_incomplete",
   "inventorySha": "42788033c82c8397b04521b9fe9a26fd1e7c15d3",
   "sourceRegistry": "research/cinema/authorized-portals.json",
   "rules": [
@@ -15,8 +15,7 @@
   "counts": {
     "excluded_previously": 7,
     "positive_source_hit": 89,
-    "pending_review": 44,
-    "not_yet_individually_screened": 17
+    "pending_review": 61
   },
   "rows": [
     {
@@ -283,6 +282,11 @@
           "batch": 3,
           "source": "https://www.sceen-it.com/sceen/152/Spectre/Westminster-Bridge-Big-Ben",
           "note": "Bridge filming with landmark; keep pending exact point distinction"
+        },
+        {
+          "batch": 5,
+          "source": "https://www.movie-locations.com/movies/s/Spectre.php",
+          "note": "Spectre confirmed Westminster Bridge at foot of Big Ben; tower itself not established as camera position. Preserve as visual candidate, no exact location reclassification."
         }
       ]
     },
@@ -480,6 +484,11 @@
           "batch": 2,
           "source": "https://moviemaps.org/cities/2r",
           "note": "Targeted Cornmarket searches no eligible exact hit."
+        },
+        {
+          "batch": 5,
+          "source": null,
+          "note": "Find That Location targeted Cornmarket Oxford query returned no exact relevant hit."
         }
       ]
     },
@@ -649,22 +658,44 @@
       "id": "ibis-brugge",
       "day": 5,
       "name": "Ibis Styles Brugge Centrum",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact hotel names grouped; MovieMaps, Sceen It, Movie Locations",
+          "note": "Returned unrelated results or no matching hotel; grouped search is preliminary only.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "green-brugge",
       "day": 5,
       "name": "Green Park Hotel Brugge",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact hotel names grouped; MovieMaps, Sceen It, Movie Locations",
+          "note": "Returned unrelated results or no matching hotel; grouped search is preliminary only.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "brussels-hotel",
       "day": 5,
       "name": "Bruselas — hotel pendiente",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "note": "Blocked: hotel not identified in inventory; no search or negative finding possible."
+        }
+      ]
     },
     {
       "id": "opt-5-0",
@@ -807,8 +838,16 @@
       "id": "d6-3",
       "day": 6,
       "name": "Parlamento Europeo Bruselas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Brussels European Parliament, Place d'Espagne, City Hall, Maison du Roi; CineTrotter, Sceen It, Movie Locations",
+          "note": "No exact relevant hit; unrelated municipal buildings returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "d6-4",
@@ -858,8 +897,16 @@
       "id": "d6-7",
       "day": 6,
       "name": "Plaza de España Bruselas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Brussels European Parliament, Place d'Espagne, City Hall, Maison du Roi; CineTrotter, Sceen It, Movie Locations",
+          "note": "No exact relevant hit; unrelated municipal buildings returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "d6-8",
@@ -950,22 +997,46 @@
       "id": "corendon",
       "day": 6,
       "name": "Corendon Plaza Amsterdam Schiphol Airport",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact hotel names grouped; MovieMaps, Sceen It, Movie Locations",
+          "note": "Returned unrelated results or no matching hotel; grouped search is preliminary only.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "ibis-schiphol",
       "day": 6,
       "name": "Ibis Schiphol Amsterdam Airport",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact hotel names grouped; MovieMaps, Sceen It, Movie Locations",
+          "note": "Returned unrelated results or no matching hotel; grouped search is preliminary only.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "extra-d6-pdf-1",
       "day": 6,
       "name": "Ayuntamiento de Bruselas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Brussels European Parliament, Place d'Espagne, City Hall, Maison du Roi; CineTrotter, Sceen It, Movie Locations",
+          "note": "No exact relevant hit; unrelated municipal buildings returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "extra-d6-pdf-2",
@@ -986,8 +1057,16 @@
       "id": "extra-d6-pdf-3",
       "day": 6,
       "name": "Casa del Rey",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Brussels European Parliament, Place d'Espagne, City Hall, Maison du Roi; CineTrotter, Sceen It, Movie Locations",
+          "note": "No exact relevant hit; unrelated municipal buildings returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "extra-d6-pdf-4",
@@ -1120,8 +1199,16 @@
       "id": "d7-8",
       "day": 7,
       "name": "Holocaust Names Monument",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Amsterdam Holocaust Names Monument and replica ship Amsterdam; Sceen It, MovieMaps, Movie Locations, CineTrotter",
+          "note": "No exact relevant hit in returned results.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "d7-9",
@@ -1162,6 +1249,11 @@
           "batch": 4,
           "source": "https://www.sceen-it.com/sceen/5343/Family-Way/Prins-Hendrikkade-houseboat",
           "note": "NEMO visible in background only"
+        },
+        {
+          "batch": 5,
+          "source": "https://www.sceen-it.com/sceen/5343/Family-Way/Prins-Hendrikkade-houseboat",
+          "note": "Source reopened: NEMO background only, actual filming at houseboat."
         }
       ]
     },
@@ -1176,6 +1268,11 @@
           "batch": 3,
           "source": null,
           "note": "Targeted Sceen It Maritime Museum search no relevant exact hit"
+        },
+        {
+          "batch": 5,
+          "source": null,
+          "note": "Targeted Scheepvaartmuseum Sceen It search returned no exact match."
         }
       ]
     },
@@ -1233,6 +1330,11 @@
           "batch": 4,
           "source": "https://www.sceen-it.com/sceen/734/The-Fault-in-Our-Stars/The-Anna-Frank-House",
           "note": "Anne Frank House in Jordaan not evidence for Jewish Quarter itinerary point"
+        },
+        {
+          "batch": 5,
+          "source": "https://www.sceen-it.com/sceen/955/Black-Book/Royal-Tropical-Institute",
+          "note": "Royal Tropical Institute not proof of filming in Jewish Quarter."
         }
       ]
     },
@@ -1255,8 +1357,16 @@
       "id": "extra-d7-pdf-4",
       "day": 7,
       "name": "Réplica del galeón Amsterdam",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Amsterdam Holocaust Names Monument and replica ship Amsterdam; Sceen It, MovieMaps, Movie Locations, CineTrotter",
+          "note": "No exact relevant hit in returned results.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "extra-d7-pdf-5",
@@ -1341,22 +1451,46 @@
       "id": "novotel",
       "day": 8,
       "name": "Novotel Frankfurt City",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact Frankfurt hotel names grouped; MovieMaps, Sceen It, FilmingMap",
+          "note": "No relevant exact hotel evidence returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "messe",
       "day": 8,
       "name": "Frankfurt Messe affiliated by Meliá",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact Frankfurt hotel names grouped; MovieMaps, Sceen It, FilmingMap",
+          "note": "No relevant exact hotel evidence returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "mercure",
       "day": 8,
       "name": "Mercure Frankfurt Langen Airport",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact Frankfurt hotel names grouped; MovieMaps, Sceen It, FilmingMap",
+          "note": "No relevant exact hotel evidence returned.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "extra-d8-pdf-1",
@@ -1474,22 +1608,46 @@
       "id": "ibis-nanterre",
       "day": 9,
       "name": "Ibis Nanterre",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact Paris hotel names grouped; CineTrotter, Sceen It, MovieMaps",
+          "note": "No matching hotel evidence; Rueil-Malmaison town hall is not hotel evidence.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "ibis-defense",
       "day": 9,
       "name": "Ibis Paris La Défense Courbevoie",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact Paris hotel names grouped; CineTrotter, Sceen It, MovieMaps",
+          "note": "No matching hotel evidence; Rueil-Malmaison town hall is not hotel evidence.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "bb-nanterre",
       "day": 9,
       "name": "B&B Nanterre Rueil Malmaison",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 5,
+          "query": "Exact Paris hotel names grouped; CineTrotter, Sceen It, MovieMaps",
+          "note": "No matching hotel evidence; Rueil-Malmaison town hall is not hotel evidence.",
+          "coverage": "initial indexed search, not individual exhaustive portal audit"
+        }
+      ]
     },
     {
       "id": "extra-d9-pdf-1",
@@ -1921,6 +2079,11 @@
           "batch": 2,
           "source": null,
           "note": "Targeted MovieMaps query Geneva Airport returned no relevant hit; other sources pending."
+        },
+        {
+          "batch": 5,
+          "source": null,
+          "note": "Atlas of Wonders Geneva Airport query yielded no exact match."
         }
       ]
     },
@@ -2002,6 +2165,16 @@
         "Find That Location"
       ],
       "limitations": "Targeted indexed searches only; not exhaustive. Prior batch records retained, not independently reverified. No photos, no final exclusions."
+    },
+    {
+      "number": 5,
+      "date": "2026-12-07",
+      "newPositiveHits": 0,
+      "newPending": 17,
+      "initialSearchPoints": 16,
+      "blockedUnidentified": 1,
+      "additionalPendingRevisited": 6,
+      "limitations": "Grouped indexed queries; no exact matching evidence for remaining points. Prior positives not independently reverified. No final exclusions or photo research."
     }
   ]
 }
