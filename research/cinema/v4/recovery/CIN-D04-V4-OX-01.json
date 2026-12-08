@@ -1,0 +1,51 @@
+{
+  "version": "4.1",
+  "day": 4,
+  "sceneId": "CIN-D04-V4-OX-01",
+  "pointId": "extra-d4-pdf-1",
+  "production": "Tomorrow Never Dies",
+  "year": 1997,
+  "sceneDescription": "Aston Martin DB5 parked in university precinct while Bond studies Danish",
+  "location": "New College, Holywell Street, Oxford",
+  "sourceUrls": [
+    "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
+    "https://www.new.ox.ac.uk/planned-closures",
+    "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+    "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "opened": true
+  },
+  "realPhotos": [],
+  "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "distanceMethod": null,
+  "accessStatus": "Closed to tourists Dec 23 2026–Jan 4 per official calendar",
+  "orientation": null,
+  "subjectPose": null,
+  "status": "proposed_partial_pending_director_review",
+  "limitations": [
+    "007 Travelers article contains comparison material; direct B file not recovered",
+    "Front Quad photos inspected but not accepted as equivalent facade",
+    "No exact GPS; no interior replication during visit"
+  ],
+  "userApproval": {
+    "status": "pending"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_director_review",
+    "primaryImage": "A01",
+    "realPhotos": [],
+    "displayDirectLinks": true,
+    "showMapPins": [],
+    "videoStatus": "pending Alfred Cine Videos",
+    "replicationNote": "007 Travelers article contains comparison material; direct B file not recovered; Front Quad photos inspected but not accepted as equivalent facade; No exact GPS; no interior replication during visit",
+    "portalStatus": "not approved for integration"
+  }
+}
