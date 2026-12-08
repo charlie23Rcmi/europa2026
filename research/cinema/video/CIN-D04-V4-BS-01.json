@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D04-V4-BS-01",
+  "day": 4,
+  "pointId": "d4-1",
+  "production": "X-Men: First Class",
+  "year": 2011,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+    "blobSha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+    "commitSha": "a45a524eb70937319be2e95d84c73684d0a45636"
+  },
+  "sceneDescription": "Night exterior establishing shot of fictional Eagles Pub beside Hertford Bridge; primary A02: Charles Xavier and Raven in night medium two-shot.",
+  "frameReferences": [
+    {
+      "frameId": "A02",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg"
+    },
+    {
+      "frameId": "A01",
+      "role": "context",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": 42,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": 11,
+      "temporalAccuracy": "reported",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A02",
+          "status": "pending"
+        },
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+          "finding": "Indexed transcript starts relevant dialogue at 11.511 seconds; duration 42 and film time 11:43 reported."
+        },
+        {
+          "sourceUrl": "https://clip.cafe/termsandconditions",
+          "finding": "Terms restrict reuse; no specific studio authorization established."
+        }
+      ],
+      "directorApproval": {
+        "status": "approved",
+        "date": "2026-12-08",
+        "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+        "scope": "links only; no technical or rights certification"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending"
+      },
+      "limitations": [
+        "No frame-level playback verified",
+        "Authorization unknown; no public portal integration"
+      ]
+    },
+    {
+      "videoId": "V02",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=oTMpl8_9684",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "alternative",
+      "frameMatches": [
+        {
+          "frameId": "A02",
+          "status": "pending"
+        },
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=oTMpl8_9684",
+          "finding": "Search index identifies uploader aletterofmarque, published 2013-06-16; description identifies preceding bar sequence. No rights-holder affiliation established."
+        }
+      ],
+      "directorApproval": {
+        "status": "approved",
+        "date": "2026-12-08",
+        "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+        "scope": "links only; no technical or rights certification"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending"
+      },
+      "limitations": [
+        "Exterior frames not verified; playback not independently confirmed"
+      ]
+    },
+    {
+      "videoId": "V03",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A02",
+          "status": "pending"
+        },
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+          "finding": "Direct lookup and exact-ID search did not establish uploader or rights; director approved link. Similar-title results with different ID excluded."
+        }
+      ],
+      "directorApproval": {
+        "status": "approved",
+        "date": "2026-12-08",
+        "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+        "scope": "links only; no technical or rights certification"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending"
+      },
+      "limitations": [
+        "Uploader and playback not independently verified"
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 703,
+      "originalValue": "00:11:43",
+      "meaning": "Reported film timestamp of V01",
+      "edition": null,
+      "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "seconds": 714,
+      "originalValue": "00:11:54",
+      "meaning": "Historical arithmetic estimate of exterior conversation; not independent film timestamp",
+      "edition": null,
+      "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+      "accuracy": "estimated"
+    },
+    {
+      "referenceId": "FT03",
+      "seconds": 685,
+      "originalValue": "00:11:25",
+      "meaning": "Previously reported Movieloci exterior reference; discrepancy unresolved, not independently reverified in this turn",
+      "edition": null,
+      "sourceUrl": "https://movieloci.com/1845-X-Men-First-Class",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/",
+    "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+    "https://www.youtube.com/watch?v=oTMpl8_9684",
+    "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+    "https://movieloci.com/1845-X-Men-First-Class",
+    "https://clip.cafe/termsandconditions",
+    "https://moviemaps.org/locations/ta",
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+  ],
+  "directorApproval": {
+    "status": "approved",
+    "date": "2026-12-08",
+    "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+    "scope": "links only; no technical or rights certification"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "Narrative transcript corroborates V01; no frame-by-frame verification or edition-specific film timing.",
+      "All three providers checked individually; no affirmative authorization evidence."
+    ]
+  },
+  "limitations": [
+    "No verified frame match A01/A02; no exact clip bounds or edition.",
+    "Director approval is not technical certification.",
+    "Unknown authorization: links retained for research only; no portal publication or embedding until coordinator confirms permission.",
+    "Master photos and GPS unchanged."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01",
+      "V02",
+      "V03"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Do not integrate into public portal until rights confirmed; join by exact sceneId and master blob SHA."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-08",
+  "characters": [
+    "Charles Xavier",
+    "Raven"
+  ],
+  "extensions": {
+    "originalClipReferences": [
+      {
+        "originalValue": "00:42",
+        "seconds": 42,
+        "accuracy": "reported"
+      },
+      {
+        "originalValue": "00:11",
+        "seconds": 11,
+        "accuracy": "reported"
+      },
+      {
+        "originalValue": "00:11.511",
+        "seconds": 11.511,
+        "accuracy": "reported",
+        "meaning": "Transcript dialogue onset, not verified frame"
+      }
+    ],
+    "timeConflict": "Movieloci 11:25 vs Clip.Cafe 11:43 refer to potentially distinct points; editions unknown.",
+    "providerChecksDate": "2026-12-08"
+  }
+}
