@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "phase": "location_screening_only",
-  "status": "partial_first_pass",
+  "status": "partial_second_pass",
   "inventorySha": "42788033c82c8397b04521b9fe9a26fd1e7c15d3",
   "sourceRegistry": "research/cinema/authorized-portals.json",
   "rules": [
@@ -14,9 +14,9 @@
   ],
   "counts": {
     "excluded_previously": 7,
-    "positive_source_hit": 53,
-    "pending_review": 6,
-    "not_yet_individually_screened": 91
+    "positive_source_hit": 70,
+    "pending_review": 12,
+    "not_yet_individually_screened": 68
   },
   "rows": [
     {
@@ -141,7 +141,14 @@
       "evidence": {
         "source": "https://moviemaps.org/locations/bia",
         "note": "Only Rick Steves travel show; complementary portals needed"
-      }
+      },
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://movie-locations.com/movies/t/Theatre-Of-Blood.php",
+          "note": "1973 scene opposite Harrods, not store itself; no eligible hit in targeted searches."
+        }
+      ]
     },
     {
       "id": "d3-6",
@@ -158,8 +165,16 @@
       "id": "d3-7",
       "day": 3,
       "name": "Chelsea",
-      "status": "pending_review",
+      "status": "positive_source_hit",
       "evidence": {
+        "source": "https://www.movie-locations.com/movies/g/Green-Street.php/g-movies.php",
+        "title": "Green Street",
+        "year": 2005,
+        "note": "Cadogan Gardens within Chelsea",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": {
         "source": "https://moviemaps.org/locations/9l3",
         "note": "1963 The Servant; outside >=1980 criterion; complementary portals needed"
       }
@@ -172,7 +187,14 @@
       "evidence": {
         "source": "https://moviemaps.org/locations/6s7",
         "note": "Columbo pre-1980; complementary portals needed"
-      }
+      },
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://www.movie-locations.com/movies/m/Million-Pound-Note.php",
+          "note": "Old titles only in targeted results; Sherlock episode title not evidence of actual neighborhood filming."
+        }
+      ]
     },
     {
       "id": "d3-9",
@@ -233,8 +255,15 @@
       "id": "d3-14",
       "day": 3,
       "name": "Big Ben",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://www.atlasofwonders.com/2024/02/where-was-skyfall-filmed-casino-house-island.html",
+          "note": "Skyfall: Big Ben background from Whitehall Place, not shooting at monument itself; Doctor Who result filmed Cardiff."
+        }
+      ]
     },
     {
       "id": "d3-15",
@@ -262,8 +291,16 @@
       "id": "opt-3-1",
       "day": 3,
       "name": "Covent Garden",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/movies/87",
+        "title": "Match Point",
+        "year": 2005,
+        "note": "Covent Garden Hotel within district",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "opt-3-2",
@@ -401,22 +438,44 @@
       "id": "d4-2",
       "day": 4,
       "name": "University Church of St Mary Oxford",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://www.moviemaps.org/locations/86n",
+          "note": "University catalogue only; no specific church evidence found."
+        }
+      ]
     },
     {
       "id": "d4-3",
       "day": 4,
       "name": "Cornmarket Street Oxford",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://moviemaps.org/cities/2r",
+          "note": "Targeted Cornmarket searches no eligible exact hit."
+        }
+      ]
     },
     {
       "id": "d4-4",
       "day": 4,
       "name": "High Street Oxford",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://movie-locations.com/movies/r/Riot-Club.php",
+        "title": "The Riot Club",
+        "year": 2014,
+        "note": "Rooftop above All Bar One overlooking High Street; street visibility, camera position later",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d4-5",
@@ -455,15 +514,29 @@
       "id": "extra-d4-pdf-2",
       "day": 4,
       "name": "Centro histórico de Windsor",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://movie-locations.com/movies/c/Carry-On-Loving.php",
+          "note": "1970 town centre evidence only in this search; not eligible."
+        }
+      ]
     },
     {
       "id": "extra-d4-pdf-3",
       "day": 4,
       "name": "Plaza central de Windsor",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://www.movie-locations.com/movies/q/Quatermass-Xperiment.php",
+          "note": "1955 nearby streets not exact plaza; no eligible hit."
+        }
+      ]
     },
     {
       "id": "d5-0",
@@ -505,8 +578,15 @@
       "id": "dover",
       "day": 5,
       "name": "Puerto de Dover, Reino Unido",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": "https://www.movie-locations.com/movies/h/Hitmans-Bodyguard.php",
+          "note": "Ferry departure was filmed elsewhere; 1971 Diamonds Are Forever outside date criterion."
+        }
+      ]
     },
     {
       "id": "calais",
@@ -561,8 +641,16 @@
       "id": "extra-d5-pdf-1",
       "day": 5,
       "name": "Minnewater (Lago del Amor)",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.movie-locations.com/movies/i/In-Bruges.php",
+        "title": "In Bruges",
+        "year": 2008,
+        "note": "Minnewater Bridge",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d5-pdf-2",
@@ -575,15 +663,31 @@
       "id": "extra-d5-pdf-3",
       "day": 5,
       "name": "Canales y puentes de Brujas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.movie-locations.com/movies/i/In-Bruges.php",
+        "title": "In Bruges",
+        "year": 2008,
+        "note": "Meestraat Bridge; broad category",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d5-pdf-4",
       "day": 5,
       "name": "Región de Flandes",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.movie-locations.com/movies/i/In-Bruges.php",
+        "title": "In Bruges",
+        "year": 2008,
+        "note": "Bruges within Flanders; reuse evidence",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d6-0",
@@ -973,15 +1077,31 @@
       "id": "extra-d8-proposal-2",
       "day": 8,
       "name": "Distrito financiero de Frankfurt",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/movies/4n9",
+        "title": "A Perfect Enemy",
+        "year": 2020,
+        "note": "Marienturm within financial district",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d9-0",
       "day": 9,
       "name": "Frankfurt",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://moviemaps.org/movies/4n9",
+        "title": "A Perfect Enemy",
+        "year": 2020,
+        "note": "Marienturm and Marienstraße/Taunusanlage in Frankfurt",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d9-1",
@@ -1076,8 +1196,16 @@
       "id": "d10-2",
       "day": 10,
       "name": "Champs Élysées",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2020/10/emily-in-paris-locations.html",
+        "title": "Emily in Paris",
+        "year": 2020,
+        "note": "Tiffany store on Champs-Élysées",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d10-3",
@@ -1094,15 +1222,31 @@
       "id": "d10-4",
       "day": 10,
       "name": "Saint Germain des Prés",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2020/10/emily-in-paris-locations.html",
+        "title": "Emily in Paris",
+        "year": 2020,
+        "note": "Café de Flore and Rue de l'Abbaye",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d10-5",
       "day": 10,
       "name": "Grands Boulevards París",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2020/10/emily-in-paris-locations.html",
+        "title": "Emily in Paris",
+        "year": 2020,
+        "note": "Hanoi Cà phê at Boulevard des Italiens within Grands Boulevards",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "opt-10-0",
@@ -1115,15 +1259,31 @@
       "id": "opt-10-1",
       "day": 10,
       "name": "Barrio Latino París",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2020/10/emily-in-paris-locations.html",
+        "title": "Emily in Paris",
+        "year": 2020,
+        "note": "Rue Soufflot / Panthéon within Latin Quarter",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d10-pdf-1",
       "day": 10,
       "name": "Río Sena",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2020/10/emily-in-paris-locations.html",
+        "title": "Emily in Paris",
+        "year": 2020,
+        "note": "Banks of Seine by Pont des Arts; broad river point",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d10-proposal-1",
@@ -1220,15 +1380,31 @@
       "id": "d11-1",
       "day": 11,
       "name": "Palacio de Versalles",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.moviemaps.org/movies/bw",
+        "title": "Midnight in Paris",
+        "year": 2011,
+        "note": "Chateau de Versailles",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d11-2",
       "day": 11,
       "name": "Jardines de Versalles",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2022/06/cousins-beach-where-was-summer-turned-pretty-filmed.html",
+        "title": "The Summer I Turned Pretty",
+        "year": 2022,
+        "note": "Gardens of Versailles; series start year, later season",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d11-3",
@@ -1267,8 +1443,16 @@
       "id": "extra-d11-pdf-1",
       "day": 11,
       "name": "Galería de los Espejos",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.atlasofwonders.com/2022/06/cousins-beach-where-was-summer-turned-pretty-filmed.html",
+        "title": "The Summer I Turned Pretty",
+        "year": 2022,
+        "note": "Hall of Mirrors; series start year",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d11-pdf-2",
@@ -1306,15 +1490,30 @@
       "id": "d12-1",
       "day": 12,
       "name": "Aeropuerto Charles de Gaulle",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "source": "https://www.moviemaps.org/locations/9fd",
+        "title": "A Perfect Enemy",
+        "year": 2020,
+        "note": "CDG airport",
+        "scope": "preliminary location existence; not scene approval",
+        "batch": 2
+      },
+      "previousScreening": null
     },
     {
       "id": "d12-2",
       "day": 12,
       "name": "Aeropuerto Ginebra",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 2,
+          "source": null,
+          "note": "Targeted MovieMaps query Geneva Airport returned no relevant hit; other sources pending."
+        }
+      ]
     },
     {
       "id": "d12-3",
@@ -1347,6 +1546,20 @@
       "name": "Aeropuerto La Aurora Guatemala",
       "status": "excluded_previously",
       "evidence": null
+    }
+  ],
+  "batches": [
+    {
+      "number": 2,
+      "date": "2026-12-07",
+      "newPositiveHits": 17,
+      "additionalTargetedPending": 9,
+      "portalsSearched": [
+        "MovieMaps",
+        "The Worldwide Guide to Movie Locations",
+        "Atlas of Wonders"
+      ],
+      "limitations": "Targeted web queries restricted to authorized domains; no complete 19-portal negative review; no exclusions; no photographs."
     }
   ]
 }
