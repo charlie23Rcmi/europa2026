@@ -1,0 +1,65 @@
+{
+  "version": "4.1",
+  "day": 4,
+  "sceneId": "CIN-D04-V4-OX-02",
+  "pointId": "extra-d4-pdf-1",
+  "production": "Tomorrow Never Dies",
+  "year": 1997,
+  "sceneDescription": "Elevated Oxford skyline establishing shot before parked DB5; Radcliffe Camera visible",
+  "location": "Oxford historic centre, Radcliffe Camera and Brasenose College in view",
+  "sourceUrls": [
+    "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "https://www.007travelers.com/filming-location/007-filming-location-oxford-establishing-shot-tomorrow-never-dies-1997/",
+    "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
+    "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
+    "https://commons.wikimedia.org/wiki/File:Oxford_view.jpg"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+    "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "opened": true
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Oxford_view.jpg/500px-Oxford_view.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxford_view.jpg",
+      "author": "Erikwkolstad (attributed by Commons)",
+      "license": "Public domain per Commons",
+      "cameraCoordinates": null,
+      "opened": true,
+      "match": "partial_non_equivalent"
+    }
+  ],
+  "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "distanceMethod": null,
+  "accessStatus": "Sheldonian cupola closed Dec 23; ground alternative possible, not equivalent",
+  "orientation": "Alternative view from Sheldonian cupola toward Radcliffe Camera, not same frame",
+  "subjectPose": null,
+  "status": "proposed_partial_pending_director_review",
+  "limitations": [
+    "007 Travelers specific page access challenged; travel story confirms Brasenose visible, not camera location",
+    "B is elevated but tighter and different perspective; no exact camera GPS",
+    "No character to pose; cupola closed"
+  ],
+  "userApproval": {
+    "status": "pending"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_director_review",
+    "primaryImage": "A01",
+    "realPhotos": [
+      "B01"
+    ],
+    "displayDirectLinks": true,
+    "showMapPins": [],
+    "videoStatus": "pending Alfred Cine Videos",
+    "replicationNote": "007 Travelers specific page access challenged; travel story confirms Brasenose visible, not camera location; B is elevated but tighter and different perspective; no exact camera GPS; No character to pose; cupola closed",
+    "portalStatus": "not approved for integration"
+  }
+}
