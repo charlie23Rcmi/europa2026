@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "4.1",
+  "status": "approved_by_alfred_cine_pending_director_confirmation",
+  "date": "2026-12-08",
+  "parent": "research/cinema/methodology-v4.0.json",
+  "recoveryMethodology": "research/cinema/methodology-v4.1.json",
+  "ownership": {
+    "contract": "Alfred Cine",
+    "videoRecords": "Alfred Cine Videos",
+    "masterRecords": "Alfred Cine",
+    "portal": "Alfred Coordinador"
+  },
+  "paths": {
+    "record": "research/cinema/video/{sceneId}.json",
+    "index": "research/cinema/video/index.json"
+  },
+  "requiredFields": [
+    "schemaVersion",
+    "sceneId",
+    "day",
+    "pointId",
+    "production",
+    "year",
+    "seasonEpisode",
+    "masterReference",
+    "sceneDescription",
+    "frameReferences",
+    "primaryVideoId",
+    "videos",
+    "filmTimeReferences",
+    "sourceUrls",
+    "directorApproval",
+    "technicalCertification",
+    "limitations",
+    "coordinatorHandoff",
+    "researchStatus",
+    "updatedAt"
+  ],
+  "optionalFields": [
+    "characters",
+    "videoSearchHints",
+    "extensions"
+  ],
+  "types": {
+    "sceneId": "string; immutable; must exist in master",
+    "day": "integer",
+    "year": "integer",
+    "seasonEpisode": "object or null",
+    "masterReference": {
+      "path": "string",
+      "blobSha": "string or null",
+      "commitSha": "string or null"
+    },
+    "frameReferences": "array of {frameId, role, sourceUrl}; reference only, no replacement of master images",
+    "primaryVideoId": "string or null; must reference videos.videoId",
+    "filmTimeReferences": "array of {referenceId, seconds, originalValue, meaning, edition, sourceUrl, accuracy}; seconds nullable",
+    "directorApproval": "object {status, date, evidence, scope}",
+    "technicalCertification": "object {visual, temporal, providerAuthorization, overall, evidence}",
+    "coordinatorHandoff": "object {status, primaryVideoId, displayOrder, linkOnly, limitations}",
+    "updatedAt": "ISO 8601 date or timestamp"
+  },
+  "videoRequiredFields": [
+    "videoId",
+    "role",
+    "videoUrl",
+    "provider",
+    "durationSeconds",
+    "clipStartSeconds",
+    "clipEndSeconds",
+    "referenceSecond",
+    "temporalAccuracy",
+    "matchStatus",
+    "frameMatches",
+    "accessStatus",
+    "providerAuthorization",
+    "evidence",
+    "directorApproval",
+    "technicalCertification",
+    "limitations"
+  ],
+  "enums": {
+    "role": [
+      "primary",
+      "complementary"
+    ],
+    "matchStatus": [
+      "exact",
+      "partial",
+      "alternative",
+      "not_located",
+      "pending"
+    ],
+    "accuracy": [
+      "verified",
+      "reported",
+      "estimated",
+      "conflicting",
+      "pending",
+      "not_applicable"
+    ],
+    "approval": [
+      "approved",
+      "rejected",
+      "pending"
+    ],
+    "access": [
+      "accessible",
+      "restricted",
+      "unavailable",
+      "pending"
+    ],
+    "providerAuthorization": [
+      "verified_authorized",
+      "verified_unauthorized",
+      "unknown"
+    ],
+    "certification": [
+      "verified",
+      "partial",
+      "pending",
+      "failed",
+      "not_applicable"
+    ],
+    "researchStatus": [
+      "in_progress",
+      "review_ready_partial",
+      "closed_certified",
+      "closed_exception_approved",
+      "closed_not_located"
+    ]
+  },
+  "rules": [
+    "Nullable unknown values must not be guessed; no fictional URLs, timestamps, or approval.",
+    "Video IDs unique within scene; frameMatches must reference existing master frame IDs individually and distinguish pending from verified.",
+    "No video URL for not_located; record failed search evidence in limitations or evidence, not a fictitious video.",
+    "Times nonnegative; start <= reference <= end <= duration when all applicable and known. Never infer full-film timestamp solely by arithmetic; record edition and independent source.",
+    "Keep original time reports and conflicts; don't overwrite master film time or geometry.",
+    "Exact match requires observed evidence matching scene and relevant location; exact frame requires separate confirmation.",
+    "Director approval never implies technical certification or provider authorization.",
+    "Use public authorized sources preferentially; unknown authorization is not verified. Do not embed or publish unknown/unauthorized links in public portal until coordinator confirms permission; preserve research reference internally where appropriate. No downloading copyrighted footage.",
+    "A record can close as certified only when scene/visual and required temporal references verified, authorization verified, director approval recorded, and limitations do not contradict certification. Exception closure requires explicit director acceptance of specific missing criteria, does not confer certification or waive provider rights. Not-located closure requires documented search and no false certification.",
+    "Index is derived from records, unique sceneId, includes record path, revision, status, approval, match and certification counts; denominator is assigned unique scenes, not number of videos. Distinguish review-ready from closed.",
+    "Coordinator joins by exact sceneId and checks master revision; master owns stills, GPS, description and location. Video record owns video links and timestamps; conflict flagged, not silently reconciled.",
+    "No modification of portal, original master, or approved photos/GPS by video researcher.",
+    "Links only for director review, no embedded images in chat. No automatic resumption of autonomous expansion."
+  ],
+  "firstCase": {
+    "sceneId": "CIN-D04-V4-BS-01",
+    "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+    "masterBlobSha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+    "primaryFrame": "A02",
+    "contextFrame": "A01",
+    "directorApproval": "reported by Alfred Cine Videos for all three links",
+    "researchStatus": "review_ready_partial",
+    "technicalCertification": "pending",
+    "providerAuthorization": "unknown for Clip.Cafe; verify each YouTube uploader separately",
+    "timeReferences": [
+      {
+        "originalValue": "00:42",
+        "seconds": 42,
+        "meaning": "V01 reported duration"
+      },
+      {
+        "originalValue": "00:11",
+        "seconds": 11,
+        "meaning": "V01 reference",
+        "accuracy": "reported"
+      },
+      {
+        "originalValue": "00:11:43",
+        "seconds": 703,
+        "meaning": "film reference",
+        "accuracy": "reported"
+      },
+      {
+        "originalValue": "00:11:54",
+        "seconds": 714,
+        "meaning": "exterior conversation",
+        "accuracy": "estimated"
+      }
+    ]
+  }
+}
