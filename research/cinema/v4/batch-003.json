@@ -1,0 +1,114 @@
+{
+  "version": "4.0",
+  "batch": 3,
+  "date": "2026-12-08",
+  "status": "existing_scene_enrichment_partial",
+  "updates": [
+    {
+      "sceneId": "CIN-D03-V4-SP-01",
+      "pointId": "opt-3-6",
+      "filmStillUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+      "realPhotoUrl": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+        "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php"
+      ],
+      "visualVerification": "Both opened and inspected this turn. B looks away from cathedral compared with A; not equivalent. A shows actor with cathedral behind him.",
+      "geometry": {
+        "subjectPose": "Body turned slightly, looking toward photographer; cathedral behind",
+        "cameraDirectionDescription": "From pedestrian alley toward cathedral, facing subject",
+        "framing": "Horizontal medium shot",
+        "accuracyStatus": "approximate",
+        "cameraPositionCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "mapsCameraUrl": null,
+        "mapsSubjectUrl": null,
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "pedestrian thoroughfare according to source; current access unverified"
+      },
+      "photoPairStatus": "both_images_inspected_non_equivalent"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "pointId": "opt-3-6",
+      "filmStillUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89836.jpg/w/600/h/340/crop/true/nos/6762_mission_%20impossible%20fallout_st.%20pauls%20cathedral%20-%20canon%20aly_0.png",
+      "realPhotoUrl": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-St-Pauls-entrance.jpg",
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+        "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php"
+      ],
+      "visualVerification": "Both opened. Columns, doors and steps consistent with entrance; B wider and at oblique angle. Source explains film continuity reverses direction. Exact door and camera point not established.",
+      "geometry": {
+        "accuracyStatus": "pending",
+        "cameraDirectionDescription": "Face entrance from public forecourt, adjust to match selected doorway",
+        "cameraPositionCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "cameraBearing": null,
+        "framing": "Horizontal",
+        "access": "current access unverified"
+      },
+      "photoPairStatus": "both_images_inspected_non_equivalent"
+    },
+    {
+      "sceneId": "CIN-D03-V4-WB-01",
+      "pointId": "extra-d3-proposal-1",
+      "filmStillUrl": "https://www.007travelers.com/wp-content/uploads/2013/10/Lontoon-blogikuvia-003.jpg.webp",
+      "realPhotoUrl": "https://www.007travelers.com/wp-content/uploads/2015/03/Lontoo-2010-069-900x641.jpg",
+      "sourceUrls": [
+        "https://www.007travelers.com/filming-location/007-filming-location-secret-entrance-to/",
+        "https://www.007travelers.com/007-travel-stories/london-uk-2010/"
+      ],
+      "visualVerification": "Both opened; door glazing and stone consistent. B tightly cropped; full composition and GPS not established.",
+      "geometry": {
+        "accuracyStatus": "approximate",
+        "subjectPose": "Stand on publicly accessible pavement near visible exterior door only; no entry or obstruction",
+        "cameraDirectionDescription": "Frame exterior doorway and bridge background where possible",
+        "cameraPositionCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "cameraBearing": null,
+        "access": "Exterior from public area only; do not enter service infrastructure"
+      },
+      "photoPairStatus": "architectural_match_partial_composition"
+    },
+    {
+      "sceneId": "CIN-D03-V4-BB-01",
+      "pointId": "d3-14",
+      "sourceUrls": [
+        "https://www.007travelers.com/filming-location/007-filming-location-big-ben-die/",
+        "https://www.007travelers.com/007-travel-stories/london-uk-2010/"
+      ],
+      "realPhotoUrl": "https://www.007travelers.com/wp-content/uploads/2014/06/9COPY-900x641.jpg.webp",
+      "visualVerification": "Opened featured image: close-up of clock tower only. Do not classify as exact film still or useful character replication image. Source corroborates establishing reference.",
+      "filmStillUrl": null,
+      "photoPairStatus": "incomplete",
+      "geometry": {
+        "accuracyStatus": "pending",
+        "cameraPositionCoordinates": null,
+        "subjectPositionCoordinates": null
+      }
+    }
+  ],
+  "coverage": {
+    "applicable": 150,
+    "target": 38,
+    "locationsTouchedInBatch": [
+      "opt-3-6",
+      "extra-d3-proposal-1",
+      "d3-14"
+    ],
+    "cumulativeLocationsTouched": 10,
+    "newSceneRecords": 0,
+    "existingSceneRecordsEnriched": 4,
+    "cumulativeSceneRecords": 16,
+    "integrallyProcessed": 0,
+    "certifiedExactPairsAdded": 0,
+    "certifiedReplicationPositionsAdded": 0
+  },
+  "limitations": [
+    "All image links in updates opened in current turn; no exact GPS or full equivalent A/B pair established.",
+    "Updates reference existing IDs; no duplicate scene records or overwrite of historical data.",
+    "No video searches, no portal edits; no claim of 25% completion."
+  ]
+}
