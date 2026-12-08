@@ -13,7 +13,8 @@
   "filmStill": {
     "url": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg",
     "source": "https://moviemaps.org/images/1rv9",
-    "opened": true
+    "opened": true,
+    "role": "context_only"
   },
   "realPhotos": [
     {
@@ -50,12 +51,67 @@
   "distanceMeters": null,
   "accessStatus": "not currently verified",
   "orientation": "roughly east from Catte Street toward New College Lane",
-  "status": "partial_pending_user_review",
+  "status": "user_approved_partial_replication",
   "limitations": [
     "Temporary pub frontage absent",
-    "Establishing shot has no designated protagonist pose",
+    "A02 is a two-person shot; B photos are wider architectural references",
     "Published B camera GPS is not film camera GPS",
-    "Video pending separate researcher",
+    "Exact subject position, original film camera, distance and video pending",
     "No exact pair certification"
-  ]
+  ],
+  "userApproval": {
+    "date": "2026-12-08",
+    "status": "approved_with_primary_frame_correction",
+    "A01": "approved_context",
+    "A02": "approved_primary_replication",
+    "B01": "approved",
+    "B02": "approved",
+    "photoCameraGPS": "approved",
+    "presentation": "approved",
+    "note": "User explicitly approves all and chooses MovieMaps 1rv8 as primary replication image."
+  },
+  "primaryFilmStill": {
+    "id": "A02",
+    "url": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg",
+    "source": "https://moviemaps.org/images/1rv8",
+    "opened": true,
+    "description": "Night medium two-shot of Charles Xavier and Raven, with railings and lit windows behind them."
+  },
+  "coordinatorHandoff": {
+    "status": "ready_for_documentary_review_not_exact_certification",
+    "displayOrder": [
+      "primaryFilmStill",
+      "realPhotos",
+      "filmStill"
+    ],
+    "primaryImage": "A02",
+    "contextImage": "A01",
+    "realPhotos": [
+      "B01",
+      "B02"
+    ],
+    "sourcePage": "https://moviemaps.org/locations/ta",
+    "displayDirectLinks": true,
+    "showMapPins": [
+      {
+        "label": "Photographer B01",
+        "coordinates": [
+          51.754397,
+          -1.254148
+        ],
+        "accuracy": "published photo position, not original film camera"
+      },
+      {
+        "label": "Photographer B02",
+        "coordinates": [
+          51.754423,
+          -1.254173
+        ],
+        "accuracy": "published photo position, not original film camera"
+      }
+    ],
+    "replicationNote": "A02 is a close two-person shot; B01/B02 are wider architectural references, not certified equivalent to A02. Do not infer subject or original camera GPS from B. User approved these as practical references.",
+    "videoStatus": "pending separate chat; search same scene ID, primary A02 frame and context A01",
+    "portalStatus": "coordinator review pending; do not mark technical certification complete"
+  }
 }
