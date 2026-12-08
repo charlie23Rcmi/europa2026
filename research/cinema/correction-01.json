@@ -39,7 +39,7 @@
             "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/British_Airways_BA_First_Class_Seat_Boeing_747.jpg/1280px-British_Airways_BA_First_Class_Seat_Boeing_747.jpg",
             "source": "https://commons.wikimedia.org/wiki/File:British_Airways_BA_First_Class_Seat_Boeing_747.jpg",
             "note": "Cabina de la misma clase/modelo, avión exacto no demostrado; conmemorativa.",
-            "status": "direct_image_returned_pending_user_approval"
+            "status": "not_accepted_by_user_previous_batch; outside_V3_allowlist"
           }
         }
       ],
@@ -74,7 +74,7 @@
             "url": "https://cdn.getyourguide.com/img/tour/935630bf9de39074131cda14ad9e0b029bf2bed0f4180ab357e01b5398c966bc.jpeg/145.jpg",
             "source": "https://www.getyourguide.com/london-l57/london-kensington-to-heathrow-airport-private-transfer-t596540/",
             "note": "Vestíbulo de llegadas T3, señalización visible; encuadre no idéntico.",
-            "status": "direct_image_returned_pending_user_approval"
+            "status": "not_accepted_by_user_previous_batch; outside_V3_allowlist"
           }
         }
       ],
@@ -154,9 +154,16 @@
           "approvalStatus": "approved",
           "originalUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
           "sourcePage": "https://moviemaps.org/images/1s75",
-          "accessStatus": "tool_access_failed_not_proven_broken",
+          "accessStatus": "direct_image_returned_and_inspected",
           "identityStatus": "exact_original_preview_not_independently_matched",
-          "candidate": null
+          "candidate": null,
+          "v3Verification": {
+            "date": "2026-12-07",
+            "method": "Followed image link from exact MovieMaps entry; direct URL matches existing record",
+            "visualDescription": "Man ascending escalator, yellow C sign",
+            "historicalPreviewIdentity": "not_proven",
+            "portalRender": "pending"
+          }
         },
         {
           "id": "CIN-D02-P01-04-S01-B",
@@ -184,9 +191,16 @@
           "approvalStatus": "approved",
           "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
           "sourcePage": "https://moviemaps.org/images/1r4l",
-          "accessStatus": "tool_access_failed_not_proven_broken",
+          "accessStatus": "direct_image_returned_and_inspected",
           "identityStatus": "exact_original_preview_not_independently_matched",
-          "candidate": null
+          "candidate": null,
+          "v3Verification": {
+            "date": "2026-12-07",
+            "method": "Followed image link from exact MovieMaps entry; direct URL matches existing record",
+            "visualDescription": "Hooded man at yellow information counter",
+            "historicalPreviewIdentity": "not_proven",
+            "portalRender": "pending"
+          }
         },
         {
           "id": "CIN-D02-P01-05-S01-B",
@@ -214,9 +228,16 @@
           "approvalStatus": "approved",
           "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
           "sourcePage": "https://moviemaps.org/images/1r53",
-          "accessStatus": "tool_access_failed_not_proven_broken",
+          "accessStatus": "direct_image_returned_and_inspected",
           "identityStatus": "exact_original_preview_not_independently_matched",
-          "candidate": null
+          "candidate": null,
+          "v3Verification": {
+            "date": "2026-12-07",
+            "method": "Followed image link from exact MovieMaps entry; direct URL matches existing record",
+            "visualDescription": "People ascending escalators, rear view",
+            "historicalPreviewIdentity": "not_proven",
+            "portalRender": "pending"
+          }
         },
         {
           "id": "CIN-D02-P01-05-S02-B",
@@ -244,9 +265,16 @@
           "approvalStatus": "approved",
           "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
           "sourcePage": "https://moviemaps.org/images/1r4s",
-          "accessStatus": "tool_access_failed_not_proven_broken",
+          "accessStatus": "direct_image_returned_and_inspected",
           "identityStatus": "exact_original_preview_not_independently_matched",
-          "candidate": null
+          "candidate": null,
+          "v3Verification": {
+            "date": "2026-12-07",
+            "method": "Followed image link from exact MovieMaps entry; direct URL matches existing record",
+            "visualDescription": "Aerial view terminal and aircraft",
+            "historicalPreviewIdentity": "not_proven",
+            "portalRender": "pending"
+          }
         },
         {
           "id": "CIN-D02-P01-05-S03-B",
@@ -274,9 +302,16 @@
           "approvalStatus": "approved",
           "originalUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
           "sourcePage": "https://moviemaps.org/images/1r5a",
-          "accessStatus": "tool_access_failed_not_proven_broken",
+          "accessStatus": "direct_image_returned_and_inspected",
           "identityStatus": "exact_original_preview_not_independently_matched",
-          "candidate": null
+          "candidate": null,
+          "v3Verification": {
+            "date": "2026-12-07",
+            "method": "Followed image link from exact MovieMaps entry; direct URL matches existing record",
+            "visualDescription": "Woman in vehicle with aircraft in background",
+            "historicalPreviewIdentity": "not_proven",
+            "portalRender": "pending"
+          }
         },
         {
           "id": "CIN-D02-P01-05-S04-B",
@@ -319,7 +354,7 @@
             "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Heathrow_control_tower_-_geograph.org.uk_-_581464.jpg",
             "source": "https://commons.wikimedia.org/wiki/File:Heathrow_control_tower_-_geograph.org.uk_-_581464.jpg",
             "note": "Thomas Nugent, 2007, CC BY-SA 2.0 según Commons; torre demolida en 2013, solo histórica.",
-            "status": "direct_image_returned_pending_user_approval"
+            "status": "not_accepted_by_user_previous_batch; outside_V3_allowlist"
           }
         }
       ],
@@ -685,5 +720,23 @@
     "https://moviemaps.org/locations/byl",
     "https://moviemaps.org/locations/byn",
     "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/"
-  ]
+  ],
+  "methodology": "V3.0",
+  "v3Batch01": {
+    "date": "2026-12-07",
+    "point": "lhr",
+    "existingDirectUrlsRevalidated": [
+      "CIN-D02-P01-04-S01-A",
+      "CIN-D02-P01-05-S01-A",
+      "CIN-D02-P01-05-S02-A",
+      "CIN-D02-P01-05-S03-A",
+      "CIN-D02-P01-05-S04-A"
+    ],
+    "newExactRecoveries": 0,
+    "newPairs": 0,
+    "notes": [
+      "No B recovered in this batch. MovieMaps entry for MI-5 terminal 2 explicitly identifies actual terminal 5. ReelStreets capture 47 states old tower demolished 2013 and no comparison photo supplied.",
+      "User reported previous alternatives not usable; preserved as historical only."
+    ]
+  }
 }
