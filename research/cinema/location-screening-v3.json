@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
   "phase": "location_screening_only",
-  "status": "partial_third_pass",
+  "status": "partial_fourth_pass",
   "inventorySha": "42788033c82c8397b04521b9fe9a26fd1e7c15d3",
   "sourceRegistry": "research/cinema/authorized-portals.json",
   "rules": [
@@ -14,9 +14,9 @@
   ],
   "counts": {
     "excluded_previously": 7,
-    "positive_source_hit": 85,
-    "pending_review": 23,
-    "not_yet_individually_screened": 42
+    "positive_source_hit": 89,
+    "pending_review": 44,
+    "not_yet_individually_screened": 17
   },
   "rows": [
     {
@@ -635,8 +635,15 @@
       "id": "calais",
       "day": 5,
       "name": "Puerto de Calais, Francia",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://cinetrotter.com/en/movies/dunkirk-2017-l6hv7zvkwftdruin46ca",
+          "note": "Calais-Dunkerque Airport production base, not port; MovieMaps Don't Forget The Driver lists supermarket, not port"
+        }
+      ]
     },
     {
       "id": "ibis-brugge",
@@ -775,8 +782,15 @@
       "id": "d6-1",
       "day": 6,
       "name": "Sablon Bruselas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search Sceen It/CineTrotter: Sablon did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d6-2",
@@ -830,8 +844,15 @@
       "id": "d6-6",
       "day": 6,
       "name": "Laeken Bruselas",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://cinetrotter.com/en/movies/dikkenek-2006-n7jlbe4xu5a2e53yv6ya",
+          "note": "Dikkenek (2006), probable Cité Modèle location in Laeken; source explicitly uncertain"
+        }
+      ]
     },
     {
       "id": "d6-7",
@@ -844,8 +865,15 @@
       "id": "d6-8",
       "day": 6,
       "name": "Manneken Pis",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search Sceen It/CineTrotter: Manneken Pis did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d6-9",
@@ -869,8 +897,15 @@
       "id": "d6-10",
       "day": 6,
       "name": "Palacio de la Paz La Haya",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://moviemaps.org/episodes/8fq",
+          "note": "Supergirl Peace Palace actually Hotel Vancouver"
+        }
+      ]
     },
     {
       "id": "d6-11",
@@ -890,8 +925,15 @@
       "id": "d6-12",
       "day": 6,
       "name": "Palacio Noordeinde",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search MovieMaps: Noordeinde did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d6-13",
@@ -966,15 +1008,29 @@
       "id": "d7-0",
       "day": 7,
       "name": "Riekermolen Ámsterdam",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search Sceen It: Riekermolen did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d7-1",
       "day": 7,
       "name": "RAI Amsterdam",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search MovieMaps/Sceen It: RAI Amsterdam did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d7-2",
@@ -1006,15 +1062,30 @@
       "id": "d7-4",
       "day": 7,
       "name": "Stedelijk Museum",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.sceen-it.com/sceen/4345/Life-as-It-Should-Be/Museum-Square",
+          "note": "Museum mentioned as nearby, not confirmed shooting site"
+        }
+      ]
     },
     {
       "id": "d7-5",
       "day": 7,
       "name": "Van Gogh Museum",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "title": "Ted Lasso",
+        "year": 2020,
+        "source": "https://www.sceen-it.com/sceen/7122/Ted-Lasso/Van-Gogh-Museum",
+        "note": "Episode 3.6, exact museum named",
+        "batch": 4,
+        "scope": "preliminary existence; no scene approval"
+      },
+      "previousScreening": null
     },
     {
       "id": "d7-6",
@@ -1035,8 +1106,15 @@
       "id": "d7-7",
       "day": 7,
       "name": "Heineken Experience",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search MovieMaps/Sceen It: Heineken Experience did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d7-8",
@@ -1077,8 +1155,15 @@
       "id": "d7-11",
       "day": 7,
       "name": "NEMO Science Museum",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.sceen-it.com/sceen/5343/Family-Way/Prins-Hendrikkade-houseboat",
+          "note": "NEMO visible in background only"
+        }
+      ]
     },
     {
       "id": "d7-12",
@@ -1141,15 +1226,30 @@
       "id": "extra-d7-pdf-2",
       "day": 7,
       "name": "Barrio judío",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.sceen-it.com/sceen/734/The-Fault-in-Our-Stars/The-Anna-Frank-House",
+          "note": "Anne Frank House in Jordaan not evidence for Jewish Quarter itinerary point"
+        }
+      ]
     },
     {
       "id": "extra-d7-pdf-3",
       "day": 7,
       "name": "Puerto de Ámsterdam",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "title": "The Hitman's Bodyguard",
+        "year": 2017,
+        "source": "https://www.movie-locations.com/movies/h/Hitmans-Bodyguard.php",
+        "note": "Passenger Terminal Amsterdam; broad port area",
+        "batch": 4,
+        "scope": "preliminary existence; no scene approval"
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d7-pdf-4",
@@ -1213,8 +1313,15 @@
       "id": "d8-3",
       "day": 8,
       "name": "St Goar",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search MovieMaps: St Goar did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "d8-4",
@@ -1255,15 +1362,29 @@
       "id": "extra-d8-pdf-1",
       "day": 8,
       "name": "Valle de Loreley",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search MovieMaps: Loreley did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "extra-d8-pdf-2",
       "day": 8,
       "name": "Castillos y pueblos del Rin",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search Movie Locations: Rhine castles did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "extra-d8-proposal-1",
@@ -1314,15 +1435,29 @@
       "id": "d9-1",
       "day": 9,
       "name": "Verdún región",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://cinetrotter.com/fr/movies/tess-1979-wlb2hanywhbqes44esca",
+          "note": "Tess 1979 outside date criterion"
+        }
+      ]
     },
     {
       "id": "d9-2",
       "day": 9,
       "name": "Catedral de Reims",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.movie-locations.com/movies/t/Three-Musketeers-2011.php",
+          "note": "Reims Cathedral used as digital model, no physical filming established; Baraka 1992 nonfiction"
+        }
+      ]
     },
     {
       "id": "d9-3",
@@ -1360,22 +1495,45 @@
       "id": "extra-d9-pdf-1",
       "day": 9,
       "name": "Centro histórico de Reims",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.atlasofwonders.com/2025/11/where-was-champagne-problems-filmed.html",
+          "note": "Reims Résidence Eisenhower confirmed, boundary of historical centre not established"
+        }
+      ]
     },
     {
       "id": "extra-d9-pdf-2",
       "day": 9,
       "name": "Región de Champagne",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "title": "Champagne Problems",
+        "year": 2025,
+        "source": "https://www.atlasofwonders.com/2025/11/where-was-champagne-problems-filmed.html",
+        "note": "Épernay and Taissy filming locations, regional scope",
+        "batch": 4,
+        "scope": "preliminary existence; no scene approval"
+      },
+      "previousScreening": null
     },
     {
       "id": "extra-d9-pdf-3",
       "day": 9,
       "name": "Iluminaciones de París",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "positive_source_hit",
+      "evidence": {
+        "title": "Champagne Problems",
+        "year": 2025,
+        "source": "https://www.atlasofwonders.com/2025/11/where-was-champagne-problems-filmed.html",
+        "note": "Galeries Lafayette Christmas windows, broad thematic point",
+        "batch": 4,
+        "scope": "preliminary existence; no scene approval"
+      },
+      "previousScreening": null
     },
     {
       "id": "d10-0",
@@ -1459,8 +1617,15 @@
       "id": "opt-10-0",
       "day": 10,
       "name": "Bateaux Mouches París",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": null,
+          "note": "Indexed search Sceen It/Movie Locations: Bateaux Mouches did not establish eligible exact hit; not exhaustive"
+        }
+      ]
     },
     {
       "id": "opt-10-1",
@@ -1680,15 +1845,29 @@
       "id": "extra-d11-pdf-2",
       "day": 11,
       "name": "Capilla Real de Versalles",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.sceen-it.com/sceen/7361/Jeanne-du-Barry/Ch-teau-de-Versailles-Chapels-of-Versailles",
+          "note": "Jeanne du Barry 2023 filmed in palace chapel per listing; Royal Chapel identity not explicit"
+        }
+      ]
     },
     {
       "id": "extra-d11-pdf-3",
       "day": 11,
       "name": "Aposentos visitables",
-      "status": "not_yet_individually_screened",
-      "evidence": null
+      "status": "pending_review",
+      "evidence": null,
+      "screeningAttempts": [
+        {
+          "batch": 4,
+          "source": "https://www.sceen-it.com/sceen/8491/Marie-Antoinette/Ch-teau-de-Champs-sur-Marne",
+          "note": "Bedroom scene at Champs-sur-Marne, not proof of visitable Versailles apartments"
+        }
+      ]
     },
     {
       "id": "extra-d11-pdf-4",
@@ -1808,6 +1987,21 @@
         "ReelStreets"
       ],
       "limitations": "Targeted domain-restricted indexed search, not exhaustive portal-by-portal review. Broad locations share evidence; no final exclusions; no photo research."
+    },
+    {
+      "number": 4,
+      "date": "2026-12-07",
+      "newPositiveHits": 4,
+      "newPending": 21,
+      "portalsSearched": [
+        "Sceen It",
+        "MovieMaps",
+        "The Worldwide Guide to Movie Locations",
+        "CineTrotter",
+        "Atlas of Wonders",
+        "Find That Location"
+      ],
+      "limitations": "Targeted indexed searches only; not exhaustive. Prior batch records retained, not independently reverified. No photos, no final exclusions."
     }
   ]
 }
