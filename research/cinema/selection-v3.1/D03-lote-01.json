@@ -1,0 +1,230 @@
+{
+  "methodology": "V3.1",
+  "day": 3,
+  "lot": 1,
+  "evaluationDate": "2026-12-08",
+  "status": "initial_lot_user_evaluation_recorded_day_open",
+  "autonomous": false,
+  "counts": {
+    "evaluated": 33,
+    "kept": 30,
+    "discarded": 2,
+    "pending": 1
+  },
+  "rows": [
+    {
+      "number": 1,
+      "title": "Kingsman: The Secret Service",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 2,
+      "title": "Skyfall",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 3,
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 4,
+      "title": "Captain America: The First Avenger",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 5,
+      "title": "Wonder Woman",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 6,
+      "title": "Spider-Man: Far From Home",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 7,
+      "title": "Mission: Impossible — Fallout",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 8,
+      "title": "Spectre",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 9,
+      "title": "Mission: Impossible — Rogue Nation",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 10,
+      "title": "The Da Vinci Code",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 11,
+      "title": "No Time to Die",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 12,
+      "title": "Eternals",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 13,
+      "title": "28 Weeks Later",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 14,
+      "title": "Ted Lasso",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 15,
+      "title": "You",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 16,
+      "title": "The Mummy",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 17,
+      "title": "Die Another Day",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 18,
+      "title": "Lara Croft: Tomb Raider",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 19,
+      "title": "Mission: Impossible — The Final Reckoning",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 20,
+      "title": "Paddington",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 21,
+      "title": "Darkest Hour",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 22,
+      "title": "Argylle",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 23,
+      "title": "Match Point",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 24,
+      "title": "Green Street",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 25,
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 26,
+      "title": "101 Dalmatians",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 27,
+      "title": "Downton Abbey",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 28,
+      "title": "The BFG",
+      "decision": "discard",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 29,
+      "title": "Peter Rabbit",
+      "decision": "discard",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 30,
+      "title": "The Four Feathers",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 31,
+      "title": "Closed Circuit",
+      "decision": "pending",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 32,
+      "title": "If Only",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    },
+    {
+      "number": 33,
+      "title": "Brave New World",
+      "decision": "keep",
+      "scope": "day_03_production_interest_only"
+    }
+  ],
+  "additionalCandidatesNotEvaluated": [
+    "Harry Potter and the Prisoner of Azkaban",
+    "Thor: The Dark World",
+    "Sherlock Holmes",
+    "Paddington 2",
+    "Men in Black: International",
+    "Killing Eve"
+  ],
+  "rules": [
+    "Decisions apply to production interest for Day 03 only, not individual scenes or locations.",
+    "Preserve historical scene and location rejections and approvals; keeping a title does not reverse rejected scenes or authorize new ones.",
+    "No automatic location exclusions or portal modifications.",
+    "Popularity ranking and distances from prior presentation remain provisional and not certified by this evaluation.",
+    "Day 03 remains open; no advance to Day 04 without authorization.",
+    "No photo research; Correction 01 remains open."
+  ]
+}
