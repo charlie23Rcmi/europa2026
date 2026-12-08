@@ -1,0 +1,61 @@
+{
+  "version": "4.1",
+  "sceneId": "CIN-D04-V4-BS-01",
+  "pointId": "d4-1",
+  "production": "X-Men: First Class",
+  "year": 2011,
+  "sceneDescription": "Night exterior establishing shot of fictional Eagles Pub beside Hertford Bridge",
+  "location": "New College Lane and Catte Street, Oxford",
+  "sourceUrls": [
+    "https://moviemaps.org/locations/ta",
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+  ],
+  "filmStill": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg",
+    "source": "https://moviemaps.org/images/1rv9",
+    "opened": true
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+      "author": "Peter Trimming",
+      "license": "CC BY 2.0",
+      "cameraCoordinates": [
+        51.754397,
+        -1.254148
+      ],
+      "opened": true,
+      "match": "similar architecture, different framing, temporary pub absent"
+    },
+    {
+      "id": "B02",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bridge_of_Sighs_Oxford_2018.jpg/960px-Bridge_of_Sighs_Oxford_2018.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs_Oxford_2018.jpg",
+      "author": "Julian Herzog",
+      "license": "CC BY 4.0",
+      "cameraCoordinates": [
+        51.754423,
+        -1.254173
+      ],
+      "opened": true,
+      "match": "centered alternative"
+    }
+  ],
+  "photoSourceScope": "Wikimedia proposed as supplemental geographic/photo evidence, not newly authorized film portal",
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "not currently verified",
+  "orientation": "roughly east from Catte Street toward New College Lane",
+  "status": "partial_pending_user_review",
+  "limitations": [
+    "Temporary pub frontage absent",
+    "Establishing shot has no designated protagonist pose",
+    "Published B camera GPS is not film camera GPS",
+    "Video pending separate researcher",
+    "No exact pair certification"
+  ]
+}
