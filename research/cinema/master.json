@@ -226,7 +226,13 @@
     "status": "in_progress",
     "newLocationsBlocked": true,
     "exactRecoveries": 0,
-    "alternativesPendingApproval": 3,
-    "baselineApprovedWithoutDirectUrl": 15
+    "alternativesPendingApproval": 0,
+    "baselineApprovedWithoutDirectUrl": 15,
+    "methodology": "V3.0",
+    "portalsFile": "research/cinema/authorized-portals.json",
+    "portalSelection": "closed",
+    "authorizedPortalCount": 19,
+    "existingDirectUrlsRevalidatedV3": 5,
+    "activePoint": "lhr"
   }
 }
