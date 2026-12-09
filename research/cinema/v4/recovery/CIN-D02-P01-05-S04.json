@@ -1,0 +1,145 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-05-S04",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "sceneDescription": "Carretera perimetral",
+  "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-05-S04-A",
+    "url": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+    "source": "https://moviemaps.org/images/1r5a",
+    "verification": "direct_image_observed_current_review",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-05-S04-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://moviemaps.org/locations/byn",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://moviemaps.org/locations/byn",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Western%20Perimeter%20Road%20entre%20Woodcock%20y%20Southern%20Perimeter%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-05-S04-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+    "characters": [],
+    "narrativeContext": "Carretera perimetral",
+    "keywords": [
+      "Spooks: The Greater Good (MI-5) Carretera perimetral Western Perimeter Road entre Woodcock y Southern Perimeter"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://moviemaps.org/images/1r5a",
+    "limitations": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+    "visualElements": "woman seen from vehicle window, aircraft behind",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/images/1r5a",
+    "https://moviemaps.org/locations/byn"
+  ],
+  "independentReview": {
+    "finding": "MovieMaps entry and direct image reopened; passenger seen through vehicle window with aircraft background.",
+    "source": "https://moviemaps.org/images/1r5a",
+    "visualReopened": true
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "commemorative_only",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-05-S04-A",
+        "directUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+        "sourcePageUrl": "https://moviemaps.org/images/1r5a",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-05-S04-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://moviemaps.org/locations/byn",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
