@@ -1,0 +1,147 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "scope": "Order 04 London Day 03",
+  "status": "documentary_review_pass_pending_coordinator_and_navigation_authorization",
+  "indexBlobSha": "465e381197365012195e165c035a1ebabcc8bd23",
+  "indexReportedCommit": "066cb3b6e0114a29587740749a295827da38f62e",
+  "checks": {
+    "masterRevisionMatch": 8,
+    "indexRevisionMatch": 8,
+    "masterFrameReferenceMatch": 8,
+    "requiredRecordFieldsPresent": 8,
+    "requiredVideoFieldsPresent": 13,
+    "individualVideoApprovals": 13,
+    "exactTechnicalCertifications": 0
+  },
+  "records": [
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "revision": "2607908db78664ec3ed447600dcb0993eb118014",
+      "approved": [
+        "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/",
+        "https://www.youtube.com/watch?v=XBIfLtiElR8"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "revision": "2ae44a1b81f4391cf2c7a71736ad2a6b48cf8b49",
+      "approved": [],
+      "status": "closed_not_located",
+      "directorClosureReported": true,
+      "context": [
+        "CIN-D03-V4-BB-01"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "revision": "52fbdbc328cef4c7cc6744a16e88ec85ade977c5",
+      "approved": [
+        "https://www.youtube.com/watch?v=QbQkatHdNu0"
+      ],
+      "context": [
+        "CIN-D03-V4-BB-03"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "revision": "cdef19775a8c551b6ba8951b1414e1199a689ce2",
+      "approved": [
+        "https://www.youtube.com/watch?v=TN7YX9h6QxI"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "revision": "89febac9dd9dd59d7a7c8ace71c19791f63b1a79",
+      "approved": [
+        "https://www.youtube.com/watch?v=TN7YX9h6QxI"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "revision": "b3036d40a96997ebc7758d02a8bbb8f9a3c0a2ed",
+      "approved": [
+        "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+        "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+        "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+        "https://www.youtube.com/watch?v=LqALEp2Q46M"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "revision": "b49783b66a40bc2e84644737b611a4c697dd1c33",
+      "approved": [
+        "https://www.youtube.com/watch?v=LcgG_E9gQJM"
+      ]
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "revision": "baae4cf3dd64480882fc4f6ce0455a46e436a553",
+      "approved": [
+        "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+        "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+        "https://www.youtube.com/watch?v=ufSlBNGJkek"
+      ],
+      "alternativeVideoId": "V02"
+    }
+  ],
+  "counts": {
+    "assigned": 8,
+    "documented": 8,
+    "approvedScenes": 7,
+    "approvedVideoRecords": 13,
+    "uniqueApprovedUrls": 12,
+    "reportedOfficialProviderRecords": 2,
+    "unknownProviderAuthorizationRecords": 11,
+    "reportedResearchExclusions": 8,
+    "reportedRounds": [
+      9,
+      0,
+      1,
+      3
+    ],
+    "scenesWithTimeAnchors": 7,
+    "authorizedNoClipClosures": 1,
+    "exactCertifications": 0
+  },
+  "denominatorProposal": {
+    "historicalInventory": 15,
+    "newOrder03IndependentScenes": 3,
+    "combinedInventory": 18,
+    "proposedContextOnly": [
+      "CIN-D03-V4-BB-01",
+      "CIN-D03-V4-BB-03"
+    ],
+    "proposedIndependentInventory": 16,
+    "unassignedPendingVisual": [
+      "CIN-D03-P01-V4-01"
+    ],
+    "assignedDocumented": 15,
+    "coverageAssignedPercent": 100,
+    "coverageIndependentPercent": 93.75,
+    "coverageGrossInventoryPercent": 83.33333333333333,
+    "formalReconciliation": "pending coordinator; historical index unchanged",
+    "scope": "V4 historical recovery only, not entire London cinema catalog"
+  },
+  "navigation": {
+    "directorApprovalForLondonExternalNavigation": "pending",
+    "requestScope": "12 exact unique approved URLs; external links only, no embedding, copying or reuse; coordinator verifies access and applicable provider policy before publication",
+    "oxfordPermissionInherited": false
+  },
+  "limitations": [
+    "No independent playback or provider rights certification in this audit.",
+    "Official provider status is recorded, not independently authenticated by Cine in this review.",
+    "Reported rounds and exclusions checked against index aggregate; historical round events not independently replayed.",
+    "Order03 remains unresolved; seven London records review_ready_partial, not certified or formally closed.",
+    "Other historical London Day02 and Day03 cinema references outside V4 inventory need separate reconciliation before further assignments."
+  ],
+  "nextAssignments": [
+    "Finish bounded Order03 review/closure with explicit decision where necessary",
+    "Recover Kingsman historical actor frame and resolve address conflict",
+    "Inventory remaining historically approved Day02 and Day03 opportunities; deduplicate against V4 before assigning"
+  ],
+  "portalChanged": false,
+  "masterChanged": false,
+  "videoRecordsChanged": false,
+  "indexChanged": false
+}
