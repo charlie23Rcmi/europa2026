@@ -47,10 +47,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Director approved master photographs, not these video candidates.",
-        "scope": "video links"
+        "status": "approved",
+        "date": "2026-12-08",
+        "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+        "scope": "V01 and V02 audiovisual links only"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -92,10 +92,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Director approved master photographs, not these video candidates.",
-        "scope": "video links"
+        "status": "approved",
+        "date": "2026-12-08",
+        "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+        "scope": "V01 and V02 audiovisual links only"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -143,10 +143,10 @@
     "https://clip.cafe/termsandconditions"
   ],
   "directorApproval": {
-    "status": "pending",
-    "date": null,
-    "evidence": "Director approved master photographs, not these video candidates.",
-    "scope": "video links"
+    "status": "approved",
+    "date": "2026-12-08",
+    "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+    "scope": "V01 and V02 audiovisual links only"
   },
   "technicalCertification": {
     "visual": "pending",
@@ -159,7 +159,8 @@
   },
   "limitations": [
     "Oxford finale corroborated by film-location source. Excluded Moscow chase clips, including 7A1yfLsk_N8 (dialogue at 01:22:26 in subtitles), and generic chase 8rV0b-3EZ3g without Oxford evidence.",
-    "No playback or individual frame match certified; access and authorization pending."
+    "No playback or individual frame match certified; access and authorization pending.",
+    "Director approved V01 and V02; frame and temporal certification remain pending."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
@@ -193,6 +194,8 @@
   "extensions": {
     "relatedContextScenes": [],
     "contextFrameMatches": [],
-    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed."
+    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed.",
+    "directorFeedback": "Director approved V01 and V02; frame and temporal certification remain pending.",
+    "rejectedVideoIds": []
   }
 }
