@@ -67,3 +67,8 @@
 - Cine Oxford: accesos a las fichas de películas completas en Disney+, Apple TV/Paramount y Prime Video, con referencias temporales manuales no certificadas. Alternativas oficiales, no clips exactos ni sustituciones de los seis enlaces aprobados.
 - Revisión de los seis candidatos: autorización aún desconocida; enlaces no publicados conforme al contrato V4.1. Diseño A/B V0.7.54o aprobado visualmente por el director; funcionalidad audiovisual aún pendiente de aceptación definitiva.
 - Implementación: `9567fae533680f7dd33bd7edf122be12b678bdb0`. No se modifican expedientes, fotografías, GPS ni Photo Spots. Acceso, reproducción y despliegue requieren validación.
+
+## V0.7.54q — 2026-12-08
+- Corrección autorizada por el director: V0.7.54p rechazada íntegramente por incorporar Disney+, Apple TV y Prime Video ajenos a los enlaces aprobados. Restaurado diseño V0.7.54o, fotografías A/B y mapas sin cambios; seis referencias originales conservadas y bloqueadas por autorización pendiente; Sheldonian cerrado sin video, sin alternativas.
+- Implementación: `f54b560dab229ab16cde4da738ed9117c61dc071`. Control de identidad exacta V4.2 del coordinador: `research/cinema/portal-integration-v4.2.json`, commit `25b896649f2392563be0a5bdaa54ca32519e785a`. Adopción formal interinvestigadores pendiente; no se altera contrato V4.1 ni registros originales. Alfred Cine Videos debe registrar rechazo de fallback Disney+ en su expediente.
+- Photo Spots V0.7.54m y Cine histórico V0.7.54l intactos. Sin autorización de autonomía. Validación visual y despliegue pendientes.
