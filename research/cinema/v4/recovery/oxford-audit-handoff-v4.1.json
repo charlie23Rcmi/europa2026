@@ -1,0 +1,86 @@
+{
+  "version": "4.1",
+  "date": "2026-12-08",
+  "status": "preliminary_documentary_review_pass_with_observations",
+  "scope": "Oxford day 4",
+  "masterAndVideo": [
+    {
+      "sceneId": "CIN-D04-V4-BS-01",
+      "masterBlobSha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+      "videoBlobSha": "60ea404529205a60875d092156390b9cfa5e2278",
+      "primaryFrame": "A02",
+      "videoStatus": "review_ready_partial"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-02",
+      "masterBlobSha": "81d0b4a168db449785a36894992a11192b1fd435",
+      "videoBlobSha": "d630e08d2281feb2125ea12c53618eb2f8568f21",
+      "primaryFrame": "A01",
+      "videoStatus": "review_ready_partial"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-03",
+      "masterBlobSha": "208b0df871be33e3b156fbe287473ed154f2f1a4",
+      "videoBlobSha": "495f6e57e1dd4edb946af1ed41a36625773e5b44",
+      "primaryFrame": "A02",
+      "videoStatus": "closed_not_located"
+    },
+    {
+      "sceneId": "CIN-D04-V4-OX-01",
+      "masterBlobSha": "66040ec15861ce3412a2c3408fa546a382a10083",
+      "videoBlobSha": "5c6727e0ae6a6f3e5c61e81594abb7a7b3b09066",
+      "primaryFrame": "A01",
+      "videoStatus": "review_ready_partial"
+    }
+  ],
+  "indexBlobSha": "102ee500673f25a0626ef38bda136b3741839946",
+  "contractBlobSha": "273b0ca09d19b7268603cc222ba8f3ae3f597e4f",
+  "contextOnly": {
+    "sceneId": "CIN-D04-V4-OX-02",
+    "parent": "CIN-D04-V4-OX-01",
+    "blobSha": "e9771f1b31289349c7b9e2898902edb56d0a3cf3"
+  },
+  "counts": {
+    "oxfordAssigned": 4,
+    "masterApproved": 4,
+    "videoInvestigated": 4,
+    "videoApprovedScenes": 3,
+    "videoCandidates": 10,
+    "videoApproved": 6,
+    "videoRejected": 4,
+    "closedNotLocated": 1,
+    "reviewReadyPartial": 3,
+    "certified": 0,
+    "clipAuthorizationVerified": 0,
+    "globalAssigned": 15,
+    "globalDocumented": 4,
+    "globalRemaining": 11
+  },
+  "checks": {
+    "masterRevisionMatch": 4,
+    "indexRevisionMatch": 4,
+    "frameReferenceMatch": 4,
+    "requiredRecordFieldsComplete": 4,
+    "requiredVideoFieldsComplete": 10
+  },
+  "observations": [
+    "OX-01 rejected V01 retains primary role alongside approved V03; use primaryVideoId and approval as authoritative, recommend complementary role with historical rejection retained.",
+    "BS-03 rejected V01 retains primary role despite null primaryVideoId; recommend complementary role or explicit historical candidate extension; no new role outside contract enum.",
+    "Contract status still pending director confirmation; seek formal confirmation.",
+    "Index notes confirm OX-02 belonged to original batch; original assignment file not independently verified in this review.",
+    "No playback, exact film timing, rights, geometry or independent photo certification performed by this audit."
+  ],
+  "directorFeedbackRules": [
+    "Inspect entire source gallery before choosing frame; prefer actor and recognizable location or iconic cinematic object.",
+    "Architecture-only shots contextual unless independently valuable and explicitly accepted.",
+    "Merge redundant shots from same sequence when no distinct photo opportunity; preserve stable historical IDs.",
+    "Video search hints should identify primary frame and visual elements, narrative and uncertainty.",
+    "MovieLoci director recommended; candidate priority source, validate per scene; formal catalog registration pending."
+  ],
+  "nextGate": {
+    "owner": "Alfred Coordinador",
+    "request": "Audit documentary integrity, observations, workflow and readiness for bounded London recovery; no automatic autonomy or portal publication.",
+    "nextScope": "11 existing London scenes after director authorization; no expansion",
+    "publication": "blocked for clips with unknown authorization"
+  }
+}
