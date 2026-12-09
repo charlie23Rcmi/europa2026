@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D02-P02-01-S01",
+  "day": 2,
+  "pointId": "hi-west",
+  "production": "The Gentlemen",
+  "year": 2019,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D02-P02-01-S01.json",
+    "blobSha": "1b4badd6c4e24f62f8d85219febdd75ab2ba82ec",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D02-P02-01-S01-A01",
+      "role": "primary",
+      "sourceUrl": null
+    },
+    {
+      "frameId": "CIN-D02-P02-01-S01-A02",
+      "role": "context",
+      "sourceUrl": null
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://princessvictoria.co.uk/the-gentleman/",
+    "https://www.filmcomment.com/film-of-the-week-the-gentlemen/",
+    "https://themoviespoiler.com/movies/the-gentlemen/",
+    "https://www.movie-locations.com/movies/g/Gentlemen.php",
+    "https://www.scenefound.com/locations/places/429",
+    "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
+    "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+    "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+    "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+    "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+    "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P02-01-S01-A01",
+    "frameUrl": null,
+    "characters": [
+      "Mickey Pearson"
+    ],
+    "narrativeContext": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+    "keywords": [
+      "The Gentlemen Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom"
+    ],
+    "reportedTime": null,
+    "sourcePage": null,
+    "limitations": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+    "visualElements": "Mickey enters glass door, curved bar right, windows left",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing."
+      }
+    ],
+    "researchExcluded": [
+      {
+        "url": "https://clip.cafe/the-gentlemen-2019/youll-have-do-elegantly/",
+        "reason": "Later telephone conversation, entrance not demonstrated"
+      }
+    ]
+  }
+}
