@@ -42,7 +42,7 @@
       "opened": true
     }
   ],
-  "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+  "photoSourceScope": "Bond Locations supplemental photographic evidence; license not verified",
   "filmCameraCoordinates": null,
   "subjectCoordinates": null,
   "filmTimestamp": null,
@@ -51,18 +51,20 @@
   "accessStatus": "Closed to tourists Dec 23 2026–Jan 4 per official calendar",
   "orientation": null,
   "subjectPose": null,
-  "status": "proposed_partial_pending_director_review",
+  "status": "user_approved_partial_replication",
   "limitations": [
     "007 Travelers article contains comparison material; direct B file not recovered",
     "Front Quad photos inspected but not accepted as equivalent facade",
     "No exact GPS; no interior replication during visit",
-    "New B01/B02 show access/entrance, not matching film frame; license unverified; director review pending."
+    "New B01/B02 show access/entrance, not matching film frame; license unverified; director approved reference."
   ],
   "userApproval": {
-    "status": "pending"
+    "status": "approved",
+    "date": "2026-12-08",
+    "scope": "Director accepted scene 100%; DB5 is cinematic protagonist; access and technical limitations retained"
   },
   "coordinatorHandoff": {
-    "status": "pending_director_review",
+    "status": "pending_coordinator_audit",
     "primaryImage": "A01",
     "realPhotos": [
       "B01",
@@ -72,7 +74,7 @@
     "showMapPins": [],
     "videoStatus": "pending Alfred Cine Videos",
     "replicationNote": "007 Travelers article contains comparison material; direct B file not recovered; Front Quad photos inspected but not accepted as equivalent facade; No exact GPS; no interior replication during visit",
-    "portalStatus": "not approved for integration"
+    "portalStatus": "pending_coordinator_audit"
   },
   "videoSearchHints": {
     "characters": [
@@ -89,6 +91,22 @@
     "frameId": "A01",
     "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
     "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
-    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
-  }
+    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately.",
+    "contextFrames": [
+      {
+        "sceneId": "CIN-D04-V4-OX-02",
+        "frameId": "A01",
+        "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+        "role": "optional_context"
+      }
+    ]
+  },
+  "relatedContextScenes": [
+    {
+      "sceneId": "CIN-D04-V4-OX-02",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-02.json",
+      "role": "context_only",
+      "independentVideoRequired": false
+    }
+  ]
 }
