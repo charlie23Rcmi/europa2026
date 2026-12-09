@@ -1,0 +1,105 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P04-01-S02",
+  "day": 3,
+  "pointId": "d3-3",
+  "production": "Mission: Impossible – The Final Reckoning",
+  "year": 2025,
+  "sceneDescription": "Reencuentro con Grace",
+  "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+  "primaryFilmStill": {
+    "id": "CIN-D03-P04-01-S02-A",
+    "directUrl": null,
+    "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+    "status": "official_clip_no_verified_still",
+    "approvalStatus": "scene_approved_image_not_individually_approved",
+    "noSubstitution": true,
+    "url": null,
+    "verification": "historical_preserved_not_reopened_this_round"
+  },
+  "realPhotos": [
+    {
+      "id": "CIN-D03-P04-01-S02-B",
+      "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+      "status": "visually_inspected_shared_orientation_candidate_not_approved",
+      "approvalStatus": "candidate_not_approved",
+      "verification": "historical_candidate_not_reopened_this_round"
+    }
+  ],
+  "contextFilmStills": [],
+  "sourceUrls": [
+    "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+    "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+    "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+    "https://www.nhm.ac.uk/visit/visual-guide.html"
+  ],
+  "independentReview": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "suggested horizontal; exact match pending",
+    "pose": "Suggested two-person conversation in permitted area; exact composition pending.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D03-P04-01-S02-A",
+    "frameUrl": null,
+    "sourcePage": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+    "narrativeContext": "Reencuentro con Grace",
+    "keywords": [
+      "Mission: Impossible – The Final Reckoning Reencuentro con Grace Natural History Museum London"
+    ],
+    "reportedTime": null,
+    "limitations": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+    "visualElements": "Ethan meets Grace at embassy event; official clip anchor",
+    "exactFrameCertification": "pending",
+    "officialClipAnchor": "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+  },
+  "userApproval": {
+    "status": "approved"
+  },
+  "technicalCertification": "pending",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+    "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D03/d3-3.json",
+    "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+    "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "videoAssignment": "pending coordinator",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+    "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "displaySuppression": {
+    "B": [
+      {
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+        "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+      }
+    ]
+  },
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
