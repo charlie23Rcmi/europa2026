@@ -1,0 +1,151 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-40-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Ted Lasso",
+  "year": 2020,
+  "sceneDescription": "Llegada a Londres",
+  "location": "Terminal 2",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-40-S01-A",
+    "url": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+    "source": "https://moviemaps.org/images/1sa9",
+    "verification": "direct_image_observed_current_review",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-40-S01-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%202%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-40-S01-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+    "characters": [
+      "Ted Lasso",
+      "Coach Beard"
+    ],
+    "narrativeContext": "Llegada a Londres",
+    "keywords": [
+      "Ted Lasso Llegada a Londres Terminal 2"
+    ],
+    "reportedTime": "00:06:15",
+    "sourcePage": "https://moviemaps.org/images/1sa9",
+    "limitations": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+    "visualElements": "Ted and Beard walking with luggage, pilot",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/images/1sa9",
+    "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+    "https://extstreet.com/Ted_Lasso.html",
+    "https://www.heathrow.com/airline-contact-info/avianca",
+    "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide"
+  ],
+  "independentReview": {
+    "finding": "MovieMaps entry and direct image reopened; Ted and Beard walking with luggage, T2 pilot episode; airport confirms Avianca T2.",
+    "source": "https://moviemaps.org/images/1sa9",
+    "visualReopened": true
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "conditional_priority",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-40-S01-A",
+        "directUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+        "sourcePageUrl": "https://moviemaps.org/images/1sa9",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-40-S01-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
