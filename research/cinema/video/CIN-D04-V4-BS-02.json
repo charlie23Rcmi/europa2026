@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D04-V4-BS-02",
+  "day": 4,
+  "pointId": "d4-1",
+  "production": "The Saint",
+  "year": 1997,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-02.json",
+    "blobSha": "81d0b4a168db449785a36894992a11192b1fd435",
+    "commitSha": null
+  },
+  "sceneDescription": "Men running towards the iron gates with Bridge of Sighs behind",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=55WdHX8WokI",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=55WdHX8WokI",
+          "finding": "Indexed ending scene; uploader and playback not verified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director approved master photographs, not these video candidates.",
+        "scope": "video links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame-by-frame verification; source metadata only."
+        ]
+      },
+      "limitations": [
+        "No exact frame or video timestamp confirmed; playback not verified.",
+        "No affirmative provider authorization; no public portal integration."
+      ]
+    },
+    {
+      "videoId": "V02",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=cK36DV3HrrI",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=cK36DV3HrrI",
+          "finding": "Indexed ending and credits; uploader and playback not verified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director approved master photographs, not these video candidates.",
+        "scope": "video links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame-by-frame verification; source metadata only."
+        ]
+      },
+      "limitations": [
+        "No exact frame or video timestamp confirmed; playback not verified.",
+        "No affirmative provider authorization; no public portal integration."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "originalValue": "01:50:18.813",
+      "seconds": 6618.813,
+      "meaning": "Panting in finale subtitles; search anchor, not frame time",
+      "edition": null,
+      "sourceUrl": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "originalValue": "01:50:39.333",
+      "seconds": 6639.333,
+      "meaning": "End of relevant chase dialogue region; not frame time",
+      "edition": null,
+      "sourceUrl": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://moviemaps.org/locations/ta",
+    "https://moviemaps.org/images/1rn0",
+    "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+    "https://www.movie-locations.com/movies/s/Saint-1997.php",
+    "https://www.youtube.com/watch?v=55WdHX8WokI",
+    "https://www.youtube.com/watch?v=cK36DV3HrrI",
+    "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+    "https://clip.cafe/termsandconditions"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director approved master photographs, not these video candidates.",
+    "scope": "video links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame-by-frame verification; source metadata only."
+    ]
+  },
+  "limitations": [
+    "Oxford finale corroborated by film-location source. Excluded Moscow chase clips, including 7A1yfLsk_N8 (dialogue at 01:22:26 in subtitles), and generic chase 8rV0b-3EZ3g without Oxford evidence.",
+    "No playback or individual frame match certified; access and authorization pending."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01",
+      "V02"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Director review only; no public portal integration until permission confirmed."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-08",
+  "videoSearchHints": {
+    "characters": [],
+    "narrativeContext": "Men running toward iron gates in Clarendon precinct, bridge behind; identities and narrative context unverified.",
+    "keywords": [
+      "The Saint 1997 Oxford chase scene",
+      "The Saint 1997 Bridge of Sighs scene",
+      "The Saint Oxford Clarendon Building iron gates"
+    ],
+    "filmTimeStatus": "pending",
+    "dialogue": null,
+    "frameId": "A01",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+    "sourceUrl": "https://moviemaps.org/images/1rn0",
+    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
+  },
+  "extensions": {
+    "relatedContextScenes": [],
+    "contextFrameMatches": [],
+    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed."
+  }
+}
