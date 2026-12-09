@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-P04-01-S01",
+  "day": 3,
+  "pointId": "d3-3",
+  "production": "Mission: Impossible – The Final Reckoning",
+  "year": 2025,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-P04-01-S01.json",
+    "blobSha": "b19dbcc5aed64ad6af487df14a71d06f030fe98a",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Recepción en la embajada",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D03-P04-01-S01-A",
+      "role": "primary",
+      "sourceUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 687,
+      "originalValue": "00:11:27",
+      "meaning": "Master reports embassy reception time; exact frame not independently confirmed",
+      "edition": null,
+      "sourceUrl": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+    "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+    "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+    "https://www.nhm.ac.uk/visit/visual-guide.html"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+    "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified.",
+    "Embassy party corroborated. Official Grace clip not automatically assigned to reception; separate visual proof needed.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D03-P04-01-S01-A",
+    "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+    "sourcePage": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+    "narrativeContext": "Recepción en la embajada",
+    "keywords": [
+      "Mission: Impossible – The Final Reckoning Recepción en la embajada Natural History Museum London"
+    ],
+    "reportedTime": "00:11:27",
+    "limitations": "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+    "visualElements": "US embassy reception, Ethan looks across hall",
+    "exactFrameCertification": "pending",
+    "reportedTimeSource": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Embassy party corroborated. Official Grace clip not automatically assigned to reception; separate visual proof needed."
+      }
+    ],
+    "researchExcluded": []
+  }
+}
