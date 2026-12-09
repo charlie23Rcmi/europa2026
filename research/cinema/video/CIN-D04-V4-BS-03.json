@@ -24,7 +24,7 @@
       "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg"
     }
   ],
-  "primaryVideoId": "V01",
+  "primaryVideoId": null,
   "videos": [
     {
       "videoId": "V01",
@@ -36,7 +36,7 @@
       "clipEndSeconds": null,
       "referenceSecond": null,
       "temporalAccuracy": "pending",
-      "matchStatus": "partial",
+      "matchStatus": "alternative",
       "frameMatches": [
         {
           "frameId": "A02",
@@ -56,10 +56,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Director approved master photographs, not these video candidates.",
-        "scope": "video links"
+        "status": "rejected",
+        "date": "2026-12-08",
+        "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+        "scope": "V01 and V02 audiovisual links only"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -72,7 +72,8 @@
       },
       "limitations": [
         "No exact frame or video timestamp confirmed; playback not verified.",
-        "No affirmative provider authorization; no public portal integration."
+        "No affirmative provider authorization; no public portal integration.",
+        "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
       ]
     },
     {
@@ -85,7 +86,7 @@
       "clipEndSeconds": null,
       "referenceSecond": null,
       "temporalAccuracy": "reported",
-      "matchStatus": "pending",
+      "matchStatus": "alternative",
       "frameMatches": [
         {
           "frameId": "A02",
@@ -109,10 +110,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Director approved master photographs, not these video candidates.",
-        "scope": "video links"
+        "status": "rejected",
+        "date": "2026-12-08",
+        "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+        "scope": "V01 and V02 audiovisual links only"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -125,7 +126,8 @@
       },
       "limitations": [
         "No exact frame or video timestamp confirmed; playback not verified.",
-        "No affirmative provider authorization; no public portal integration."
+        "No affirmative provider authorization; no public portal integration.",
+        "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
       ]
     }
   ],
@@ -143,10 +145,10 @@
     "https://clip.cafe/termsandconditions"
   ],
   "directorApproval": {
-    "status": "pending",
-    "date": null,
-    "evidence": "Director approved master photographs, not these video candidates.",
-    "scope": "video links"
+    "status": "rejected",
+    "date": "2026-12-08",
+    "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+    "scope": "V01 and V02 audiovisual links only"
   },
   "technicalCertification": {
     "visual": "pending",
@@ -159,21 +161,19 @@
   },
   "limitations": [
     "Film-location source corroborates Sheldonian exterior and Moira following Xavier. Dialogue corroborated by subtitles but no timestamp visible. Later Moira/Xavier dialogue clip excluded as different sequence.",
-    "No playback or individual frame match certified; access and authorization pending."
+    "No playback or individual frame match certified; access and authorization pending.",
+    "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
   ],
   "coordinatorHandoff": {
-    "status": "review_ready_partial",
-    "primaryVideoId": "V01",
-    "displayOrder": [
-      "V01",
-      "V02"
-    ],
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
     "linkOnly": true,
     "limitations": [
-      "Director review only; no public portal integration until permission confirmed."
+      "Rejected links retained as research history; do not integrate."
     ]
   },
-  "researchStatus": "review_ready_partial",
+  "researchStatus": "in_progress",
   "updatedAt": "2026-12-08",
   "videoSearchHints": {
     "characters": [
@@ -195,6 +195,11 @@
   "extensions": {
     "relatedContextScenes": [],
     "contextFrameMatches": [],
-    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed."
+    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed.",
+    "directorFeedback": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+    "rejectedVideoIds": [
+      "V01",
+      "V02"
+    ]
   }
 }
