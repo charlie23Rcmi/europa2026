@@ -1,0 +1,86 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-BB-01",
+  "day": 3,
+  "pointId": "d3-14",
+  "production": "Die Another Day",
+  "year": 2002,
+  "seasonEpisode": null,
+  "sceneDescription": "Plano de Big Ben durante el trayecto de Bond hacia la entrada secreta.",
+  "location": "Big Ben, Westminster, London SW1A 0AA",
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-big-ben-die/",
+    "https://www.007travelers.com/007-travel-stories/london-uk-2010/"
+  ],
+  "primaryFilmStill": null,
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.007travelers.com/wp-content/uploads/2014/06/9COPY-900x641.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-big-ben-die/",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "filmingLocationAddress": "Big Ben, Westminster, London SW1A 0AA",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": null,
+    "framing": null,
+    "subjectPose": null,
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Big%20Ben%2C%20Westminster%2C%20London%20SW1A%200AA",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "pending current access verification; exterior only if publicly accessible",
+    "accuracyStatus": "pending"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "pending current access verification; exterior only if publicly accessible",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "context_or_hold_pending_reconciliation",
+  "relatedParentScene": "CIN-D03-V4-WB-01",
+  "videoSearchHints": {
+    "frameId": null,
+    "frameUrl": null,
+    "characters": [
+      "James Bond"
+    ],
+    "narrativeContext": "Plano de Big Ben durante el trayecto de Bond hacia la entrada secreta.",
+    "keywords": [
+      "Die Another Day Big Ben, Westminster, London SW1A 0AA Plano de Big Ben durante el trayecto de Bond hacia la entrada secreta."
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Clock tower establishing view only; no direct cinematic A recovered. Treat as proposed context of WB-01, not standalone video assignment, pending coordinator denominator decision."
+  },
+  "limitations": [
+    "Clock tower establishing view only; no direct cinematic A recovered. Treat as proposed context of WB-01, not standalone video assignment, pending coordinator denominator decision.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-BB-01",
+    "originalFilmStillUrl": null,
+    "originalRealPhotoUrl": null,
+    "originalStatus": "preselected"
+  }
+}
