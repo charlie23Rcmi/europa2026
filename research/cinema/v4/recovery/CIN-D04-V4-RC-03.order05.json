@@ -1,0 +1,117 @@
+{
+  "sceneId": "CIN-D04-V4-RC-03",
+  "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.json",
+  "masterBlobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+  "videoPath": "research/cinema/video/CIN-D04-V4-RC-03.json",
+  "videoBlobSha": "7dbab99759a3a6a48475a17d9f1ec3604e6fee40",
+  "production": "The Riot Club",
+  "version": "4.2",
+  "originalA": {
+    "id": "A01",
+    "url": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+    "source": "https://moviefail.com/the-riot-club/",
+    "opened": true,
+    "type": "film-related image; final-cut inclusion pending"
+  },
+  "contextA": [],
+  "originalB": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+      "cameraCoordinates": [
+        51.754397,
+        -1.254148
+      ],
+      "match": "partial",
+      "license": "CC BY 2.0 per prior record"
+    }
+  ],
+  "review": {
+    "date": "2026-12-09",
+    "primaryDirectImageReopened": true,
+    "contextA02Reopened": false,
+    "sourcePagesReopened": true,
+    "BDirectImageReopened": false,
+    "finding": "A01 reopened: daylight handshake beside car with bridge behind. MovieFail editorial publication dated 2014-09-29; no proof final-cut inclusion. B source confirms Hertford Bridge, not camera equivalence.",
+    "sources": [
+      "https://moviefail.com/the-riot-club/",
+      "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg"
+    ],
+    "proposal": "Preserve approved photo opportunity; recommend editorial/film-related classification, no theatrical claim; coordinator to decide audiovisual closure."
+  },
+  "filmTimeReferences": [],
+  "videoStatus": "in_progress",
+  "approval": {
+    "status": "approved",
+    "scope": "presented opportunity and references"
+  },
+  "technicalCertification": "pending",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "distanceMeters": null,
+    "photoCameraCoordinates": [
+      [
+        51.754397,
+        -1.254148
+      ]
+    ],
+    "map": "https://www.google.com/maps?q=51.754397,-1.254148",
+    "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+    "pose": "Handshake on safe pedestrian area with bridge behind"
+  },
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Exact camera geometry and final-cut inclusion pending",
+    "Search must distinguish promotional still from theatrical frame; no claim that daylight handshake appears in final cut."
+  ],
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+    "narrativeContext": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+    "keywords": [
+      "The Riot Club Bridge of Sighs handshake convertible",
+      "The Riot Club Oxford daylight car scene"
+    ],
+    "filmTime": null,
+    "visualElements": "daylight handshake, possible promotional still",
+    "exactFrameCertification": "pending"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot04-day04-v4.2.json",
+    "blobSha": "46e01656561ac8ece844a2b0c4334457e1013444"
+  },
+  "order": "05",
+  "assignmentDisposition": "hold_final_cut",
+  "publicationStatus": "pending_coordinator_audit",
+  "displaySuppression": {
+    "B": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+        "reason": "shared with protected X-Men scene; preserve historical reference only"
+      }
+    ]
+  },
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending",
+  "masterPreserved": true,
+  "parentMaster": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.json",
+    "blobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc"
+  },
+  "blockerReview": {
+    "date": "2026-12-09",
+    "sources": [
+      "https://moviefail.com/the-riot-club/",
+      "https://thetab.com/2014/05/13/trailer-to-bullingdon-film-the-riot-club-released-oxford-16654",
+      "https://www.independentfilmco.com/films/the-riot-club",
+      "https://www.hanwayfilms.com/the-riot-club"
+    ],
+    "finding": "Editorial image and distributor sources do not establish theatrical inclusion of the specific daylight handshake. Trailer report describes moving car, not handshake. Retain photographic approval; hold video assignment pending final-cut evidence or explicit authorized closure."
+  }
+}
