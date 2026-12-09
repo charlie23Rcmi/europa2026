@@ -5,7 +5,7 @@
   "pointId": "d4-1",
   "production": "X-Men: First Class",
   "year": 2011,
-  "sceneDescription": "Elevated establishing view of Oxford, Sheldonian Theatre represents New Cavendish Lab",
+  "sceneDescription": "Director-selected second MovieMaps frame A02 associated with Oxford Sheldonian Theatre sequence; A01 elevated establishing view retained as context. Exact action and geometry of A02 pending independent verification.",
   "location": "Sheldonian Theatre, Broad Street, Oxford",
   "sourceUrls": [
     "https://moviemaps.org/locations/tb",
@@ -15,10 +15,12 @@
     "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
   ],
   "primaryFilmStill": {
-    "id": "A01",
-    "url": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
-    "source": "https://moviemaps.org/images/1rva",
-    "opened": true
+    "id": "A02",
+    "url": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+    "source": "https://moviemaps.org/locations/tb",
+    "opened": null,
+    "role": "primary_replication",
+    "selectionEvidence": "Director supplied and selected exact URL"
   },
   "realPhotos": [
     {
@@ -43,19 +45,25 @@
   "distanceMethod": "MovieMaps marker distance, not pedestrian or camera distance",
   "accessStatus": "Exterior only; visitor closure Dec 21–Jan 18",
   "orientation": "Toward theatre facade from Broad Street",
-  "subjectPose": "Optional portrait on public pavement; no character in frame",
-  "status": "proposed_partial_pending_director_review",
+  "subjectPose": null,
+  "status": "user_approved_partial_replication",
   "limitations": [
-    "A is aerial; B ground-level, non-equivalent",
-    "No original camera GPS or character position",
-    "Not exact replication"
+    "A01 aerial establishing view is context only",
+    "A02 visual match and original film camera/subject coordinates pending independent certification",
+    "B01 approved but exact A02/B01 equivalence not certified"
   ],
   "userApproval": {
-    "status": "pending"
+    "status": "approved_with_primary_frame_correction",
+    "date": "2026-12-08",
+    "A02": "approved_primary",
+    "A01": "context_only",
+    "B01": "approved",
+    "photoGPS": "approved",
+    "maps": "approved"
   },
   "coordinatorHandoff": {
-    "status": "pending_director_review",
-    "primaryImage": "A01",
+    "status": "pending_coordinator_audit",
+    "primaryImage": "A02",
     "realPhotos": [
       "B01"
     ],
@@ -71,23 +79,33 @@
       }
     ],
     "videoStatus": "pending Alfred Cine Videos",
-    "replicationNote": "A is aerial; B ground-level, non-equivalent; No original camera GPS or character position; Not exact replication",
-    "portalStatus": "not approved for integration"
+    "replicationNote": "A01 aerial establishing view is context only; A02 visual match and original film camera/subject coordinates pending independent certification; B01 approved but exact A02/B01 equivalence not certified",
+    "portalStatus": "pending_coordinator_audit"
   },
   "videoSearchHints": {
     "characters": [
       "Charles Xavier (James McAvoy), associated sequence",
       "Moira MacTaggert (Rose Byrne), associated sequence"
     ],
-    "narrativeContext": "Elevated establishing shot of Sheldonian Theatre as New Cavendish Lab; Moira tails Xavier in Oxford, neither certified visible in A01.",
+    "narrativeContext": "Find director-selected A02 in Oxford Sheldonian sequence; A01 establishing shot is contextual. Character identities in A02 and exact action pending verification.",
     "keywords": [
       "X-Men First Class Oxford professor Xavier Moira",
       "X-Men First Class New Cavendish Lab Sheldonian Theatre"
     ],
     "filmTimeStatus": "pending",
     "dialogue": null,
-    "frameId": "A01",
-    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
-    "sourceUrl": "https://moviemaps.org/images/1rva"
-  }
+    "frameId": "A02",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+    "sourceUrl": "https://moviemaps.org/locations/tb",
+    "contextFrameId": "A01"
+  },
+  "contextFilmStills": [
+    {
+      "id": "A01",
+      "url": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
+      "source": "https://moviemaps.org/images/1rva",
+      "opened": true,
+      "role": "context_only"
+    }
+  ]
 }
