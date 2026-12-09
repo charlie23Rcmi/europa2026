@@ -1,0 +1,100 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-WB-01",
+  "day": 3,
+  "pointId": "extra-d3-proposal-1",
+  "production": "Die Another Day",
+  "year": 2002,
+  "seasonEpisode": null,
+  "sceneDescription": "Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente.",
+  "location": "Westminster Bridge, extremo oriental, London",
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-secret-entrance-to/",
+    "https://www.007travelers.com/007-travel-stories/london-uk-2010/",
+    "https://extstreet.com/Die_Another_Day.html"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://extstreet.com/stills/1549308111702280190828875139877.jpg",
+    "source": "https://extstreet.com/Die_Another_Day.html",
+    "verification": "observed_current_review",
+    "role": "primary_candidate"
+  },
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://www.007travelers.com/wp-content/uploads/2013/10/Lontoon-blogikuvia-003.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-secret-entrance-to/",
+      "role": "context_only"
+    }
+  ],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.007travelers.com/wp-content/uploads/2015/03/Lontoo-2010-069-900x641.jpg",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-secret-entrance-to/",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "filmingLocationAddress": "Westminster Bridge, extremo oriental, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": "Frame exterior doorway and bridge background where possible",
+    "framing": null,
+    "subjectPose": "Stand on publicly accessible pavement near visible exterior door only; no entry or obstruction",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%2C%20extremo%20oriental%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Exterior from public area only; do not enter service infrastructure",
+    "accuracyStatus": "approximate"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "Exterior from public area only; do not enter service infrastructure",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "video_search_ready_partial",
+  "relatedParentScene": null,
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://extstreet.com/stills/1549308111702280190828875139877.jpg",
+    "characters": [
+      "James Bond"
+    ],
+    "narrativeContext": "Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente.",
+    "keywords": [
+      "Die Another Day Westminster Bridge, extremo oriental, London Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente."
+    ],
+    "reportedTime": "01:00:24",
+    "accuracy": "reported_or_estimated_not_verified",
+    "limitations": "Observed new actor frame with Bond and Big Ben; prior A retained separately, B is partial door match. Ext.Street photo-use scope requires individual validation; autonomous preselection only. BB-01 contextual proposal."
+  },
+  "limitations": [
+    "Observed new actor frame with Bond and Big Ben; prior A retained separately, B is partial door match. Ext.Street photo-use scope requires individual validation; autonomous preselection only. BB-01 contextual proposal.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-WB-01",
+    "originalFilmStillUrl": null,
+    "originalRealPhotoUrl": null,
+    "originalStatus": "preselected"
+  }
+}
