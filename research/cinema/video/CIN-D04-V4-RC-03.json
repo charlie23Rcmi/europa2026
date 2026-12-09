@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D04-V4-RC-03",
+  "day": 4,
+  "pointId": "d4-1",
+  "production": "The Riot Club",
+  "year": 2014,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.json",
+    "blobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+    "commitSha": null
+  },
+  "sceneDescription": "Daylight handshake beside convertible with Bridge of Sighs behind",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://moviefail.com/the-riot-club/",
+    "https://ifcmovies.com/film/the-riot-club/",
+    "https://thetab.com/2014/05/13/trailer-to-bullingdon-film-the-riot-club-released-oxford-16654",
+    "https://www.independentfilmco.com/films/the-riot-club",
+    "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+    "https://www.youtube.com/watch?v=pZwv6h-LhTw"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous research authorized, no individual video approval.",
+    "scope": "audiovisual candidates only"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No audiovisual playback or exact frame observed."
+    ]
+  },
+  "limitations": [
+    "Exact camera geometry and final-cut inclusion pending",
+    "Search must distinguish promotional still from theatrical frame; no claim that daylight handshake appears in final cut.",
+    "Original image published in Movie Fail review 2014-09-29. Publication as editorial illustration does not prove production still or final-cut inclusion. Contemporary trailer report mentions moving convertible, not daylight handshake. Official trailer retained as screened research reference only, not a proposed match.",
+    "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "No approved active primary clip; complementary candidate for review only where present. Do not publish in portal."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+    "narrativeContext": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+    "keywords": [
+      "The Riot Club Bridge of Sighs handshake convertible",
+      "The Riot Club Oxford daylight car scene"
+    ],
+    "filmTime": null
+  },
+  "extensions": {
+    "order": "03",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Master hints, YouTube and clip indexes, location sources",
+        "result": "No exact standalone clip; no candidate",
+        "candidatesAdded": 0,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Subtitle anchors, distributor and editorial provenance, targeted query",
+        "result": "Original image published in Movie Fail review 2014-09-29. Publication as editorial illustration does not prove production still or final-cut inclusion. Contemporary trailer report mentions moving convertible, not daylight handshake. Official trailer retained as screened research reference only, not a proposed match.",
+        "candidatesAdded": 0,
+        "exact": 0
+      }
+    ],
+    "researchRejected": [
+      {
+        "url": "https://www.youtube.com/watch?v=pZwv6h-LhTw",
+        "reason": "No evidence specific to handshake A01; no playback reviewed; not an active candidate.",
+        "decisionBy": "researcher",
+        "directorApproval": "pending"
+      }
+    ],
+    "finalCutInclusion": "undetermined",
+    "suggestedFilmWindow": null
+  }
+}
