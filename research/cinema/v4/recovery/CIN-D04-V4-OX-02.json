@@ -41,7 +41,7 @@
   "accessStatus": "Sheldonian cupola closed Dec 23; ground alternative possible, not equivalent",
   "orientation": "Alternative view from Sheldonian cupola toward Radcliffe Camera, not same frame",
   "subjectPose": null,
-  "status": "proposed_partial_pending_director_review",
+  "status": "context_only_absorbed",
   "limitations": [
     "007 Travelers specific page access challenged; travel story confirms Brasenose visible, not camera location",
     "B is elevated but tighter and different perspective; no exact camera GPS",
@@ -49,19 +49,21 @@
     "Source page verified; image file not independently opened in current review."
   ],
   "userApproval": {
-    "status": "pending"
+    "status": "context_only",
+    "date": "2026-12-08",
+    "note": "Director accepts research but excludes independent opportunity; absorb into OX-01"
   },
   "coordinatorHandoff": {
-    "status": "pending_director_review",
+    "status": "context_only",
     "primaryImage": "A01",
     "realPhotos": [
       "B01"
     ],
     "displayDirectLinks": true,
     "showMapPins": [],
-    "videoStatus": "pending Alfred Cine Videos",
+    "videoStatus": "context_only_under_OX-01",
     "replicationNote": "007 Travelers specific page access challenged; travel story confirms Brasenose visible, not camera location; B is elevated but tighter and different perspective; no exact camera GPS; No character to pose; cupola closed",
-    "portalStatus": "not approved for integration"
+    "portalStatus": "no_independent_listing"
   },
   "videoSearchHints": {
     "characters": [],
@@ -76,5 +78,7 @@
     "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
     "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
     "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
-  }
+  },
+  "parentSceneId": "CIN-D04-V4-OX-01",
+  "independentVideoRequired": false
 }
