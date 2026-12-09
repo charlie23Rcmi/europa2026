@@ -1,0 +1,93 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P03-01-S01",
+  "day": 3,
+  "pointId": "d3-2",
+  "production": "Argylle",
+  "year": 2024,
+  "seasonEpisode": null,
+  "sceneDescription": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+  "location": "Albert Memorial, Kensington Gardens, London",
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/7387/Argylle/The-Albert-Memorial",
+    "https://www.sceen-it.com/movie/1874/Argylle"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+    "source": "https://www.sceen-it.com/movie/1874/Argylle",
+    "verification": "historical_record_not_reopened",
+    "role": "primary_candidate"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.guidelondon.org.uk/wp-content/uploads/2021/06/Albert-Memorial.png",
+      "source": "https://www.sceen-it.com/movie/1874/Argylle",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "filmingLocationAddress": "Albert Memorial, Kensington Gardens, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": null,
+    "framing": null,
+    "subjectPose": null,
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Albert%20Memorial%2C%20Kensington%20Gardens%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "pending current access verification; exterior only if publicly accessible",
+    "accuracyStatus": "pending"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "pending current access verification; exterior only if publicly accessible",
+  "userApproval": {
+    "status": "previously_approved",
+    "scope": "historical 05/06 exact URLs"
+  },
+  "technicalCertification": "pending",
+  "status": "video_search_ready_partial",
+  "relatedParentScene": null,
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+    "characters": [
+      "Elly Conway",
+      "Aidan Wilde"
+    ],
+    "narrativeContext": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+    "keywords": [
+      "Argylle Albert Memorial, Kensington Gardens, London Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento."
+    ],
+    "reportedTime": "00:38–00:40",
+    "accuracy": "reported_or_estimated_not_verified",
+    "limitations": "Exact historical 05/06 URLs recovered from approved historical record; not re-opened this turn. B source attribution and rights unresolved. Time historical estimate."
+  },
+  "limitations": [
+    "Exact historical 05/06 URLs recovered from approved historical record; not re-opened this turn. B source attribution and rights unresolved. Time historical estimate.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-P03-01-S01",
+    "originalFilmStillUrl": null,
+    "originalRealPhotoUrl": null,
+    "originalStatus": "historical_scene_approved"
+  }
+}
