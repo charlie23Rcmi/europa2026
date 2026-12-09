@@ -1,0 +1,145 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-01-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Die Another Day",
+  "year": 2002,
+  "sceneDescription": "Martini de Bond",
+  "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-01-S01-A",
+    "url": null,
+    "source": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+    "verification": "historical_reference_preserved",
+    "approval": "approved",
+    "referenceType": "film_clip"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-01-S01-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cabina%20Boeing%20747%20de%20British%20Airways%2C%20hangar%20Heathrow%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-01-S01-A",
+    "frameUrl": null,
+    "characters": [],
+    "narrativeContext": "Martini de Bond",
+    "keywords": [
+      "Die Another Day Martini de Bond Cabina Boeing 747 de British Airways, hangar Heathrow"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+    "limitations": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+    "visualElements": "Bond asks for a drink, first-class cabin",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+    "https://clip.cafe/die-another-day-2002/your-drink-sir/"
+  ],
+  "independentReview": {
+    "finding": "London Air Travel reproduces BA production interview confirming Boeing 747 first-class cabin in engineering hangar, not passenger terminal.",
+    "source": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+    "visualReopened": false
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "commemorative_only",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Hangar restringido; recreación alternativa durante vuelo, no lugar original.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-01-S01-A",
+        "directUrl": null,
+        "sourcePageUrl": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "clip_only",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-01-S01-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
