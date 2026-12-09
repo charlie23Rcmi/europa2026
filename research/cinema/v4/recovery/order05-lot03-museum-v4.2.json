@@ -1,0 +1,443 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "lot": "03",
+  "date": "2026-12-09",
+  "status": "partial_research_checkpoint",
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "sceneDescription": "Recepción en la embajada",
+      "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-01-S01-A",
+        "directUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "protectedUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "status": "protected_url_tool_access_failed",
+        "alternativeUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/108165.jpg/w/600/h/340/crop/true/nos/8020%20MI%20Final%20Reckoning%20Natural%20History%20Museum%2001.png",
+        "alternativeStatus": "visually_inspected_same_provider_id_not_byte_identity",
+        "source": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "approvalStatus": "user_approved_protected_url",
+        "noSubstitution": true,
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-01-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested: stand in public Hintze Hall with hall arches in background; exact frame geometry pending.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-01-S01-A",
+        "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "sourcePage": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "narrativeContext": "Recepción en la embajada",
+        "keywords": [
+          "Mission: Impossible – The Final Reckoning Recepción en la embajada Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round."
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "sceneDescription": "Reencuentro con Grace",
+      "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-01-S02-A",
+        "directUrl": null,
+        "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "status": "official_clip_no_verified_still",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "url": null,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-01-S02-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested two-person conversation in permitted area; exact composition pending.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-01-S02-A",
+        "frameUrl": null,
+        "sourcePage": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "narrativeContext": "Reencuentro con Grace",
+        "keywords": [
+          "Mission: Impossible – The Final Reckoning Reencuentro con Grace Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing."
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Eternals",
+      "year": 2021,
+      "sceneDescription": "Sersi y la estatua de Darwin",
+      "location": "Hintze Hall, Charles Darwin statue, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-02-S01-A",
+        "directUrl": null,
+        "status": "missing_still",
+        "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "url": null,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-02-S01-B",
+          "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+          "url": "https://londondrum.com/i/att/hintze-hall.webp",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://moviemaps.org/movies/437",
+        "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-02-S01-A",
+        "frameUrl": null,
+        "sourcePage": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "narrativeContext": "Sersi y la estatua de Darwin",
+        "keywords": [
+          "Eternals Sersi y la estatua de Darwin Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered."
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "The Mummy",
+      "year": 2017,
+      "sceneDescription": "Galería de minerales",
+      "location": "Minerals Gallery, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-03-S01-A",
+        "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "status": "visually_inspected_behind_the_scenes",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-03-S01-B",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-03-S01-A",
+        "frameUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "sourcePage": null,
+        "narrativeContext": "Galería de minerales",
+        "keywords": [
+          "The Mummy Galería de minerales Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still."
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Paddington",
+      "year": 2014,
+      "sceneDescription": "Bajo los arcos de Hintze Hall",
+      "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-05-S01-A",
+        "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "status": "visually_inspected_film_still",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-05-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [
+        {
+          "id": "A-candidate-02",
+          "url": "https://storage.googleapis.com/moviemaps/img/1pqm.euecb3.940.jpg",
+          "source": "https://moviemaps.org/images/1pqm",
+          "approval": "pending",
+          "role": "context_candidate",
+          "verification": "direct_image_inspected_2026-12-09",
+          "match": "exact_historical_scene_not_established"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://moviemaps.org/images/1pqm",
+        "https://www.movie-locations.com/movies/p/Paddington.php",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-05-S01-A",
+        "frameUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "sourcePage": null,
+        "narrativeContext": "Bajo los arcos de Hintze Hall",
+        "keywords": [
+          "Paddington Bajo los arcos de Hintze Hall Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A."
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    }
+  ],
+  "counts": {
+    "reviewed": 5,
+    "locationalCorroboration": 4,
+    "exactNewPairs": 0,
+    "newContextCandidates": 1,
+    "missingTheatricalA": 3
+  },
+  "limitations": [
+    "New independent source research completed for this round; not full visual certification. No changes to master or portal or video files."
+  ],
+  "portalChanged": false,
+  "videoChanged": false
+}
