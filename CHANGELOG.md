@@ -62,3 +62,8 @@
 - Las imágenes externas se solicitan desde su URL original, sin copiar archivos; si falla la carga se conserva enlace. Derechos no certificados cuando corresponde. Cartel accesible mediante ficha externa, no imagen de cartel incorporada.
 - Clips de autorización desconocida permanecen bloqueados, sin URLs de video en módulo. No se altera ninguna aprobación ni expediente de investigación.
 - Implementación: `1deab126d72fcce8e469989d14c28aa56ff5204c`. Photo Spots permanece V0.7.54m. Validación visual y despliegue pendientes de comprobación.
+
+## V0.7.54p — 2026-12-08
+- Cine Oxford: accesos a las fichas de películas completas en Disney+, Apple TV/Paramount y Prime Video, con referencias temporales manuales no certificadas. Alternativas oficiales, no clips exactos ni sustituciones de los seis enlaces aprobados.
+- Revisión de los seis candidatos: autorización aún desconocida; enlaces no publicados conforme al contrato V4.1. Diseño A/B V0.7.54o aprobado visualmente por el director; funcionalidad audiovisual aún pendiente de aceptación definitiva.
+- Implementación: `9567fae533680f7dd33bd7edf122be12b678bdb0`. No se modifican expedientes, fotografías, GPS ni Photo Spots. Acceso, reproducción y despliegue requieren validación.
