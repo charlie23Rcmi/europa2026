@@ -1,0 +1,155 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-02-S02",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Love Actually",
+  "year": 2003,
+  "sceneDescription": "Reencuentros finales",
+  "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-02-S02-A",
+    "url": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+    "source": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+    "verification": "historical_reference_preserved",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-02-S02-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20representado%3B%20rodaje%20del%20fotograma%20de%20actores%20pendiente%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-02-S02-A",
+    "frameUrl": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+    "characters": [],
+    "narrativeContext": "Reencuentros finales",
+    "keywords": [
+      "Love Actually Reencuentros finales Heathrow representado; rodaje del fotograma de actores pendiente"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+    "limitations": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing.",
+    "visualElements": "final montage versus actors reunion; exact setting disputed",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://findthatlocation.com/film-title/love-actually/location/791",
+    "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+    "https://mediacentre.heathrow.com/pressrelease/detail/13594"
+  ],
+  "independentReview": {
+    "finding": "Find That Location confirms opening/closing at Heathrow generally; does not establish actor reunion frame; Epsom alternative remains unresolved.",
+    "source": "https://findthatlocation.com/film-title/love-actually/location/791",
+    "visualReopened": false
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "location_conflict",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-02-S02-A",
+        "directUrl": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+        "sourcePageUrl": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-02-S02-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "hold_location_conflict",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending",
+  "blockerReview": {
+    "date": "2026-12-09",
+    "sources": [
+      "https://cinetrotter.com/en/movies/love-actually-2003-ouqvx5ps55rvrcfuslia",
+      "https://www.movie-locations.com/movies/l/Love-Actually.php",
+      "https://www.scenefound.com/locations/places/85"
+    ],
+    "finding": "CineTrotter places staged ending reunion at Epsom Downs; Movie Locations and SceneFound broadly attribute bookends to Heathrow. Exact historical actor frame not independently matched. Retain hold, no new location or substitution."
+  }
+}
