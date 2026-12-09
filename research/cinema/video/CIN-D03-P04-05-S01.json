@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-P04-05-S01",
+  "day": 3,
+  "pointId": "d3-3",
+  "production": "Paddington",
+  "year": 2014,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-P04-05-S01.json",
+    "blobSha": "b7f260d1e92a7f1c5358dbb3bc44550d0e02c73d",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Bajo los arcos de Hintze Hall",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D03-P04-05-S01-A",
+      "role": "primary",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png"
+    },
+    {
+      "frameId": "A-candidate-02",
+      "role": "context",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1pqm.euecb3.940.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=1pBbFU20kK0",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "CIN-D03-P04-05-S01-A",
+          "status": "pending"
+        },
+        {
+          "frameId": "A-candidate-02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=1pBbFU20kK0",
+          "finding": "Movieclips metadata identifies chase through Natural History Museum; exact historical arches composition unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director authorized research, not individual video approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame comparison."
+        ]
+      },
+      "limitations": [
+        "Search metadata only; playback and exact frame not verified; no portal rights granted."
+      ]
+    }
+  ],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+    "https://www.sceen-it.com/sceen/1353/Paddington/Natural-History-Museum",
+    "https://www.sceen-it.com/sceen/1332/Paddington/Natural-History-Museum",
+    "https://www.youtube.com/watch?v=1pBbFU20kK0",
+    "https://moviemaps.org/images/1pqm",
+    "https://www.movie-locations.com/movies/p/Paddington.php",
+    "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+    "https://www.nhm.ac.uk/visit/visual-guide.html"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+    "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified.",
+    "Museum confirms filming; candidate contextual, no exact A match or time.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": null,
+    "displayOrder": [
+      "V01"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D03-P04-05-S01-A",
+    "frameUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+    "sourcePage": null,
+    "narrativeContext": "Bajo los arcos de Hintze Hall",
+    "keywords": [
+      "Paddington Bajo los arcos de Hintze Hall Natural History Museum London"
+    ],
+    "reportedTime": null,
+    "limitations": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+    "visualElements": "person under arches, exact historical scene not established",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "Museum confirms filming; candidate contextual, no exact A match or time."
+      }
+    ],
+    "researchExcluded": []
+  }
+}
