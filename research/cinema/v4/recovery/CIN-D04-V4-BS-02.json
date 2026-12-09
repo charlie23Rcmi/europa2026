@@ -42,16 +42,22 @@
   "accessStatus": "Precinct access on Dec 23 unverified",
   "orientation": "Toward Catte Street and bridge, approximately east",
   "subjectPose": "Walk away from camera toward gate on gravel path if public access permitted",
-  "status": "proposed_partial_pending_director_review",
+  "status": "user_approved_partial_replication",
   "limitations": [
     "Gate, pillars and bridge match; B wider and temporary construction in 2009",
     "Exact film camera and subject coordinates pending"
   ],
   "userApproval": {
-    "status": "pending"
+    "status": "approved",
+    "date": "2026-12-08",
+    "A01": "approved",
+    "B01": "approved",
+    "maps": "approved",
+    "streetView": "approved",
+    "note": "Director reported 100% effectiveness of images, Google and Street View points; technical certification remains pending."
   },
   "coordinatorHandoff": {
-    "status": "pending_director_review",
+    "status": "pending_coordinator_audit",
     "primaryImage": "A01",
     "realPhotos": [
       "B01"
@@ -69,6 +75,21 @@
     ],
     "videoStatus": "pending Alfred Cine Videos",
     "replicationNote": "Gate, pillars and bridge match; B wider and temporary construction in 2009; Exact film camera and subject coordinates pending",
-    "portalStatus": "not approved for integration"
+    "portalStatus": "pending_coordinator_audit"
+  },
+  "videoSearchHints": {
+    "characters": [],
+    "narrativeContext": "Men running toward iron gates in Clarendon precinct, bridge behind; identities and narrative context unverified.",
+    "keywords": [
+      "The Saint 1997 Oxford chase scene",
+      "The Saint 1997 Bridge of Sighs scene",
+      "The Saint Oxford Clarendon Building iron gates"
+    ],
+    "filmTimeStatus": "pending",
+    "dialogue": null,
+    "frameId": "A01",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+    "sourceUrl": "https://moviemaps.org/images/1rn0",
+    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
   }
 }
