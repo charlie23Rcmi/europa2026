@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D02-P01-05-S03",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S03.json",
+    "blobSha": "dab630cc8203197bd6ba5678a6b3dba8e0795d76",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Panorámica aérea",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D02-P01-05-S03-A",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://moviemaps.org/images/1r4s",
+    "https://railwaymoviedatabase.com/spooks-the-greater-good/",
+    "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Perspectiva aérea no certificada; alternativa desde avión.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+    "MovieMaps confirms aerial/parking context. No exact standalone aerial clip found.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-05-S03-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+    "characters": [],
+    "narrativeContext": "Panorámica aérea",
+    "keywords": [
+      "Spooks: The Greater Good (MI-5) Panorámica aérea Terminal 5 Short Stay Car Park"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://moviemaps.org/images/1r4s",
+    "limitations": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+    "visualElements": "aerial terminal and aircraft",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "MovieMaps confirms aerial/parking context. No exact standalone aerial clip found."
+      }
+    ],
+    "researchExcluded": []
+  }
+}
