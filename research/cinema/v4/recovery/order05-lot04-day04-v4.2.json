@@ -1,0 +1,355 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "lot": "04",
+  "date": "2026-12-09",
+  "records": [
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.json",
+      "masterBlobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+      "videoPath": "research/cinema/video/CIN-D04-V4-RC-02.json",
+      "videoBlobSha": "9400a2fc5995f8d010f2eb8a4526dfc6d2eae297",
+      "production": "The Riot Club",
+      "version": "4.2",
+      "originalA": {
+        "id": "A01",
+        "url": "https://www.imcdb.org/i777793.jpg",
+        "source": "https://www.imcdb.org/v777793.html",
+        "opened": true
+      },
+      "contextA": [
+        {
+          "id": "A02",
+          "url": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+          "source": "https://fjernleje.filmstriben.dk/film/9000003030/the-riot-club",
+          "status": "previously presented promotional reference; not reverified"
+        }
+      ],
+      "originalB": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sheldonian_Theatre_%285649724219%29.jpg/960px-Sheldonian_Theatre_%285649724219%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg",
+          "author": "Tony Hisgett",
+          "license": "CC BY 2.0",
+          "cameraCoordinates": [
+            51.754326,
+            -1.255166
+          ],
+          "opened": true,
+          "match": "context of departure only; not exact abandonment frame"
+        }
+      ],
+      "review": {
+        "date": "2026-12-09",
+        "primaryDirectImageReopened": true,
+        "contextA02Reopened": false,
+        "sourcePagesReopened": true,
+        "BDirectImageReopened": false,
+        "finding": "A01 direct image successfully reopened: night convertible with men exiting, street buildings. IMCDb identifies car and production; no exact camera location established. Existing B source confirms Sheldonian and photographer coordinates, not abandonment perspective.",
+        "sources": [
+          "https://www.imcdb.org/v777793.html",
+          "https://www.imcdb.org/i777793.jpg",
+          "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg"
+        ],
+        "proposal": "Keep opportunity; B contextual only; video candidate not approved; recommend targeted final clip review."
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 1209.458,
+          "originalValue": "00:20:09.458",
+          "meaning": "Night drive dialogue begins in subtitle sequence; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 1237.319,
+          "originalValue": "00:20:37.319",
+          "meaning": "Braking dialogue and tyre sound; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT03",
+          "seconds": 1255.963,
+          "originalValue": "00:20:55.963",
+          "meaning": "Abandonment context dialogue; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT04",
+          "seconds": 1266.682,
+          "originalValue": "00:21:06.682",
+          "meaning": "Charity-related dialogue after abandonment; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        }
+      ],
+      "videoStatus": "review_ready_partial",
+      "approval": {
+        "status": "approved",
+        "scope": "opportunity and presented A images"
+      },
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.754326,
+            -1.255166
+          ]
+        ],
+        "map": "https://www.google.com/maps?q=51.754326,-1.255166",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754326,-1.255166",
+        "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+      },
+      "status": "complementary_review_partial",
+      "limitations": [
+        "B equivalent and camera coordinates unresolved; no exact A/B pair",
+        "Original A01 could not be reopened in current review; prior approval preserved. Oxfam 17 Broad Street possible narrative anchor, not certified as filmed shop."
+      ],
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://www.imcdb.org/i777793.jpg",
+        "narrativeContext": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+        "keywords": [
+          "The Riot Club 2014 Aston Martin DB9 Broad Street night drive",
+          "The Riot Club Toby car keys charity shop"
+        ],
+        "filmTime": null
+      }
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.json",
+      "masterBlobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+      "videoPath": "research/cinema/video/CIN-D04-V4-RC-03.json",
+      "videoBlobSha": "7dbab99759a3a6a48475a17d9f1ec3604e6fee40",
+      "production": "The Riot Club",
+      "version": "4.2",
+      "originalA": {
+        "id": "A01",
+        "url": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "source": "https://moviefail.com/the-riot-club/",
+        "opened": true,
+        "type": "film-related image; final-cut inclusion pending"
+      },
+      "contextA": [],
+      "originalB": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+          "cameraCoordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "match": "partial",
+          "license": "CC BY 2.0 per prior record"
+        }
+      ],
+      "review": {
+        "date": "2026-12-09",
+        "primaryDirectImageReopened": true,
+        "contextA02Reopened": false,
+        "sourcePagesReopened": true,
+        "BDirectImageReopened": false,
+        "finding": "A01 reopened: daylight handshake beside car with bridge behind. MovieFail editorial publication dated 2014-09-29; no proof final-cut inclusion. B source confirms Hertford Bridge, not camera equivalence.",
+        "sources": [
+          "https://moviefail.com/the-riot-club/",
+          "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+          "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg"
+        ],
+        "proposal": "Preserve approved photo opportunity; recommend editorial/film-related classification, no theatrical claim; coordinator to decide audiovisual closure."
+      },
+      "filmTimeReferences": [],
+      "videoStatus": "in_progress",
+      "approval": {
+        "status": "approved",
+        "scope": "presented opportunity and references"
+      },
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.754397,
+            -1.254148
+          ]
+        ],
+        "map": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+        "pose": "Handshake on safe pedestrian area with bridge behind"
+      },
+      "status": "complementary_review_partial",
+      "limitations": [
+        "Exact camera geometry and final-cut inclusion pending",
+        "Search must distinguish promotional still from theatrical frame; no claim that daylight handshake appears in final cut."
+      ],
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "narrativeContext": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+        "keywords": [
+          "The Riot Club Bridge of Sighs handshake convertible",
+          "The Riot Club Oxford daylight car scene"
+        ],
+        "filmTime": null
+      }
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+      "masterBlobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+      "videoPath": "research/cinema/video/CIN-D04-V4-KR-01.json",
+      "videoBlobSha": "95fa9acc016a81dd94d39472771092afec50fe4a",
+      "production": "King Ralph",
+      "version": "4.2",
+      "originalA": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "source": "https://moviemaps.org/images/1sp9",
+        "opened": true
+      },
+      "contextA": [
+        {
+          "id": "A02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "source": "https://www.reelstreets.com/films/king-ralph/",
+          "opened": true,
+          "role": "additional motorcade shot, Castle Hill"
+        }
+      ],
+      "originalB": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "cameraCoordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "bearing": 135,
+          "match": "partial",
+          "opened": false
+        },
+        {
+          "id": "B04",
+          "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+          "source": "https://www.geograph.org.uk/photo/4725388",
+          "opened": true,
+          "match": "reverse perspective, contextual only",
+          "cameraGrid": "SU 9674 7703",
+          "bearing": 180,
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "review": {
+        "date": "2026-12-09",
+        "primaryDirectImageReopened": true,
+        "contextA02Reopened": true,
+        "sourcePagesReopened": true,
+        "BDirectImageReopened": false,
+        "finding": "A01 and A02 direct images reopened. A01 shows castle walls and motorcade; A02 shows Queen Victoria statue and motorcade on Castle Hill, explicitly identified by ReelStreets capture 18. B01 source identifies Thames Street; not equivalent to A02, exact A01 geometry still pending.",
+        "sources": [
+          "https://moviemaps.org/images/1sp9",
+          "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "https://www.reelstreets.com/films/king-ralph/",
+          "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg"
+        ],
+        "proposal": "Keep both distinct frames; safe pavement portrait with castle as background; no exact convoy recreation. Recommend targeted video review."
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 3103.615,
+          "originalValue": "00:51:43.615",
+          "meaning": "Last preceding dialogue begins; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 3105.55,
+          "originalValue": "00:51:45.550",
+          "meaning": "Last preceding dialogue ends; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT03",
+          "seconds": 3114.293,
+          "originalValue": "00:51:54.293",
+          "meaning": "Welcome to Windsor dialogue begins; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        }
+      ],
+      "videoStatus": "in_progress",
+      "approval": {
+        "status": "approved_by_scope_authorization",
+        "scope": "Director granted blanket approval to proposed Day 04 steps; no individual visual approval inferred"
+      },
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.483699,
+            -0.609071
+          ],
+          null
+        ],
+        "map": "https://www.google.com/maps?q=51.483699,-0.609071",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071&heading=135",
+        "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+      },
+      "status": "complementary_review_partial",
+      "limitations": [
+        "MovieMaps location address inconsistent; exact A/B not certified",
+        "B01 direct URL could not be reopened today",
+        "B04 reverse viewpoint",
+        "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position."
+      ],
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "keywords": [
+          "King Ralph 1991 Windsor Castle royal motorcade",
+          "King Ralph Windsor Castle police motorcycles"
+        ],
+        "filmTime": null,
+        "narrativeContext": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+        "contextFrameId": "A02"
+      }
+    }
+  ],
+  "counts": {
+    "reviewed": 3,
+    "primaryImagesReopened": 3,
+    "additionalImagesReopened": 1,
+    "exactPairsCertified": 0
+  },
+  "status": "partial_checkpoint",
+  "portalChanged": false,
+  "masterChanged": false,
+  "videoChanged": false
+}
