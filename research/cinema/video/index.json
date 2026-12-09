@@ -182,80 +182,80 @@
         {
           "sceneId": "CIN-D03-P03-01-S01",
           "path": "research/cinema/video/CIN-D03-P03-01-S01.json",
-          "revision": "e8d1c3375092b7523aa3b8311b9edd7b9ef4a265",
-          "commitSha": "68fb1f4a6dec4ab61895fa43f6c143cb9af9830d",
+          "revision": "2607908db78664ec3ed447600dcb0993eb118014",
+          "commitSha": "85134a0d766aeb95fead924e70141e6c8b6f1e56",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "partial",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-WB-01",
           "path": "research/cinema/video/CIN-D03-V4-WB-01.json",
-          "revision": "7183b08c72fbeb9ef32475c09dbfe5f507aa918a",
-          "commitSha": "640e74c98ecda96bb96e1c5b8c67c4b17e43eb32",
-          "researchStatus": "in_progress",
+          "revision": "2ae44a1b81f4391cf2c7a71736ad2a6b48cf8b49",
+          "commitSha": "59f720b42a99b03f280e0dbc59ffe0da880ed16d",
+          "researchStatus": "closed_not_located",
           "directorApproval": "pending",
-          "matchStatus": "pending",
+          "matchStatus": "not_located",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-BB-02",
           "path": "research/cinema/video/CIN-D03-V4-BB-02.json",
-          "revision": "46025335765a92d9a01b8ed2944ee40c40612d1e",
-          "commitSha": "6092c26d116b2c8bfa03aedf05cbd01695bc72f5",
+          "revision": "52fbdbc328cef4c7cc6744a16e88ec85ade977c5",
+          "commitSha": "8b7ea555c4aca2a62e750756d0acc59aff273825",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "pending",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-SP-01",
           "path": "research/cinema/video/CIN-D03-V4-SP-01.json",
-          "revision": "243d48426581f229508fcc5500067b5998429913",
-          "commitSha": "187e09009e4db919033aa4d1442dcdc1b5d09317",
+          "revision": "cdef19775a8c551b6ba8951b1414e1199a689ce2",
+          "commitSha": "09a311938759b513b142e0e9bdd8705eed3ec283",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "pending",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-SP-02",
           "path": "research/cinema/video/CIN-D03-V4-SP-02.json",
-          "revision": "18f0c9e941fc9d7b84868b0b267f937fd19d83ba",
-          "commitSha": "39c19c9a1451048b54347859ccd0420301d350fe",
+          "revision": "89febac9dd9dd59d7a7c8ace71c19791f63b1a79",
+          "commitSha": "740903ab9b61d743b3dffc4889cf3df19c481eea",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "pending",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-PIC-01",
           "path": "research/cinema/video/CIN-D03-V4-PIC-01.json",
-          "revision": "bb3ebf44e4c3d07c945f87f598fbc75e71e1ec4c",
-          "commitSha": "c79cfad0bbb4039d1b2c5ea33a4ea3183c442809",
+          "revision": "b3036d40a96997ebc7758d02a8bbb8f9a3c0a2ed",
+          "commitSha": "eb75f226622731bc6d274a20896fc9df80200808",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "partial",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-TR-01",
           "path": "research/cinema/video/CIN-D03-V4-TR-01.json",
-          "revision": "408ab7dba3a4608c70fdc42556c4413ee82d6d27",
-          "commitSha": "2a80c8262edd4373d8fbc074f165e83e00768c79",
+          "revision": "b49783b66a40bc2e84644737b611a4c697dd1c33",
+          "commitSha": "20987074e36e491b7cb8faed4369dbc93d407271",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "partial",
           "technicalCertification": "pending"
         },
         {
           "sceneId": "CIN-D03-V4-BP-01",
           "path": "research/cinema/video/CIN-D03-V4-BP-01.json",
-          "revision": "872905d2561c2ae5f158fdd7395e119716b622ed",
-          "commitSha": "d0e9c54aab53a162bb20d46aab50c26b7a3d24c7",
+          "revision": "baae4cf3dd64480882fc4f6ce0455a46e436a553",
+          "commitSha": "d52fa130bf8eebc3969a9f54d57eefb934b4ee01",
           "researchStatus": "review_ready_partial",
-          "directorApproval": "pending",
+          "directorApproval": "approved",
           "matchStatus": "partial",
           "technicalCertification": "pending"
         }
@@ -270,19 +270,19 @@
       "counts": {
         "documented": 8,
         "reviewReady": 7,
-        "inProgress": 1,
-        "closed": 0,
+        "inProgress": 0,
+        "closed": 1,
         "approval": {
-          "approved": 0,
+          "approved": 7,
           "rejected": 0,
-          "pending": 8
+          "pending": 1
         },
         "match": {
           "exact": 0,
           "partial": 4,
           "alternative": 0,
-          "not_located": 0,
-          "pending": 4
+          "not_located": 1,
+          "pending": 3
         },
         "certification": {
           "verified": 0,
@@ -300,7 +300,13 @@
           "unknown": 11
         },
         "researchExcluded": 8,
-        "scenesWithTimeAnchors": 7
+        "scenesWithTimeAnchors": 7,
+        "videoApproval": {
+          "approved": 13,
+          "rejected": 0,
+          "pending": 0
+        },
+        "authorizedSearchClosures": 1
       },
       "coveragePercent": 100,
       "rounds": [
@@ -330,7 +336,17 @@
           "exact": 0,
           "scenesWithNewTimeAnchors": 0
         }
-      ]
+      ],
+      "directorValidation": {
+        "date": "2026-12-09",
+        "observations": "Excelente trabajo",
+        "approvedVideoRecords": 13,
+        "approvedUniqueUrls": 12,
+        "closedWithoutClip": [
+          "CIN-D03-V4-WB-01"
+        ],
+        "externalNavigationAuthorization": "not granted; Oxford permission not inherited"
+      }
     }
   }
 }
