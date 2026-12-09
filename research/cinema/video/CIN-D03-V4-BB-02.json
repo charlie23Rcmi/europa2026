@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-V4-BB-02",
+  "day": 3,
+  "pointId": "d3-14",
+  "production": "Skyfall",
+  "year": 2012,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-V4-BB-02.json",
+    "blobSha": "354d614b0873c85843d1b0f8e1dcc738ef8513f8",
+    "commitSha": null
+  },
+  "sceneDescription": "Bond emerges from station and runs towards Whitehall",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp"
+    },
+    {
+      "frameId": "A02",
+      "role": "context",
+      "sourceUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=QbQkatHdNu0",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "verified_authorized",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=QbQkatHdNu0",
+          "finding": "Official Silva Attacks M clip; possible approach cross-cut, station exit not verified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "verified_authorized",
+        "overall": "pending",
+        "evidence": [
+          "Search metadata and textual corroboration only; no playback or frame comparison."
+        ]
+      },
+      "limitations": [
+        "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+      ]
+    }
+  ],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+    "https://www.sceen-it.com/sceen/1290/Skyfall/Westminster-Station",
+    "https://www.reelstreets.com/films/skyfall/",
+    "https://www.youtube.com/watch?v=QbQkatHdNu0",
+    "https://www.youtube.com/watch?v=2SedmeoNQ6k",
+    "https://www.youtube.com/watch?v=Oe0sPgwAhY0"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous search only; no individual audiovisual approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "Search metadata and textual corroboration only; no playback or frame comparison."
+    ]
+  },
+  "limitations": [
+    "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+    "No independent playback or exact frame verification; all clip offsets pending.",
+    "No streaming fallback and no inherited navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research review only; no public portal integration or external navigation authorization."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+    "characters": [
+      "James Bond"
+    ],
+    "narrativeContext": "Bond emerges from station and runs towards Whitehall",
+    "keywords": [
+      "Skyfall Westminster Station, Parliament Street, London Bond emerges from station and runs towards Whitehall"
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit."
+  },
+  "extensions": {
+    "order": "04",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01"
+    ],
+    "relatedContextScenes": [
+      {
+        "sceneId": "CIN-D03-V4-BB-03",
+        "path": "research/cinema/v4/recovery/CIN-D03-V4-BB-03.json",
+        "blobSha": "dd385024143835fe63682d66e0550e3a4a4f381d",
+        "frameId": "A01",
+        "sourceUrl": "https://www.007travelers.com/wp-content/uploads/2019/01/DSC05561-1024x514.jpg",
+        "role": "context_only",
+        "matchStatus": "pending"
+      }
+    ],
+    "sharedCandidateWith": [],
+    "researchExcluded": [
+      {
+        "url": "https://www.youtube.com/watch?v=2SedmeoNQ6k",
+        "reason": "Official underground pursuit; exterior exit not established, not selected",
+        "decisionBy": "researcher"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Oe0sPgwAhY0",
+        "reason": "Underground crash, not established exterior",
+        "decisionBy": "researcher"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted scene and location search",
+        "candidatesAdded": 1,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Dialogue, alternative sources and reported timestamps",
+        "timeReferences": 0,
+        "exact": 0
+      }
+    ]
+  }
+}
