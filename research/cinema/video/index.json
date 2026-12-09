@@ -441,37 +441,117 @@
           "directorApproval": "pending",
           "matchStatus": "pending",
           "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P02-01-S01",
+          "path": "research/cinema/video/CIN-D02-P02-01-S01.json",
+          "revision": "ff9724ac67eca403d566273b6c51221fb5debc2f",
+          "commitSha": "0df2dc5e001361a9c1f20d21f583f71cd71405a2",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P01-V4-01",
+          "path": "research/cinema/video/CIN-D03-P01-V4-01.json",
+          "revision": "cf792752298e649130188d6716b586c7788cebd6",
+          "commitSha": "8a0de6a2432eeb72757a3e5d858b92066a3a6c09",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P01-09-S01",
+          "path": "research/cinema/video/CIN-D03-P01-09-S01.json",
+          "revision": "c3e729688adc19f9fb0b038567e4b298d98c927c",
+          "commitSha": "6a9f68b56ac7eff1cb9d45d5e793cf50fcbd139a",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P04-01-S01",
+          "path": "research/cinema/video/CIN-D03-P04-01-S01.json",
+          "revision": "7bf98bdc823f6ab1c75f5919c34d0882a538866a",
+          "commitSha": "983649f31a12a6236d23700358e5b448137b8216",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P04-01-S02",
+          "path": "research/cinema/video/CIN-D03-P04-01-S02.json",
+          "revision": "5ca6c8993ae43dd8ad8e5404e8b2260fd0134ef2",
+          "commitSha": "0a3a167cbf7dbfa54be22c6c8c9e0f98bc90c0ce",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P04-02-S01",
+          "path": "research/cinema/video/CIN-D03-P04-02-S01.json",
+          "revision": "67d7d7998262d3bf1a82ecbfee999e19bb7bdb0b",
+          "commitSha": "92e61844f48dd9d52b9721be1611045490a1a4e7",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P04-03-S01",
+          "path": "research/cinema/video/CIN-D03-P04-03-S01.json",
+          "revision": "420fa3253b800f52448e881009cfcf408acd8edb",
+          "commitSha": "1f1b43292aec6f257633a96fb6fe3d2493861811",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-P04-05-S01",
+          "path": "research/cinema/video/CIN-D03-P04-05-S01.json",
+          "revision": "24e001e40308aac3ac9ae9fcb0b3bf10e4a01fa2",
+          "commitSha": "81bdad58ae8941ebe04474a0d609093e4a96fe33",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
         }
       ],
       "counts": {
-        "documented": 8,
-        "undocumented": 8,
-        "reviewReady": 3,
-        "inProgress": 5,
+        "documented": 16,
+        "undocumented": 0,
+        "reviewReady": 6,
+        "inProgress": 10,
         "closed": 0,
-        "videos": 4,
-        "uniqueVideoUrls": 4,
-        "autonomousPreselected": 4,
+        "videos": 7,
+        "uniqueVideoUrls": 7,
+        "autonomousPreselected": 7,
         "approval": {
           "approved": 0,
           "rejected": 0,
-          "pending": 8
+          "pending": 16
         },
         "videoApproval": {
           "approved": 0,
           "rejected": 0,
-          "pending": 4
+          "pending": 7
         },
         "certification": {
           "verified": 0,
           "partial": 0,
-          "pending": 8,
+          "pending": 16,
           "failed": 0,
           "not_applicable": 0
         },
-        "scenesWithTimeAnchors": 2
+        "scenesWithTimeAnchors": 4
       },
-      "coveragePercent": 50,
+      "coveragePercent": 100,
       "rounds": [
         {
           "round": 1,
@@ -480,6 +560,22 @@
           "candidatesAdded": 4,
           "exact": 0,
           "scenesWithTimeAnchors": 2
+        },
+        {
+          "round": 1,
+          "block": "London and Natural History Museum",
+          "scenes": 8,
+          "candidatesAdded": 2,
+          "exact": 0,
+          "scenesWithTimeAnchors": 1
+        },
+        {
+          "round": 2,
+          "block": "The Gentlemen",
+          "scenes": 1,
+          "candidatesAdded": 1,
+          "exact": 0,
+          "scenesWithTimeAnchors": 1
         }
       ]
     }
