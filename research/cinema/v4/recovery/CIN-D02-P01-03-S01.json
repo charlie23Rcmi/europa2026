@@ -1,0 +1,152 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-03-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Edge of Tomorrow",
+  "year": 2014,
+  "sceneDescription": "Torre de control",
+  "location": "Heathrow como referencia visual/VFX",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-03-S01-A",
+    "url": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+    "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+    "verification": "historical_reference_preserved",
+    "approval": "approved",
+    "referenceType": "VFX comparison"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-03-S01-B",
+      "directUrl": null,
+      "sourcePageUrl": null,
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": null,
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20como%20referencia%20visual%2FVFX%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-03-S01-A",
+    "frameUrl": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+    "characters": [],
+    "narrativeContext": "Torre de control",
+    "keywords": [
+      "Edge of Tomorrow Torre de control Heathrow como referencia visual/VFX"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+    "limitations": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas.",
+    "visualElements": "airport control tower VFX comparison, identify theatrical shot first",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/"
+  ],
+  "independentReview": {
+    "finding": "Historical Slashfilm source confirms helicopter filming and VFX; production supervisor interview confirms airport extensions.",
+    "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+    "visualReopened": false
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Composición digital/estudio; alternativa desde lugar permitido."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "commemorative_only",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Composición digital/estudio; alternativa desde lugar permitido.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-03-S01-A",
+        "directUrl": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+        "sourcePageUrl": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-03-S01-B",
+        "directUrl": null,
+        "sourcePageUrl": null,
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "Composición digital/estudio; alternativa desde lugar permitido."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "hold_theatrical_frame",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending",
+  "blockerReview": {
+    "date": "2026-12-09",
+    "sources": [
+      "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+      "https://www.fxguide.com/fxfeatured/live-die-repeat-the-effects/"
+    ],
+    "finding": "Production used real Heathrow plates and digital extensions; historical comparison includes before/after VFX. No exact theatrical frame verified. Retain commemorative exception, propose bounded VFX shot identification rather than exact photo recreation."
+  }
+}
