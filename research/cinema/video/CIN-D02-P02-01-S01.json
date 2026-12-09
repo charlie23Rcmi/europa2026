@@ -25,8 +25,67 @@
     }
   ],
   "primaryVideoId": null,
-  "videos": [],
-  "filmTimeReferences": [],
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "complementary",
+      "videoUrl": "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "CIN-D02-P02-01-S01-A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "CIN-D02-P02-01-S01-A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+          "finding": "Indexed dialogue of Mickey ordering a pint and pickled egg; opening pub sequence corroborated by Film Comment; entrance frame not verified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director authorized research, not individual video approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame comparison."
+        ]
+      },
+      "limitations": [
+        "No playback; entrance before order may not be included."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 71.56,
+      "originalValue": "00:01:11.560",
+      "meaning": "Order dialogue, not entrance frame",
+      "edition": null,
+      "sourceUrl": "https://www.azsubtitles.com/the-gentlemen/english-1278085",
+      "accuracy": "reported"
+    }
+  ],
   "sourceUrls": [
     "https://princessvictoria.co.uk/the-gentleman/",
     "https://www.filmcomment.com/film-of-the-week-the-gentlemen/",
@@ -34,7 +93,9 @@
     "https://www.movie-locations.com/movies/g/Gentlemen.php",
     "https://www.scenefound.com/locations/places/429",
     "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
-    "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria"
+    "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria",
+    "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+    "https://www.azsubtitles.com/the-gentlemen/english-1278085"
   ],
   "directorApproval": {
     "status": "pending",
@@ -60,15 +121,17 @@
     "No portal publication or navigation permission."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
+    "status": "review_ready_partial",
     "primaryVideoId": null,
-    "displayOrder": [],
+    "displayOrder": [
+      "V01"
+    ],
     "linkOnly": true,
     "limitations": [
       "Research only; no portal publication."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "review_ready_partial",
   "updatedAt": "2026-12-09",
   "videoSearchHints": {
     "frameId": "CIN-D02-P02-01-S01-A01",
@@ -89,7 +152,9 @@
   "extensions": {
     "order": "05",
     "integrationVersion": "4.2",
-    "autonomousPreselection": [],
+    "autonomousPreselection": [
+      "V01"
+    ],
     "rounds": [
       {
         "round": 1,
@@ -97,6 +162,13 @@
         "candidatesAdded": 0,
         "exact": 0,
         "result": "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing."
+      },
+      {
+        "round": 2,
+        "focus": "Dialogue search",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "Pub dialogue located; entrance frame unverified."
       }
     ],
     "researchExcluded": [
