@@ -121,9 +121,67 @@
       "limitations": [
         "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
       ]
+    },
+    {
+      "videoId": "V03",
+      "role": "complementary",
+      "videoUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": 9,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": 1,
+      "temporalAccuracy": "reported",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+          "finding": "Page opened; English transcript begins 1.000 seconds with Bruce proposing joining tables, and provider reports film timestamp 00:19:56 and duration 9 seconds. No playback or frame match verified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Search metadata and textual corroboration only; no playback or frame comparison."
+        ]
+      },
+      "limitations": [
+        "Dialogue offset is not exact A01/A02 frame offset; provider authorization unknown; no portal navigation authorization."
+      ]
     }
   ],
-  "filmTimeReferences": [],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 1196,
+      "originalValue": "00:19:56",
+      "meaning": "Reported start of restaurant dialogue fragment V03",
+      "edition": null,
+      "sourceUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+      "accuracy": "reported"
+    }
+  ],
   "sourceUrls": [
     "https://movie-locations.com/movies/d/Dark-Knight.php",
     "https://moviemaps.org/images/3mx",
@@ -132,7 +190,8 @@
     "https://www.sceen-it.com/sceen/1923/The-Dark-Knight/Criterion",
     "https://www.youtube.com/watch?v=3iYw7uiPtAM",
     "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
-    "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/"
+    "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/",
+    "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/"
   ],
   "directorApproval": {
     "status": "pending",
@@ -160,7 +219,8 @@
     "primaryVideoId": "V01",
     "displayOrder": [
       "V01",
-      "V02"
+      "V02",
+      "V03"
     ],
     "linkOnly": true,
     "limitations": [
@@ -190,7 +250,8 @@
     "integrationVersion": "4.2",
     "autonomousPreselection": [
       "V01",
-      "V02"
+      "V02",
+      "V03"
     ],
     "relatedContextScenes": [],
     "sharedCandidateWith": [],
@@ -213,6 +274,13 @@
         "focus": "Dialogue, alternative sources and reported timestamps",
         "timeReferences": 0,
         "exact": 0
+      },
+      {
+        "round": 3,
+        "focus": "Independent recheck of existing order; restaurant dialogue source",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "timeReferences": 1
       }
     ]
   }
