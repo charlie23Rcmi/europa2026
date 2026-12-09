@@ -80,5 +80,17 @@
     "unauthorizedSubstitutionsPublished": 0,
     "technicalCertification": "pending",
     "autonomy": "not authorized"
+  },
+  "externalLinkAmendment": {
+    "date": "2026-12-08",
+    "portalVersion": "V0.7.54r",
+    "directorDecision": "Director explicitly requested placing the correct original videos after being offered external-link-only integration and reviewing all six exact URLs.",
+    "scope": "Six individually approved Oxford URLs only, external navigation; no hosting, embedding, downloading, substitutions, or extension to other scenes.",
+    "precedence": "For this explicitly approved scope only, external navigation may be offered despite unknown provider authorization; not a claim of rights verification. All V4.1 restrictions on embedding and hosting remain. Explicitly unauthorized URLs remain excluded. Formal contract-owner synchronization pending.",
+    "providerAuthorization": "unknown for all six; unchanged",
+    "technicalCertification": "pending",
+    "portalCommit": "9da88aed74767683b79b435000c25b388bae606d",
+    "externalLinksEnabled": 6,
+    "embedded": 0
   }
 }
