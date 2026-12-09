@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D02-P01-02-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Love Actually",
+  "year": 2003,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D02-P01-02-S01.json",
+    "blobSha": "862a2b392903b6b4d4e1a534897a768a24e87bfe",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Reencuentro inicial",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D02-P01-02-S01-A",
+      "role": "primary",
+      "sourceUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=U9YpfMFcmNo",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "CIN-D02-P01-02-S01-A",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=U9YpfMFcmNo",
+          "finding": "Title identifies opening arrivals montage; exact frame unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director authorized research, not individual video approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame comparison."
+        ]
+      },
+      "limitations": [
+        "Indexed metadata only; playback and rights not verified."
+      ]
+    },
+    {
+      "videoId": "V02",
+      "role": "complementary",
+      "videoUrl": "https://clip.cafe/love-actually-2003/i-think-about-the-arrivals-gate-at-heathrow-airportgeneral-opinion-makes-out-that-we-live-in-a/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "CIN-D02-P01-02-S01-A",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/love-actually-2003/i-think-about-the-arrivals-gate-at-heathrow-airportgeneral-opinion-makes-out-that-we-live-in-a/",
+          "finding": "Opening narration anchor, exact frame unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director authorized research, not individual video approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame comparison."
+        ]
+      },
+      "limitations": [
+        "Indexed metadata only; playback and rights not verified."
+      ]
+    }
+  ],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+    "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+    "https://www.youtube.com/watch?v=U9YpfMFcmNo",
+    "https://clip.cafe/love-actually-2003/i-think-about-the-arrivals-gate-at-heathrow-airportgeneral-opinion-makes-out-that-we-live-in-a/",
+    "https://findthatlocation.com/film-title/love-actually/location/791",
+    "https://locationledger.co.uk/guides/love-actually/map/"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+    "2021 airport recreation and final montage excluded; distinct from original opening.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01",
+      "V02"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-02-S01-A",
+    "frameUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+    "characters": [],
+    "narrativeContext": "Reencuentro inicial",
+    "keywords": [
+      "Love Actually Reencuentro inicial Terminal 3, llegadas"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+    "limitations": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+    "visualElements": "opening real passengers greeting, distinguish final montage",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01",
+      "V02"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 2,
+        "exact": 0,
+        "result": "2021 airport recreation and final montage excluded; distinct from original opening."
+      }
+    ],
+    "researchExcluded": [
+      {
+        "url": "https://www.youtube.com/watch?v=H_8PW_hR3EU",
+        "reason": "Final montage, outside authorized opening"
+      }
+    ]
+  }
+}
