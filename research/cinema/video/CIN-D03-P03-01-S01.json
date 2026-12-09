@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-P03-01-S01",
+  "day": 3,
+  "pointId": "d3-2",
+  "production": "Argylle",
+  "year": 2024,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-P03-01-S01.json",
+    "blobSha": "480fe695db70c522c38cfb98147403c6ebc0e4ba",
+    "commitSha": null
+  },
+  "sceneDescription": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": 5,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/",
+          "finding": "Dialogue immediately after arrival at Albert Memorial; frame unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Search metadata and textual corroboration only; no playback or frame comparison."
+        ]
+      },
+      "limitations": [
+        "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 2280,
+      "originalValue": "00:38:00",
+      "meaning": "Historical estimated start",
+      "edition": null,
+      "sourceUrl": "https://github.com/charlie23Rcmi/europa2026/blob/main/research/cinema/v4/recovery/CIN-D03-P03-01-S01.json",
+      "accuracy": "estimated"
+    },
+    {
+      "referenceId": "FT02",
+      "seconds": 2400,
+      "originalValue": "00:40:00",
+      "meaning": "Historical estimated end",
+      "edition": null,
+      "sourceUrl": "https://github.com/charlie23Rcmi/europa2026/blob/main/research/cinema/v4/recovery/CIN-D03-P03-01-S01.json",
+      "accuracy": "estimated"
+    },
+    {
+      "referenceId": "FT03",
+      "seconds": 2274,
+      "originalValue": "00:37:54",
+      "meaning": "Clip.Cafe dialogue anchor",
+      "edition": null,
+      "sourceUrl": "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT04",
+      "seconds": 2336.94,
+      "originalValue": "00:38:56.940",
+      "meaning": "Remote surveillance mentions Albert Memorial",
+      "edition": "AMZN WEB-DL FLUX V2 subtitle label",
+      "sourceUrl": "https://www.subtitlecat.com/subs/673/Argylle.2024.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.V2.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/7387/Argylle/The-Albert-Memorial",
+    "https://www.sceen-it.com/movie/1874/Argylle",
+    "https://www.springfieldspringfield.co.uk/movie_script.php?movie=argylle",
+    "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/",
+    "https://www.subtitlecat.com/subs/673/Argylle.2024.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.V2.html",
+    "https://clip.cafe/argylle-2024/but-i-went-london-meet-bakunin-scumbag-didnt-show/",
+    "https://clip.cafe/argylle-2024/now-bakunin-left-specific-instructions/"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous search only; no individual audiovisual approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "Search metadata and textual corroboration only; no playback or frame comparison."
+    ]
+  },
+  "limitations": [
+    "Exact historical 05/06 URLs recovered from approved historical record; not re-opened this turn. B source attribution and rights unresolved. Time historical estimate.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+    "No independent playback or exact frame verification; all clip offsets pending.",
+    "No streaming fallback and no inherited navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research review only; no public portal integration or external navigation authorization."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+    "characters": [
+      "Elly Conway",
+      "Aidan Wilde"
+    ],
+    "narrativeContext": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+    "keywords": [
+      "Argylle Albert Memorial, Kensington Gardens, London Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento."
+    ],
+    "reportedTime": "00:38–00:40",
+    "accuracy": "reported_or_estimated_not_verified",
+    "limitations": "Exact historical 05/06 URLs recovered from approved historical record; not re-opened this turn. B source attribution and rights unresolved. Time historical estimate."
+  },
+  "extensions": {
+    "order": "04",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01"
+    ],
+    "relatedContextScenes": [],
+    "sharedCandidateWith": [],
+    "researchExcluded": [
+      {
+        "url": "https://clip.cafe/argylle-2024/but-i-went-london-meet-bakunin-scumbag-didnt-show/",
+        "reason": "Earlier dialogue at 33:46",
+        "decisionBy": "researcher"
+      },
+      {
+        "url": "https://clip.cafe/argylle-2024/now-bakunin-left-specific-instructions/",
+        "reason": "Later dialogue at 1:22:51",
+        "decisionBy": "researcher"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted scene and location search",
+        "candidatesAdded": 1,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Dialogue, alternative sources and reported timestamps",
+        "timeReferences": 4,
+        "exact": 0
+      }
+    ]
+  }
+}
