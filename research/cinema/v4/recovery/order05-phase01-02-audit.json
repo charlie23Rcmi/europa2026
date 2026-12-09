@@ -1,0 +1,766 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "phases": [
+    1,
+    2
+  ],
+  "date": "2026-12-09",
+  "status": "documentary_inventory_and_recovery_review_only",
+  "portal": {
+    "version": "V0.7.54t",
+    "path": "index.html",
+    "blobSha": "ab91307faf896d8196dfa653a676e3808734c793",
+    "records": 34,
+    "uniqueIds": 34
+  },
+  "counts": {
+    "protectedApprovedVideoScenes": 10,
+    "protectedNoClipClosures": 2,
+    "historicalStandardization": 19,
+    "existingV42Pending": 3,
+    "complementAndStandardize": 17,
+    "standardizeOnly": 1,
+    "standardizeReuseFirst": 1,
+    "targetedExistingV42": 3
+  },
+  "matrix": [
+    {
+      "id": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "production": "Die Another Day",
+      "title": "Martini de Bond",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Recover historical A/B; cabin alternative only",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "production": "Love Actually",
+      "title": "Reencuentro inicial",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; recover B and exact arrivals location",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "production": "Love Actually",
+      "title": "Reencuentros finales",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; resolve filming-location conflict and B",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "production": "Edge of Tomorrow",
+      "title": "Torre de control",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "VFX reference, document non-replicability; no fictitious exact B",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "production": "The Counselor",
+      "title": "Escalera mecánica",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; recover B and access",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Mostrador de información",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; recover B and exact counter",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Escaleras mecánicas",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; recover B and exact escalator",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Panorámica aérea",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; safe contextual alternative, not aerial reenactment",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Carretera perimetral",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; recover B, no restricted road pose",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "production": "Ted Lasso",
+      "title": "Llegada a Londres",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+        "B": [],
+        "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Reuse A; recover B and terminal",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "production": "The Gentlemen",
+      "title": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [
+          "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg"
+        ],
+        "sourceRevision": "403be3ebb36ba8e6dbd551c9d059470072d6da2e",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Recover exact A01/A02 URLs; preserve approved B",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "production": "Argylle",
+      "title": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "previously_approved",
+        "A": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+        "B": [
+          "https://www.guidelondon.org.uk/wp-content/uploads/2021/06/Albert-Memorial.png"
+        ],
+        "sourceRevision": "480fe695db70c522c38cfb98147403c6ebc0e4ba",
+        "videoRevision": "2607908db78664ec3ed447600dcb0993eb118014"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "title": "Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente.",
+      "before": {
+        "videoStatus": "closed_not_located",
+        "approval": "pending",
+        "A": "https://extstreet.com/stills/1549308111702280190828875139877.jpg",
+        "B": [
+          "https://www.007travelers.com/wp-content/uploads/2015/03/Lontoo-2010-069-900x641.jpg"
+        ],
+        "sourceRevision": "487af3c713b2a98cf46f26d4582379b296db724c",
+        "videoRevision": "2ae44a1b81f4391cf2c7a71736ad2a6b48cf8b49"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "production": "Skyfall",
+      "title": "Bond emerges from station and runs towards Whitehall",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "pending",
+        "A": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+        "B": [
+          "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp"
+        ],
+        "sourceRevision": "354d614b0873c85843d1b0f8e1dcc738ef8513f8",
+        "videoRevision": "52fbdbc328cef4c7cc6744a16e88ec85ade977c5"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "title": "Ethan Hunt turns while escaping pursuers in alley",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "pending",
+        "A": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+        "B": [
+          "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg"
+        ],
+        "sourceRevision": "ad3bcf33ece3144be9a80b744f4c2ddc21f0cc78",
+        "videoRevision": "cdef19775a8c551b6ba8951b1414e1199a689ce2"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "title": "Ethan runs into cathedral via columned entrance",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "pending",
+        "A": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89836.jpg/w/600/h/340/crop/true/nos/6762_mission_%20impossible%20fallout_st.%20pauls%20cathedral%20-%20canon%20aly_0.png",
+        "B": [
+          "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-St-Pauls-entrance.jpg"
+        ],
+        "sourceRevision": "44e69804b6fcb1d8fc0eabeac08b099a7a9dc6bc",
+        "videoRevision": "89febac9dd9dd59d7a7c8ace71c19791f63b1a79"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "production": "The Dark Knight",
+      "title": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "pending",
+        "A": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+        "B": [
+          "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg"
+        ],
+        "sourceRevision": "cf3247acda9232a3f787bd311054b0a2da286eeb",
+        "videoRevision": "b3036d40a96997ebc7758d02a8bbb8f9a3c0a2ed"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "production": "Skyfall",
+      "title": "Bond meets Q in front of The Fighting Temeraire",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "pending",
+        "A": "https://images.scenefound.com/301f6ce6-53a9-4e3b-a9af-e78006fb0416.jpg",
+        "B": [],
+        "sourceRevision": "1b8cfa37d922eeb9072ea4dd57b15c28415490f8",
+        "videoRevision": "b49783b66a40bc2e84644737b611a4c697dd1c33"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "title": "Gustav Graves parachute arrival",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "pending",
+        "A": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+        "B": [],
+        "sourceRevision": "0f2bb7cf15c177bd26c0fa8fd5efdaa3dac359db",
+        "videoRevision": "baae4cf3dd64480882fc4f6ce0455a46e436a553"
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "production": "Kingsman: The Secret Service",
+      "title": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+      "before": {
+        "videoStatus": "unassigned",
+        "approval": "pending",
+        "A": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/42495-Harry-s-home@thumb.webp",
+        "B": [
+          "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/1500155677-3624@thumb.webp"
+        ],
+        "sourceRevision": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Historical legacy A/B URLs recovered in index.html cinemaImageRefs; reconcile with MovieLoci candidate and address",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "production": "You",
+      "title": "Joe caminando por Cornwall Gardens",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [],
+        "sourceRevision": "34b4bdb01ae329a19e70e733dc720f3f4b4eef8e",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Historical A URL absent from card; recover B and verify exact frame",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "production": "Skyfall",
+      "title": "Pose individual durante estreno mundial",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+        "B": [],
+        "sourceRevision": "68dcb515e4cd8d1b79ddee9c447d3bb9da4f7ec2",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "standardize_only",
+        "action": "Premiere event; original A only per director; B01/B02 rejected; no film video assignment",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "title": "Recepción en la embajada",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "B": [],
+        "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Protected A and prior B candidate; alternate thumbnail is not byte-identical; no substitution",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "title": "Reencuentro con Grace",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [],
+        "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Recover A from existing source; preserve B candidate",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "production": "Eternals",
+      "title": "Sersi y la estatua de Darwin",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [],
+        "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "Recover missing A; preserve B candidate",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "production": "The Mummy",
+      "title": "Galería de minerales",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [],
+        "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "complement_and_standardize",
+        "action": "BTS A is not theatrical still; preserve B candidate",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "production": "Paddington",
+      "title": "Bajo los arcos de Hintze Hall",
+      "before": {
+        "videoStatus": "historical_unassigned",
+        "approval": "previously_approved",
+        "A": null,
+        "B": [],
+        "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "standardize_reuse_first",
+        "action": "Recover previously inspected A/B candidate URLs; visual approval pending; further search only if existing references insufficient",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "title": "Conversación exterior junto al Bridge of Sighs",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg",
+        "B": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bridge_of_Sighs_Oxford_2018.jpg/960px-Bridge_of_Sighs_Oxford_2018.jpg"
+        ],
+        "sourceRevision": null,
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "day": 4,
+      "production": "The Saint",
+      "title": "Persecución hacia las verjas de Clarendon",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+        "B": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg/960px-Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg"
+        ],
+        "sourceRevision": null,
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-BS-03",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "title": "Secuencia del Sheldonian Theatre",
+      "before": {
+        "videoStatus": "closed_not_located",
+        "approval": "approved",
+        "A": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+        "B": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Sheldonian_from_across_Broad_Street.jpg/960px-The_Sheldonian_from_across_Broad_Street.jpg"
+        ],
+        "sourceRevision": null,
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "day": 4,
+      "production": "Tomorrow Never Dies",
+      "title": "Aston Martin DB5 en New College",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "approved",
+        "A": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+        "B": [
+          "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1623.jpg",
+          "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1625.jpg"
+        ],
+        "sourceRevision": null,
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "protected_no_research",
+        "action": "Preserve current references and decisions; no unnecessary reinvestigation",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "production": "The Riot Club",
+      "title": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+      "before": {
+        "videoStatus": "review_ready_partial",
+        "approval": "approved",
+        "A": "https://www.imcdb.org/i777793.jpg",
+        "B": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sheldonian_Theatre_%285649724219%29.jpg/960px-Sheldonian_Theatre_%285649724219%29.jpg"
+        ],
+        "sourceRevision": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "targeted_existing_v42",
+        "action": "B context not exact; preserve A and subtitle anchors; no repeated film discovery",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "production": "The Riot Club",
+      "title": "Daylight handshake beside convertible with Bridge of Sighs behind",
+      "before": {
+        "videoStatus": "in_progress",
+        "approval": "approved",
+        "A": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "B": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg"
+        ],
+        "sourceRevision": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "targeted_existing_v42",
+        "action": "Final-cut inclusion unresolved; preserve approved photographic opportunity",
+        "phase3Authorized": false
+      }
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "production": "King Ralph",
+      "title": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "before": {
+        "videoStatus": "in_progress",
+        "approval": "approved_by_scope_authorization",
+        "A": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "B": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg"
+        ],
+        "sourceRevision": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+        "videoRevision": null
+      },
+      "after": {
+        "decision": "targeted_existing_v42",
+        "action": "Exact A/B geometry and direct A access unresolved; preserve A02 and time anchors",
+        "phase3Authorized": false
+      }
+    }
+  ],
+  "recovery": {
+    "kingsman": {
+      "A": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+      "B": "https://live.staticflickr.com/7653/16778040071_4a703bd87a.jpg",
+      "status": "historical code URLs recovered; image identity not independently confirmed"
+    },
+    "you": {
+      "A": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+      "status": "historical scene-approved reference, exact image identity pending"
+    },
+    "museum": {
+      "source": "research/cinema/integrity-v2.1/d3-3.json",
+      "status": "five B candidates and two still/BTS references already recorded; no new approvals"
+    },
+    "legacyNoTimeToDie": {
+      "A": "https://i.guim.co.uk/img/media/7ec3b8847b6c93f7453acc45f774f8d1b3da81be/0_0_6117_4078/master/6117.jpg?crop=none&dpr=1&s=none&width=375",
+      "B": "https://r.profitroom.pl/thereemhotel/images/attractions/1731934220.rsz_royal_albert_hall.jpg",
+      "status": "approved legacy premiere absent from 34 main cards, present in legacy code; reconcile separately; exact photo 03 identity unresolved"
+    }
+  },
+  "contextIds": [
+    "CIN-D03-V4-BB-01",
+    "CIN-D03-V4-BB-03",
+    "CIN-D04-V4-OX-02"
+  ],
+  "excluded": [
+    "Bend It Like Beckham",
+    "Park Plaza London Park Royal rejected references"
+  ],
+  "sources": [
+    "research/cinema/master.json",
+    "research/cinema/correction-01.json",
+    "research/cinema/points/D02/lhr.json",
+    "research/cinema/points/D02/hi-west.json",
+    "research/cinema/points/D03/d3-0.json",
+    "research/cinema/points/D03/d3-1.json",
+    "research/cinema/points/D03/d3-2.json",
+    "research/cinema/points/D03/d3-3.json",
+    "research/cinema/integrity-v2.1/d3-3.json",
+    "research/cinema/selection-v3.1/D02.json",
+    "research/cinema/selection-v3.1/D03-closure-v3.2.json",
+    "research/cinema/selection-v3.1/D03-lote-01.json",
+    "research/cinema/selection-v3.1/D03-lote-02.json",
+    "research/cinema/selection-v3.1/D03-lote-03.json",
+    "research/cinema/selection-v3.1/D03-lote-04.json",
+    "research/cinema/video/index.json",
+    "research/cinema/v4/recovery/"
+  ],
+  "limitations": [
+    "Static code and historical documentary review, not live browser rendering or independent visual playback.",
+    "15 indexed audiovisual scene statuses match portal; London 8 revision pairs and Day04 new 3 master revisions match. Oxford 4 cards lack explicit revision metadata in portal.",
+    "Historical chat visual identities not independently recovered; no new web research or reference approval.",
+    "Title-level V3 selections are not scene-level approvals; absent title candidates do not automatically expand scope.",
+    "Phase 3 onward not authorized or executed."
+  ],
+  "portalChanged": false,
+  "masterChanged": false,
+  "videoChanged": false
+}
