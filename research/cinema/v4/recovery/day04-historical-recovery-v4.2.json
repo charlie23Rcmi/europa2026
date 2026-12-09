@@ -1,0 +1,194 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "scope": "director authorized historical recovery Day 04",
+  "status": "partial_documented",
+  "existingOxfordScenesUnchanged": true,
+  "records": [
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "pointId": "extra-d4-pdf-1",
+      "production": "The Riot Club",
+      "year": 2014,
+      "sceneDescription": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.imcdb.org/i777793.jpg",
+        "source": "https://www.imcdb.org/v777793.html",
+        "opened": true
+      },
+      "contextFilmStills": [
+        {
+          "id": "A02",
+          "url": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+          "source": "https://fjernleje.filmstriben.dk/film/9000003030/the-riot-club",
+          "status": "previously presented promotional reference; not reverified"
+        }
+      ],
+      "realPhotos": [],
+      "location": "Broad Street, Oxford",
+      "filmCameraCoordinates": null,
+      "subjectCoordinates": null,
+      "distanceMeters": null,
+      "accessStatus": "street exterior; exact safe pose and visit access pending",
+      "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Broad+Street+Oxford",
+      "userApproval": {
+        "status": "approved",
+        "scope": "opportunity and presented A images"
+      },
+      "technicalCertification": "pending",
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://www.imcdb.org/i777793.jpg",
+        "narrativeContext": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+        "keywords": [
+          "The Riot Club 2014 Aston Martin DB9 Broad Street night drive",
+          "The Riot Club Toby car keys charity shop"
+        ],
+        "filmTime": null
+      },
+      "sourceUrls": [
+        "https://www.movie-locations.com/movies/r/Riot-Club.php",
+        "https://www.imdb.com/title/tt2717860/locations/",
+        "https://www.imcdb.org/v777793.html"
+      ],
+      "limitations": [
+        "B equivalent and camera coordinates unresolved; no exact A/B pair"
+      ],
+      "status": "approved_opportunity_incomplete"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "pointId": "d4-1",
+      "production": "The Riot Club",
+      "year": 2014,
+      "sceneDescription": "Daylight handshake beside convertible with Bridge of Sighs behind",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "source": "https://moviefail.com/the-riot-club/",
+        "opened": true,
+        "type": "film-related image; final-cut inclusion pending"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+          "cameraCoordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "match": "partial",
+          "license": "CC BY 2.0 per prior record"
+        }
+      ],
+      "filmCameraCoordinates": null,
+      "subjectCoordinates": null,
+      "distanceMeters": null,
+      "subjectPose": "Handshake on safe pedestrian area with bridge behind",
+      "mapsCameraUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+      "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+      "accessStatus": "street exterior; verify pedestrian access",
+      "userApproval": {
+        "status": "approved",
+        "scope": "presented opportunity and references"
+      },
+      "technicalCertification": "pending",
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "narrativeContext": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+        "keywords": [
+          "The Riot Club Bridge of Sighs handshake convertible",
+          "The Riot Club Oxford daylight car scene"
+        ],
+        "filmTime": null
+      },
+      "limitations": [
+        "Exact camera geometry and final-cut inclusion pending"
+      ],
+      "status": "approved_opportunity_partial"
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "pointId": "d4-5",
+      "production": "King Ralph",
+      "year": 1991,
+      "sceneDescription": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "source": "https://moviemaps.org/images/1sp9",
+        "opened": true
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "cameraCoordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "bearing": 135,
+          "match": "partial",
+          "opened": false
+        },
+        {
+          "id": "B04",
+          "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+          "source": "https://www.geograph.org.uk/photo/4725388",
+          "opened": true,
+          "match": "reverse perspective, contextual only",
+          "cameraGrid": "SU 9674 7703",
+          "bearing": 180,
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "filmCameraCoordinates": null,
+      "subjectCoordinates": null,
+      "distanceMeters": null,
+      "accessStatus": "exterior street; use pavement",
+      "mapsCameraUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+      "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071&heading=135",
+      "userApproval": {
+        "status": "pending"
+      },
+      "technicalCertification": "pending",
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "keywords": [
+          "King Ralph 1991 Windsor Castle royal motorcade",
+          "King Ralph Windsor Castle police motorcycles"
+        ],
+        "filmTime": null
+      },
+      "limitations": [
+        "MovieMaps location address inconsistent; exact A/B not certified",
+        "B01 direct URL could not be reopened today",
+        "B04 reverse viewpoint"
+      ],
+      "status": "candidate_pending_review"
+    }
+  ],
+  "relationshipDecision": "RC-02 night abandonment and RC-03 daylight handshake distinct photo experiences; exact sequence relationship not verified",
+  "reserve": [
+    {
+      "production": "The Critic",
+      "status": "reserve_low_photo_value",
+      "reason": "Interior theatre access and A/B unresolved"
+    },
+    {
+      "id": "RC-01",
+      "production": "The Riot Club",
+      "status": "pending",
+      "reason": "No direct A frame"
+    }
+  ],
+  "indexPolicy": "Existing 15-scene recovery denominator unchanged pending coordinator assignment; do not publish or substitute URLs; no video records modified"
+}
