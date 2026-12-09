@@ -1,0 +1,93 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P01-V4-01",
+  "day": 3,
+  "pointId": "d3-0",
+  "production": "Kingsman: The Secret Service",
+  "year": 2014,
+  "seasonEpisode": null,
+  "sceneDescription": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+  "location": "11 Stanhope Mews South, London SW7",
+  "sourceUrls": [
+    "https://movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+    "https://movieloci.com/3287-Kingsman-The-Secret-Service"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/42495-Harry-s-home@thumb.webp",
+    "source": "https://movieloci.com/3287-Kingsman-The-Secret-Service",
+    "verification": "observed_current_review",
+    "role": "context_only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/1500155677-3624@thumb.webp",
+      "source": "https://movieloci.com/3287-Kingsman-The-Secret-Service",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "observed_current_review"
+    }
+  ],
+  "geometry": {
+    "filmingLocationAddress": "11 Stanhope Mews South, London SW7",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": null,
+    "framing": null,
+    "subjectPose": null,
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "pending current access verification; exterior only if publicly accessible",
+    "accuracyStatus": "pending"
+  },
+  "locationReferenceCoordinates": [
+    51.49323,
+    -0.18084
+  ],
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "pending current access verification; exterior only if publicly accessible",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "context_or_hold_pending_reconciliation",
+  "relatedParentScene": null,
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/42495-Harry-s-home@thumb.webp",
+    "characters": [],
+    "narrativeContext": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+    "keywords": [
+      "Kingsman: The Secret Service 11 Stanhope Mews South, London SW7 Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa."
+    ],
+    "reportedTime": "01:03:27",
+    "accuracy": "reported_or_estimated_not_verified",
+    "limitations": "Both new images observed; architecture-only establishing shot, not actor frame. MovieLoci address 3 conflicts with historical 11; do not replace approved historical images or assert exact door. Hold independent clip assignment pending actor frame or director exception."
+  },
+  "limitations": [
+    "Both new images observed; architecture-only establishing shot, not actor frame. MovieLoci address 3 conflicts with historical 11; do not replace approved historical images or assert exact door. Hold independent clip assignment pending actor frame or director exception.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-P01-V4-01",
+    "originalFilmStillUrl": null,
+    "originalRealPhotoUrl": null,
+    "originalStatus": "historical_reference_preserved"
+  }
+}
