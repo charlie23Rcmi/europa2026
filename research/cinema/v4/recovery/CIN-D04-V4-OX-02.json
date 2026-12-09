@@ -23,12 +23,12 @@
   "realPhotos": [
     {
       "id": "B01",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Oxford_view.jpg/500px-Oxford_view.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Oxford_view.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Oxford_view.jpg",
       "author": "Erikwkolstad (attributed by Commons)",
       "license": "Public domain per Commons",
       "cameraCoordinates": null,
-      "opened": true,
+      "opened": false,
       "match": "partial_non_equivalent"
     }
   ],
@@ -45,7 +45,8 @@
   "limitations": [
     "007 Travelers specific page access challenged; travel story confirms Brasenose visible, not camera location",
     "B is elevated but tighter and different perspective; no exact camera GPS",
-    "No character to pose; cupola closed"
+    "No character to pose; cupola closed",
+    "Source page verified; image file not independently opened in current review."
   ],
   "userApproval": {
     "status": "pending"
@@ -61,5 +62,19 @@
     "videoStatus": "pending Alfred Cine Videos",
     "replicationNote": "007 Travelers specific page access challenged; travel story confirms Brasenose visible, not camera location; B is elevated but tighter and different perspective; no exact camera GPS; No character to pose; cupola closed",
     "portalStatus": "not approved for integration"
+  },
+  "videoSearchHints": {
+    "characters": [],
+    "narrativeContext": "Elevated Oxford establishing shot immediately before OX-01 (DB5). No actors in A01, visually inspected. Search both captures in same sequence.",
+    "keywords": [
+      "Tomorrow Never Dies Oxford establishing shot Danish lesson",
+      "Tomorrow Never Dies Radcliffe Camera Oxford DB5"
+    ],
+    "filmTimeStatus": "pending",
+    "dialogue": null,
+    "frameId": "A01",
+    "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+    "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
   }
 }
