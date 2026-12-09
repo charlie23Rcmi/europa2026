@@ -42,7 +42,9 @@
     "https://www.007travelers.com/007-travel-stories/london-uk-2010/",
     "https://extstreet.com/Die_Another_Day.html",
     "https://bondlocations.com/2023/03/11/die-another-day-secret-entrance-to-mi6-base/",
-    "https://clip.cafe/die-another-day-2002/never-thought-id-find-myself-here/"
+    "https://clip.cafe/die-another-day-2002/never-thought-id-find-myself-here/",
+    "https://www.youtube.com/watch?v=eBEsMQ6N7wc",
+    "https://jamesbondlocations.wordpress.com/2013/05/01/an-abandoned-station-vauxhall-cross/"
   ],
   "directorApproval": {
     "status": "pending",
@@ -64,7 +66,8 @@
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
     "No streaming fallback and no inherited navigation permission.",
-    "No sufficiently supported exterior clip candidate; search remains open."
+    "No sufficiently supported exterior clip candidate; search remains open.",
+    "Fictional Tube Stations video is contextual analysis, not established theatrical exterior; retained as research reference only."
   ],
   "coordinatorHandoff": {
     "status": "in_progress",
@@ -126,6 +129,13 @@
         "focus": "Dialogue, alternative sources and reported timestamps",
         "timeReferences": 1,
         "exact": 0
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Fictional Tube Stations video is contextual analysis, not established theatrical exterior; retained as research reference only."
       }
     ]
   }
