@@ -1,0 +1,93 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-SP-01",
+  "day": 3,
+  "pointId": "opt-3-6",
+  "production": "Mission: Impossible — Fallout",
+  "year": 2018,
+  "seasonEpisode": null,
+  "sceneDescription": "Ethan Hunt turns while escaping pursuers in alley",
+  "location": "Canon Alley, St Paul's Cathedral, London",
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+    "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+    "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+    "verification": "historical_record_not_reopened",
+    "role": "primary_candidate"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
+      "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "itineraryPointId": "opt-3-6",
+    "filmingLocationAddress": "Canon Alley, St Paul's Cathedral, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": "From pedestrian alley toward cathedral, facing subject",
+    "framing": "Horizontal medium shot",
+    "subjectPose": "Body turned slightly, looking toward photographer; cathedral behind",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Canon%20Alley%2C%20St%20Paul's%20Cathedral%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "pedestrian thoroughfare according to source; current access unverified",
+    "accuracyStatus": "approximate"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "pedestrian thoroughfare according to source; current access unverified",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "video_search_ready_partial",
+  "relatedParentScene": null,
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+    "characters": [
+      "Ethan Hunt"
+    ],
+    "narrativeContext": "Ethan Hunt turns while escaping pursuers in alley",
+    "keywords": [
+      "Mission: Impossible — Fallout Canon Alley, St Paul's Cathedral, London Ethan Hunt turns while escaping pursuers in alley"
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified."
+  },
+  "limitations": [
+    "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-SP-01",
+    "originalFilmStillUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+    "originalRealPhotoUrl": null,
+    "originalStatus": "preselected_not_user_approved"
+  }
+}
