@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-P01-V4-01",
+  "day": 3,
+  "pointId": "d3-0",
+  "production": "Kingsman: The Secret Service",
+  "year": 2014,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.order05.json",
+    "blobSha": "269b24627bf8a20603f1fd9400fe3c64e19f3874",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Exterior de casa de Harry Hart",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://movieloci.com/3287-Kingsman-The-Secret-Service",
+    "https://clip.cafe/kingsman-the-secret-service-2014/",
+    "https://www.subtitlecat.com/subs/302/Kingsman.The.Secret.Service.2014.UNCUT.720p.BluRay.H264.AAC-RARBG.html"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+    "Updated order05 sidecar is primary; original master historical support only. No exterior clip verified.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+    "narrativeContext": "Exterior de casa de Harry Hart",
+    "keywords": [
+      "Kingsman: The Secret Service Exterior de casa de Harry Hart 11 Stanhope Mews South, London SW7"
+    ],
+    "reportedTime": null,
+    "limitations": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+    "visualElements": "night exterior of mews, Eggsy visit after failed test",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Updated order05 sidecar is primary; original master historical support only. No exterior clip verified."
+      }
+    ],
+    "researchExcluded": [
+      {
+        "url": "https://clip.cafe/kingsman-the-secret-service-2014/eggsy-there-is-no-such-thing-as-honor-amongst-thieves/",
+        "reason": "Dialogue does not establish target exterior"
+      }
+    ],
+    "historicalSupport": {
+      "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.json",
+      "blobSha": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+      "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+    }
+  }
+}
