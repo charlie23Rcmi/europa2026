@@ -26,8 +26,8 @@
     {
       "sceneId": "CIN-D04-V4-BS-03",
       "path": "research/cinema/video/CIN-D04-V4-BS-03.json",
-      "revision": "ed7baeb6d297452f94ee9f5c7d4bda5da4fe7056",
-      "commitSha": "55ea16042ed3a034654697ecebb586e1dd15d610",
+      "revision": "5d291d6abca313a55f857b891146040c82836171",
+      "commitSha": "660b9512bcf0f9381555a307a08727f434c2cb5e",
       "researchStatus": "in_progress",
       "directorApproval": "rejected",
       "matchStatus": "pending",
