@@ -108,6 +108,50 @@
       "limitations": [
         "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
       ]
+    },
+    {
+      "videoId": "V03",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=ufSlBNGJkek",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=ufSlBNGJkek",
+          "finding": "Indexed description identifies Graves parachuting into Buckingham Palace; ground frame and rights unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Indexed metadata only"
+        ]
+      },
+      "limitations": [
+        "No playback, frame match or rights verification; no portal integration."
+      ]
     }
   ],
   "filmTimeReferences": [
@@ -136,7 +180,8 @@
     "https://bondlocations.com/2023/03/05/die-another-day-locations-gallery/",
     "https://www.jamesbondlocations.co.uk/location/buckingham-palace-james-bond/",
     "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
-    "https://www.youtube.com/watch?v=Z3O3KKQGmnI"
+    "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+    "https://www.youtube.com/watch?v=ufSlBNGJkek"
   ],
   "directorApproval": {
     "status": "pending",
@@ -157,14 +202,16 @@
     "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only.",
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
-    "No streaming fallback and no inherited navigation permission."
+    "No streaming fallback and no inherited navigation permission.",
+    "New candidate covers arrival by description; ground frame must be checked separately."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
     "primaryVideoId": "V01",
     "displayOrder": [
       "V01",
-      "V02"
+      "V02",
+      "V03"
     ],
     "linkOnly": true,
     "limitations": [
@@ -192,7 +239,8 @@
     "integrationVersion": "4.2",
     "autonomousPreselection": [
       "V01",
-      "V02"
+      "V02",
+      "V03"
     ],
     "relatedContextScenes": [],
     "sharedCandidateWith": [],
@@ -209,6 +257,13 @@
         "focus": "Dialogue and reported timestamps",
         "timeReferences": 2,
         "exact": 0
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "New candidate covers arrival by description; ground frame must be checked separately."
       }
     ]
   }
