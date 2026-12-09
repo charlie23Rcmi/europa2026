@@ -127,7 +127,7 @@
       "clipEndSeconds": null,
       "referenceSecond": 1266,
       "temporalAccuracy": "reported",
-      "matchStatus": "pending",
+      "matchStatus": "partial",
       "frameMatches": [
         {
           "frameId": "A01",
@@ -140,13 +140,17 @@
         {
           "sourceUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
           "finding": "Search index chapter 21:06 identifies Tomorrow Never Dies in Aston Martin all-scenes compilation; playback inaccessible to researcher."
+        },
+        {
+          "source": "director validation, order 02 round 2",
+          "finding": "Director confirms automobile in Oxford; no exact A01 frame offset or OX-02 panorama confirmation supplied."
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "New candidate not yet reviewed",
-        "scope": "V03 only"
+        "status": "approved",
+        "date": "2026-12-08",
+        "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+        "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -193,10 +197,10 @@
     "https://bondscenes.com/cars/aston-martin-db5/"
   ],
   "directorApproval": {
-    "status": "pending",
-    "date": null,
-    "evidence": "V01/V02 rejected; V03 awaiting review",
-    "scope": "active candidate V03"
+    "status": "approved",
+    "date": "2026-12-08",
+    "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+    "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
   },
   "technicalCertification": {
     "visual": "pending",
@@ -211,7 +215,8 @@
     "OX-02 contextual only; no separate record. DB5 and panorama exact video offsets pending. Excluded Clip.Cafe they-frequently-do-with-you because transcript describes BMW briefing despite Danish lesson title; reported 28:34 is not DB5 timing.",
     "No playback or individual frame match certified; access and authorization pending.",
     "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
-    "Round 2: Oxford parked DB5 distinct from moving DB5 at Strand/Somerset House, London; OX-02 context remains unverified."
+    "Round 2: Oxford parked DB5 distinct from moving DB5 at Strand/Somerset House, London; OX-02 context remains unverified.",
+    "V03 approved by director for Oxford automobile; exact A01 frame, OX-02 context, temporal certification and rights still pending."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
@@ -221,7 +226,7 @@
     ],
     "linkOnly": true,
     "limitations": [
-      "Director review only; no public integration until rights confirmed."
+      "Approved for director review; no public integration until provider permission confirmed."
     ]
   },
   "researchStatus": "review_ready_partial",
@@ -276,6 +281,12 @@
       "V01",
       "V02"
     ],
-    "round2": "2026-12-08 directed search; rejected links preserved"
+    "round2": "2026-12-08 directed search; rejected links preserved",
+    "round2DirectorApproval": {
+      "status": "approved",
+      "date": "2026-12-08",
+      "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+      "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
+    }
   }
 }
