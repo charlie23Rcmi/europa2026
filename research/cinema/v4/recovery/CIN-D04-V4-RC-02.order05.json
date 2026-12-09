@@ -1,0 +1,144 @@
+{
+  "sceneId": "CIN-D04-V4-RC-02",
+  "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.json",
+  "masterBlobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+  "videoPath": "research/cinema/video/CIN-D04-V4-RC-02.json",
+  "videoBlobSha": "9400a2fc5995f8d010f2eb8a4526dfc6d2eae297",
+  "production": "The Riot Club",
+  "version": "4.2",
+  "originalA": {
+    "id": "A01",
+    "url": "https://www.imcdb.org/i777793.jpg",
+    "source": "https://www.imcdb.org/v777793.html",
+    "opened": true
+  },
+  "contextA": [
+    {
+      "id": "A02",
+      "url": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+      "source": "https://fjernleje.filmstriben.dk/film/9000003030/the-riot-club",
+      "status": "previously presented promotional reference; not reverified"
+    }
+  ],
+  "originalB": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sheldonian_Theatre_%285649724219%29.jpg/960px-Sheldonian_Theatre_%285649724219%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg",
+      "author": "Tony Hisgett",
+      "license": "CC BY 2.0",
+      "cameraCoordinates": [
+        51.754326,
+        -1.255166
+      ],
+      "opened": true,
+      "match": "context of departure only; not exact abandonment frame"
+    }
+  ],
+  "review": {
+    "date": "2026-12-09",
+    "primaryDirectImageReopened": true,
+    "contextA02Reopened": false,
+    "sourcePagesReopened": true,
+    "BDirectImageReopened": false,
+    "finding": "A01 direct image successfully reopened: night convertible with men exiting, street buildings. IMCDb identifies car and production; no exact camera location established. Existing B source confirms Sheldonian and photographer coordinates, not abandonment perspective.",
+    "sources": [
+      "https://www.imcdb.org/v777793.html",
+      "https://www.imcdb.org/i777793.jpg",
+      "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg"
+    ],
+    "proposal": "Keep opportunity; B contextual only; video candidate not approved; recommend targeted final clip review."
+  },
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 1209.458,
+      "originalValue": "00:20:09.458",
+      "meaning": "Night drive dialogue begins in subtitle sequence; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "seconds": 1237.319,
+      "originalValue": "00:20:37.319",
+      "meaning": "Braking dialogue and tyre sound; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT03",
+      "seconds": 1255.963,
+      "originalValue": "00:20:55.963",
+      "meaning": "Abandonment context dialogue; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT04",
+      "seconds": 1266.682,
+      "originalValue": "00:21:06.682",
+      "meaning": "Charity-related dialogue after abandonment; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    }
+  ],
+  "videoStatus": "review_ready_partial",
+  "approval": {
+    "status": "approved",
+    "scope": "opportunity and presented A images"
+  },
+  "technicalCertification": "pending",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "distanceMeters": null,
+    "photoCameraCoordinates": [
+      [
+        51.754326,
+        -1.255166
+      ]
+    ],
+    "map": "https://www.google.com/maps?q=51.754326,-1.255166",
+    "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754326,-1.255166",
+    "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+  },
+  "status": "individual_v42_partial",
+  "limitations": [
+    "B equivalent and camera coordinates unresolved; no exact A/B pair",
+    "Original A01 could not be reopened in current review; prior approval preserved. Oxfam 17 Broad Street possible narrative anchor, not certified as filmed shop."
+  ],
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.imcdb.org/i777793.jpg",
+    "narrativeContext": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+    "keywords": [
+      "The Riot Club 2014 Aston Martin DB9 Broad Street night drive",
+      "The Riot Club Toby car keys charity shop"
+    ],
+    "filmTime": null,
+    "visualElements": "night convertible abandonment, dialogue anchor 20:55.963",
+    "exactFrameCertification": "pending"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot04-day04-v4.2.json",
+    "blobSha": "46e01656561ac8ece844a2b0c4334457e1013444"
+  },
+  "order": "05",
+  "assignmentDisposition": "existing_video_targeted_review",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending",
+  "masterPreserved": true,
+  "parentMaster": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.json",
+    "blobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db"
+  }
+}
