@@ -131,7 +131,35 @@
       ]
     }
   ],
-  "filmTimeReferences": [],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT-R2-1",
+      "seconds": 1305.721,
+      "originalValue": "00:21:45.721",
+      "meaning": "Academic announcement anchor; not verified A02 time",
+      "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+      "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT-R2-2",
+      "seconds": 1312.728,
+      "originalValue": "00:21:52.728",
+      "meaning": "Conversation about professorship; not verified A02 time",
+      "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+      "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT-R2-3",
+      "seconds": 1323.738,
+      "originalValue": "00:22:03.738",
+      "meaning": "End of dialogue before cut; not verified A02 time",
+      "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+      "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+      "accuracy": "reported"
+    }
+  ],
   "sourceUrls": [
     "https://moviemaps.org/locations/tb",
     "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
@@ -142,7 +170,10 @@
     "https://clip.cafe/x-men-first-class-2011/who-what-are-you/",
     "https://www.youtube.com/watch?v=s6vxYQRPH54",
     "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
-    "https://clip.cafe/termsandconditions"
+    "https://clip.cafe/termsandconditions",
+    "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+    "https://moviemaps.org/images/1rvb",
+    "https://movie-locations.com/movies/x/X-Men-First-Class.php"
   ],
   "directorApproval": {
     "status": "rejected",
@@ -162,7 +193,8 @@
   "limitations": [
     "Film-location source corroborates Sheldonian exterior and Moira following Xavier. Dialogue corroborated by subtitles but no timestamp visible. Later Moira/Xavier dialogue clip excluded as different sequence.",
     "No playback or individual frame match certified; access and authorization pending.",
-    "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
+    "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+    "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded."
   ],
   "coordinatorHandoff": {
     "status": "in_progress",
@@ -200,6 +232,7 @@
     "rejectedVideoIds": [
       "V01",
       "V02"
-    ]
+    ],
+    "round2": "2026-12-08 directed search; rejected links preserved"
   }
 }
