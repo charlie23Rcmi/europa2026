@@ -83,7 +83,9 @@
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://moviemaps.org/movies/3m3",
     "https://www.youtube.com/watch?v=TN7YX9h6QxI",
-    "https://www.youtube.com/watch?v=qS5ABPLQq2Y"
+    "https://www.youtube.com/watch?v=qS5ABPLQq2Y",
+    "https://www.extstreet.com/Mission_Impossible_-_Fallout.html",
+    "https://www.visitbritain.com/en/things-to-do/visit-mission-impossible-filming-locations"
   ],
   "directorApproval": {
     "status": "pending",
@@ -104,7 +106,8 @@
     "Historical entrance frame preserved; B oblique, exact door unverified. Distinct pose from SP-01; shared clip possible.",
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
-    "No streaming fallback and no inherited navigation permission."
+    "No streaming fallback and no inherited navigation permission.",
+    "Ext.Street 1:32:13 independently reopened; MovieMaps corroborates cathedral entrance; no new clip."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
@@ -162,6 +165,13 @@
         "focus": "Dialogue, alternative sources and reported timestamps",
         "timeReferences": 1,
         "exact": 0
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Ext.Street 1:32:13 independently reopened; MovieMaps corroborates cathedral entrance; no new clip."
       }
     ]
   }
