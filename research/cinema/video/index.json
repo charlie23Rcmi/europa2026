@@ -1,7 +1,7 @@
 {
   "schemaVersion": "4.1",
   "updatedAt": "2026-12-08",
-  "assignedUniqueScenes": 16,
+  "assignedUniqueScenes": 15,
   "records": [
     {
       "sceneId": "CIN-D04-V4-BS-01",
@@ -12,40 +12,73 @@
       "directorApproval": "approved",
       "matchStatus": "partial",
       "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-02",
+      "path": "research/cinema/video/CIN-D04-V4-BS-02.json",
+      "revision": "0d39a5decf8d8bccba7c388a4cdbc469366d4f02",
+      "commitSha": "d6c25c138718b562fe8e125f141cbbe8a691dceb",
+      "researchStatus": "review_ready_partial",
+      "directorApproval": "pending",
+      "matchStatus": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-03",
+      "path": "research/cinema/video/CIN-D04-V4-BS-03.json",
+      "revision": "a87b6c3aec2f58af0bb7cafe309d4c5edfb26da1",
+      "commitSha": "1555c654bdc3b5790a95a1755b6ab8c7f6311aa6",
+      "researchStatus": "review_ready_partial",
+      "directorApproval": "pending",
+      "matchStatus": "partial",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-OX-01",
+      "path": "research/cinema/video/CIN-D04-V4-OX-01.json",
+      "revision": "4b7f9ccabb10de057cc25c00afb1f45cd54ebaf1",
+      "commitSha": "a0187401ce17a25a5a043c69a8407ae7dd4bd696",
+      "researchStatus": "review_ready_partial",
+      "directorApproval": "pending",
+      "matchStatus": "partial",
+      "technicalCertification": "pending"
     }
   ],
   "counts": {
-    "documented": 1,
-    "undocumented": 15,
-    "reviewReady": 1,
+    "documented": 4,
+    "undocumented": 11,
+    "reviewReady": 4,
     "closed": 0,
     "approval": {
       "approved": 1,
       "rejected": 0,
-      "pending": 0
+      "pending": 3
     },
     "match": {
       "exact": 0,
-      "partial": 1,
+      "partial": 3,
       "alternative": 0,
       "not_located": 0,
-      "pending": 0
+      "pending": 1
     },
     "certification": {
       "verified": 0,
       "partial": 0,
-      "pending": 1,
+      "pending": 4,
       "failed": 0,
       "not_applicable": 0
     },
-    "videos": 3,
+    "videos": 9,
     "videoAuthorization": {
       "verified_authorized": 0,
       "verified_unauthorized": 0,
-      "unknown": 3
+      "unknown": 9
     }
   },
-  "coveragePercent": 6.25,
+  "coveragePercent": 26.666666666666668,
   "certifiedPercent": 0,
-  "notes": "Denominator 16 unique assigned scenes; four enrichments not additional scenes. No automatic continuation."
+  "notes": "OX-02 confirmed in original batch-001; director removed independent opportunity, retained as OX-01 context. 15 assigned unique scenes; BS-01 preserved. No automatic continuation.",
+  "excludedSceneIds": [
+    "CIN-D04-V4-OX-02"
+  ]
 }
