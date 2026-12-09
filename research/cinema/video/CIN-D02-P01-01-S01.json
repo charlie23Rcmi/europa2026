@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D02-P01-01-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Die Another Day",
+  "year": 2002,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D02-P01-01-S01.json",
+    "blobSha": "ff88f11832a799f22eb82426835a6c2d33eda457",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Martini de Bond",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D02-P01-01-S01-A",
+      "role": "primary",
+      "sourceUrl": null
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": 7,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "CIN-D02-P01-01-S01-A",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+          "finding": "Dialogue matches drink delivery; indexed duration, no playback."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director authorized research, not individual video approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame comparison."
+        ]
+      },
+      "limitations": [
+        "Indexed metadata only; playback and rights not verified."
+      ]
+    }
+  ],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+    "https://clip.cafe/die-another-day-2002/your-drink-sir/"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Hangar restringido; recreación alternativa durante vuelo, no lugar original.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+    "Behind-the-scenes source confirms BA first-class cabin; not a theatrical still. Other ice martini clip excluded as different context.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-01-S01-A",
+    "frameUrl": null,
+    "characters": [],
+    "narrativeContext": "Martini de Bond",
+    "keywords": [
+      "Die Another Day Martini de Bond Cabina Boeing 747 de British Airways, hangar Heathrow"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+    "limitations": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+    "visualElements": "Bond asks for a drink, first-class cabin",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "Behind-the-scenes source confirms BA first-class cabin; not a theatrical still. Other ice martini clip excluded as different context."
+      }
+    ],
+    "researchExcluded": [
+      {
+        "url": "https://clip.cafe/die-another-day-2002/vodka-martini-plenty-of-ice-you-can-spare-it/",
+        "reason": "Different context; not selected"
+      }
+    ]
+  }
+}
