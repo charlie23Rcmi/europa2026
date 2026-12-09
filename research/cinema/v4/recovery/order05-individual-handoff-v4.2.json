@@ -1,0 +1,278 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "individual_documentation_complete_partial_research_pending_independent_audit",
+  "sourceGate": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "inventory": {
+    "portal": 34,
+    "protected": 12,
+    "reviewed": 22,
+    "individualFiles": 22,
+    "newMasters": 18,
+    "sidecars": 4,
+    "newVideoProposals": 16,
+    "existingVideoContinuationProposals": 2,
+    "held": 3,
+    "event": 1,
+    "exactTechnicalCertificationsAdded": 0
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D02-P01-01-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-01-S01.json",
+      "blobSha": "ff88f11832a799f22eb82426835a6c2d33eda457",
+      "disposition": "ready_limited",
+      "production": "Die Another Day",
+      "description": "Martini de Bond",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-02-S01.json",
+      "blobSha": "862a2b392903b6b4d4e1a534897a768a24e87bfe",
+      "disposition": "ready_limited",
+      "production": "Love Actually",
+      "description": "Reencuentro inicial",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S02",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-02-S02.json",
+      "blobSha": "8ea0625be4ef5b046341d7092173face3ecee075",
+      "disposition": "hold_location_conflict",
+      "production": "Love Actually",
+      "description": "Reencuentros finales",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-03-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-03-S01.json",
+      "blobSha": "f14603ef0f7f562d02d4f9b246095fa524b3b0b5",
+      "disposition": "hold_theatrical_frame",
+      "production": "Edge of Tomorrow",
+      "description": "Torre de control",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-04-S01.json",
+      "blobSha": "f819470c3b126180b8861d8659c562c4b7f66960",
+      "disposition": "ready_limited",
+      "production": "The Counselor",
+      "description": "Escalera mecánica",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S01.json",
+      "blobSha": "b843bb2819e5dddb7443516f56d79e4ed49681f0",
+      "disposition": "ready_limited",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Mostrador de información",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S02",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S02.json",
+      "blobSha": "b8d7c81bce84d40da0cfe6f84961568f88c3782b",
+      "disposition": "ready_limited",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Escaleras mecánicas",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S03",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S03.json",
+      "blobSha": "dab630cc8203197bd6ba5678a6b3dba8e0795d76",
+      "disposition": "ready_limited",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Panorámica aérea",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S04",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S04.json",
+      "blobSha": "afaeaab7740c35b9064ad03ce1ba07f0adb086ac",
+      "disposition": "ready_limited",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Carretera perimetral",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P01-40-S01.json",
+      "blobSha": "4e76b682f011407dc51207c847ed047e974165c0",
+      "disposition": "ready_limited",
+      "production": "Ted Lasso",
+      "description": "Llegada a Londres",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D02-P02-01-S01",
+      "path": "research/cinema/v4/recovery/CIN-D02-P02-01-S01.json",
+      "blobSha": "1b4badd6c4e24f62f8d85219febdd75ab2ba82ec",
+      "disposition": "ready_limited",
+      "production": "The Gentlemen",
+      "description": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P01-V4-01",
+      "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.order05.json",
+      "blobSha": "269b24627bf8a20603f1fd9400fe3c64e19f3874",
+      "disposition": "ready_limited",
+      "production": "Kingsman: The Secret Service",
+      "description": "Exterior de casa de Harry Hart",
+      "originalMaster": {
+        "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.json",
+        "blobSha": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      }
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "path": "research/cinema/v4/recovery/CIN-D03-P01-09-S01.json",
+      "blobSha": "27dfed0fc4d5e1308352f4414b864e8b61e00865",
+      "disposition": "ready_limited",
+      "production": "You",
+      "description": "Joe caminando",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P02-02-E02",
+      "path": "research/cinema/v4/recovery/CIN-D03-P02-02-E02.json",
+      "blobSha": "f2f9fcdb7ad4a0a95af44cdba9d3be989e10c783",
+      "disposition": "event_no_film_video",
+      "production": "Skyfall",
+      "description": "Pose individual durante estreno mundial",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S01",
+      "path": "research/cinema/v4/recovery/CIN-D03-P04-01-S01.json",
+      "blobSha": "b19dbcc5aed64ad6af487df14a71d06f030fe98a",
+      "disposition": "ready_limited",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "description": "Recepción en la embajada",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S02",
+      "path": "research/cinema/v4/recovery/CIN-D03-P04-01-S02.json",
+      "blobSha": "fff192d1842c2fc72cfde8c1955aea6ee6a5f84c",
+      "disposition": "ready_limited",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "description": "Reencuentro con Grace",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "path": "research/cinema/v4/recovery/CIN-D03-P04-02-S01.json",
+      "blobSha": "a88b4a0b313854be542895665d3966fdf84edb0d",
+      "disposition": "ready_limited",
+      "production": "Eternals",
+      "description": "Sersi y la estatua de Darwin",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "path": "research/cinema/v4/recovery/CIN-D03-P04-03-S01.json",
+      "blobSha": "3c5b2b6570165a8b43de4a1ae14ca5c1766afc23",
+      "disposition": "ready_limited",
+      "production": "The Mummy",
+      "description": "Galería de minerales",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D03-P04-05-S01",
+      "path": "research/cinema/v4/recovery/CIN-D03-P04-05-S01.json",
+      "blobSha": "b7f260d1e92a7f1c5358dbb3bc44550d0e02c73d",
+      "disposition": "ready_limited",
+      "production": "Paddington",
+      "description": "Bajo los arcos de Hintze Hall",
+      "originalMaster": null
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.order05.json",
+      "blobSha": "a5734808378c3f4e7b3f94548c4216c9bebc3f6b",
+      "disposition": "existing_video_targeted_review",
+      "production": "The Riot Club",
+      "description": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+      "originalMaster": {
+        "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.json",
+        "blobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db"
+      }
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.order05.json",
+      "blobSha": "0c6720bcd46dcb9427429239653a3fd4e311b110",
+      "disposition": "hold_final_cut",
+      "production": "The Riot Club",
+      "description": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+      "originalMaster": {
+        "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.json",
+        "blobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc"
+      }
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.order05.json",
+      "blobSha": "159902b45bccf0b43b6beffb01a4cf322f3cb7d6",
+      "disposition": "existing_video_targeted_review",
+      "production": "King Ralph",
+      "description": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+      "originalMaster": {
+        "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+        "blobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e"
+      }
+    }
+  ],
+  "deduplication": {
+    "contextsExcludedFromIndependentCount": [
+      "CIN-D03-V4-BB-01",
+      "CIN-D03-V4-BB-03",
+      "CIN-D04-V4-OX-02"
+    ],
+    "sharedVideoDisplayOnce": [
+      "CIN-D03-V4-SP-01",
+      "CIN-D03-V4-SP-02"
+    ],
+    "historicalApprovalsPreserved": true,
+    "visualSimilarityAudit": "not exhaustive; exact URL duplicates addressed; do not claim pixel-level deduplication"
+  },
+  "blockers": [
+    {
+      "id": "CIN-D02-P01-02-S02",
+      "resolution": "not resolved; conflicting location attributions, preserve historical frame and no new assignment"
+    },
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "resolution": "real Heathrow plates and digital composite corroborated, exact theatrical frame unresolved; retain commemorative exception; no new assignment until coordinator accepts limited VFX identification"
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "resolution": "final-cut inclusion not established; keep photographic approval; request explicit video closure or evidence"
+    }
+  ],
+  "handoff": {
+    "coordinator": "audit before any assignment or portal changes",
+    "video": "16 new limited searches and 2 existing targeted continuations proposed, not assigned; exact file paths and SHA above; for existing video continue original master reference, sidecar supplementary only; Kingsman canonical master and sidecar both need coordinator reconciliation",
+    "noTimeToDie": "legacy approved premiere absent from 34 main cards; separate reconciliation",
+    "noNewNavigationAuthorization": true
+  },
+  "limitations": [
+    "Directory listing verifies 22 individual files and blob SHAs; no full individual read-back completed in this pass.",
+    "Underlying A/B gaps, exact geometry and image rights remain pending; no claim of completed investigation or technical certification.",
+    "Visual similarity audit is not exhaustive; exact duplicate suppressions are proposals only; portal unchanged.",
+    "Earlier batch assertions of visual reopening are inherited from checkpoint records, not independently repeated in this consolidation."
+  ],
+  "portalChanged": false,
+  "existingMastersChanged": false,
+  "videoChanged": false
+}
