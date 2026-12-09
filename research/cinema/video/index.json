@@ -26,8 +26,8 @@
     {
       "sceneId": "CIN-D04-V4-BS-03",
       "path": "research/cinema/video/CIN-D04-V4-BS-03.json",
-      "revision": "51c9b4047b09d9848a9e5662304a4bc96aae3f95",
-      "commitSha": "68d5191be72b592f649fa8b437a85198f220414d",
+      "revision": "64081389c148785a2f70f943535652c0bcebda0d",
+      "commitSha": "cbbf9ca4b373472997f2d5ab5a086354d12ad678",
       "researchStatus": "in_progress",
       "directorApproval": "rejected",
       "matchStatus": "pending",
@@ -36,10 +36,10 @@
     {
       "sceneId": "CIN-D04-V4-OX-01",
       "path": "research/cinema/video/CIN-D04-V4-OX-01.json",
-      "revision": "945be757b74e5f9861c93bf9abc12153460f97e6",
-      "commitSha": "581c104d8adbdc91308670b78d2d2ff40b81c7e2",
-      "researchStatus": "in_progress",
-      "directorApproval": "rejected",
+      "revision": "d336acc8db8cbe6df76cd6b075042177040286ba",
+      "commitSha": "0489718005f762065b9ae016b31c662186a12da7",
+      "researchStatus": "review_ready_partial",
+      "directorApproval": "pending",
       "matchStatus": "pending",
       "technicalCertification": "pending"
     }
@@ -47,12 +47,12 @@
   "counts": {
     "documented": 4,
     "undocumented": 11,
-    "reviewReady": 2,
+    "reviewReady": 3,
     "closed": 0,
     "approval": {
       "approved": 2,
-      "rejected": 2,
-      "pending": 0
+      "rejected": 1,
+      "pending": 1
     },
     "match": {
       "exact": 0,
@@ -68,17 +68,17 @@
       "failed": 0,
       "not_applicable": 0
     },
-    "videos": 9,
+    "videos": 10,
     "videoAuthorization": {
       "verified_authorized": 0,
       "verified_unauthorized": 0,
-      "unknown": 9
+      "unknown": 10
     },
-    "inProgress": 2,
+    "inProgress": 1,
     "videoApproval": {
       "approved": 5,
       "rejected": 4,
-      "pending": 0
+      "pending": 1
     }
   },
   "coveragePercent": 26.666666666666668,
