@@ -1,0 +1,147 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-02-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Love Actually",
+  "year": 2003,
+  "sceneDescription": "Reencuentro inicial",
+  "location": "Terminal 3, llegadas",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-02-S01-A",
+    "url": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+    "source": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+    "verification": "historical_reference_preserved",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-02-S01-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%203%2C%20llegadas%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-02-S01-A",
+    "frameUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+    "characters": [],
+    "narrativeContext": "Reencuentro inicial",
+    "keywords": [
+      "Love Actually Reencuentro inicial Terminal 3, llegadas"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+    "limitations": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+    "visualElements": "opening real passengers greeting, distinguish final montage",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://findthatlocation.com/film-title/love-actually/location/791",
+    "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+    "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+    "https://locationledger.co.uk/guides/love-actually/map/"
+  ],
+  "independentReview": {
+    "finding": "Find That Location and Movie Locations confirm documentary-style airport reunions; terminal-specific frame unverified.",
+    "source": "https://findthatlocation.com/film-title/love-actually/location/791",
+    "visualReopened": false
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "conditional",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-02-S01-A",
+        "directUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+        "sourcePageUrl": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-02-S01-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
