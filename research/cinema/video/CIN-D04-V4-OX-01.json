@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D04-V4-OX-01",
+  "day": 4,
+  "pointId": "extra-d4-pdf-1",
+  "production": "Tomorrow Never Dies",
+  "year": 1997,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-01.json",
+    "blobSha": "66040ec15861ce3412a2c3408fa546a382a10083",
+    "commitSha": "43dbf5788f8d8e2d86479883a8044adc19141703"
+  },
+  "sceneDescription": "Aston Martin DB5 parked in university precinct while Bond studies Danish",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+          "finding": "Indexed title describes Danish lesson; no confirmation of DB5 or Oxford establishing shot; uploader and playback unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director approved master photographs, not these video candidates.",
+        "scope": "video links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame-by-frame verification; source metadata only."
+        ]
+      },
+      "limitations": [
+        "No exact frame or video timestamp confirmed; playback not verified.",
+        "No affirmative provider authorization; no public portal integration."
+      ]
+    },
+    {
+      "videoId": "V02",
+      "role": "complementary",
+      "videoUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": 27,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "reported",
+      "matchStatus": "alternative",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+          "finding": "Page opens, transcript confirms interior dialogue; reported 00:00:00 film timestamp unusable as actual scene time."
+        },
+        {
+          "sourceUrl": "https://clip.cafe/termsandconditions",
+          "finding": "Personal-use terms do not establish title-specific studio authorization."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director approved master photographs, not these video candidates.",
+        "scope": "video links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame-by-frame verification; source metadata only."
+        ]
+      },
+      "limitations": [
+        "No exact frame or video timestamp confirmed; playback not verified.",
+        "No affirmative provider authorization; no public portal integration."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "originalValue": "00:23:52",
+      "seconds": 1432,
+      "meaning": "IMCDb captured-frame position for DB5; exact A01 equivalence and edition unverified",
+      "edition": null,
+      "sourceUrl": "https://www.imcdb.org/v004211.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "originalValue": "00:00:00",
+      "seconds": 0,
+      "meaning": "Clip.Cafe reported timestamp for interior clip; inconsistent with DB5 context, not usable",
+      "edition": null,
+      "sourceUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+      "accuracy": "conflicting"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
+    "https://www.new.ox.ac.uk/planned-closures",
+    "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+    "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+    "https://www.imcdb.org/v004211.html",
+    "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+    "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+    "https://clip.cafe/termsandconditions"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director approved master photographs, not these video candidates.",
+    "scope": "video links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame-by-frame verification; source metadata only."
+    ]
+  },
+  "limitations": [
+    "OX-02 contextual only; no separate record. DB5 and panorama exact video offsets pending. Excluded Clip.Cafe they-frequently-do-with-you because transcript describes BMW briefing despite Danish lesson title; reported 28:34 is not DB5 timing.",
+    "No playback or individual frame match certified; access and authorization pending."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01",
+      "V02"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Director review only; no public portal integration until permission confirmed."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-08",
+  "videoSearchHints": {
+    "characters": [
+      "James Bond (Pierce Brosnan), associated sequence",
+      "Inga Bergstrom (Cecilie Thomsen), associated sequence"
+    ],
+    "narrativeContext": "After Oxford establishing shot OX-02, DB5 parked during Danish lesson. Search same sequence for actors; do not substitute interior for courtyard shot.",
+    "keywords": [
+      "Tomorrow Never Dies Oxford Danish lesson Aston Martin DB5",
+      "Tomorrow Never Dies Inga Bergstrom New College"
+    ],
+    "filmTimeStatus": "pending",
+    "dialogue": null,
+    "frameId": "A01",
+    "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+    "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately.",
+    "contextFrames": [
+      {
+        "sceneId": "CIN-D04-V4-OX-02",
+        "frameId": "A01",
+        "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+        "role": "optional_context"
+      }
+    ]
+  },
+  "extensions": {
+    "relatedContextScenes": [
+      {
+        "sceneId": "CIN-D04-V4-OX-02",
+        "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-02.json",
+        "role": "context_only",
+        "independentVideoRequired": false
+      }
+    ],
+    "contextFrameMatches": [
+      {
+        "sceneId": "CIN-D04-V4-OX-02",
+        "frameId": "A01",
+        "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+        "role": "optional_context",
+        "status": "pending",
+        "videoReferences": []
+      }
+    ],
+    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed."
+  }
+}
