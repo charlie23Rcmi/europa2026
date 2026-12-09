@@ -72,3 +72,8 @@
 - Corrección autorizada por el director: V0.7.54p rechazada íntegramente por incorporar Disney+, Apple TV y Prime Video ajenos a los enlaces aprobados. Restaurado diseño V0.7.54o, fotografías A/B y mapas sin cambios; seis referencias originales conservadas y bloqueadas por autorización pendiente; Sheldonian cerrado sin video, sin alternativas.
 - Implementación: `f54b560dab229ab16cde4da738ed9117c61dc071`. Control de identidad exacta V4.2 del coordinador: `research/cinema/portal-integration-v4.2.json`, commit `25b896649f2392563be0a5bdaa54ca32519e785a`. Adopción formal interinvestigadores pendiente; no se altera contrato V4.1 ni registros originales. Alfred Cine Videos debe registrar rechazo de fallback Disney+ en su expediente.
 - Photo Spots V0.7.54m y Cine histórico V0.7.54l intactos. Sin autorización de autonomía. Validación visual y despliegue pendientes.
+
+## V0.7.54r — 2026-12-08
+- Oxford: seis botones Ver video hacia las URLs originales aprobadas, cotejadas con cuatro expedientes e índice por revisión. Navegación externa exclusivamente, sin incrustar ni alojar. Director autorizó esta modalidad; derechos y reproducción no certificados. Sin sustituciones; Sheldonian conserva cierre sin video.
+- Diseño V0.7.54o/q, fotografías, GPS, expedientes e índices intactos. Photo Spots V0.7.54m y Cine histórico V0.7.54l intactos. Sin autonomía autorizada.
+- Portal `9da88aed74767683b79b435000c25b388bae606d`; excepción de enlace externo registrada en control V4.2. Validación visual y despliegue pendientes.
