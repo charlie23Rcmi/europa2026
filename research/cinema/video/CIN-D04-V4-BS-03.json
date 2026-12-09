@@ -158,6 +158,15 @@
       "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
       "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
       "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT-R3-01",
+      "seconds": 1259,
+      "originalValue": "00:20:59",
+      "meaning": "Movieloci Graduation scene reference at Broad Street; exact A02 frame not established",
+      "edition": null,
+      "sourceUrl": "https://movieloci.com/1845-X-Men-First-Class",
+      "accuracy": "reported"
     }
   ],
   "sourceUrls": [
@@ -173,7 +182,12 @@
     "https://clip.cafe/termsandconditions",
     "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
     "https://moviemaps.org/images/1rvb",
-    "https://movie-locations.com/movies/x/X-Men-First-Class.php"
+    "https://movie-locations.com/movies/x/X-Men-First-Class.php",
+    "https://www.disneyplus.com/es-gt/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+    "https://movieloci.com/1845-X-Men-First-Class",
+    "https://www.20thcenturystudios.com/movies/x-men-first-class",
+    "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x-men-first-class",
+    "https://gizmodo.com/your-first-proper-look-at-young-charles-xavier-and-myst-5654794"
   ],
   "directorApproval": {
     "status": "rejected",
@@ -194,7 +208,8 @@
     "Film-location source corroborates Sheldonian exterior and Moira following Xavier. Dialogue corroborated by subtitles but no timestamp visible. Later Moira/Xavier dialogue clip excluded as different sequence.",
     "No playback or individual frame match certified; access and authorization pending.",
     "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
-    "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded."
+    "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded.",
+    "Round 3: Movieloci reports graduation at 20:59; edition unknown. Suggested 20:50–22:04 search window is not exact A02 timing. Official Disney+ full film listing found; no standalone clip verified. Full film fallback not counted as a scene clip; subscription playback unverified."
   ],
   "coordinatorHandoff": {
     "status": "in_progress",
@@ -233,6 +248,30 @@
       "V01",
       "V02"
     ],
-    "round2": "2026-12-08 directed search; rejected links preserved"
+    "round2": "2026-12-08 directed search; rejected links preserved",
+    "round3": {
+      "date": "2026-12-08",
+      "result": "No new standalone clip found with sufficient evidence; official full-film fallback, not a standalone video candidate.",
+      "officialFullFilmReference": {
+        "url": "https://www.disneyplus.com/es-gt/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+        "provider": "Disney+",
+        "durationSeconds": 7920,
+        "durationAccuracy": "reported",
+        "providerAuthorization": "verified_authorized",
+        "authorizationEvidence": "Official Disney+ Guatemala title listing; authorized streaming service, not permission to embed footage.",
+        "accessStatus": "pending",
+        "accessNote": "Catalog page indexed; subscription and actual playback not verified.",
+        "suggestedSearchStartSeconds": 1250,
+        "suggestedSearchEndSeconds": 1324,
+        "accuracy": "estimated",
+        "directorApproval": "pending",
+        "frameMatch": "pending"
+      },
+      "excludedSearchResults": [
+        "Previously rejected pub clips remain excluded.",
+        "Behind-the-scenes footage cited in Gizmodo (YouTube A4h1YQtVSPw) not accessible in lookup; not theatrical scene.",
+        "Deleted scenes compilations not supported as target theatrical exterior."
+      ]
+    }
   }
 }
