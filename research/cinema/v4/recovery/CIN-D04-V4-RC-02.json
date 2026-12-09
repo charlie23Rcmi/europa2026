@@ -1,0 +1,82 @@
+{
+  "sceneId": "CIN-D04-V4-RC-02",
+  "day": 4,
+  "pointId": "extra-d4-pdf-1",
+  "production": "The Riot Club",
+  "year": 2014,
+  "sceneDescription": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.imcdb.org/i777793.jpg",
+    "source": "https://www.imcdb.org/v777793.html",
+    "opened": true
+  },
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+      "source": "https://fjernleje.filmstriben.dk/film/9000003030/the-riot-club",
+      "status": "previously presented promotional reference; not reverified"
+    }
+  ],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sheldonian_Theatre_%285649724219%29.jpg/960px-Sheldonian_Theatre_%285649724219%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg",
+      "author": "Tony Hisgett",
+      "license": "CC BY 2.0",
+      "cameraCoordinates": [
+        51.754326,
+        -1.255166
+      ],
+      "opened": true,
+      "match": "context of departure only; not exact abandonment frame"
+    }
+  ],
+  "location": "Broad Street, Oxford",
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "distanceMeters": null,
+  "accessStatus": "street exterior; exact safe pose and visit access pending",
+  "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Broad+Street+Oxford",
+  "userApproval": {
+    "status": "approved",
+    "scope": "opportunity and presented A images"
+  },
+  "technicalCertification": "pending",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.imcdb.org/i777793.jpg",
+    "narrativeContext": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+    "keywords": [
+      "The Riot Club 2014 Aston Martin DB9 Broad Street night drive",
+      "The Riot Club Toby car keys charity shop"
+    ],
+    "filmTime": null
+  },
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/r/Riot-Club.php",
+    "https://www.imdb.com/title/tt2717860/locations/",
+    "https://www.imcdb.org/v777793.html",
+    "https://www.oxfam.org.uk/shops/oxfam-shop-oxford/",
+    "https://findthatlocation.com/film-title/the-riot-club/location/647"
+  ],
+  "limitations": [
+    "B equivalent and camera coordinates unresolved; no exact A/B pair",
+    "Original A01 could not be reopened in current review; prior approval preserved. Oxfam 17 Broad Street possible narrative anchor, not certified as filmed shop."
+  ],
+  "status": "video_search_ready_with_limitations",
+  "version": "4.2",
+  "directorAutonomy": {
+    "authorized": true,
+    "date": "2026-12-09",
+    "scope": "Day 04 recovery; no further intermediate approvals"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "mapsCameraUrl": "https://www.google.com/maps?q=51.754326,-1.255166",
+  "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754326,-1.255166"
+}
