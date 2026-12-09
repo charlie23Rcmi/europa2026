@@ -56,10 +56,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Autonomous search only; no individual audiovisual approval.",
-        "scope": "candidate links"
+        "status": "approved",
+        "date": "2026-12-09",
+        "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+        "scope": "V01 link only; no technical certification or navigation authorization implied."
       },
       "technicalCertification": {
         "visual": "pending",
@@ -104,10 +104,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Autonomous search only; no individual audiovisual approval.",
-        "scope": "candidate links"
+        "status": "approved",
+        "date": "2026-12-09",
+        "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+        "scope": "V02 link only; no technical certification or navigation authorization implied."
       },
       "technicalCertification": {
         "visual": "pending",
@@ -152,10 +152,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Autonomous search only; no individual audiovisual approval.",
-        "scope": "candidate links"
+        "status": "approved",
+        "date": "2026-12-09",
+        "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+        "scope": "V03 link only; no technical certification or navigation authorization implied."
       },
       "technicalCertification": {
         "visual": "pending",
@@ -200,10 +200,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Autonomous search only; no individual audiovisual approval.",
-        "scope": "candidate links"
+        "status": "approved",
+        "date": "2026-12-09",
+        "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+        "scope": "V04 link only; no technical certification or navigation authorization implied."
       },
       "technicalCertification": {
         "visual": "pending",
@@ -244,10 +244,10 @@
     "https://www.youtube.com/watch?v=LqALEp2Q46M"
   ],
   "directorApproval": {
-    "status": "pending",
-    "date": null,
-    "evidence": "Autonomous search only; no individual audiovisual approval.",
-    "scope": "candidate links"
+    "status": "approved",
+    "date": "2026-12-09",
+    "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+    "scope": "Audiovisual links only; no exact frame, temporal, provider rights or external navigation authorization implied."
   },
   "technicalCertification": {
     "visual": "pending",
@@ -276,7 +276,8 @@
     ],
     "linkOnly": true,
     "limitations": [
-      "Research review only; no public portal integration or external navigation authorization."
+      "Research review only; no public portal integration or external navigation authorization.",
+      "Director approval of links does not grant external navigation or portal publication permission. Existing Oxford permission not inherited."
     ]
   },
   "researchStatus": "review_ready_partial",
@@ -342,6 +343,17 @@
         "exact": 0,
         "result": "Additional restaurant dialogue indexed, not added as redundant later fragment."
       }
-    ]
+    ],
+    "directorValidation": {
+      "date": "2026-12-09",
+      "approvedVideoIds": [
+        "V01",
+        "V02",
+        "V03",
+        "V04"
+      ],
+      "rejectedVideoIds": [],
+      "observations": "Excelente trabajo"
+    }
   }
 }
