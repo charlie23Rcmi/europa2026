@@ -67,18 +67,19 @@
     "No independent playback or exact frame verification; all clip offsets pending.",
     "No streaming fallback and no inherited navigation permission.",
     "No sufficiently supported exterior clip candidate; search remains open.",
-    "Fictional Tube Stations video is contextual analysis, not established theatrical exterior; retained as research reference only."
+    "Fictional Tube Stations video is contextual analysis, not established theatrical exterior; retained as research reference only.",
+    "Director authorized closure without independent clip on 2026-12-09."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
+    "status": "closed_not_located",
     "primaryVideoId": null,
     "displayOrder": [],
     "linkOnly": true,
     "limitations": [
-      "Research review only; no public portal integration or external navigation authorization."
+      "Director authorized closure without independent clip; contextual research and film time retained; no approved video or portal integration."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "closed_not_located",
   "updatedAt": "2026-12-09",
   "videoSearchHints": {
     "frameId": "A01",
@@ -137,6 +138,12 @@
         "exact": 0,
         "result": "Fictional Tube Stations video is contextual analysis, not established theatrical exterior; retained as research reference only."
       }
-    ]
+    ],
+    "directorClosure": {
+      "status": "authorized",
+      "date": "2026-12-09",
+      "evidence": "WB-01: Cerrar sin video independiente",
+      "scope": "Closure only, not audiovisual approval or certification"
+    }
   }
 }
