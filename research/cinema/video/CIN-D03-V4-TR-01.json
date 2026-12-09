@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-V4-TR-01",
+  "day": 3,
+  "pointId": "d3-11",
+  "production": "Skyfall",
+  "year": 2012,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-V4-TR-01.json",
+    "blobSha": "1b8cfa37d922eeb9072ea4dd57b15c28415490f8",
+    "commitSha": null
+  },
+  "sceneDescription": "Bond meets Q in front of The Fighting Temeraire",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://images.scenefound.com/301f6ce6-53a9-4e3b-a9af-e78006fb0416.jpg"
+    },
+    {
+      "frameId": "A02",
+      "role": "context",
+      "sourceUrl": "https://www.extstreet.com/stills/2199892766030996136.jpg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=LcgG_E9gQJM",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "verified_authorized",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=LcgG_E9gQJM",
+          "finding": "Official James Bond clip meets Q; description misnames National Portrait Gallery; National Gallery independently corroborated."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "verified_authorized",
+        "overall": "pending",
+        "evidence": [
+          "Metadata and textual corroboration only; no playback or frame comparison."
+        ]
+      },
+      "limitations": [
+        "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 2326,
+      "originalValue": "00:38:46",
+      "meaning": "Ext.Street reported frame time",
+      "edition": null,
+      "sourceUrl": "https://www.extstreet.com/Skyfall.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-national-gallery/",
+    "https://www.scenefound.com/locations/movies/skyfall/gallery",
+    "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+    "https://www.extstreet.com/Skyfall.html",
+    "https://www.gamesradar.com/james-bond-meets-q-in-a-new-clip-from-skyfall-watch-now/",
+    "https://www.nationalgallery.org.uk/venue-hire/starring-the-national-gallery",
+    "https://www.youtube.com/watch?v=LcgG_E9gQJM"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous search only; no individual audiovisual approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "Metadata and textual corroboration only; no playback or frame comparison."
+    ]
+  },
+  "limitations": [
+    "Both frames observed; current National Gallery catalogue lists painting in room 40, filming room 34; exact replica with painting uncertain. Interior B not recovered; building location only.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+    "No independent playback or exact frame verification; all clip offsets pending.",
+    "No streaming fallback and no inherited navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research review only; no public portal integration or external navigation authorization."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://images.scenefound.com/301f6ce6-53a9-4e3b-a9af-e78006fb0416.jpg",
+    "characters": [
+      "James Bond",
+      "Q"
+    ],
+    "narrativeContext": "Bond meets Q in front of The Fighting Temeraire",
+    "keywords": [
+      "Skyfall National Gallery, Sackler room, Trafalgar Square, London Bond meets Q in front of The Fighting Temeraire"
+    ],
+    "reportedTime": "00:38:46",
+    "accuracy": "reported_not_verified",
+    "limitations": "Both frames observed; current National Gallery catalogue lists painting in room 40, filming room 34; exact replica with painting uncertain. Interior B not recovered; building location only."
+  },
+  "extensions": {
+    "order": "04",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01"
+    ],
+    "relatedContextScenes": [],
+    "sharedCandidateWith": [],
+    "researchExcluded": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted scene and location search",
+        "candidatesAdded": 1,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Dialogue and reported timestamps",
+        "timeReferences": 1,
+        "exact": 0
+      }
+    ]
+  }
+}
