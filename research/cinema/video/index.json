@@ -173,6 +173,149 @@
           "scenesWithTimeAnchors": 2
         }
       ]
+    },
+    "order04": {
+      "integrationVersion": "4.2",
+      "assignedUniqueScenes": 8,
+      "denominatorStatus": "separate pending coordinator reconciliation; overlaps historical denominator",
+      "records": [
+        {
+          "sceneId": "CIN-D03-P03-01-S01",
+          "path": "research/cinema/video/CIN-D03-P03-01-S01.json",
+          "revision": "2d47558707afd21288dd0fa6a3382b3b34c73efb",
+          "commitSha": "0e4becbd37cbef0dbdcdb03b4164258fa410fda8",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "partial",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-WB-01",
+          "path": "research/cinema/video/CIN-D03-V4-WB-01.json",
+          "revision": "d1c98a06ef177faa6ef8918beb32584a2386f72d",
+          "commitSha": "dc49f7ad57548c977f0045e883b716deab442f7d",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-BB-02",
+          "path": "research/cinema/video/CIN-D03-V4-BB-02.json",
+          "revision": "35fd2ec213958bbeec43a57d890dca030514501a",
+          "commitSha": "940cd51aa8942b619db0a51bac45b6448208dc7e",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-SP-01",
+          "path": "research/cinema/video/CIN-D03-V4-SP-01.json",
+          "revision": "ded8c49705157024fc010da5fc50a1866ecb7777",
+          "commitSha": "f6b48442e483b13e08bb96276ed3322c883ecbf9",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-SP-02",
+          "path": "research/cinema/video/CIN-D03-V4-SP-02.json",
+          "revision": "4829ab24f70b730caa8143e6220590409fe0deee",
+          "commitSha": "b3025ecb14f325e9899a07af80765855c1d4ad45",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-PIC-01",
+          "path": "research/cinema/video/CIN-D03-V4-PIC-01.json",
+          "revision": "baec0af477d4af15f0386dca0f7c13b506652a03",
+          "commitSha": "229f05c4629d5877dff17d9c794ff15a1bf5e0f5",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "partial",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-TR-01",
+          "path": "research/cinema/video/CIN-D03-V4-TR-01.json",
+          "revision": "831b0de319a6ac13f56f24092409c2fb3c53c1c0",
+          "commitSha": "21d12f823ffa20dab9395fb8e4b48574d871a7b0",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "partial",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D03-V4-BP-01",
+          "path": "research/cinema/video/CIN-D03-V4-BP-01.json",
+          "revision": "c74b4dbc8320530a97d4985a544b5d0cb480d12b",
+          "commitSha": "194d512ba41ebd96973975a2897c515b4e240609",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "partial",
+          "technicalCertification": "pending"
+        }
+      ],
+      "contextSceneIds": [
+        "CIN-D03-V4-BB-01",
+        "CIN-D03-V4-BB-03"
+      ],
+      "outsideScope": [
+        "CIN-D03-P01-V4-01"
+      ],
+      "counts": {
+        "documented": 8,
+        "reviewReady": 7,
+        "inProgress": 1,
+        "closed": 0,
+        "approval": {
+          "approved": 0,
+          "rejected": 0,
+          "pending": 8
+        },
+        "match": {
+          "exact": 0,
+          "partial": 4,
+          "alternative": 0,
+          "not_located": 0,
+          "pending": 4
+        },
+        "certification": {
+          "verified": 0,
+          "partial": 0,
+          "pending": 8,
+          "failed": 0,
+          "not_applicable": 0
+        },
+        "videos": 9,
+        "uniqueVideoUrls": 8,
+        "autonomousPreselected": 9,
+        "videoAuthorization": {
+          "verified_authorized": 2,
+          "verified_unauthorized": 0,
+          "unknown": 7
+        },
+        "researchExcluded": 8
+      },
+      "coveragePercent": 100,
+      "rounds": [
+        {
+          "round": 1,
+          "scenes": 8,
+          "candidatesAdded": 9,
+          "exact": 0
+        },
+        {
+          "round": 2,
+          "scenes": 8,
+          "scenesWithTimeAnchors": 6,
+          "exact": 0
+        }
+      ]
     }
   }
 }
