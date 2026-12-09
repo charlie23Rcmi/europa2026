@@ -21,11 +21,43 @@
   ],
   "primaryVideoId": null,
   "videos": [],
-  "filmTimeReferences": [],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 428.761,
+      "originalValue": "00:07:08.761",
+      "meaning": "Walking narration begins",
+      "sourceUrl": "https://www.subtitlecat.com/subs/452/YOU%20-%2004x01%20-%20Joe%20Takes%20a%20Holiday.NF.WEBRip.x264-SMURF%2BION10%2BNTb%2BPSA%2BRARBG.English.C.updated.Addic7ed.com.html",
+      "edition": "NF WEBRip subtitle label",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "seconds": 465.006,
+      "originalValue": "00:07:45.006",
+      "meaning": "Neighborhood narration begins; target frame not verified",
+      "sourceUrl": "https://www.subtitlecat.com/subs/452/YOU%20-%2004x01%20-%20Joe%20Takes%20a%20Holiday.NF.WEBRip.x264-SMURF%2BION10%2BNTb%2BPSA%2BRARBG.English.C.updated.Addic7ed.com.html",
+      "edition": "NF WEBRip subtitle label",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT03",
+      "seconds": 490.74,
+      "originalValue": "00:08:10.740",
+      "meaning": "End of walking narration anchor",
+      "sourceUrl": "https://www.subtitlecat.com/subs/452/YOU%20-%2004x01%20-%20Joe%20Takes%20a%20Holiday.NF.WEBRip.x264-SMURF%2BION10%2BNTb%2BPSA%2BRARBG.English.C.updated.Addic7ed.com.html",
+      "edition": "NF WEBRip subtitle label",
+      "accuracy": "reported"
+    }
+  ],
   "sourceUrls": [
     "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
     "https://www.countryandtownhouse.com/travel/you-filming-locations/",
-    "https://www.netflix.com/tudum/articles/you-season-4-photos"
+    "https://www.netflix.com/tudum/articles/you-season-4-photos",
+    "https://soundtracki.com/shows/you-season-4-soundtrack",
+    "https://www.subtitlecat.com/subs/452/YOU%20-%2004x01%20-%20Joe%20Takes%20a%20Holiday.NF.WEBRip.x264-SMURF%2BION10%2BNTb%2BPSA%2BRARBG.English.C.updated.Addic7ed.com.html",
+    "https://www.youtube.com/watch?v=_jR9SQPLgjU",
+    "https://www.youtube.com/watch?v=LwJ7LSNQ9tU"
   ],
   "directorApproval": {
     "status": "pending",
@@ -45,7 +77,8 @@
   "limitations": [
     "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
     "Netflix confirms Cornwall Gardens; episode one walk reported by Time Out but specific A01 episode/time unverified. Trailer not established as target scene; no streaming fallback.",
-    "No portal publication or navigation permission."
+    "No portal publication or navigation permission.",
+    "S04E01 strongly supported as walking montage, exact A01 episode not independently proven. Suggested 07:45–08:10 inspection. Opening monologue and location tour not target clips."
   ],
   "coordinatorHandoff": {
     "status": "in_progress",
@@ -81,8 +114,24 @@
         "candidatesAdded": 0,
         "exact": 0,
         "result": "Netflix confirms Cornwall Gardens; episode one walk reported by Time Out but specific A01 episode/time unverified. Trailer not established as target scene; no streaming fallback."
+      },
+      {
+        "round": 2,
+        "focus": "Priority targeted search, independent web sources",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "S04E01 strongly supported as walking montage, exact A01 episode not independently proven. Suggested 07:45–08:10 inspection. Opening monologue and location tour not target clips."
       }
     ],
-    "researchExcluded": []
+    "researchExcluded": [
+      {
+        "url": "https://www.youtube.com/watch?v=_jR9SQPLgjU",
+        "reason": "Opening monologue, target walk not established"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LwJ7LSNQ9tU",
+        "reason": "Location tour, not standalone theatrical target"
+      }
+    ]
   }
 }
