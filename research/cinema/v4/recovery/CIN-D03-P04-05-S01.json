@@ -1,0 +1,114 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P04-05-S01",
+  "day": 3,
+  "pointId": "d3-3",
+  "production": "Paddington",
+  "year": 2014,
+  "sceneDescription": "Bajo los arcos de Hintze Hall",
+  "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+  "primaryFilmStill": {
+    "id": "CIN-D03-P04-05-S01-A",
+    "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+    "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+    "status": "visually_inspected_film_still",
+    "approvalStatus": "scene_approved_image_not_individually_approved",
+    "noSubstitution": true,
+    "verification": "historical_preserved_not_reopened_this_round"
+  },
+  "realPhotos": [
+    {
+      "id": "CIN-D03-P04-05-S01-B",
+      "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+      "status": "visually_inspected_candidate_not_approved",
+      "approvalStatus": "candidate_not_approved",
+      "verification": "historical_candidate_not_reopened_this_round"
+    }
+  ],
+  "contextFilmStills": [
+    {
+      "id": "A-candidate-02",
+      "url": "https://storage.googleapis.com/moviemaps/img/1pqm.euecb3.940.jpg",
+      "source": "https://moviemaps.org/images/1pqm",
+      "approval": "pending",
+      "role": "context_candidate",
+      "verification": "direct_image_inspected_2026-12-09",
+      "match": "exact_historical_scene_not_established"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+    "https://moviemaps.org/images/1pqm",
+    "https://www.movie-locations.com/movies/p/Paddington.php",
+    "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+    "https://www.nhm.ac.uk/visit/visual-guide.html"
+  ],
+  "independentReview": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "suggested horizontal; exact match pending",
+    "pose": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D03-P04-05-S01-A",
+    "frameUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+    "sourcePage": null,
+    "narrativeContext": "Bajo los arcos de Hintze Hall",
+    "keywords": [
+      "Paddington Bajo los arcos de Hintze Hall Natural History Museum London"
+    ],
+    "reportedTime": null,
+    "limitations": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+    "visualElements": "person under arches, exact historical scene not established",
+    "exactFrameCertification": "pending"
+  },
+  "userApproval": {
+    "status": "approved"
+  },
+  "technicalCertification": "pending",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+    "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D03/d3-3.json",
+    "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+    "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "videoAssignment": "pending coordinator",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+    "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "displaySuppression": {
+    "B": [
+      {
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+        "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+      }
+    ]
+  },
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
