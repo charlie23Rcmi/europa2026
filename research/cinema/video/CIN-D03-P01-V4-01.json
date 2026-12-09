@@ -20,12 +20,70 @@
     }
   ],
   "primaryVideoId": null,
-  "videos": [],
-  "filmTimeReferences": [],
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=AKH5-SJAHmU",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=AKH5-SJAHmU",
+          "finding": "YouTube search title Eggsy meet Harry scene; ambiguous meeting, target nighttime exterior not established. Low-confidence candidate for inspection only."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Director authorized research, not individual video approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "No playback/frame comparison."
+        ]
+      },
+      "limitations": [
+        "Search title only; no playback, uploader rights or exact frame established."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 3807,
+      "originalValue": "01:03:27",
+      "meaning": "Movieloci Harry's home sequence; address differs from master, not exact frame",
+      "sourceUrl": "https://movieloci.com/3287-Kingsman-The-Secret-Service",
+      "edition": null,
+      "accuracy": "reported"
+    }
+  ],
   "sourceUrls": [
     "https://movieloci.com/3287-Kingsman-The-Secret-Service",
     "https://clip.cafe/kingsman-the-secret-service-2014/",
-    "https://www.subtitlecat.com/subs/302/Kingsman.The.Secret.Service.2014.UNCUT.720p.BluRay.H264.AAC-RARBG.html"
+    "https://www.subtitlecat.com/subs/302/Kingsman.The.Secret.Service.2014.UNCUT.720p.BluRay.H264.AAC-RARBG.html",
+    "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+    "https://filmingmap.com/movie/kingsman-the-secret-service",
+    "https://www.youtube.com/watch?v=AKH5-SJAHmU"
   ],
   "directorApproval": {
     "status": "pending",
@@ -45,18 +103,21 @@
   "limitations": [
     "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
     "Updated order05 sidecar is primary; original master historical support only. No exterior clip verified.",
-    "No portal publication or navigation permission."
+    "No portal publication or navigation permission.",
+    "Movieloci reports 01:03:27 and number 3; updated master and Sceen-it identify number 11. Preserve master, flag discrepancy; no exact exterior verified."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
+    "status": "review_ready_partial",
     "primaryVideoId": null,
-    "displayOrder": [],
+    "displayOrder": [
+      "V01"
+    ],
     "linkOnly": true,
     "limitations": [
       "Research only; no portal publication."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "review_ready_partial",
   "updatedAt": "2026-12-09",
   "videoSearchHints": {
     "frameId": "A01",
@@ -73,7 +134,9 @@
   "extensions": {
     "order": "05",
     "integrationVersion": "4.2",
-    "autonomousPreselection": [],
+    "autonomousPreselection": [
+      "V01"
+    ],
     "rounds": [
       {
         "round": 1,
@@ -81,6 +144,13 @@
         "candidatesAdded": 0,
         "exact": 0,
         "result": "Updated order05 sidecar is primary; original master historical support only. No exterior clip verified."
+      },
+      {
+        "round": 2,
+        "focus": "Priority targeted search, independent web sources",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "Movieloci reports 01:03:27 and number 3; updated master and Sceen-it identify number 11. Preserve master, flag discrepancy; no exact exterior verified."
       }
     ],
     "researchExcluded": [
