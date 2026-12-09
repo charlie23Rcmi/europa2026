@@ -1,0 +1,70 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P01-09-S01",
+  "day": 3,
+  "pointId": "d3-0",
+  "production": "You",
+  "year": 2023,
+  "location": "Cornwall Gardens, London SW7; no. 21 historical candidate",
+  "sceneDescription": "Joe caminando",
+  "referenceType": "film_still",
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+    "source": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+    "verification": "direct_image_reopened_2026-12-09"
+  },
+  "realPhotos": [],
+  "historicalReference": {
+    "path": "research/cinema/points/D03/d3-0.json",
+    "blobSha": "34b4bdb01ae329a19e70e733dc720f3f4b4eef8e",
+    "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+  },
+  "independentReview": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+  "approval": "Scene approved; A historical identity not independently certified",
+  "technicalCertification": "pending",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "orientation": "horizontal suggested",
+    "pose": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cornwall%20Gardens%2C%20London%20SW7%3B%20no.%2021%20historical%20candidate",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "access": "Public exterior only; exact access on visit pending"
+  },
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+    "narrativeContext": "Joe caminando",
+    "keywords": [
+      "You Joe caminando Cornwall Gardens, London SW7; no. 21 historical candidate"
+    ],
+    "reportedTime": null,
+    "limitations": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+    "visualElements": "Joe walking past white columns with bag",
+    "exactFrameCertification": "pending"
+  },
+  "status": "individual_v42_partial",
+  "limitations": [
+    "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+    "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
