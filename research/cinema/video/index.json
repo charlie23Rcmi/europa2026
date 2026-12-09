@@ -439,8 +439,8 @@
         {
           "sceneId": "CIN-D02-P01-40-S01",
           "path": "research/cinema/video/CIN-D02-P01-40-S01.json",
-          "revision": "901bd3da8354c6fe3f661fbb61b804e1b9c23539",
-          "commitSha": "334525559e5959cb5eade5f6791dd4d73ac4d476",
+          "revision": "fab515d80dc9056e4fba21a79362aad3338db109",
+          "commitSha": "f6ecb7c7b8a56aee434d04562c1b6a0802807a8a",
           "researchStatus": "in_progress",
           "directorApproval": "pending",
           "matchStatus": "pending",
@@ -459,9 +459,9 @@
         {
           "sceneId": "CIN-D03-P01-V4-01",
           "path": "research/cinema/video/CIN-D03-P01-V4-01.json",
-          "revision": "cf792752298e649130188d6716b586c7788cebd6",
-          "commitSha": "8a0de6a2432eeb72757a3e5d858b92066a3a6c09",
-          "researchStatus": "in_progress",
+          "revision": "cc24048a28e4b57e5506d220d3e8fcdb709136a6",
+          "commitSha": "2df59dc40f2c9d1cabf636bdc99cc1accd22c0f3",
+          "researchStatus": "review_ready_partial",
           "directorApproval": "pending",
           "matchStatus": "pending",
           "technicalCertification": "pending"
@@ -469,8 +469,8 @@
         {
           "sceneId": "CIN-D03-P01-09-S01",
           "path": "research/cinema/video/CIN-D03-P01-09-S01.json",
-          "revision": "c3e729688adc19f9fb0b038567e4b298d98c927c",
-          "commitSha": "6a9f68b56ac7eff1cb9d45d5e793cf50fcbd139a",
+          "revision": "873dffbb913598fd112d8064ec39b597a6377681",
+          "commitSha": "08cc280bfa918b3dfbb6c6e365da47d800ac62be",
           "researchStatus": "in_progress",
           "directorApproval": "pending",
           "matchStatus": "pending",
@@ -535,12 +535,12 @@
       "counts": {
         "documented": 16,
         "undocumented": 0,
-        "reviewReady": 5,
-        "inProgress": 4,
+        "reviewReady": 6,
+        "inProgress": 3,
         "closed": 7,
-        "videos": 7,
-        "uniqueVideoUrls": 7,
-        "autonomousPreselected": 6,
+        "videos": 8,
+        "uniqueVideoUrls": 8,
+        "autonomousPreselected": 7,
         "approval": {
           "approved": 5,
           "rejected": 0,
@@ -549,7 +549,7 @@
         "videoApproval": {
           "approved": 2,
           "rejected": 0,
-          "pending": 5
+          "pending": 6
         },
         "certification": {
           "verified": 0,
@@ -558,8 +558,8 @@
           "failed": 0,
           "not_applicable": 0
         },
-        "scenesWithTimeAnchors": 4,
-        "activeVideoCandidates": 6,
+        "scenesWithTimeAnchors": 6,
+        "activeVideoCandidates": 7,
         "historicalOnlyVideoCandidates": 1,
         "withdrawnScenes": 4,
         "acceptedMuseumScenes": 5,
@@ -590,6 +590,14 @@
           "candidatesAdded": 1,
           "exact": 0,
           "scenesWithTimeAnchors": 1
+        },
+        {
+          "round": 2,
+          "block": "Director priorities Kingsman You Ted Lasso",
+          "scenes": 3,
+          "candidatesAdded": 1,
+          "exact": 0,
+          "scenesWithNewTimeAnchors": 2
         }
       ],
       "directorDecisions": {
