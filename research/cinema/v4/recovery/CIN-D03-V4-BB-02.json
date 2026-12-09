@@ -1,0 +1,99 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-BB-02",
+  "day": 3,
+  "pointId": "d3-14",
+  "production": "Skyfall",
+  "year": 2012,
+  "seasonEpisode": null,
+  "sceneDescription": "Bond emerges from station and runs towards Whitehall",
+  "location": "Westminster Station, Parliament Street, London",
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+    "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+    "verification": "historical_record_not_reopened",
+    "role": "primary_candidate"
+  },
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+      "role": "context_only"
+    }
+  ],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "itineraryPointId": "d3-14",
+    "filmingLocationAddress": "Westminster Station, Parliament Street, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": "On pavement in front of stair opening; adjust to align sign and arches, approximate toward Parliament Square for establishing view",
+    "framing": "Horizontal medium shot for character; wider for sign",
+    "subjectPose": "Walk on pavement beside stair railing; do not block entrance",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Station%2C%20Parliament%20Street%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "current access not checked; public pavement only where applicable",
+    "accuracyStatus": "approximate"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "current access not checked; public pavement only where applicable",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "video_search_ready_partial",
+  "relatedParentScene": null,
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+    "characters": [
+      "James Bond"
+    ],
+    "narrativeContext": "Bond emerges from station and runs towards Whitehall",
+    "keywords": [
+      "Skyfall Westminster Station, Parliament Street, London Bond emerges from station and runs towards Whitehall"
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit."
+  },
+  "limitations": [
+    "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-BB-02",
+    "originalFilmStillUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp",
+    "originalRealPhotoUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp",
+    "originalStatus": "preselected_not_user_approved"
+  }
+}
