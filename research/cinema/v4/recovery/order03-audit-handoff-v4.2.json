@@ -1,0 +1,67 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "status": "preliminary_documentary_review_pass_research_incomplete",
+  "scope": "Order 03 Oxford and Windsor",
+  "records": [
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "masterBlobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+      "videoBlobSha": "9400a2fc5995f8d010f2eb8a4526dfc6d2eae297",
+      "status": "review_ready_partial",
+      "recommendation": "Retain time anchors and complementary trailer candidate only; no primary clip confirmed, no individual audiovisual approval."
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "masterBlobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+      "videoBlobSha": "7dbab99759a3a6a48475a17d9f1ec3604e6fee40",
+      "status": "in_progress",
+      "recommendation": "Preserve approved film-related photo; final cut indeterminate. Recommend bounded final round or explicit closure without clip; do not label promotional provenance as proven."
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "masterBlobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+      "videoBlobSha": "95fa9acc016a81dd94d39472771092afec50fe4a",
+      "status": "in_progress",
+      "recommendation": "Retain reported subtitle anchors; recommend bounded final round or explicit closure without clip."
+    }
+  ],
+  "indexBlobSha": "4c16d77a267ddbdd9e706d14dc47d736bed92a8c",
+  "checks": {
+    "masterRevisionMatch": 3,
+    "frameReferenceMatch": 3,
+    "indexRevisionMatch": 3,
+    "requiredRecordFieldsPresent": 3,
+    "requiredCandidateFieldsPresent": 1
+  },
+  "counts": {
+    "newAssigned": 3,
+    "newDocumented": 3,
+    "rounds": 2,
+    "preselectedComplementary": 1,
+    "researcherExcluded": 6,
+    "scenesWithTimeAnchors": 2,
+    "exactClips": 0,
+    "newIndividualVideoApprovals": 0,
+    "newCertified": 0,
+    "newClosed": 0
+  },
+  "denominator": {
+    "officialHistoricalAssigned": 15,
+    "officialHistoricalDocumented": 4,
+    "additionalAssigned": 3,
+    "additionalDocumented": 3,
+    "provisionalCombinedAssigned": 18,
+    "provisionalCombinedDocumented": 7,
+    "provisionalCombinedDocumentaryCoveragePercent": 38.88888888888889,
+    "remainingHistoricalLondon": 11,
+    "formalReconciliation": "pending coordinator; no denominator modification performed"
+  },
+  "limitations": [
+    "No independent playback, provider authorization or exact timing certification by this review.",
+    "RC-02 B photo not equivalent; RC-03 final cut unknown; KR-01 exact A/B geometry unresolved.",
+    "Historical role corrections and Disney+ rejection synchronization remain outstanding in original audiovisual records as per index; not changed by Cine.",
+    "Master records, video records, index and portal unchanged."
+  ],
+  "nextGate": "Recommend final targeted video round limited to three records; request explicit director closure when no clip found under V4.1. No portal integration or unauthorized publication."
+}
