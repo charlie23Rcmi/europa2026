@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D04-V4-KR-01",
+  "day": 4,
+  "pointId": "d4-5",
+  "production": "King Ralph",
+  "year": 1991,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+    "blobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+    "commitSha": null
+  },
+  "sceneDescription": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg"
+    },
+    {
+      "frameId": "A02",
+      "role": "context",
+      "sourceUrl": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 3103.615,
+      "originalValue": "00:51:43.615",
+      "meaning": "Last preceding dialogue begins; exact frame not observed",
+      "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "seconds": 3105.55,
+      "originalValue": "00:51:45.550",
+      "meaning": "Last preceding dialogue ends; exact frame not observed",
+      "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT03",
+      "seconds": 3114.293,
+      "originalValue": "00:51:54.293",
+      "meaning": "Welcome to Windsor dialogue begins; exact frame not observed",
+      "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.reelstreets.com/films/king-ralph/",
+    "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+    "https://catalog.afi.com/Film/58923-KING-RALPH?cxt=filmography",
+    "https://www.universalpicturesathome.com/movies/king-ralph",
+    "https://londononlocation.co.uk/films/king-ralph/",
+    "https://clip.cafe/king-ralph-1991",
+    "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+    "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+    "https://www.youtube.com/watch?v=zdrnCSK9lP8",
+    "https://www.youtube.com/watch?v=2FEsismdGWY",
+    "https://www.dailymotion.com/video/x8hzst3"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous research authorized, no individual video approval.",
+    "scope": "audiovisual candidates only"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No audiovisual playback or exact frame observed."
+    ]
+  },
+  "limitations": [
+    "MovieMaps location address inconsistent; exact A/B not certified",
+    "B01 direct URL could not be reopened today",
+    "B04 reverse viewpoint",
+    "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position.",
+    "ReelStreets confirms Castle Hill motorcade; AFI confirms Windsor visit. Suggested inspection 51:45–51:54 based on dialogue gap, not observed frame time. No independent clip verified. Tower Bridge convoy is a different location.",
+    "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "No approved active primary clip; complementary candidate for review only where present. Do not publish in portal."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+    "keywords": [
+      "King Ralph 1991 Windsor Castle royal motorcade",
+      "King Ralph Windsor Castle police motorcycles"
+    ],
+    "filmTime": null,
+    "narrativeContext": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+    "contextFrameId": "A02"
+  },
+  "extensions": {
+    "order": "03",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Master hints, YouTube and clip indexes, location sources",
+        "result": "No exact standalone clip; no candidate",
+        "candidatesAdded": 0,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Subtitle anchors, distributor and editorial provenance, targeted query",
+        "result": "ReelStreets confirms Castle Hill motorcade; AFI confirms Windsor visit. Suggested inspection 51:45–51:54 based on dialogue gap, not observed frame time. No independent clip verified. Tower Bridge convoy is a different location.",
+        "candidatesAdded": 0,
+        "exact": 0
+      }
+    ],
+    "researchRejected": [
+      {
+        "url": "https://www.youtube.com/watch?v=zdrnCSK9lP8",
+        "reason": "Generic trailer, target motorcade not established; uploader authorization unknown.",
+        "decisionBy": "researcher",
+        "directorApproval": "pending"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2FEsismdGWY",
+        "reason": "Home video trailer, no Windsor evidence; uploader authorization unknown.",
+        "decisionBy": "researcher",
+        "directorApproval": "pending"
+      },
+      {
+        "url": "https://www.dailymotion.com/video/x8hzst3",
+        "reason": "Generic trailer, no target shot evidence; uploader authorization unknown.",
+        "decisionBy": "researcher",
+        "directorApproval": "pending"
+      }
+    ],
+    "finalCutInclusion": "scene corroborated by location source; exact frame pending",
+    "suggestedFilmWindow": {
+      "start": 3105,
+      "end": 3115,
+      "accuracy": "estimated"
+    }
+  }
+}
