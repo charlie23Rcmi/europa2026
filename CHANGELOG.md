@@ -56,3 +56,9 @@
 - Módulo Cine: piloto Oxford V4.1, cuatro escenas aprobadas por el director y OX-02 como contexto. Enlaces originales A/B, previsualización B con licencia libre registrada, GPS del fotógrafo B diferenciado, tiempos reportados/estimados y restricciones de acceso.
 - Auditoría independiente: revisiones maestro/video/índice y fotograma principal 4/4; campos obligatorios completos en 4 registros y 10 candidatos; 6 aprobados, 4 rechazados, 0 clips autorizados y 0 certificados. Denominador 16→15 por absorción OX-02. Roles históricos primary rechazados en OX-01 y BS-03 pendientes de corrección; contrato pendiente de aprobación formal del director. Sin autorización de autonomía.
 - Portal: `db5431a4fee9589d336b5b7d95913425aa3bcd96`. No se publican enlaces de clips de autorización desconocida. No se modifican expedientes originales ni Photo Spots (m). Publicación y validación visual pendientes de comprobación.
+
+## V0.7.54o — 2026-12-08
+- Cine Oxford: rediseño visual autorizado por el director. Comparación A/B simultánea con URLs exactas, selector de alternativas B, mapas y Street View de fotógrafo B, seis tarjetas audiovisuales con tiempos y estado, contexto y limitaciones contraíbles.
+- Las imágenes externas se solicitan desde su URL original, sin copiar archivos; si falla la carga se conserva enlace. Derechos no certificados cuando corresponde. Cartel accesible mediante ficha externa, no imagen de cartel incorporada.
+- Clips de autorización desconocida permanecen bloqueados, sin URLs de video en módulo. No se altera ninguna aprobación ni expediente de investigación.
+- Implementación: `1deab126d72fcce8e469989d14c28aa56ff5204c`. Photo Spots permanece V0.7.54m. Validación visual y despliegue pendientes de comprobación.
