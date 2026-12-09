@@ -1,0 +1,96 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-TR-01",
+  "day": 3,
+  "pointId": "d3-11",
+  "production": "Skyfall",
+  "year": 2012,
+  "seasonEpisode": null,
+  "sceneDescription": "Bond meets Q in front of The Fighting Temeraire",
+  "location": "National Gallery, Sackler room, Trafalgar Square, London",
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-national-gallery/",
+    "https://www.scenefound.com/locations/movies/skyfall/gallery",
+    "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+    "https://www.extstreet.com/Skyfall.html"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://images.scenefound.com/301f6ce6-53a9-4e3b-a9af-e78006fb0416.jpg",
+    "source": "https://www.scenefound.com/locations/movies/skyfall/gallery",
+    "verification": "observed_current_review",
+    "role": "primary_candidate"
+  },
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://www.extstreet.com/stills/2199892766030996136.jpg",
+      "source": "https://www.extstreet.com/Skyfall.html",
+      "role": "context_only"
+    }
+  ],
+  "realPhotos": [],
+  "geometry": {
+    "itineraryPointId": "d3-11",
+    "filmingLocationAddress": "National Gallery, Sackler room, Trafalgar Square, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": null,
+    "framing": null,
+    "subjectPose": null,
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=National%20Gallery%2C%20Sackler%20room%2C%20Trafalgar%20Square%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "current access not checked; public pavement only where applicable",
+    "accuracyStatus": "pending"
+  },
+  "locationReferenceCoordinates": [
+    51.5088,
+    -0.1283
+  ],
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "current access not checked; public pavement only where applicable",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "video_search_ready_partial",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://images.scenefound.com/301f6ce6-53a9-4e3b-a9af-e78006fb0416.jpg",
+    "characters": [
+      "James Bond",
+      "Q"
+    ],
+    "narrativeContext": "Bond meets Q in front of The Fighting Temeraire",
+    "keywords": [
+      "Skyfall National Gallery, Sackler room, Trafalgar Square, London Bond meets Q in front of The Fighting Temeraire"
+    ],
+    "reportedTime": "00:38:46",
+    "accuracy": "reported_not_verified",
+    "limitations": "Both frames observed; current National Gallery catalogue lists painting in room 40, filming room 34; exact replica with painting uncertain. Interior B not recovered; building location only."
+  },
+  "limitations": [
+    "Both frames observed; current National Gallery catalogue lists painting in room 40, filming room 34; exact replica with painting uncertain. Interior B not recovered; building location only.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-TR-01",
+    "originalFilmStillUrl": null,
+    "originalRealPhotoUrl": null,
+    "originalStatus": "preselected_not_user_approved"
+  }
+}
