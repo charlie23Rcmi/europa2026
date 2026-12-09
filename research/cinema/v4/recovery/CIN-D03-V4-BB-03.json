@@ -1,0 +1,92 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-BB-03",
+  "day": 3,
+  "pointId": "d3-14",
+  "production": "Skyfall",
+  "year": 2012,
+  "seasonEpisode": null,
+  "sceneDescription": "Wide view of Bond running through traffic toward Whitehall",
+  "location": "Parliament Street looking north toward Whitehall, London",
+  "sourceUrls": [
+    "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.007travelers.com/wp-content/uploads/2019/01/DSC05561-1024x514.jpg",
+    "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+    "verification": "historical_record_not_reopened",
+    "role": "context_only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.007travelers.com/wp-content/uploads/2019/01/COPY2DSC05384-1024x768.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "itineraryPointId": "d3-14",
+    "filmingLocationAddress": "Parliament Street looking north toward Whitehall, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": "Sidewalk looking north along Parliament Street; safe alternative only",
+    "framing": "Wide horizontal",
+    "subjectPose": "Only on public pavement; no road reenactment",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Parliament%20Street%20looking%20north%20toward%20Whitehall%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "current access not checked; public pavement only where applicable",
+    "accuracyStatus": "not_replicable"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "current access not checked; public pavement only where applicable",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "context_or_hold_pending_reconciliation",
+  "relatedParentScene": "CIN-D03-V4-BB-02",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.007travelers.com/wp-content/uploads/2019/01/DSC05561-1024x514.jpg",
+    "characters": [
+      "James Bond"
+    ],
+    "narrativeContext": "Wide view of Bond running through traffic toward Whitehall",
+    "keywords": [
+      "Skyfall Parliament Street looking north toward Whitehall, London Wide view of Bond running through traffic toward Whitehall"
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Wide traffic shot, unsafe/non-replicable original framing. Proposed context of BB-02; retain historical ID, no separate video assignment pending coordinator decision."
+  },
+  "limitations": [
+    "Wide traffic shot, unsafe/non-replicable original framing. Proposed context of BB-02; retain historical ID, no separate video assignment pending coordinator decision.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-BB-03",
+    "originalFilmStillUrl": "https://www.007travelers.com/wp-content/uploads/2019/01/DSC05561-1024x514.jpg",
+    "originalRealPhotoUrl": "https://www.007travelers.com/wp-content/uploads/2019/01/COPY2DSC05384-1024x768.jpg.webp",
+    "originalStatus": "preselected_not_user_approved"
+  }
+}
