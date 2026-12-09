@@ -93,7 +93,9 @@
     "https://www.extstreet.com/Skyfall.html",
     "https://www.gamesradar.com/james-bond-meets-q-in-a-new-clip-from-skyfall-watch-now/",
     "https://www.nationalgallery.org.uk/venue-hire/starring-the-national-gallery",
-    "https://www.youtube.com/watch?v=LcgG_E9gQJM"
+    "https://www.youtube.com/watch?v=LcgG_E9gQJM",
+    "https://clip.cafe/skyfall-2012/always-makes-feel-a-little-melancholy/",
+    "https://www.cultjer.com/video/every-now-and-then-a-trigger-has-to-be-pulled-007-meets-q-in-skyfall"
   ],
   "directorApproval": {
     "status": "pending",
@@ -114,7 +116,8 @@
     "Both frames observed; current National Gallery catalogue lists painting in room 40, filming room 34; exact replica with painting uncertain. Interior B not recovered; building location only.",
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
-    "No streaming fallback and no inherited navigation permission."
+    "No streaming fallback and no inherited navigation permission.",
+    "Dialogue corroboration; Clip.Cafe direct opening failed; existing official clip preferred."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
@@ -165,6 +168,13 @@
         "focus": "Dialogue and reported timestamps",
         "timeReferences": 1,
         "exact": 0
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Dialogue corroboration; Clip.Cafe direct opening failed; existing official clip preferred."
       }
     ]
   }
