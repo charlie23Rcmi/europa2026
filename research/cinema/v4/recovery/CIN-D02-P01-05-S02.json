@@ -1,0 +1,145 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-05-S02",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "sceneDescription": "Escaleras mecánicas",
+  "location": "Terminal 5 representa Terminal 2",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-05-S02-A",
+    "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+    "source": "https://moviemaps.org/images/1r53",
+    "verification": "direct_image_observed_current_review",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-05-S02-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://moviemaps.org/locations/byl",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://moviemaps.org/locations/byl",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20representa%20Terminal%202%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-05-S02-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+    "characters": [],
+    "narrativeContext": "Escaleras mecánicas",
+    "keywords": [
+      "Spooks: The Greater Good (MI-5) Escaleras mecánicas Terminal 5 representa Terminal 2"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://moviemaps.org/images/1r53",
+    "limitations": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+    "visualElements": "rear view of people ascending escalators",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/images/1r53",
+    "https://moviemaps.org/locations/byl"
+  ],
+  "independentReview": {
+    "finding": "MovieMaps entry and direct image reopened; actual T5 represents T2, rear view of escalators.",
+    "source": "https://moviemaps.org/images/1r53",
+    "visualReopened": true
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "conditional",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "No buscar en T2; escalera exacta pendiente.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-05-S02-A",
+        "directUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+        "sourcePageUrl": "https://moviemaps.org/images/1r53",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-05-S02-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://moviemaps.org/locations/byl",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "No buscar en T2; escalera exacta pendiente."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
