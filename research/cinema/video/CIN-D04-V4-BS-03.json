@@ -219,18 +219,19 @@
     "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
     "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded.",
     "Round 3: Movieloci reports graduation at 20:59; edition unknown. Suggested 20:50–22:04 search window is not exact A02 timing. Official Disney+ full film listing found; no standalone clip verified. Full film fallback not counted as a scene clip; subscription playback unverified.",
-    "Round 4: expanded search to Dailymotion, IMDb, ThatScene, Clip.Cafe, historical production reporting and FilmingMap; no new standalone clip sufficiently supported. Historic set video article has no recovered playable video. No exact A02 match or timing."
+    "Round 4: expanded search to Dailymotion, IMDb, ThatScene, Clip.Cafe, historical production reporting and FilmingMap; no new standalone clip sufficiently supported. Historic set video article has no recovered playable video. No exact A02 match or timing.",
+    "Director authorized closing search without independent video after four rounds. Existing rejected candidates, official full-film reference and all reported times preserved; exact A02 and A01 matches remain pending."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
+    "status": "closed_not_located",
     "primaryVideoId": null,
     "displayOrder": [],
     "linkOnly": true,
     "limitations": [
-      "Rejected links retained as research history; do not integrate."
+      "No independent clip located; rejected candidates retained as history only. Official full-film reference and reported timestamps are documentary context, not approved video or certified frame."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "closed_not_located",
   "updatedAt": "2026-12-08",
   "videoSearchHints": {
     "characters": [
@@ -326,6 +327,12 @@
       ],
       "providerAuthorization": "No new playable candidate to assess.",
       "recommendedSearch": "Official full film at reported graduation reference 20:59; exact A02 pending."
+    },
+    "directorClosure": {
+      "status": "authorized",
+      "date": "2026-12-08",
+      "evidence": "Cerrar la búsqueda sin video independiente.",
+      "scope": "Closure of search only; not approval of rejected links or full-film fallback; no technical certification"
     }
   }
 }
