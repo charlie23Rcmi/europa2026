@@ -11,7 +11,8 @@
     "https://moviemaps.org/locations/tb",
     "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
     "https://moviemaps.org/images/1rva",
-    "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg"
+    "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
   ],
   "primaryFilmStill": {
     "id": "A01",
@@ -72,5 +73,21 @@
     "videoStatus": "pending Alfred Cine Videos",
     "replicationNote": "A is aerial; B ground-level, non-equivalent; No original camera GPS or character position; Not exact replication",
     "portalStatus": "not approved for integration"
+  },
+  "videoSearchHints": {
+    "characters": [
+      "Charles Xavier (James McAvoy), associated sequence",
+      "Moira MacTaggert (Rose Byrne), associated sequence"
+    ],
+    "narrativeContext": "Elevated establishing shot of Sheldonian Theatre as New Cavendish Lab; Moira tails Xavier in Oxford, neither certified visible in A01.",
+    "keywords": [
+      "X-Men First Class Oxford professor Xavier Moira",
+      "X-Men First Class New Cavendish Lab Sheldonian Theatre"
+    ],
+    "filmTimeStatus": "pending",
+    "dialogue": null,
+    "frameId": "A01",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
+    "sourceUrl": "https://moviemaps.org/images/1rva"
   }
 }
