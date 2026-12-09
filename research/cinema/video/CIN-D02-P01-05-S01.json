@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D02-P01-05-S01",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S01.json",
+    "blobSha": "b843bb2819e5dddb7443516f56d79e4ed49681f0",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Mostrador de información",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D02-P01-05-S01-A",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 1792.082,
+      "originalValue": "00:29:52.082",
+      "meaning": "Information counter dialogue begins",
+      "edition": "Spooks 2015-eng subtitle label",
+      "sourceUrl": "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://moviemaps.org/images/1r4l",
+    "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+    "https://clip.cafe/spooks-the-greater-good-2015/",
+    "https://moviemaps.org/locations/byl",
+    "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Mostrador actual y acceso pendientes.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+    "Counter dialogue provides narrative anchor; no individual clip verified.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-05-S01-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+    "characters": [],
+    "narrativeContext": "Mostrador de información",
+    "keywords": [
+      "Spooks: The Greater Good (MI-5) Mostrador de información Terminal 5"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://moviemaps.org/images/1r4l",
+    "limitations": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+    "visualElements": "hooded man beside yellow counter",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Counter dialogue provides narrative anchor; no individual clip verified."
+      }
+    ],
+    "researchExcluded": []
+  }
+}
