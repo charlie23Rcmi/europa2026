@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D02-P01-05-S04",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S04.json",
+    "blobSha": "afaeaab7740c35b9064ad03ce1ba07f0adb086ac",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Carretera perimetral",
+  "frameReferences": [
+    {
+      "frameId": "CIN-D02-P01-05-S04-A",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://moviemaps.org/images/1r5a",
+    "https://clip.cafe/spooks-the-greater-good-2015/",
+    "https://moviemaps.org/locations/byn"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+    "Location source confirms shot; no standalone clip located.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-05-S04-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+    "characters": [],
+    "narrativeContext": "Carretera perimetral",
+    "keywords": [
+      "Spooks: The Greater Good (MI-5) Carretera perimetral Western Perimeter Road entre Woodcock y Southern Perimeter"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://moviemaps.org/images/1r5a",
+    "limitations": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+    "visualElements": "woman seen from vehicle window, aircraft behind",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Location source confirms shot; no standalone clip located."
+      }
+    ],
+    "researchExcluded": []
+  }
+}
