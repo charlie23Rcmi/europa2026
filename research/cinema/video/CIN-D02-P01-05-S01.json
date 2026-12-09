@@ -62,15 +62,16 @@
     "No portal publication or navigation permission."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
+    "status": "closed_exception_approved",
     "primaryVideoId": null,
     "displayOrder": [],
     "linkOnly": true,
     "limitations": [
-      "Research only; no portal publication."
+      "Research only; no portal publication.",
+      "Director withdrew interest; historical candidates retained, not approved for display."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "closed_exception_approved",
   "updatedAt": "2026-12-09",
   "videoSearchHints": {
     "frameId": "CIN-D02-P01-05-S01-A",
@@ -99,6 +100,13 @@
         "result": "Counter dialogue provides narrative anchor; no individual clip verified."
       }
     ],
-    "researchExcluded": []
+    "researchExcluded": [],
+    "directorDisposition": {
+      "date": "2026-12-09",
+      "status": "withdrawn_from_further_research",
+      "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+      "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+    },
+    "historicalVideoIds": []
   }
 }
