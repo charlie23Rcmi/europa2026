@@ -19,7 +19,7 @@
       "sourceUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg"
     }
   ],
-  "primaryVideoId": null,
+  "primaryVideoId": "V03",
   "videos": [
     {
       "videoId": "V01",
@@ -116,6 +116,47 @@
         "No affirmative provider authorization; no public portal integration.",
         "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
       ]
+    },
+    {
+      "videoId": "V03",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": 1266,
+      "temporalAccuracy": "reported",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+          "finding": "Search index chapter 21:06 identifies Tomorrow Never Dies in Aston Martin all-scenes compilation; playback inaccessible to researcher."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "New candidate not yet reviewed",
+        "scope": "V03 only"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending"
+      },
+      "limitations": [
+        "Chapter timestamp not exact frame timestamp; uploader authorization unverified; no public portal integration."
+      ]
     }
   ],
   "filmTimeReferences": [
@@ -147,13 +188,15 @@
     "https://www.imcdb.org/v004211.html",
     "https://www.youtube.com/watch?v=BaBkO1mvMpg",
     "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
-    "https://clip.cafe/termsandconditions"
+    "https://clip.cafe/termsandconditions",
+    "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+    "https://bondscenes.com/cars/aston-martin-db5/"
   ],
   "directorApproval": {
-    "status": "rejected",
-    "date": "2026-12-08",
-    "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
-    "scope": "V01 and V02 audiovisual links only"
+    "status": "pending",
+    "date": null,
+    "evidence": "V01/V02 rejected; V03 awaiting review",
+    "scope": "active candidate V03"
   },
   "technicalCertification": {
     "visual": "pending",
@@ -167,18 +210,21 @@
   "limitations": [
     "OX-02 contextual only; no separate record. DB5 and panorama exact video offsets pending. Excluded Clip.Cafe they-frequently-do-with-you because transcript describes BMW briefing despite Danish lesson title; reported 28:34 is not DB5 timing.",
     "No playback or individual frame match certified; access and authorization pending.",
-    "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
+    "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+    "Round 2: Oxford parked DB5 distinct from moving DB5 at Strand/Somerset House, London; OX-02 context remains unverified."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
-    "primaryVideoId": null,
-    "displayOrder": [],
+    "status": "review_ready_partial",
+    "primaryVideoId": "V03",
+    "displayOrder": [
+      "V03"
+    ],
     "linkOnly": true,
     "limitations": [
-      "Rejected links retained as research history; do not integrate."
+      "Director review only; no public integration until rights confirmed."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "review_ready_partial",
   "updatedAt": "2026-12-08",
   "videoSearchHints": {
     "characters": [
@@ -229,6 +275,7 @@
     "rejectedVideoIds": [
       "V01",
       "V02"
-    ]
+    ],
+    "round2": "2026-12-08 directed search; rejected links preserved"
   }
 }
