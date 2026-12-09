@@ -11,7 +11,8 @@
     "https://www.reelstreets.com/films/tomorrow-never-dies/",
     "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
     "https://www.new.ox.ac.uk/planned-closures",
-    "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/"
+    "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+    "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/"
   ],
   "primaryFilmStill": {
     "id": "A01",
@@ -19,7 +20,28 @@
     "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
     "opened": true
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1623.jpg",
+      "match": "access toward courtyard, non-equivalent",
+      "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+      "author": "Piotr Zając",
+      "license": "not verified",
+      "cameraCoordinates": null,
+      "opened": true
+    },
+    {
+      "id": "B02",
+      "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1625.jpg",
+      "match": "Holywell Street entrance, non-equivalent",
+      "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+      "author": "Piotr Zając",
+      "license": "not verified",
+      "cameraCoordinates": null,
+      "opened": true
+    }
+  ],
   "photoSourceScope": "Wikimedia supplemental photographic evidence only",
   "filmCameraCoordinates": null,
   "subjectCoordinates": null,
@@ -33,7 +55,8 @@
   "limitations": [
     "007 Travelers article contains comparison material; direct B file not recovered",
     "Front Quad photos inspected but not accepted as equivalent facade",
-    "No exact GPS; no interior replication during visit"
+    "No exact GPS; no interior replication during visit",
+    "New B01/B02 show access/entrance, not matching film frame; license unverified; director review pending."
   ],
   "userApproval": {
     "status": "pending"
@@ -41,11 +64,31 @@
   "coordinatorHandoff": {
     "status": "pending_director_review",
     "primaryImage": "A01",
-    "realPhotos": [],
+    "realPhotos": [
+      "B01",
+      "B02"
+    ],
     "displayDirectLinks": true,
     "showMapPins": [],
     "videoStatus": "pending Alfred Cine Videos",
     "replicationNote": "007 Travelers article contains comparison material; direct B file not recovered; Front Quad photos inspected but not accepted as equivalent facade; No exact GPS; no interior replication during visit",
     "portalStatus": "not approved for integration"
+  },
+  "videoSearchHints": {
+    "characters": [
+      "James Bond (Pierce Brosnan), associated sequence",
+      "Inga Bergstrom (Cecilie Thomsen), associated sequence"
+    ],
+    "narrativeContext": "After Oxford establishing shot OX-02, DB5 parked during Danish lesson. Search same sequence for actors; do not substitute interior for courtyard shot.",
+    "keywords": [
+      "Tomorrow Never Dies Oxford Danish lesson Aston Martin DB5",
+      "Tomorrow Never Dies Inga Bergstrom New College"
+    ],
+    "filmTimeStatus": "pending",
+    "dialogue": null,
+    "frameId": "A01",
+    "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+    "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+    "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
   }
 }
