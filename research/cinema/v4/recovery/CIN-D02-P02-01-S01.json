@@ -1,0 +1,200 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P02-01-S01",
+  "day": 2,
+  "pointId": "hi-west",
+  "production": "The Gentlemen",
+  "year": 2019,
+  "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+  "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P02-01-S01-A01",
+    "url": null,
+    "source": null,
+    "verification": "historical_reference_preserved",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [
+    {
+      "id": "CIN-D02-P02-01-S01-A02",
+      "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+      "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+      "directUrl": null,
+      "sourcePageUrl": null,
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "exact_attachment_identified_public_url_pending",
+      "approvalStatus": "approved",
+      "redistributionAuthorized": false,
+      "noSubstitution": true
+    }
+  ],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P02-01-S01-B01",
+      "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+      "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+      "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+      "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+      "repositoryFile": null,
+      "author": "Movie-Locations (crédito visible)",
+      "license": null,
+      "retrievalStatus": "exact_visual_match_verified",
+      "approvalStatus": "approved",
+      "redistributionAuthorized": false,
+      "noSubstitution": true,
+      "url": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+      "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+      "match": "historically_verified_not_reopened"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": [
+      51.5064,
+      -0.241
+    ],
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal",
+    "pose": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=The+Princess+Victoria+217+Uxbridge+Road+London",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P02-01-S01-A01",
+    "frameUrl": null,
+    "characters": [
+      "Mickey Pearson"
+    ],
+    "narrativeContext": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+    "keywords": [
+      "The Gentlemen Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom"
+    ],
+    "reportedTime": null,
+    "sourcePage": null,
+    "limitations": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+    "visualElements": "Mickey enters glass door, curved bar right, windows left",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/g/Gentlemen.php",
+    "https://princessvictoria.co.uk/the-gentleman/",
+    "https://www.scenefound.com/locations/places/429",
+    "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
+    "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria"
+  ],
+  "independentReview": {
+    "finding": "Movie Locations and pub official site corroborate location; SceneFound indexes opening scene; Sceen It gallery describes different Dry Eye offer sequence, not approved entrance frames.",
+    "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+    "visualReopened": false
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Director aprueba exclusivamente The Gentlemen y las tres imágenes aportadas; no sustituir."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "conditional_priority",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+    "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+    "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+    "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/hi-west.json",
+    "blobSha": "403be3ebb36ba8e6dbd551c9d059470072d6da2e",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P02-01-S01-A01",
+        "description": "Fotograma aportado por director: personaje entrando por puerta acristalada; barra curva derecha, ventanales izquierda.",
+        "sha256OfUserAttachment": "3b6a111d3bc9225a1328fbda19bc87564ab3b91a339ca5344f1532adff7a47b6",
+        "directUrl": null,
+        "sourcePageUrl": null,
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "exact_attachment_identified_public_url_pending",
+        "approvalStatus": "approved",
+        "redistributionAuthorized": false,
+        "noSubstitution": true
+      },
+      "realLocation": {
+        "id": "CIN-D02-P02-01-S01-B01",
+        "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+        "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+        "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+        "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+        "repositoryFile": null,
+        "author": "Movie-Locations (crédito visible)",
+        "license": null,
+        "retrievalStatus": "exact_visual_match_verified",
+        "approvalStatus": "approved",
+        "redistributionAuthorized": false,
+        "noSubstitution": true
+      },
+      "additionalOriginalScenes": [
+        {
+          "id": "CIN-D02-P02-01-S01-A02",
+          "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+          "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "exact_attachment_identified_public_url_pending",
+          "approvalStatus": "approved",
+          "redistributionAuthorized": false,
+          "noSubstitution": true
+        }
+      ]
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "straightLineDistanceMetersEstimate": 2200,
+      "walkingMinutes": null,
+      "walkingMinutesEstimate": [
+        30,
+        35
+      ],
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": "Pub abierto a clientes; acceso y permiso de fotografía en fecha de visita pendientes",
+      "restrictions": [
+        "Respetar clientes y personal"
+      ],
+      "hotelDependency": "hi-west",
+      "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+London+West&destination=The+Princess+Victoria+London&travelmode=walking"
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "displaySuppression": {
+    "contextA": "A02 historical approval retained; no second display unless distinct composition demonstrated"
+  },
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
