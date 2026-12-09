@@ -347,6 +347,141 @@
         ],
         "externalNavigationAuthorization": "not granted; Oxford permission not inherited"
       }
+    },
+    "order05": {
+      "integrationVersion": "4.2",
+      "assignedUniqueScenes": 16,
+      "denominatorStatus": "separate pending coordinator reconciliation",
+      "directorScope": {
+        "date": "2026-12-09",
+        "newSearchesAuthorized": 16,
+        "excludedContinuations": [
+          "CIN-D04-V4-RC-02",
+          "CIN-D04-V4-KR-01"
+        ],
+        "decision": "Director declined repeat research; historical records retained unchanged. Updated V4.2 is primary, historical only supporting; no visual redundancies; blockers remain outside scope."
+      },
+      "records": [
+        {
+          "sceneId": "CIN-D02-P01-01-S01",
+          "path": "research/cinema/video/CIN-D02-P01-01-S01.json",
+          "revision": "12de77d904a50541bde69216f55b6985659dc9c2",
+          "commitSha": "c1a72a65cbd6709ad0314b9ccd0b700592333a88",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-02-S01",
+          "path": "research/cinema/video/CIN-D02-P01-02-S01.json",
+          "revision": "620fb1dafa55daaaacd1f3f94c3937df85897ddf",
+          "commitSha": "3a63c1416a294d8c2a4a965e7e2fa0496abab508",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-04-S01",
+          "path": "research/cinema/video/CIN-D02-P01-04-S01.json",
+          "revision": "1f1120d233ad512928ac62bc9b45ee53406391ae",
+          "commitSha": "c7917d2fb90c35446be5158570e2405d23885b9b",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-05-S01",
+          "path": "research/cinema/video/CIN-D02-P01-05-S01.json",
+          "revision": "da4b9638edea96d5825393e504d1cc2c89dad9b9",
+          "commitSha": "1d55ffd4258abcb4a0ffa599d5782ab29e86a993",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-05-S02",
+          "path": "research/cinema/video/CIN-D02-P01-05-S02.json",
+          "revision": "0eab23d9258ae7f609aa77411b7bbb3c2a724237",
+          "commitSha": "db855e41f6ec89ae710f488e6bf2ddc170aa25c2",
+          "researchStatus": "review_ready_partial",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-05-S03",
+          "path": "research/cinema/video/CIN-D02-P01-05-S03.json",
+          "revision": "405e5424f4656d84d454c9725616497907935d3d",
+          "commitSha": "bda1e71c7fce7b4b30e93b490f755aaedd0af8b1",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-05-S04",
+          "path": "research/cinema/video/CIN-D02-P01-05-S04.json",
+          "revision": "40892861a6cae6c5f33a7e398ffae5b1dcacec2a",
+          "commitSha": "5241f3265e253eb832a4d61413e0e2724c178662",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        },
+        {
+          "sceneId": "CIN-D02-P01-40-S01",
+          "path": "research/cinema/video/CIN-D02-P01-40-S01.json",
+          "revision": "901bd3da8354c6fe3f661fbb61b804e1b9c23539",
+          "commitSha": "334525559e5959cb5eade5f6791dd4d73ac4d476",
+          "researchStatus": "in_progress",
+          "directorApproval": "pending",
+          "matchStatus": "pending",
+          "technicalCertification": "pending"
+        }
+      ],
+      "counts": {
+        "documented": 8,
+        "undocumented": 8,
+        "reviewReady": 3,
+        "inProgress": 5,
+        "closed": 0,
+        "videos": 4,
+        "uniqueVideoUrls": 4,
+        "autonomousPreselected": 4,
+        "approval": {
+          "approved": 0,
+          "rejected": 0,
+          "pending": 8
+        },
+        "videoApproval": {
+          "approved": 0,
+          "rejected": 0,
+          "pending": 4
+        },
+        "certification": {
+          "verified": 0,
+          "partial": 0,
+          "pending": 8,
+          "failed": 0,
+          "not_applicable": 0
+        },
+        "scenesWithTimeAnchors": 2
+      },
+      "coveragePercent": 50,
+      "rounds": [
+        {
+          "round": 1,
+          "block": "Heathrow",
+          "scenes": 8,
+          "candidatesAdded": 4,
+          "exact": 0,
+          "scenesWithTimeAnchors": 2
+        }
+      ]
     }
   }
 }
