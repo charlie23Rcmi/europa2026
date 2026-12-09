@@ -26,11 +26,11 @@
     {
       "sceneId": "CIN-D04-V4-BS-03",
       "path": "research/cinema/video/CIN-D04-V4-BS-03.json",
-      "revision": "5d291d6abca313a55f857b891146040c82836171",
-      "commitSha": "660b9512bcf0f9381555a307a08727f434c2cb5e",
-      "researchStatus": "in_progress",
+      "revision": "495f6e57e1dd4edb946af1ed41a36625773e5b44",
+      "commitSha": "f32137af334942314d9c31a5c93c177f26ec5e9d",
+      "researchStatus": "closed_not_located",
       "directorApproval": "rejected",
-      "matchStatus": "pending",
+      "matchStatus": "not_located",
       "technicalCertification": "pending"
     },
     {
@@ -48,7 +48,7 @@
     "documented": 4,
     "undocumented": 11,
     "reviewReady": 3,
-    "closed": 0,
+    "closed": 1,
     "approval": {
       "approved": 3,
       "rejected": 1,
@@ -58,8 +58,8 @@
       "exact": 0,
       "partial": 2,
       "alternative": 0,
-      "not_located": 0,
-      "pending": 2
+      "not_located": 1,
+      "pending": 1
     },
     "certification": {
       "verified": 0,
@@ -74,7 +74,7 @@
       "verified_unauthorized": 0,
       "unknown": 10
     },
-    "inProgress": 1,
+    "inProgress": 0,
     "videoApproval": {
       "approved": 6,
       "rejected": 4,
