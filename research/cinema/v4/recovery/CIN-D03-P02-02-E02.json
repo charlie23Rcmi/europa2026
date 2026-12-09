@@ -1,0 +1,59 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P02-02-E02",
+  "day": 3,
+  "pointId": "d3-1",
+  "production": "Skyfall",
+  "year": 2012,
+  "location": "Royal Albert Hall, London",
+  "sceneDescription": "Pose individual durante estreno mundial",
+  "referenceType": "premiere_event",
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+    "source": null,
+    "verification": "direct_image_reopened_2026-12-09"
+  },
+  "realPhotos": [],
+  "historicalReference": {
+    "path": "research/cinema/points/D03/d3-1.json",
+    "blobSha": "68dcb515e4cd8d1b79ddee9c447d3bb9da4f7ec2",
+    "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+  },
+  "independentReview": "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown.",
+  "approval": "Original A approved; B01/B02 rejected",
+  "technicalCertification": "pending",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "orientation": "vertical",
+    "pose": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Albert%20Hall%2C%20London",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "access": "Public exterior only; exact access on visit pending"
+  },
+  "videoSearchHints": null,
+  "status": "individual_v42_event",
+  "limitations": [
+    "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+    "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+  },
+  "order": "05",
+  "assignmentDisposition": "event_no_film_video",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
