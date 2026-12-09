@@ -1,0 +1,185 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "lot": "02",
+  "date": "2026-12-09",
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "pointId": "d3-0",
+      "production": "Kingsman: The Secret Service",
+      "year": 2014,
+      "location": "11 Stanhope Mews South, London SW7",
+      "sceneDescription": "Exterior de casa de Harry Hart",
+      "referenceType": "film_still",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+        "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://live.staticflickr.com/7653/16778040071_4a703bd87a.jpg",
+          "source": "https://www.flickr.com/photos/27086504@N06/16778040071",
+          "verification": "direct_access_failed_not_proven_broken",
+          "match": "pending"
+        }
+      ],
+      "historicalReference": {
+        "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.json",
+        "blobSha": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      },
+      "independentReview": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+      "approval": "Historical opportunity approved; exact A/B approval identity pending",
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "horizontal suggested",
+        "pose": "Exterior public pavement only, respect residents; use street axis as background, no exact camera location.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+        "narrativeContext": "Exterior de casa de Harry Hart",
+        "keywords": [
+          "Kingsman: The Secret Service Exterior de casa de Harry Hart 11 Stanhope Mews South, London SW7"
+        ],
+        "reportedTime": null,
+        "limitations": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted."
+      },
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted."
+      ],
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "pointId": "d3-0",
+      "production": "You",
+      "year": 2023,
+      "location": "Cornwall Gardens, London SW7; no. 21 historical candidate",
+      "sceneDescription": "Joe caminando",
+      "referenceType": "film_still",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+        "source": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-0.json",
+        "blobSha": "34b4bdb01ae329a19e70e733dc720f3f4b4eef8e",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      },
+      "independentReview": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+      "approval": "Scene approved; A historical identity not independently certified",
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "horizontal suggested",
+        "pose": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cornwall%20Gardens%2C%20London%20SW7%3B%20no.%2021%20historical%20candidate",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+        "narrativeContext": "Joe caminando",
+        "keywords": [
+          "You Joe caminando Cornwall Gardens, London SW7; no. 21 historical candidate"
+        ],
+        "reportedTime": null,
+        "limitations": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending."
+      },
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending."
+      ],
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "pointId": "d3-1",
+      "production": "Skyfall",
+      "year": 2012,
+      "location": "Royal Albert Hall, London",
+      "sceneDescription": "Pose individual durante estreno mundial",
+      "referenceType": "premiere_event",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+        "source": null,
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-1.json",
+        "blobSha": "68dcb515e4cd8d1b79ddee9c447d3bb9da4f7ec2",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      },
+      "independentReview": "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown.",
+      "approval": "Original A approved; B01/B02 rejected",
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "vertical",
+        "pose": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Albert%20Hall%2C%20London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "videoSearchHints": null,
+      "status": "standardized_event_no_film_video_required",
+      "limitations": [
+        "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown."
+      ],
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication"
+      }
+    }
+  ],
+  "counts": {
+    "reviewed": 3,
+    "primaryImagesReopened": 3,
+    "standardizedEvent": 1,
+    "exactPairsCertified": 0
+  },
+  "status": "partial_checkpoint",
+  "portalChanged": false,
+  "masterChanged": false,
+  "videoChanged": false
+}
