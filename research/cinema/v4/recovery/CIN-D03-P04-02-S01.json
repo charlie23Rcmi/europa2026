@@ -1,0 +1,97 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-P04-02-S01",
+  "day": 3,
+  "pointId": "d3-3",
+  "production": "Eternals",
+  "year": 2021,
+  "sceneDescription": "Sersi y la estatua de Darwin",
+  "location": "Hintze Hall, Charles Darwin statue, Natural History Museum, Cromwell Road, London SW7 5BD",
+  "primaryFilmStill": {
+    "id": "CIN-D03-P04-02-S01-A",
+    "directUrl": null,
+    "status": "missing_still",
+    "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+    "approvalStatus": "scene_approved_image_not_individually_approved",
+    "noSubstitution": true,
+    "url": null,
+    "verification": "historical_preserved_not_reopened_this_round"
+  },
+  "realPhotos": [
+    {
+      "id": "CIN-D03-P04-02-S01-B",
+      "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+      "url": "https://londondrum.com/i/att/hintze-hall.webp",
+      "status": "visually_inspected_candidate_not_approved",
+      "approvalStatus": "candidate_not_approved",
+      "verification": "historical_candidate_not_reopened_this_round"
+    }
+  ],
+  "contextFilmStills": [],
+  "sourceUrls": [
+    "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+    "https://moviemaps.org/movies/437",
+    "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+    "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+    "https://www.nhm.ac.uk/visit/visual-guide.html"
+  ],
+  "independentReview": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+  "geometry": {
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "suggested horizontal; exact match pending",
+    "pose": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D03-P04-02-S01-A",
+    "frameUrl": null,
+    "sourcePage": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+    "narrativeContext": "Sersi y la estatua de Darwin",
+    "keywords": [
+      "Eternals Sersi y la estatua de Darwin Natural History Museum London"
+    ],
+    "reportedTime": null,
+    "limitations": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+    "visualElements": "Sersi walks past Darwin statue",
+    "exactFrameCertification": "pending"
+  },
+  "userApproval": {
+    "status": "approved"
+  },
+  "technicalCertification": "pending",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+    "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D03/d3-3.json",
+    "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+    "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "videoAssignment": "pending coordinator",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+    "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
