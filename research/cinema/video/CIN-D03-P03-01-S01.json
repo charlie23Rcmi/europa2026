@@ -64,6 +64,50 @@
       "limitations": [
         "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
       ]
+    },
+    {
+      "videoId": "V02",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=XBIfLtiElR8",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=XBIfLtiElR8",
+          "finding": "Aidan complains about Elly's cat at the park; Spanish promotional clip, location/frame unverified; distributor named but uploader identity not independently established."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Indexed metadata only"
+        ]
+      },
+      "limitations": [
+        "No playback, frame match or rights verification; no portal integration."
+      ]
     }
   ],
   "filmTimeReferences": [
@@ -111,7 +155,10 @@
     "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/",
     "https://www.subtitlecat.com/subs/673/Argylle.2024.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.V2.html",
     "https://clip.cafe/argylle-2024/but-i-went-london-meet-bakunin-scumbag-didnt-show/",
-    "https://clip.cafe/argylle-2024/now-bakunin-left-specific-instructions/"
+    "https://clip.cafe/argylle-2024/now-bakunin-left-specific-instructions/",
+    "https://www.imdb.com/title/tt15009428/videogallery/",
+    "https://www.tvguide.com/videos/argylle/2000537158/argylle-aidan-complains-about-ellys-cat-at-the-park/8810730/",
+    "https://www.youtube.com/watch?v=XBIfLtiElR8"
   ],
   "directorApproval": {
     "status": "pending",
@@ -132,13 +179,15 @@
     "Exact historical 05/06 URLs recovered from approved historical record; not re-opened this turn. B source attribution and rights unresolved. Time historical estimate.",
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
-    "No streaming fallback and no inherited navigation permission."
+    "No streaming fallback and no inherited navigation permission.",
+    "Park clip indexed separately; IMDb reports 33 seconds for an associated listing, not verified for YouTube version."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
     "primaryVideoId": "V01",
     "displayOrder": [
-      "V01"
+      "V01",
+      "V02"
     ],
     "linkOnly": true,
     "limitations": [
@@ -166,7 +215,8 @@
     "order": "04",
     "integrationVersion": "4.2",
     "autonomousPreselection": [
-      "V01"
+      "V01",
+      "V02"
     ],
     "relatedContextScenes": [],
     "sharedCandidateWith": [],
@@ -194,6 +244,13 @@
         "focus": "Dialogue, alternative sources and reported timestamps",
         "timeReferences": 4,
         "exact": 0
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "Park clip indexed separately; IMDb reports 33 seconds for an associated listing, not verified for YouTube version."
       }
     ]
   }
