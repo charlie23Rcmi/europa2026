@@ -1,0 +1,93 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-SP-02",
+  "day": 3,
+  "pointId": "opt-3-6",
+  "production": "Mission: Impossible — Fallout",
+  "year": 2018,
+  "seasonEpisode": null,
+  "sceneDescription": "Ethan runs into cathedral via columned entrance",
+  "location": "St Paul's Cathedral, Canon Alley side, London",
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+    "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php"
+  ],
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89836.jpg/w/600/h/340/crop/true/nos/6762_mission_%20impossible%20fallout_st.%20pauls%20cathedral%20-%20canon%20aly_0.png",
+    "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+    "verification": "historical_record_not_reopened",
+    "role": "primary_candidate"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-St-Pauls-entrance.jpg",
+      "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+      "match": "partial_or_unverified",
+      "cameraCoordinates": null,
+      "verification": "historical_record_not_reopened"
+    }
+  ],
+  "geometry": {
+    "itineraryPointId": "opt-3-6",
+    "filmingLocationAddress": "St Paul's Cathedral, Canon Alley side, London",
+    "filmingLocationCoordinates": null,
+    "subjectPositionCoordinates": null,
+    "cameraPositionCoordinates": null,
+    "cameraBearing": null,
+    "cameraDirectionDescription": "Face entrance from public forecourt, adjust to match selected doorway",
+    "framing": "Horizontal",
+    "subjectPose": "Outside steps only where permitted",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=St%20Paul's%20Cathedral%2C%20Canon%20Alley%20side%2C%20London",
+    "mapsSubjectUrl": null,
+    "mapsCameraUrl": null,
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "current access unverified",
+    "accuracyStatus": "pending"
+  },
+  "locationReferenceCoordinates": null,
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "filmTimestamp": null,
+  "distanceMeters": null,
+  "accessStatus": "current access unverified",
+  "userApproval": {
+    "status": "pending",
+    "scope": "autonomous preselection only"
+  },
+  "technicalCertification": "pending",
+  "status": "video_search_ready_partial",
+  "relatedParentScene": null,
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89836.jpg/w/600/h/340/crop/true/nos/6762_mission_%20impossible%20fallout_st.%20pauls%20cathedral%20-%20canon%20aly_0.png",
+    "characters": [
+      "Ethan Hunt"
+    ],
+    "narrativeContext": "Ethan runs into cathedral via columned entrance",
+    "keywords": [
+      "Mission: Impossible — Fallout St Paul's Cathedral, Canon Alley side, London Ethan runs into cathedral via columned entrance"
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Historical entrance frame preserved; B oblique, exact door unverified. Distinct pose from SP-01; shared clip possible."
+  },
+  "limitations": [
+    "Historical entrance frame preserved; B oblique, exact door unverified. Distinct pose from SP-01; shared clip possible.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+  ],
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  },
+  "historicalReference": {
+    "batch": "CIN-D03-V4-SP-02",
+    "originalFilmStillUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89836.jpg/w/600/h/340/crop/true/nos/6762_mission_%20impossible%20fallout_st.%20pauls%20cathedral%20-%20canon%20aly_0.png",
+    "originalRealPhotoUrl": null,
+    "originalStatus": "preselected_not_user_approved"
+  }
+}
