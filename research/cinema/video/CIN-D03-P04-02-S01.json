@@ -30,10 +30,10 @@
     "https://www.nhm.ac.uk/visit/visual-guide.html"
   ],
   "directorApproval": {
-    "status": "pending",
-    "date": null,
-    "evidence": "Director authorized research, not individual video approval.",
-    "scope": "candidate links"
+    "status": "approved",
+    "date": "2026-12-09",
+    "evidence": "Director: las escenas de museo las veo bien, aprobadas.",
+    "scope": "Current museum research results; existing candidate where present; no technical certification or publication permission."
   },
   "technicalCertification": {
     "visual": "pending",
@@ -51,7 +51,7 @@
     "No portal publication or navigation permission."
   ],
   "coordinatorHandoff": {
-    "status": "in_progress",
+    "status": "closed_not_located",
     "primaryVideoId": null,
     "displayOrder": [],
     "linkOnly": true,
@@ -59,7 +59,7 @@
       "Research only; no portal publication."
     ]
   },
-  "researchStatus": "in_progress",
+  "researchStatus": "closed_not_located",
   "updatedAt": "2026-12-09",
   "videoSearchHints": {
     "frameId": "CIN-D03-P04-02-S01-A",
@@ -92,6 +92,13 @@
         "url": "https://www.slashfilm.com/732070/eternals-deleted-scene-reveals-the-shocking-truth-about-dinosaurs/",
         "reason": "Deleted scene featuring Dane and Sprite; not target theatrical Sersi walk."
       }
-    ]
+    ],
+    "directorDisposition": {
+      "date": "2026-12-09",
+      "status": "accepted_current_results",
+      "evidence": "Director: las escenas de museo las veo bien, aprobadas.",
+      "scope": "Acceptance of museum opportunities and current research results; no claim of exact visual or temporal certification, no publication authorization.",
+      "closureReason": "Current results accepted; no further audiovisual search requested; no standalone target clip located."
+    }
   }
 }
