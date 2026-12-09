@@ -16,50 +16,50 @@
     {
       "sceneId": "CIN-D04-V4-BS-02",
       "path": "research/cinema/video/CIN-D04-V4-BS-02.json",
-      "revision": "0d39a5decf8d8bccba7c388a4cdbc469366d4f02",
-      "commitSha": "d6c25c138718b562fe8e125f141cbbe8a691dceb",
+      "revision": "d630e08d2281feb2125ea12c53618eb2f8568f21",
+      "commitSha": "e30e74e275619f26f02fc64fd1b0025aef50093d",
       "researchStatus": "review_ready_partial",
-      "directorApproval": "pending",
+      "directorApproval": "approved",
       "matchStatus": "pending",
       "technicalCertification": "pending"
     },
     {
       "sceneId": "CIN-D04-V4-BS-03",
       "path": "research/cinema/video/CIN-D04-V4-BS-03.json",
-      "revision": "a87b6c3aec2f58af0bb7cafe309d4c5edfb26da1",
-      "commitSha": "1555c654bdc3b5790a95a1755b6ab8c7f6311aa6",
-      "researchStatus": "review_ready_partial",
-      "directorApproval": "pending",
-      "matchStatus": "partial",
+      "revision": "51c9b4047b09d9848a9e5662304a4bc96aae3f95",
+      "commitSha": "68d5191be72b592f649fa8b437a85198f220414d",
+      "researchStatus": "in_progress",
+      "directorApproval": "rejected",
+      "matchStatus": "pending",
       "technicalCertification": "pending"
     },
     {
       "sceneId": "CIN-D04-V4-OX-01",
       "path": "research/cinema/video/CIN-D04-V4-OX-01.json",
-      "revision": "4b7f9ccabb10de057cc25c00afb1f45cd54ebaf1",
-      "commitSha": "a0187401ce17a25a5a043c69a8407ae7dd4bd696",
-      "researchStatus": "review_ready_partial",
-      "directorApproval": "pending",
-      "matchStatus": "partial",
+      "revision": "945be757b74e5f9861c93bf9abc12153460f97e6",
+      "commitSha": "581c104d8adbdc91308670b78d2d2ff40b81c7e2",
+      "researchStatus": "in_progress",
+      "directorApproval": "rejected",
+      "matchStatus": "pending",
       "technicalCertification": "pending"
     }
   ],
   "counts": {
     "documented": 4,
     "undocumented": 11,
-    "reviewReady": 4,
+    "reviewReady": 2,
     "closed": 0,
     "approval": {
-      "approved": 1,
-      "rejected": 0,
-      "pending": 3
+      "approved": 2,
+      "rejected": 2,
+      "pending": 0
     },
     "match": {
       "exact": 0,
-      "partial": 3,
+      "partial": 1,
       "alternative": 0,
       "not_located": 0,
-      "pending": 1
+      "pending": 3
     },
     "certification": {
       "verified": 0,
@@ -73,6 +73,12 @@
       "verified_authorized": 0,
       "verified_unauthorized": 0,
       "unknown": 9
+    },
+    "inProgress": 2,
+    "videoApproval": {
+      "approved": 5,
+      "rejected": 4,
+      "pending": 0
     }
   },
   "coveragePercent": 26.666666666666668,
