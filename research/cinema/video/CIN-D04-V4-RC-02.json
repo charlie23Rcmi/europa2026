@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D04-V4-RC-02",
+  "day": 4,
+  "pointId": "extra-d4-pdf-1",
+  "production": "The Riot Club",
+  "year": 2014,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.json",
+    "blobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+    "commitSha": null
+  },
+  "sceneDescription": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://www.imcdb.org/i777793.jpg"
+    },
+    {
+      "frameId": "A02",
+      "role": "context",
+      "sourceUrl": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=pZwv6h-LhTw",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "verified_authorized",
+      "evidence": [
+        {
+          "sourceUrl": "https://ifcmovies.com/film/the-riot-club/",
+          "finding": "IFC film page links official Universal trailer."
+        },
+        {
+          "sourceUrl": "https://thetab.com/2014/05/13/trailer-to-bullingdon-film-the-riot-club-released-oxford-16654",
+          "finding": "Contemporary report identifies Aston Martin driving under bridge in a trailer; exact version and target frame not verified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous research authorized, no individual video approval.",
+        "scope": "audiovisual candidates only"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "verified_authorized",
+        "overall": "pending",
+        "evidence": [
+          "No audiovisual playback or exact frame observed."
+        ]
+      },
+      "limitations": [
+        "Trailer only, not substitute for target scene; direct YouTube opening failed in research tool; Guatemala playback unknown; official publication does not grant portal reuse permission."
+      ]
+    }
+  ],
+  "filmTimeReferences": [
+    {
+      "referenceId": "FT01",
+      "seconds": 1209.458,
+      "originalValue": "00:20:09.458",
+      "meaning": "Night drive dialogue begins in subtitle sequence; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT02",
+      "seconds": 1237.319,
+      "originalValue": "00:20:37.319",
+      "meaning": "Braking dialogue and tyre sound; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT03",
+      "seconds": 1255.963,
+      "originalValue": "00:20:55.963",
+      "meaning": "Abandonment context dialogue; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    },
+    {
+      "referenceId": "FT04",
+      "seconds": 1266.682,
+      "originalValue": "00:21:06.682",
+      "meaning": "Charity-related dialogue after abandonment; exact frame not observed",
+      "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+      "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+      "accuracy": "reported"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/r/Riot-Club.php",
+    "https://www.imdb.com/title/tt2717860/locations/",
+    "https://www.imcdb.org/v777793.html",
+    "https://www.oxfam.org.uk/shops/oxfam-shop-oxford/",
+    "https://findthatlocation.com/film-title/the-riot-club/location/647",
+    "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+    "https://ifcmovies.com/film/the-riot-club/",
+    "https://thetab.com/2014/05/13/trailer-to-bullingdon-film-the-riot-club-released-oxford-16654",
+    "https://www.imcdb.org/i777793.jpg",
+    "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+    "https://www.youtube.com/watch?v=pZwv6h-LhTw",
+    "https://clip.cafe/the-riot-club-2014/so-ok-want-all-the-stuff-nice-car-massive-telly/",
+    "https://clip.cafe/the-riot-club-2014/listen-balfour-am-i-right-in-thinking-might-be-a-member-of-the-riot-club/"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous research authorized, no individual video approval.",
+    "scope": "audiovisual candidates only"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "verified_authorized",
+    "overall": "pending",
+    "evidence": [
+      "No audiovisual playback or exact frame observed."
+    ]
+  },
+  "limitations": [
+    "B equivalent and camera coordinates unresolved; no exact A/B pair",
+    "Original A01 could not be reopened in current review; prior approval preserved. Oxfam 17 Broad Street possible narrative anchor, not certified as filmed shop.",
+    "Official trailer linked by IFC; contemporary The Tab reports convertible driving under Bridge of Sighs in a trailer, but identity of trailer version and exact Broad Street abandonment shot unverified. No independent target clip located.",
+    "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "No approved active primary clip; complementary candidate for review only where present. Do not publish in portal."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://www.imcdb.org/i777793.jpg",
+    "narrativeContext": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+    "keywords": [
+      "The Riot Club 2014 Aston Martin DB9 Broad Street night drive",
+      "The Riot Club Toby car keys charity shop"
+    ],
+    "filmTime": null
+  },
+  "extensions": {
+    "order": "03",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Master hints, YouTube and clip indexes, location sources",
+        "result": "No exact standalone clip; one trailer candidate",
+        "candidatesAdded": 1,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Subtitle anchors, distributor and editorial provenance, targeted query",
+        "result": "Official trailer linked by IFC; contemporary The Tab reports convertible driving under Bridge of Sighs in a trailer, but identity of trailer version and exact Broad Street abandonment shot unverified. No independent target clip located.",
+        "candidatesAdded": 0,
+        "exact": 0
+      }
+    ],
+    "researchRejected": [
+      {
+        "url": "https://clip.cafe/the-riot-club-2014/so-ok-want-all-the-stuff-nice-car-massive-telly/",
+        "reason": "Different discussion about politics and consumerism; subtitle anchor around 01:03:54, not car sequence.",
+        "decisionBy": "researcher",
+        "directorApproval": "pending"
+      },
+      {
+        "url": "https://clip.cafe/the-riot-club-2014/listen-balfour-am-i-right-in-thinking-might-be-a-member-of-the-riot-club/",
+        "reason": "Earlier membership conversation, not abandonment.",
+        "decisionBy": "researcher",
+        "directorApproval": "pending"
+      }
+    ],
+    "finalCutInclusion": "scene corroborated by location source; exact frame pending",
+    "suggestedFilmWindow": {
+      "start": 1209,
+      "end": 1269,
+      "accuracy": "estimated"
+    }
+  }
+}
