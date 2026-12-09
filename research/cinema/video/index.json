@@ -232,8 +232,8 @@
         {
           "sceneId": "CIN-D03-V4-PIC-01",
           "path": "research/cinema/video/CIN-D03-V4-PIC-01.json",
-          "revision": "baec0af477d4af15f0386dca0f7c13b506652a03",
-          "commitSha": "229f05c4629d5877dff17d9c794ff15a1bf5e0f5",
+          "revision": "486611dc6f1168b8062807c84664c29263f0500f",
+          "commitSha": "5ec76db08a742146eb90e1ec8c8c3d82369da900",
           "researchStatus": "review_ready_partial",
           "directorApproval": "pending",
           "matchStatus": "partial",
@@ -291,15 +291,16 @@
           "failed": 0,
           "not_applicable": 0
         },
-        "videos": 9,
-        "uniqueVideoUrls": 8,
-        "autonomousPreselected": 9,
+        "videos": 10,
+        "uniqueVideoUrls": 9,
+        "autonomousPreselected": 10,
         "videoAuthorization": {
           "verified_authorized": 2,
           "verified_unauthorized": 0,
-          "unknown": 7
+          "unknown": 8
         },
-        "researchExcluded": 8
+        "researchExcluded": 8,
+        "scenesWithTimeAnchors": 7
       },
       "coveragePercent": 100,
       "rounds": [
@@ -314,6 +315,13 @@
           "scenes": 8,
           "scenesWithTimeAnchors": 6,
           "exact": 0
+        },
+        {
+          "round": 3,
+          "scenes": 1,
+          "candidatesAdded": 1,
+          "exact": 0,
+          "scenesWithNewTimeAnchors": 1
         }
       ]
     }
