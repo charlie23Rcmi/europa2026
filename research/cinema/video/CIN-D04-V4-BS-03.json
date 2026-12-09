@@ -187,7 +187,16 @@
     "https://movieloci.com/1845-X-Men-First-Class",
     "https://www.20thcenturystudios.com/movies/x-men-first-class",
     "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x-men-first-class",
-    "https://gizmodo.com/your-first-proper-look-at-young-charles-xavier-and-myst-5654794"
+    "https://gizmodo.com/your-first-proper-look-at-young-charles-xavier-and-myst-5654794",
+    "https://filmingmap.com/movie/x-men-first-class",
+    "https://comicbookmovie.com/x_men/x_men-first-class/x-men-first-class-set-vid-a23456",
+    "https://danq.me/2011/06/29/first-class-film/",
+    "https://www.oxfordstudent.com/2010/10/07/when-the-x-men-met-the-ox-men/",
+    "https://thatscene.app/movie/1270798/",
+    "https://www.imdb.com/title/tt1270798/videogallery/",
+    "https://www.dailymotion.com/video/xiwv7g",
+    "https://clip.cafe/x-men-first-class-2011/",
+    "https://www.subtitlecat.com/subs/74/X-Men.First.Class.2011.720p.BrRip.264-%40TheMovieShare.html"
   ],
   "directorApproval": {
     "status": "rejected",
@@ -209,7 +218,8 @@
     "No playback or individual frame match certified; access and authorization pending.",
     "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
     "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded.",
-    "Round 3: Movieloci reports graduation at 20:59; edition unknown. Suggested 20:50–22:04 search window is not exact A02 timing. Official Disney+ full film listing found; no standalone clip verified. Full film fallback not counted as a scene clip; subscription playback unverified."
+    "Round 3: Movieloci reports graduation at 20:59; edition unknown. Suggested 20:50–22:04 search window is not exact A02 timing. Official Disney+ full film listing found; no standalone clip verified. Full film fallback not counted as a scene clip; subscription playback unverified.",
+    "Round 4: expanded search to Dailymotion, IMDb, ThatScene, Clip.Cafe, historical production reporting and FilmingMap; no new standalone clip sufficiently supported. Historic set video article has no recovered playable video. No exact A02 match or timing."
   ],
   "coordinatorHandoff": {
     "status": "in_progress",
@@ -272,6 +282,50 @@
         "Behind-the-scenes footage cited in Gizmodo (YouTube A4h1YQtVSPw) not accessible in lookup; not theatrical scene.",
         "Deleted scenes compilations not supported as target theatrical exterior."
       ]
+    },
+    "round4": {
+      "date": "2026-12-08",
+      "result": "No new independent clip found; research remains open; no changes to approval or technical certification.",
+      "sources": [
+        {
+          "url": "https://filmingmap.com/movie/x-men-first-class",
+          "finding": "Sheldonian Theatre scene described as Charles leaving lecture followed by Moira; independent location corroboration, not frame certification."
+        },
+        {
+          "url": "https://comicbookmovie.com/x_men/x_men-first-class/x-men-first-class-set-vid-a23456",
+          "finding": "2010-10-04 article refers to Oxford set video; playable direct video not recovered; behind-the-scenes, not theatrical frame."
+        },
+        {
+          "url": "https://danq.me/2011/06/29/first-class-film/",
+          "finding": "2011-06-29 eyewitness of film screening recognized Xavier and CIA agent walking through Bodleian Library; contextual corroboration only."
+        },
+        {
+          "url": "https://www.oxfordstudent.com/2010/10/07/when-the-x-men-met-the-ox-men/",
+          "finding": "Contemporary reporting confirms Oxford filming, not final cut."
+        },
+        {
+          "url": "https://thatscene.app/movie/1270798/",
+          "finding": "Indexed but direct access failed."
+        },
+        {
+          "url": "https://www.imdb.com/title/tt1270798/videogallery/",
+          "finding": "No target clip established in indexed results."
+        },
+        {
+          "url": "https://www.dailymotion.com/video/xiwv7g",
+          "finding": "Generic film video listing; target exterior not established; excluded as candidate."
+        },
+        {
+          "url": "https://clip.cafe/x-men-first-class-2011/",
+          "finding": "Index and quote results corroborate previously rejected congratulations/pub dialogue; no new target clip established."
+        },
+        {
+          "url": "https://www.subtitlecat.com/subs/74/X-Men.First.Class.2011.720p.BrRip.264-%40TheMovieShare.html",
+          "finding": "Transcript places congratulations dialogue in pub sequence; no exact exterior frame offset."
+        }
+      ],
+      "providerAuthorization": "No new playable candidate to assess.",
+      "recommendedSearch": "Official full film at reported graduation reference 20:59; exact A02 pending."
     }
   }
 }
