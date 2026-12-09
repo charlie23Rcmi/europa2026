@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-P01-09-S01",
+  "day": 3,
+  "pointId": "d3-0",
+  "production": "You",
+  "year": 2023,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-P01-09-S01.json",
+    "blobSha": "27dfed0fc4d5e1308352f4414b864e8b61e00865",
+    "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+  },
+  "sceneDescription": "Joe caminando",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg"
+    }
+  ],
+  "primaryVideoId": null,
+  "videos": [],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+    "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+    "https://www.netflix.com/tudum/articles/you-season-4-photos"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Director authorized research, not individual video approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "No playback/frame comparison."
+    ]
+  },
+  "limitations": [
+    "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+    "Netflix confirms Cornwall Gardens; episode one walk reported by Time Out but specific A01 episode/time unverified. Trailer not established as target scene; no streaming fallback.",
+    "No portal publication or navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
+    "linkOnly": true,
+    "limitations": [
+      "Research only; no portal publication."
+    ]
+  },
+  "researchStatus": "in_progress",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+    "narrativeContext": "Joe caminando",
+    "keywords": [
+      "You Joe caminando Cornwall Gardens, London SW7; no. 21 historical candidate"
+    ],
+    "reportedTime": null,
+    "limitations": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+    "visualElements": "Joe walking past white columns with bag",
+    "exactFrameCertification": "pending"
+  },
+  "extensions": {
+    "order": "05",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted web and source search",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Netflix confirms Cornwall Gardens; episode one walk reported by Time Out but specific A01 episode/time unverified. Trailer not established as target scene; no streaming fallback."
+      }
+    ],
+    "researchExcluded": []
+  }
+}
