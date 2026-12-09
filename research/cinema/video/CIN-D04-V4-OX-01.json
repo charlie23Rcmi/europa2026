@@ -19,7 +19,7 @@
       "sourceUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg"
     }
   ],
-  "primaryVideoId": "V01",
+  "primaryVideoId": null,
   "videos": [
     {
       "videoId": "V01",
@@ -31,7 +31,7 @@
       "clipEndSeconds": null,
       "referenceSecond": null,
       "temporalAccuracy": "pending",
-      "matchStatus": "partial",
+      "matchStatus": "alternative",
       "frameMatches": [
         {
           "frameId": "A01",
@@ -47,10 +47,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Director approved master photographs, not these video candidates.",
-        "scope": "video links"
+        "status": "rejected",
+        "date": "2026-12-08",
+        "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+        "scope": "V01 and V02 audiovisual links only"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -63,7 +63,8 @@
       },
       "limitations": [
         "No exact frame or video timestamp confirmed; playback not verified.",
-        "No affirmative provider authorization; no public portal integration."
+        "No affirmative provider authorization; no public portal integration.",
+        "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
       ]
     },
     {
@@ -96,10 +97,10 @@
         }
       ],
       "directorApproval": {
-        "status": "pending",
-        "date": null,
-        "evidence": "Director approved master photographs, not these video candidates.",
-        "scope": "video links"
+        "status": "rejected",
+        "date": "2026-12-08",
+        "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+        "scope": "V01 and V02 audiovisual links only"
       },
       "technicalCertification": {
         "visual": "pending",
@@ -112,7 +113,8 @@
       },
       "limitations": [
         "No exact frame or video timestamp confirmed; playback not verified.",
-        "No affirmative provider authorization; no public portal integration."
+        "No affirmative provider authorization; no public portal integration.",
+        "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
       ]
     }
   ],
@@ -148,10 +150,10 @@
     "https://clip.cafe/termsandconditions"
   ],
   "directorApproval": {
-    "status": "pending",
-    "date": null,
-    "evidence": "Director approved master photographs, not these video candidates.",
-    "scope": "video links"
+    "status": "rejected",
+    "date": "2026-12-08",
+    "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+    "scope": "V01 and V02 audiovisual links only"
   },
   "technicalCertification": {
     "visual": "pending",
@@ -164,21 +166,19 @@
   },
   "limitations": [
     "OX-02 contextual only; no separate record. DB5 and panorama exact video offsets pending. Excluded Clip.Cafe they-frequently-do-with-you because transcript describes BMW briefing despite Danish lesson title; reported 28:34 is not DB5 timing.",
-    "No playback or individual frame match certified; access and authorization pending."
+    "No playback or individual frame match certified; access and authorization pending.",
+    "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
   ],
   "coordinatorHandoff": {
-    "status": "review_ready_partial",
-    "primaryVideoId": "V01",
-    "displayOrder": [
-      "V01",
-      "V02"
-    ],
+    "status": "in_progress",
+    "primaryVideoId": null,
+    "displayOrder": [],
     "linkOnly": true,
     "limitations": [
-      "Director review only; no public portal integration until permission confirmed."
+      "Rejected links retained as research history; do not integrate."
     ]
   },
-  "researchStatus": "review_ready_partial",
+  "researchStatus": "in_progress",
   "updatedAt": "2026-12-08",
   "videoSearchHints": {
     "characters": [
@@ -224,6 +224,11 @@
         "videoReferences": []
       }
     ],
-    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed."
+    "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed.",
+    "directorFeedback": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+    "rejectedVideoIds": [
+      "V01",
+      "V02"
+    ]
   }
 }
