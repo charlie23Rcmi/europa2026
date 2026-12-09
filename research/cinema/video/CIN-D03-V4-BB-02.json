@@ -82,7 +82,8 @@
     "https://www.reelstreets.com/films/skyfall/",
     "https://www.youtube.com/watch?v=QbQkatHdNu0",
     "https://www.youtube.com/watch?v=2SedmeoNQ6k",
-    "https://www.youtube.com/watch?v=Oe0sPgwAhY0"
+    "https://www.youtube.com/watch?v=Oe0sPgwAhY0",
+    "https://clip.cafe/skyfall-2012/oh-see-you/"
   ],
   "directorApproval": {
     "status": "pending",
@@ -103,7 +104,8 @@
     "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
-    "No streaming fallback and no inherited navigation permission."
+    "No streaming fallback and no inherited navigation permission.",
+    "Actual station exit corroborated; Mind the gap clip is underground dialogue and direct page failed; no new candidate."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
@@ -174,6 +176,13 @@
         "focus": "Dialogue, alternative sources and reported timestamps",
         "timeReferences": 0,
         "exact": 0
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Actual station exit corroborated; Mind the gap clip is underground dialogue and direct page failed; no new candidate."
       }
     ]
   }
