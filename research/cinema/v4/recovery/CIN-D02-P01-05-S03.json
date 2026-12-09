@@ -1,0 +1,145 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D02-P01-05-S03",
+  "day": 2,
+  "pointId": "lhr",
+  "production": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "sceneDescription": "Panorámica aérea",
+  "location": "Terminal 5 Short Stay Car Park",
+  "primaryFilmStill": {
+    "id": "CIN-D02-P01-05-S03-A",
+    "url": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+    "source": "https://moviemaps.org/images/1r4s",
+    "verification": "direct_image_observed_current_review",
+    "approval": "approved",
+    "referenceType": "film_still"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "CIN-D02-P01-05-S03-B",
+      "directUrl": null,
+      "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+      "repositoryFile": null,
+      "author": null,
+      "license": null,
+      "retrievalStatus": "pending_exact_image",
+      "approvalStatus": "approved",
+      "exactDisplayedImageIdentity": "pending",
+      "redistributionAuthorized": false,
+      "url": null,
+      "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+      "match": "missing_direct_url"
+    }
+  ],
+  "geometry": {
+    "locationReferenceCoordinates": null,
+    "filmCameraCoordinates": null,
+    "subjectCoordinates": null,
+    "photoCameraCoordinates": null,
+    "bearing": null,
+    "framing": "horizontal suggested",
+    "pose": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+    "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20Short%20Stay%20Car%20Park%20London%20Heathrow%20UK",
+    "streetViewUrl": null,
+    "distanceMeters": null,
+    "distanceMethod": null,
+    "access": "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "frameId": "CIN-D02-P01-05-S03-A",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+    "characters": [],
+    "narrativeContext": "Panorámica aérea",
+    "keywords": [
+      "Spooks: The Greater Good (MI-5) Panorámica aérea Terminal 5 Short Stay Car Park"
+    ],
+    "reportedTime": null,
+    "sourcePage": "https://moviemaps.org/images/1r4s",
+    "limitations": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+    "visualElements": "aerial terminal and aircraft",
+    "exactFrameCertification": "pending"
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/images/1r4s",
+    "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+  ],
+  "independentReview": {
+    "finding": "MovieMaps entry and direct image reopened; aerial terminal image, T5 short stay car park location label.",
+    "source": "https://moviemaps.org/images/1r4s",
+    "visualReopened": true
+  },
+  "userApproval": {
+    "status": "approved",
+    "approvedAt": "2026-12-04",
+    "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+  },
+  "technicalCertification": "pending",
+  "feasibility": "commemorative_only",
+  "status": "individual_v42_partial",
+  "limitations": [
+    "Perspectiva aérea no certificada; alternativa desde avión.",
+    "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+    "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+  ],
+  "historicalReference": {
+    "path": "research/cinema/points/D02/lhr.json",
+    "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+    "images": {
+      "originalScene": {
+        "id": "CIN-D02-P01-05-S03-A",
+        "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+        "sourcePageUrl": "https://moviemaps.org/images/1r4s",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "source_url_recorded_exact_display_pending",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      },
+      "realLocation": {
+        "id": "CIN-D02-P01-05-S03-B",
+        "directUrl": null,
+        "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+        "repositoryFile": null,
+        "author": null,
+        "license": null,
+        "retrievalStatus": "pending_exact_image",
+        "approvalStatus": "approved",
+        "exactDisplayedImageIdentity": "pending",
+        "redistributionAuthorized": false
+      }
+    },
+    "logistics": {
+      "distanceMeters": null,
+      "walkingMinutes": null,
+      "photoMinutes": null,
+      "additionalMinutes": null,
+      "access": null,
+      "restrictions": [
+        "Perspectiva aérea no certificada; alternativa desde avión."
+      ],
+      "hotelDependency": null
+    }
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication",
+    "videoAssignment": "pending coordinator; no new assignment"
+  },
+  "lotReference": {
+    "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+    "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+  },
+  "order": "05",
+  "assignmentDisposition": "ready_limited",
+  "publicationStatus": "pending_coordinator_audit",
+  "consolidationSource": {
+    "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+    "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+  },
+  "certification": "pending"
+}
