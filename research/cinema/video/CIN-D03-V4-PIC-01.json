@@ -169,6 +169,54 @@
       "limitations": [
         "Dialogue offset is not exact A01/A02 frame offset; provider authorization unknown; no portal navigation authorization."
       ]
+    },
+    {
+      "videoId": "V04",
+      "role": "complementary",
+      "videoUrl": "https://www.youtube.com/watch?v=LqALEp2Q46M",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "pending",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=LqALEp2Q46M",
+          "finding": "Description explicitly identifies Bruce encountering Rachel and Harvey in restaurant; playback and uploader rights unverified."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Indexed metadata only"
+        ]
+      },
+      "limitations": [
+        "No playback, frame match or rights verification; no portal integration."
+      ]
     }
   ],
   "filmTimeReferences": [
@@ -191,7 +239,9 @@
     "https://www.youtube.com/watch?v=3iYw7uiPtAM",
     "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
     "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/",
-    "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/"
+    "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+    "https://clip.cafe/the-dark-knight-2008/harvey-may-not-know-you-well-enough-to-understand-youre-making-fun-of-him/",
+    "https://www.youtube.com/watch?v=LqALEp2Q46M"
   ],
   "directorApproval": {
     "status": "pending",
@@ -212,7 +262,8 @@
     "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
     "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
     "No independent playback or exact frame verification; all clip offsets pending.",
-    "No streaming fallback and no inherited navigation permission."
+    "No streaming fallback and no inherited navigation permission.",
+    "Additional restaurant dialogue indexed, not added as redundant later fragment."
   ],
   "coordinatorHandoff": {
     "status": "review_ready_partial",
@@ -220,7 +271,8 @@
     "displayOrder": [
       "V01",
       "V02",
-      "V03"
+      "V03",
+      "V04"
     ],
     "linkOnly": true,
     "limitations": [
@@ -251,7 +303,8 @@
     "autonomousPreselection": [
       "V01",
       "V02",
-      "V03"
+      "V03",
+      "V04"
     ],
     "relatedContextScenes": [],
     "sharedCandidateWith": [],
@@ -281,6 +334,13 @@
         "candidatesAdded": 1,
         "exact": 0,
         "timeReferences": 1
+      },
+      {
+        "round": 4,
+        "focus": "Targeted improvement",
+        "candidatesAdded": 1,
+        "exact": 0,
+        "result": "Additional restaurant dialogue indexed, not added as redundant later fragment."
       }
     ]
   }
