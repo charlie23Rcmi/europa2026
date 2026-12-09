@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "4.1",
+  "sceneId": "CIN-D03-V4-PIC-01",
+  "day": 3,
+  "pointId": "d3-10",
+  "production": "The Dark Knight",
+  "year": 2008,
+  "seasonEpisode": null,
+  "masterReference": {
+    "path": "research/cinema/v4/recovery/CIN-D03-V4-PIC-01.json",
+    "blobSha": "cf3247acda9232a3f787bd311054b0a2da286eeb",
+    "commitSha": null
+  },
+  "sceneDescription": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+  "frameReferences": [
+    {
+      "frameId": "A01",
+      "role": "primary",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg"
+    },
+    {
+      "frameId": "A02",
+      "role": "context",
+      "sourceUrl": "https://storage.googleapis.com/moviemaps/img/3my.6wvlee.940.jpg"
+    }
+  ],
+  "primaryVideoId": "V01",
+  "videos": [
+    {
+      "videoId": "V01",
+      "role": "primary",
+      "videoUrl": "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+      "provider": "YouTube",
+      "durationSeconds": null,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+          "finding": "Quartz Pictures description identifies Bruce meeting Rachel and Harvey in restaurant; playback failed; rights unknown."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Search metadata and textual corroboration only; no playback or frame comparison."
+        ]
+      },
+      "limitations": [
+        "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+      ]
+    },
+    {
+      "videoId": "V02",
+      "role": "complementary",
+      "videoUrl": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+      "provider": "Clip.Cafe",
+      "durationSeconds": 7,
+      "clipStartSeconds": null,
+      "clipEndSeconds": null,
+      "referenceSecond": null,
+      "temporalAccuracy": "pending",
+      "matchStatus": "partial",
+      "frameMatches": [
+        {
+          "frameId": "A01",
+          "status": "pending"
+        },
+        {
+          "frameId": "A02",
+          "status": "pending"
+        }
+      ],
+      "accessStatus": "pending",
+      "providerAuthorization": "unknown",
+      "evidence": [
+        {
+          "sourceUrl": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+          "finding": "Dinner dialogue corroborated; later than approach frame; direct opening failed."
+        }
+      ],
+      "directorApproval": {
+        "status": "pending",
+        "date": null,
+        "evidence": "Autonomous search only; no individual audiovisual approval.",
+        "scope": "candidate links"
+      },
+      "technicalCertification": {
+        "visual": "pending",
+        "temporal": "pending",
+        "providerAuthorization": "unknown",
+        "overall": "pending",
+        "evidence": [
+          "Search metadata and textual corroboration only; no playback or frame comparison."
+        ]
+      },
+      "limitations": [
+        "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+      ]
+    }
+  ],
+  "filmTimeReferences": [],
+  "sourceUrls": [
+    "https://movie-locations.com/movies/d/Dark-Knight.php",
+    "https://moviemaps.org/images/3mx",
+    "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+    "https://moviemaps.org/images/3my",
+    "https://www.sceen-it.com/sceen/1923/The-Dark-Knight/Criterion",
+    "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+    "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+    "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/"
+  ],
+  "directorApproval": {
+    "status": "pending",
+    "date": null,
+    "evidence": "Autonomous search only; no individual audiovisual approval.",
+    "scope": "candidate links"
+  },
+  "technicalCertification": {
+    "visual": "pending",
+    "temporal": "pending",
+    "providerAuthorization": "unknown",
+    "overall": "pending",
+    "evidence": [
+      "Search metadata and textual corroboration only; no playback or frame comparison."
+    ]
+  },
+  "limitations": [
+    "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
+    "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+    "No independent playback or exact frame verification; all clip offsets pending.",
+    "No streaming fallback and no inherited navigation permission."
+  ],
+  "coordinatorHandoff": {
+    "status": "review_ready_partial",
+    "primaryVideoId": "V01",
+    "displayOrder": [
+      "V01",
+      "V02"
+    ],
+    "linkOnly": true,
+    "limitations": [
+      "Research review only; no public portal integration or external navigation authorization."
+    ]
+  },
+  "researchStatus": "review_ready_partial",
+  "updatedAt": "2026-12-09",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+    "characters": [
+      "Bruce Wayne",
+      "Rachel Dawes",
+      "Harvey Dent"
+    ],
+    "narrativeContext": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+    "keywords": [
+      "The Dark Knight Criterion Restaurant, 224 Piccadilly, London Bruce Wayne meets Rachel Dawes and Harvey Dent dining"
+    ],
+    "reportedTime": null,
+    "accuracy": "pending",
+    "limitations": "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed."
+  },
+  "extensions": {
+    "order": "04",
+    "integrationVersion": "4.2",
+    "autonomousPreselection": [
+      "V01",
+      "V02"
+    ],
+    "relatedContextScenes": [],
+    "sharedCandidateWith": [],
+    "researchExcluded": [
+      {
+        "url": "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/",
+        "reason": "Different party scene",
+        "decisionBy": "researcher"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "focus": "Targeted scene and location search",
+        "candidatesAdded": 2,
+        "exact": 0
+      },
+      {
+        "round": 2,
+        "focus": "Dialogue, alternative sources and reported timestamps",
+        "timeReferences": 0,
+        "exact": 0
+      }
+    ]
+  }
+}
