@@ -42,7 +42,10 @@
     "https://moviemaps.org/images/1sa9",
     "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
     "https://www.heathrow.com/airline-contact-info/avianca",
-    "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide"
+    "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide",
+    "https://www.subtitlecat.com/subs/905/Ted%20Lasso%20-%201x01%20-%20Pilot.WEB.en.html",
+    "https://lassoism.com/Ted-Lasso-S01E01-Pilot.php",
+    "https://www.youtube.com/watch?v=RqczvafX3hc"
   ],
   "directorApproval": {
     "status": "pending",
@@ -64,7 +67,8 @@
     "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
     "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
     "Ext.Street confirms S01E01 06:15; Clip.Cafe airport announcement is S03E01 and excluded.",
-    "No portal publication or navigation permission."
+    "No portal publication or navigation permission.",
+    "Pilot transcript corroborates luggage walk before meeting Ollie; historical 06:15 anchor retained. Episode analysis video not certified as containing target; no standalone clip located."
   ],
   "coordinatorHandoff": {
     "status": "in_progress",
@@ -105,12 +109,23 @@
         "candidatesAdded": 0,
         "exact": 0,
         "result": "Ext.Street confirms S01E01 06:15; Clip.Cafe airport announcement is S03E01 and excluded."
+      },
+      {
+        "round": 2,
+        "focus": "Priority targeted search, independent web sources",
+        "candidatesAdded": 0,
+        "exact": 0,
+        "result": "Pilot transcript corroborates luggage walk before meeting Ollie; historical 06:15 anchor retained. Episode analysis video not certified as containing target; no standalone clip located."
       }
     ],
     "researchExcluded": [
       {
         "url": "https://clip.cafe/ted-lasso-2020/welcome-london-heathrow/",
         "reason": "S03E01; wrong episode"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=RqczvafX3hc",
+        "reason": "Episode analysis, not confirmed target scene; contextual reference only"
       }
     ]
   }
