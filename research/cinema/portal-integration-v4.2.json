@@ -1,0 +1,84 @@
+{
+  "version": "4.2",
+  "date": "2026-12-08",
+  "scope": "Coordinator portal integration only; supplements video-contract-v4.1.json without changing its certification, rights or ownership rules",
+  "status": "coordinator_control_implemented; formal inter-researcher adoption pending",
+  "directorDecision": "Director rejected all V0.7.54p streaming substitutions and accepted corrective V0.7.54q proposal.",
+  "rules": [
+    "Use only exact sceneId, videoId and original videoUrl from revision-checked audiovisual record with individual directorApproval.status approved.",
+    "Never substitute an approved URL, normalize it, invent a link, or add full-film streaming alternatives without separate explicit director approval and applicable publication authorization.",
+    "Primary designation must use primaryVideoId and individual approval; rejected historical primary roles are not current selections.",
+    "Public eligibility additionally requires verified_authorized and coordinator verification under V4.1; pending and rejected links never published, including in hidden page data.",
+    "No video closure must be respected without replacement; preserve history.",
+    "Compare public output against eligible source tuples before every release; report exact matches and exclusions.",
+    "Separate director approval, technical match, timing and provider authorization. No new scenes or autonomy granted by this correction."
+  ],
+  "incident": {
+    "rejectedVersion": "V0.7.54p",
+    "approvedDesign": "V0.7.54o",
+    "correctedVersion": "V0.7.54q",
+    "cause": "Coordinator introduced unapproved full-film alternatives; Disney+ was an unapproved historical fallback, Apple TV and Prime Video introduced without evidence of director approval.",
+    "rejectedAlternatives": [
+      "Disney+",
+      "Apple TV",
+      "Prime Video"
+    ],
+    "directorRejectionNote": "Director explicitly states Disney+ was rejected and unavailable to him; record still says pending. Alfred Cine Videos must correct the historical fallback status in its own record and update derived index revision if record changes; coordinator does not overwrite researcher-owned files.",
+    "sourceHandoff": "b8b168f197abc875e354b767041dd3f1b8344f7b",
+    "portalCommit": "f54b560dab229ab16cde4da738ed9117c61dc071"
+  },
+  "audit": {
+    "scenes": [
+      {
+        "sceneId": "CIN-D04-V4-BS-01",
+        "recordPath": "research/cinema/video/CIN-D04-V4-BS-01.json",
+        "recordRevision": "60ea404529205a60875d092156390b9cfa5e2278",
+        "primaryVideoId": "V01",
+        "approvedVideoIds": [
+          "V01",
+          "V02",
+          "V03"
+        ],
+        "eligiblePublicVideoIds": [],
+        "closedWithoutVideo": false
+      },
+      {
+        "sceneId": "CIN-D04-V4-BS-02",
+        "recordPath": "research/cinema/video/CIN-D04-V4-BS-02.json",
+        "recordRevision": "d630e08d2281feb2125ea12c53618eb2f8568f21",
+        "primaryVideoId": "V01",
+        "approvedVideoIds": [
+          "V01",
+          "V02"
+        ],
+        "eligiblePublicVideoIds": [],
+        "closedWithoutVideo": false
+      },
+      {
+        "sceneId": "CIN-D04-V4-BS-03",
+        "recordPath": "research/cinema/video/CIN-D04-V4-BS-03.json",
+        "recordRevision": "495f6e57e1dd4edb946af1ed41a36625773e5b44",
+        "primaryVideoId": null,
+        "approvedVideoIds": [],
+        "eligiblePublicVideoIds": [],
+        "closedWithoutVideo": true
+      },
+      {
+        "sceneId": "CIN-D04-V4-OX-01",
+        "recordPath": "research/cinema/video/CIN-D04-V4-OX-01.json",
+        "recordRevision": "5c6727e0ae6a6f3e5c61e81594abb7a7b3b09066",
+        "primaryVideoId": "V03",
+        "approvedVideoIds": [
+          "V03"
+        ],
+        "eligiblePublicVideoIds": [],
+        "closedWithoutVideo": false
+      }
+    ],
+    "approved": 6,
+    "publicEligible": 0,
+    "unauthorizedSubstitutionsPublished": 0,
+    "technicalCertification": "pending",
+    "autonomy": "not authorized"
+  }
+}
