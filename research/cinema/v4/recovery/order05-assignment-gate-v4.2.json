@@ -1,0 +1,2708 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "assignment_gate_partial_not_full_technical_certification",
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Die Another Day",
+      "year": 2002,
+      "sceneDescription": "Martini de Bond",
+      "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-01-S01-A",
+        "url": null,
+        "source": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+        "verification": "historical_reference_preserved",
+        "approval": "approved",
+        "referenceType": "film_clip"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-01-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cabina%20Boeing%20747%20de%20British%20Airways%2C%20hangar%20Heathrow%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-01-S01-A",
+        "frameUrl": null,
+        "characters": [],
+        "narrativeContext": "Martini de Bond",
+        "keywords": [
+          "Die Another Day Martini de Bond Cabina Boeing 747 de British Airways, hangar Heathrow"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+        "limitations": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+        "visualElements": "Bond asks for a drink, first-class cabin",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+        "https://clip.cafe/die-another-day-2002/your-drink-sir/"
+      ],
+      "independentReview": {
+        "finding": "London Air Travel reproduces BA production interview confirming Boeing 747 first-class cabin in engineering hangar, not passenger terminal.",
+        "source": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+        "visualReopened": false
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "commemorative_only",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Hangar restringido; recreación alternativa durante vuelo, no lugar original.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-01-S01-A",
+            "directUrl": null,
+            "sourcePageUrl": "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "clip_only",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-01-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Hangar restringido; recreación alternativa durante vuelo, no lugar original."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Love Actually",
+      "year": 2003,
+      "sceneDescription": "Reencuentro inicial",
+      "location": "Terminal 3, llegadas",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-02-S01-A",
+        "url": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+        "source": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+        "verification": "historical_reference_preserved",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-02-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%203%2C%20llegadas%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-02-S01-A",
+        "frameUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+        "characters": [],
+        "narrativeContext": "Reencuentro inicial",
+        "keywords": [
+          "Love Actually Reencuentro inicial Terminal 3, llegadas"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+        "limitations": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+        "visualElements": "opening real passengers greeting, distinguish final montage",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://findthatlocation.com/film-title/love-actually/location/791",
+        "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+        "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+        "https://locationledger.co.uk/guides/love-actually/map/"
+      ],
+      "independentReview": {
+        "finding": "Find That Location and Movie Locations confirm documentary-style airport reunions; terminal-specific frame unverified.",
+        "source": "https://findthatlocation.com/film-title/love-actually/location/791",
+        "visualReopened": false
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "conditional",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-02-S01-A",
+            "directUrl": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+            "sourcePageUrl": "https://www.scenefound.com/locations/movies/love-actually/opening-scene",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-02-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Love Actually",
+      "year": 2003,
+      "sceneDescription": "Reencuentros finales",
+      "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-02-S02-A",
+        "url": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+        "source": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+        "verification": "historical_reference_preserved",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-02-S02-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20representado%3B%20rodaje%20del%20fotograma%20de%20actores%20pendiente%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-02-S02-A",
+        "frameUrl": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+        "characters": [],
+        "narrativeContext": "Reencuentros finales",
+        "keywords": [
+          "Love Actually Reencuentros finales Heathrow representado; rodaje del fotograma de actores pendiente"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+        "limitations": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing.",
+        "visualElements": "final montage versus actors reunion; exact setting disputed",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://findthatlocation.com/film-title/love-actually/location/791",
+        "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+        "https://mediacentre.heathrow.com/pressrelease/detail/13594"
+      ],
+      "independentReview": {
+        "finding": "Find That Location confirms opening/closing at Heathrow generally; does not establish actor reunion frame; Epsom alternative remains unresolved.",
+        "source": "https://findthatlocation.com/film-title/love-actually/location/791",
+        "visualReopened": false
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "location_conflict",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-02-S02-A",
+            "directUrl": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+            "sourcePageUrl": "https://www.scenefound.com/locations/movies/love-actually/end-scene",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-02-S02-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "hold_location_conflict",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Edge of Tomorrow",
+      "year": 2014,
+      "sceneDescription": "Torre de control",
+      "location": "Heathrow como referencia visual/VFX",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-03-S01-A",
+        "url": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+        "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+        "verification": "historical_reference_preserved",
+        "approval": "approved",
+        "referenceType": "VFX comparison"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-03-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": null,
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20como%20referencia%20visual%2FVFX%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-03-S01-A",
+        "frameUrl": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+        "characters": [],
+        "narrativeContext": "Torre de control",
+        "keywords": [
+          "Edge of Tomorrow Torre de control Heathrow como referencia visual/VFX"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+        "limitations": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas.",
+        "visualElements": "airport control tower VFX comparison, identify theatrical shot first",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/"
+      ],
+      "independentReview": {
+        "finding": "Historical Slashfilm source confirms helicopter filming and VFX; production supervisor interview confirms airport extensions.",
+        "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+        "visualReopened": false
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Composición digital/estudio; alternativa desde lugar permitido."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "commemorative_only",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Composición digital/estudio; alternativa desde lugar permitido.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-03-S01-A",
+            "directUrl": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+            "sourcePageUrl": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-03-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": null,
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Composición digital/estudio; alternativa desde lugar permitido."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "hold_theatrical_frame",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "The Counselor",
+      "year": 2013,
+      "sceneDescription": "Escalera mecánica",
+      "location": "Terminal 5",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-04-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+        "source": "https://moviemaps.org/images/1s75",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-04-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byl",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byl",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-04-S01-A",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+        "characters": [],
+        "narrativeContext": "Escalera mecánica",
+        "keywords": [
+          "The Counselor Escalera mecánica Terminal 5"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://moviemaps.org/images/1s75",
+        "limitations": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+        "visualElements": "man ascending escalator, yellow C sign",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1s75",
+        "https://moviemaps.org/locations/byl"
+      ],
+      "independentReview": {
+        "finding": "MovieMaps entry and direct image reopened; man ascending escalator, yellow C sign, white steel supports.",
+        "source": "https://moviemaps.org/images/1s75",
+        "visualReopened": true
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "conditional",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Escalera y acceso airside/landside pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-04-S01-A",
+            "directUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+            "sourcePageUrl": "https://moviemaps.org/images/1s75",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-04-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byl",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Escalera y acceso airside/landside pendientes."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "sceneDescription": "Mostrador de información",
+      "location": "Terminal 5",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+        "source": "https://moviemaps.org/images/1r4l",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byl",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byl",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-05-S01-A",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+        "characters": [],
+        "narrativeContext": "Mostrador de información",
+        "keywords": [
+          "Spooks: The Greater Good (MI-5) Mostrador de información Terminal 5"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://moviemaps.org/images/1r4l",
+        "limitations": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+        "visualElements": "hooded man beside yellow counter",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r4l",
+        "https://moviemaps.org/locations/byl",
+        "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/"
+      ],
+      "independentReview": {
+        "finding": "MovieMaps entry and direct image reopened; hooded man beside yellow counter, T5 signage.",
+        "source": "https://moviemaps.org/images/1r4l",
+        "visualReopened": true
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "conditional",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Mostrador actual y acceso pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-05-S01-A",
+            "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+            "sourcePageUrl": "https://moviemaps.org/images/1r4l",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-05-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byl",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Mostrador actual y acceso pendientes."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "sceneDescription": "Escaleras mecánicas",
+      "location": "Terminal 5 representa Terminal 2",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S02-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+        "source": "https://moviemaps.org/images/1r53",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S02-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byl",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byl",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20representa%20Terminal%202%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-05-S02-A",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+        "characters": [],
+        "narrativeContext": "Escaleras mecánicas",
+        "keywords": [
+          "Spooks: The Greater Good (MI-5) Escaleras mecánicas Terminal 5 representa Terminal 2"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://moviemaps.org/images/1r53",
+        "limitations": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+        "visualElements": "rear view of people ascending escalators",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r53",
+        "https://moviemaps.org/locations/byl"
+      ],
+      "independentReview": {
+        "finding": "MovieMaps entry and direct image reopened; actual T5 represents T2, rear view of escalators.",
+        "source": "https://moviemaps.org/images/1r53",
+        "visualReopened": true
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "conditional",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "No buscar en T2; escalera exacta pendiente.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-05-S02-A",
+            "directUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+            "sourcePageUrl": "https://moviemaps.org/images/1r53",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-05-S02-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byl",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "No buscar en T2; escalera exacta pendiente."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "sceneDescription": "Panorámica aérea",
+      "location": "Terminal 5 Short Stay Car Park",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S03-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+        "source": "https://moviemaps.org/images/1r4s",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S03-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20Short%20Stay%20Car%20Park%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-05-S03-A",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+        "characters": [],
+        "narrativeContext": "Panorámica aérea",
+        "keywords": [
+          "Spooks: The Greater Good (MI-5) Panorámica aérea Terminal 5 Short Stay Car Park"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://moviemaps.org/images/1r4s",
+        "limitations": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+        "visualElements": "aerial terminal and aircraft",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r4s",
+        "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+      ],
+      "independentReview": {
+        "finding": "MovieMaps entry and direct image reopened; aerial terminal image, T5 short stay car park location label.",
+        "source": "https://moviemaps.org/images/1r4s",
+        "visualReopened": true
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "commemorative_only",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Perspectiva aérea no certificada; alternativa desde avión.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-05-S03-A",
+            "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+            "sourcePageUrl": "https://moviemaps.org/images/1r4s",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-05-S03-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Perspectiva aérea no certificada; alternativa desde avión."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "sceneDescription": "Carretera perimetral",
+      "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S04-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+        "source": "https://moviemaps.org/images/1r5a",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S04-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byn",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byn",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Western%20Perimeter%20Road%20entre%20Woodcock%20y%20Southern%20Perimeter%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-05-S04-A",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+        "characters": [],
+        "narrativeContext": "Carretera perimetral",
+        "keywords": [
+          "Spooks: The Greater Good (MI-5) Carretera perimetral Western Perimeter Road entre Woodcock y Southern Perimeter"
+        ],
+        "reportedTime": null,
+        "sourcePage": "https://moviemaps.org/images/1r5a",
+        "limitations": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+        "visualElements": "woman seen from vehicle window, aircraft behind",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r5a",
+        "https://moviemaps.org/locations/byn"
+      ],
+      "independentReview": {
+        "finding": "MovieMaps entry and direct image reopened; passenger seen through vehicle window with aircraft background.",
+        "source": "https://moviemaps.org/images/1r5a",
+        "visualReopened": true
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "commemorative_only",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-05-S04-A",
+            "directUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+            "sourcePageUrl": "https://moviemaps.org/images/1r5a",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-05-S04-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byn",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "pointId": "lhr",
+      "production": "Ted Lasso",
+      "year": 2020,
+      "sceneDescription": "Llegada a Londres",
+      "location": "Terminal 2",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-40-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+        "source": "https://moviemaps.org/images/1sa9",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-40-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "match": "missing_direct_url"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%202%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P01-40-S01-A",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+        "characters": [
+          "Ted Lasso",
+          "Coach Beard"
+        ],
+        "narrativeContext": "Llegada a Londres",
+        "keywords": [
+          "Ted Lasso Llegada a Londres Terminal 2"
+        ],
+        "reportedTime": "00:06:15",
+        "sourcePage": "https://moviemaps.org/images/1sa9",
+        "limitations": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+        "visualElements": "Ted and Beard walking with luggage, pilot",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1sa9",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+        "https://extstreet.com/Ted_Lasso.html",
+        "https://www.heathrow.com/airline-contact-info/avianca",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide"
+      ],
+      "independentReview": {
+        "finding": "MovieMaps entry and direct image reopened; Ted and Beard walking with luggage, T2 pilot episode; airport confirms Avianca T2.",
+        "source": "https://moviemaps.org/images/1sa9",
+        "visualReopened": true
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "conditional_priority",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/lhr.json",
+        "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P01-40-S01-A",
+            "directUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+            "sourcePageUrl": "https://moviemaps.org/images/1sa9",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "source_url_recorded_exact_display_pending",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          },
+          "realLocation": {
+            "id": "CIN-D02-P01-40-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false
+          }
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "walkingMinutes": null,
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": null,
+          "restrictions": [
+            "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado."
+          ],
+          "hotelDependency": null
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "pointId": "hi-west",
+      "production": "The Gentlemen",
+      "year": 2019,
+      "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "primaryFilmStill": {
+        "id": "CIN-D02-P02-01-S01-A01",
+        "url": null,
+        "source": null,
+        "verification": "historical_reference_preserved",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "contextFilmStills": [
+        {
+          "id": "CIN-D02-P02-01-S01-A02",
+          "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+          "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "exact_attachment_identified_public_url_pending",
+          "approvalStatus": "approved",
+          "redistributionAuthorized": false,
+          "noSubstitution": true
+        }
+      ],
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P02-01-S01-B01",
+          "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+          "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+          "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+          "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "repositoryFile": null,
+          "author": "Movie-Locations (crédito visible)",
+          "license": null,
+          "retrievalStatus": "exact_visual_match_verified",
+          "approvalStatus": "approved",
+          "redistributionAuthorized": false,
+          "noSubstitution": true,
+          "url": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+          "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "match": "historically_verified_not_reopened"
+        }
+      ],
+      "geometry": {
+        "locationReferenceCoordinates": [
+          51.5064,
+          -0.241
+        ],
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal",
+        "pose": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=The+Princess+Victoria+217+Uxbridge+Road+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D02-P02-01-S01-A01",
+        "frameUrl": null,
+        "characters": [
+          "Mickey Pearson"
+        ],
+        "narrativeContext": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+        "keywords": [
+          "The Gentlemen Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom"
+        ],
+        "reportedTime": null,
+        "sourcePage": null,
+        "limitations": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+        "visualElements": "Mickey enters glass door, curved bar right, windows left",
+        "exactFrameCertification": "pending"
+      },
+      "sourceUrls": [
+        "https://www.movie-locations.com/movies/g/Gentlemen.php",
+        "https://princessvictoria.co.uk/the-gentleman/",
+        "https://www.scenefound.com/locations/places/429",
+        "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
+        "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria"
+      ],
+      "independentReview": {
+        "finding": "Movie Locations and pub official site corroborate location; SceneFound indexes opening scene; Sceen It gallery describes different Dry Eye offer sequence, not approved entrance frames.",
+        "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+        "visualReopened": false
+      },
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Director aprueba exclusivamente The Gentlemen y las tres imágenes aportadas; no sustituir."
+      },
+      "technicalCertification": "pending",
+      "feasibility": "conditional_priority",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+        "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+        "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+        "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D02/hi-west.json",
+        "blobSha": "403be3ebb36ba8e6dbd551c9d059470072d6da2e",
+        "images": {
+          "originalScene": {
+            "id": "CIN-D02-P02-01-S01-A01",
+            "description": "Fotograma aportado por director: personaje entrando por puerta acristalada; barra curva derecha, ventanales izquierda.",
+            "sha256OfUserAttachment": "3b6a111d3bc9225a1328fbda19bc87564ab3b91a339ca5344f1532adff7a47b6",
+            "directUrl": null,
+            "sourcePageUrl": null,
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "exact_attachment_identified_public_url_pending",
+            "approvalStatus": "approved",
+            "redistributionAuthorized": false,
+            "noSubstitution": true
+          },
+          "realLocation": {
+            "id": "CIN-D02-P02-01-S01-B01",
+            "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+            "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+            "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+            "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+            "repositoryFile": null,
+            "author": "Movie-Locations (crédito visible)",
+            "license": null,
+            "retrievalStatus": "exact_visual_match_verified",
+            "approvalStatus": "approved",
+            "redistributionAuthorized": false,
+            "noSubstitution": true
+          },
+          "additionalOriginalScenes": [
+            {
+              "id": "CIN-D02-P02-01-S01-A02",
+              "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+              "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+              "directUrl": null,
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "exact_attachment_identified_public_url_pending",
+              "approvalStatus": "approved",
+              "redistributionAuthorized": false,
+              "noSubstitution": true
+            }
+          ]
+        },
+        "logistics": {
+          "distanceMeters": null,
+          "straightLineDistanceMetersEstimate": 2200,
+          "walkingMinutes": null,
+          "walkingMinutesEstimate": [
+            30,
+            35
+          ],
+          "photoMinutes": null,
+          "additionalMinutes": null,
+          "access": "Pub abierto a clientes; acceso y permiso de fotografía en fecha de visita pendientes",
+          "restrictions": [
+            "Respetar clientes y personal"
+          ],
+          "hotelDependency": "hi-west",
+          "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+London+West&destination=The+Princess+Victoria+London&travelmode=walking"
+        }
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication",
+        "videoAssignment": "pending coordinator; no new assignment"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+        "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit",
+      "displaySuppression": {
+        "contextA": "A02 historical approval retained; no second display unless distinct composition demonstrated"
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "pointId": "d3-0",
+      "production": "Kingsman: The Secret Service",
+      "year": 2014,
+      "location": "11 Stanhope Mews South, London SW7",
+      "sceneDescription": "Exterior de casa de Harry Hart",
+      "referenceType": "film_still",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+        "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://live.staticflickr.com/7653/16778040071_4a703bd87a.jpg",
+          "source": "https://www.flickr.com/photos/27086504@N06/16778040071",
+          "verification": "direct_access_failed_not_proven_broken",
+          "match": "pending"
+        }
+      ],
+      "historicalReference": {
+        "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.json",
+        "blobSha": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      },
+      "independentReview": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+      "approval": "Historical opportunity approved; exact A/B approval identity pending",
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "horizontal suggested",
+        "pose": "Exterior public pavement only, respect residents; use street axis as background, no exact camera location.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+        "narrativeContext": "Exterior de casa de Harry Hart",
+        "keywords": [
+          "Kingsman: The Secret Service Exterior de casa de Harry Hart 11 Stanhope Mews South, London SW7"
+        ],
+        "reportedTime": null,
+        "limitations": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+        "visualElements": "night exterior of mews, Eggsy visit after failed test",
+        "exactFrameCertification": "pending"
+      },
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted."
+      ],
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+        "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit",
+      "additionalRealPhotoCandidates": [
+        {
+          "id": "B-candidate-02",
+          "url": "https://www.movie-locations.com/movies/k/Kingsman-Stanhope-Mews.jpg",
+          "source": "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+          "verification": "direct_image_observed_2026-12-09",
+          "match": "daytime view of house at end of mews; exact camera not certified",
+          "approval": "pending"
+        }
+      ]
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "pointId": "d3-0",
+      "production": "You",
+      "year": 2023,
+      "location": "Cornwall Gardens, London SW7; no. 21 historical candidate",
+      "sceneDescription": "Joe caminando",
+      "referenceType": "film_still",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+        "source": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-0.json",
+        "blobSha": "34b4bdb01ae329a19e70e733dc720f3f4b4eef8e",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      },
+      "independentReview": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+      "approval": "Scene approved; A historical identity not independently certified",
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "horizontal suggested",
+        "pose": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cornwall%20Gardens%2C%20London%20SW7%3B%20no.%2021%20historical%20candidate",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+        "narrativeContext": "Joe caminando",
+        "keywords": [
+          "You Joe caminando Cornwall Gardens, London SW7; no. 21 historical candidate"
+        ],
+        "reportedTime": null,
+        "limitations": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+        "visualElements": "Joe walking past white columns with bag",
+        "exactFrameCertification": "pending"
+      },
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending."
+      ],
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+        "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "pointId": "d3-1",
+      "production": "Skyfall",
+      "year": 2012,
+      "location": "Royal Albert Hall, London",
+      "sceneDescription": "Pose individual durante estreno mundial",
+      "referenceType": "premiere_event",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+        "source": null,
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-1.json",
+        "blobSha": "68dcb515e4cd8d1b79ddee9c447d3bb9da4f7ec2",
+        "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+      },
+      "independentReview": "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown.",
+      "approval": "Original A approved; B01/B02 rejected",
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "vertical",
+        "pose": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Albert%20Hall%2C%20London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "videoSearchHints": null,
+      "status": "standardized_event_no_film_video_required",
+      "limitations": [
+        "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown."
+      ],
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+        "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+      },
+      "order": "05",
+      "assignmentDisposition": "event_no_film_video",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "sceneDescription": "Recepción en la embajada",
+      "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-01-S01-A",
+        "directUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "protectedUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "status": "protected_url_tool_access_failed",
+        "alternativeUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/108165.jpg/w/600/h/340/crop/true/nos/8020%20MI%20Final%20Reckoning%20Natural%20History%20Museum%2001.png",
+        "alternativeStatus": "visually_inspected_same_provider_id_not_byte_identity",
+        "source": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "approvalStatus": "user_approved_protected_url",
+        "noSubstitution": true,
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-01-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested: stand in public Hintze Hall with hall arches in background; exact frame geometry pending.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-01-S01-A",
+        "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "sourcePage": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "narrativeContext": "Recepción en la embajada",
+        "keywords": [
+          "Mission: Impossible – The Final Reckoning Recepción en la embajada Natural History Museum London"
+        ],
+        "reportedTime": "00:11:27",
+        "limitations": "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+        "visualElements": "US embassy reception, Ethan looks across hall",
+        "exactFrameCertification": "pending",
+        "reportedTimeSource": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+        "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit",
+      "additionalFilmCandidates": [
+        {
+          "id": "A-candidate-02",
+          "url": "https://www.extstreet.com/stills/1126375705817373358987453236009988068050550262433559751963703470.jpg",
+          "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+          "verification": "direct_image_observed_2026-12-09",
+          "approval": "pending",
+          "role": "additional not replacement",
+          "reportedTime": "00:11:27"
+        }
+      ]
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "sceneDescription": "Reencuentro con Grace",
+      "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-01-S02-A",
+        "directUrl": null,
+        "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "status": "official_clip_no_verified_still",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "url": null,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-01-S02-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested two-person conversation in permitted area; exact composition pending.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-01-S02-A",
+        "frameUrl": null,
+        "sourcePage": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "narrativeContext": "Reencuentro con Grace",
+        "keywords": [
+          "Mission: Impossible – The Final Reckoning Reencuentro con Grace Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+        "visualElements": "Ethan meets Grace at embassy event; official clip anchor",
+        "exactFrameCertification": "pending",
+        "officialClipAnchor": "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+        "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit",
+      "displaySuppression": {
+        "B": [
+          {
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+          }
+        ]
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Eternals",
+      "year": 2021,
+      "sceneDescription": "Sersi y la estatua de Darwin",
+      "location": "Hintze Hall, Charles Darwin statue, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-02-S01-A",
+        "directUrl": null,
+        "status": "missing_still",
+        "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "url": null,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-02-S01-B",
+          "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+          "url": "https://londondrum.com/i/att/hintze-hall.webp",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://moviemaps.org/movies/437",
+        "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-02-S01-A",
+        "frameUrl": null,
+        "sourcePage": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "narrativeContext": "Sersi y la estatua de Darwin",
+        "keywords": [
+          "Eternals Sersi y la estatua de Darwin Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+        "visualElements": "Sersi walks past Darwin statue",
+        "exactFrameCertification": "pending"
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+        "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "The Mummy",
+      "year": 2017,
+      "sceneDescription": "Galería de minerales",
+      "location": "Minerals Gallery, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-03-S01-A",
+        "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "status": "visually_inspected_behind_the_scenes",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-03-S01-B",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-03-S01-A",
+        "frameUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "sourcePage": null,
+        "narrativeContext": "Galería de minerales",
+        "keywords": [
+          "The Mummy Galería de minerales Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+        "visualElements": "Minerals Gallery scene, distinguish BTS and theatrical footage",
+        "exactFrameCertification": "pending"
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+        "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "pointId": "d3-3",
+      "production": "Paddington",
+      "year": 2014,
+      "sceneDescription": "Bajo los arcos de Hintze Hall",
+      "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-05-S01-A",
+        "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "status": "visually_inspected_film_still",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-05-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [
+        {
+          "id": "A-candidate-02",
+          "url": "https://storage.googleapis.com/moviemaps/img/1pqm.euecb3.940.jpg",
+          "source": "https://moviemaps.org/images/1pqm",
+          "approval": "pending",
+          "role": "context_candidate",
+          "verification": "direct_image_inspected_2026-12-09",
+          "match": "exact_historical_scene_not_established"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://moviemaps.org/images/1pqm",
+        "https://www.movie-locations.com/movies/p/Paddington.php",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "independentReview": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "filmTimestamp": null,
+      "videoSearchHints": {
+        "frameId": "CIN-D03-P04-05-S01-A",
+        "frameUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "sourcePage": null,
+        "narrativeContext": "Bajo los arcos de Hintze Hall",
+        "keywords": [
+          "Paddington Bajo los arcos de Hintze Hall Natural History Museum London"
+        ],
+        "reportedTime": null,
+        "limitations": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+        "visualElements": "person under arches, exact historical scene not established",
+        "exactFrameCertification": "pending"
+      },
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "standardized_partial_complement_pending",
+      "limitations": [
+        "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "historicalReference": {
+        "path": "research/cinema/points/D03/d3-3.json",
+        "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+        "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+      },
+      "coordinatorHandoff": {
+        "status": "pending_audit",
+        "videoAssignment": "pending coordinator",
+        "portalStatus": "not_authorized_for_publication"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+        "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+      },
+      "order": "05",
+      "assignmentDisposition": "ready_limited",
+      "publicationStatus": "pending_coordinator_audit",
+      "displaySuppression": {
+        "B": [
+          {
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-RC-02.json",
+      "masterBlobSha": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+      "videoPath": "research/cinema/video/CIN-D04-V4-RC-02.json",
+      "videoBlobSha": "9400a2fc5995f8d010f2eb8a4526dfc6d2eae297",
+      "production": "The Riot Club",
+      "version": "4.2",
+      "originalA": {
+        "id": "A01",
+        "url": "https://www.imcdb.org/i777793.jpg",
+        "source": "https://www.imcdb.org/v777793.html",
+        "opened": true
+      },
+      "contextA": [
+        {
+          "id": "A02",
+          "url": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+          "source": "https://fjernleje.filmstriben.dk/film/9000003030/the-riot-club",
+          "status": "previously presented promotional reference; not reverified"
+        }
+      ],
+      "originalB": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sheldonian_Theatre_%285649724219%29.jpg/960px-Sheldonian_Theatre_%285649724219%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg",
+          "author": "Tony Hisgett",
+          "license": "CC BY 2.0",
+          "cameraCoordinates": [
+            51.754326,
+            -1.255166
+          ],
+          "opened": true,
+          "match": "context of departure only; not exact abandonment frame"
+        }
+      ],
+      "review": {
+        "date": "2026-12-09",
+        "primaryDirectImageReopened": true,
+        "contextA02Reopened": false,
+        "sourcePagesReopened": true,
+        "BDirectImageReopened": false,
+        "finding": "A01 direct image successfully reopened: night convertible with men exiting, street buildings. IMCDb identifies car and production; no exact camera location established. Existing B source confirms Sheldonian and photographer coordinates, not abandonment perspective.",
+        "sources": [
+          "https://www.imcdb.org/v777793.html",
+          "https://www.imcdb.org/i777793.jpg",
+          "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg"
+        ],
+        "proposal": "Keep opportunity; B contextual only; video candidate not approved; recommend targeted final clip review."
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 1209.458,
+          "originalValue": "00:20:09.458",
+          "meaning": "Night drive dialogue begins in subtitle sequence; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 1237.319,
+          "originalValue": "00:20:37.319",
+          "meaning": "Braking dialogue and tyre sound; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT03",
+          "seconds": 1255.963,
+          "originalValue": "00:20:55.963",
+          "meaning": "Abandonment context dialogue; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT04",
+          "seconds": 1266.682,
+          "originalValue": "00:21:06.682",
+          "meaning": "Charity-related dialogue after abandonment; exact frame not observed",
+          "edition": "720p BluRay X264-AMIABLE (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/526/The.Riot.Club.2014.720p.BluRay.X264-AMIABLE.html",
+          "accuracy": "reported"
+        }
+      ],
+      "videoStatus": "review_ready_partial",
+      "approval": {
+        "status": "approved",
+        "scope": "opportunity and presented A images"
+      },
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.754326,
+            -1.255166
+          ]
+        ],
+        "map": "https://www.google.com/maps?q=51.754326,-1.255166",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754326,-1.255166",
+        "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+      },
+      "status": "complementary_review_partial",
+      "limitations": [
+        "B equivalent and camera coordinates unresolved; no exact A/B pair",
+        "Original A01 could not be reopened in current review; prior approval preserved. Oxfam 17 Broad Street possible narrative anchor, not certified as filmed shop."
+      ],
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://www.imcdb.org/i777793.jpg",
+        "narrativeContext": "Night drive begins near Sheldonian; students abandon vehicle shortly afterward on Broad Street",
+        "keywords": [
+          "The Riot Club 2014 Aston Martin DB9 Broad Street night drive",
+          "The Riot Club Toby car keys charity shop"
+        ],
+        "filmTime": null,
+        "visualElements": "night convertible abandonment, dialogue anchor 20:55.963",
+        "exactFrameCertification": "pending"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot04-day04-v4.2.json",
+        "blobSha": "46e01656561ac8ece844a2b0c4334457e1013444"
+      },
+      "order": "05",
+      "assignmentDisposition": "existing_video_targeted_review",
+      "publicationStatus": "pending_coordinator_audit"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-RC-03.json",
+      "masterBlobSha": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+      "videoPath": "research/cinema/video/CIN-D04-V4-RC-03.json",
+      "videoBlobSha": "7dbab99759a3a6a48475a17d9f1ec3604e6fee40",
+      "production": "The Riot Club",
+      "version": "4.2",
+      "originalA": {
+        "id": "A01",
+        "url": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "source": "https://moviefail.com/the-riot-club/",
+        "opened": true,
+        "type": "film-related image; final-cut inclusion pending"
+      },
+      "contextA": [],
+      "originalB": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+          "cameraCoordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "match": "partial",
+          "license": "CC BY 2.0 per prior record"
+        }
+      ],
+      "review": {
+        "date": "2026-12-09",
+        "primaryDirectImageReopened": true,
+        "contextA02Reopened": false,
+        "sourcePagesReopened": true,
+        "BDirectImageReopened": false,
+        "finding": "A01 reopened: daylight handshake beside car with bridge behind. MovieFail editorial publication dated 2014-09-29; no proof final-cut inclusion. B source confirms Hertford Bridge, not camera equivalence.",
+        "sources": [
+          "https://moviefail.com/the-riot-club/",
+          "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+          "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg"
+        ],
+        "proposal": "Preserve approved photo opportunity; recommend editorial/film-related classification, no theatrical claim; coordinator to decide audiovisual closure."
+      },
+      "filmTimeReferences": [],
+      "videoStatus": "in_progress",
+      "approval": {
+        "status": "approved",
+        "scope": "presented opportunity and references"
+      },
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.754397,
+            -1.254148
+          ]
+        ],
+        "map": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+        "pose": "Handshake on safe pedestrian area with bridge behind"
+      },
+      "status": "complementary_review_partial",
+      "limitations": [
+        "Exact camera geometry and final-cut inclusion pending",
+        "Search must distinguish promotional still from theatrical frame; no claim that daylight handshake appears in final cut."
+      ],
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "narrativeContext": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+        "keywords": [
+          "The Riot Club Bridge of Sighs handshake convertible",
+          "The Riot Club Oxford daylight car scene"
+        ],
+        "filmTime": null,
+        "visualElements": "daylight handshake, possible promotional still",
+        "exactFrameCertification": "pending"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot04-day04-v4.2.json",
+        "blobSha": "46e01656561ac8ece844a2b0c4334457e1013444"
+      },
+      "order": "05",
+      "assignmentDisposition": "hold_final_cut",
+      "publicationStatus": "pending_coordinator_audit",
+      "displaySuppression": {
+        "B": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+            "reason": "shared with protected X-Men scene; preserve historical reference only"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+      "masterBlobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+      "videoPath": "research/cinema/video/CIN-D04-V4-KR-01.json",
+      "videoBlobSha": "95fa9acc016a81dd94d39472771092afec50fe4a",
+      "production": "King Ralph",
+      "version": "4.2",
+      "originalA": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "source": "https://moviemaps.org/images/1sp9",
+        "opened": true
+      },
+      "contextA": [
+        {
+          "id": "A02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "source": "https://www.reelstreets.com/films/king-ralph/",
+          "opened": true,
+          "role": "additional motorcade shot, Castle Hill"
+        }
+      ],
+      "originalB": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "cameraCoordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "bearing": 135,
+          "match": "partial",
+          "opened": false
+        },
+        {
+          "id": "B04",
+          "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+          "source": "https://www.geograph.org.uk/photo/4725388",
+          "opened": true,
+          "match": "reverse perspective, contextual only",
+          "cameraGrid": "SU 9674 7703",
+          "bearing": 180,
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "review": {
+        "date": "2026-12-09",
+        "primaryDirectImageReopened": true,
+        "contextA02Reopened": true,
+        "sourcePagesReopened": true,
+        "BDirectImageReopened": false,
+        "finding": "A01 and A02 direct images reopened. A01 shows castle walls and motorcade; A02 shows Queen Victoria statue and motorcade on Castle Hill, explicitly identified by ReelStreets capture 18. B01 source identifies Thames Street; not equivalent to A02, exact A01 geometry still pending.",
+        "sources": [
+          "https://moviemaps.org/images/1sp9",
+          "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "https://www.reelstreets.com/films/king-ralph/",
+          "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg"
+        ],
+        "proposal": "Keep both distinct frames; safe pavement portrait with castle as background; no exact convoy recreation. Recommend targeted video review."
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 3103.615,
+          "originalValue": "00:51:43.615",
+          "meaning": "Last preceding dialogue begins; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 3105.55,
+          "originalValue": "00:51:45.550",
+          "meaning": "Last preceding dialogue ends; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT03",
+          "seconds": 3114.293,
+          "originalValue": "00:51:54.293",
+          "meaning": "Welcome to Windsor dialogue begins; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        }
+      ],
+      "videoStatus": "in_progress",
+      "approval": {
+        "status": "approved_by_scope_authorization",
+        "scope": "Director granted blanket approval to proposed Day 04 steps; no individual visual approval inferred"
+      },
+      "technicalCertification": "pending",
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.483699,
+            -0.609071
+          ],
+          null
+        ],
+        "map": "https://www.google.com/maps?q=51.483699,-0.609071",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071&heading=135",
+        "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+      },
+      "status": "complementary_review_partial",
+      "limitations": [
+        "MovieMaps location address inconsistent; exact A/B not certified",
+        "B01 direct URL could not be reopened today",
+        "B04 reverse viewpoint",
+        "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position."
+      ],
+      "videoSearchHints": {
+        "frameId": "A01",
+        "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "keywords": [
+          "King Ralph 1991 Windsor Castle royal motorcade",
+          "King Ralph Windsor Castle police motorcycles"
+        ],
+        "filmTime": null,
+        "narrativeContext": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+        "contextFrameId": "A02",
+        "visualElements": "motorcade outside castle, distinguish A01 from Castle Hill A02",
+        "exactFrameCertification": "pending"
+      },
+      "lotReference": {
+        "path": "research/cinema/v4/recovery/order05-lot04-day04-v4.2.json",
+        "blobSha": "46e01656561ac8ece844a2b0c4334457e1013444"
+      },
+      "order": "05",
+      "assignmentDisposition": "existing_video_targeted_review",
+      "publicationStatus": "pending_coordinator_audit"
+    }
+  ],
+  "counts": {
+    "ready_limited": 16,
+    "hold_location_conflict": 1,
+    "hold_theatrical_frame": 1,
+    "event_no_film_video": 1,
+    "existing_video_targeted_review": 2,
+    "hold_final_cut": 1
+  },
+  "deduplication": {
+    "contextsExcludedFromIndependentCount": [
+      "CIN-D03-V4-BB-01",
+      "CIN-D03-V4-BB-03",
+      "CIN-D04-V4-OX-02"
+    ],
+    "sharedVideoDisplayOnce": [
+      "CIN-D03-V4-SP-01",
+      "CIN-D03-V4-SP-02"
+    ],
+    "historicalApprovalsPreserved": true,
+    "visualSimilarityAudit": "not exhaustive; exact URL duplicates addressed; do not claim pixel-level deduplication"
+  },
+  "limitations": [
+    "B and exact geometry remain pending for many records. No new visual approval, technical certification or navigation permission. Existing master revisions preserved. Ready_limited is proposal for coordinator, not final assignment or publication."
+  ],
+  "portalChanged": false,
+  "videoChanged": false
+}
