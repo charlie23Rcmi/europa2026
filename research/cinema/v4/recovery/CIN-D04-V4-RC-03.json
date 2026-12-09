@@ -1,0 +1,65 @@
+{
+  "sceneId": "CIN-D04-V4-RC-03",
+  "day": 4,
+  "pointId": "d4-1",
+  "production": "The Riot Club",
+  "year": 2014,
+  "sceneDescription": "Daylight handshake beside convertible with Bridge of Sighs behind",
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+    "source": "https://moviefail.com/the-riot-club/",
+    "opened": true,
+    "type": "film-related image; final-cut inclusion pending"
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+      "cameraCoordinates": [
+        51.754397,
+        -1.254148
+      ],
+      "match": "partial",
+      "license": "CC BY 2.0 per prior record"
+    }
+  ],
+  "filmCameraCoordinates": null,
+  "subjectCoordinates": null,
+  "distanceMeters": null,
+  "subjectPose": "Handshake on safe pedestrian area with bridge behind",
+  "mapsCameraUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+  "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+  "accessStatus": "street exterior; verify pedestrian access",
+  "userApproval": {
+    "status": "approved",
+    "scope": "presented opportunity and references"
+  },
+  "technicalCertification": "pending",
+  "videoSearchHints": {
+    "frameId": "A01",
+    "frameUrl": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+    "narrativeContext": "Daylight handshake, five men by convertible, bridge behind; may be promotional still",
+    "keywords": [
+      "The Riot Club Bridge of Sighs handshake convertible",
+      "The Riot Club Oxford daylight car scene"
+    ],
+    "filmTime": null
+  },
+  "limitations": [
+    "Exact camera geometry and final-cut inclusion pending",
+    "Search must distinguish promotional still from theatrical frame; no claim that daylight handshake appears in final cut."
+  ],
+  "status": "video_search_ready_with_limitations",
+  "version": "4.2",
+  "directorAutonomy": {
+    "authorized": true,
+    "date": "2026-12-09",
+    "scope": "Day 04 recovery; no further intermediate approvals"
+  },
+  "coordinatorHandoff": {
+    "status": "pending_audit",
+    "portalStatus": "not_authorized_for_publication"
+  }
+}
