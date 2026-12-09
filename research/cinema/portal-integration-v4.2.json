@@ -92,5 +92,24 @@
     "portalCommit": "9da88aed74767683b79b435000c25b388bae606d",
     "externalLinksEnabled": 6,
     "embedded": 0
+  },
+  "londonExternalLinkAmendment": {
+    "date": "2026-12-09",
+    "portalVersion": "V0.7.54t",
+    "directorDecision": "Director authorized proceeding exclusively with integration of approved Day 03 audiovisual links after explicit discussion of external navigation; no Day 02 assignment.",
+    "scope": "13 individually approved records from Order 04; 12 unique exact URLs, external navigation only. No embedding, hosting, downloading or substitution. No extension to future references.",
+    "precedence": "For this explicitly approved scope only, external navigation may be offered despite unknown provider authorization, as for Oxford. No claim of rights or technical certification; explicitly unauthorized links excluded.",
+    "sourceHandoff": "c0eda13942524ce5db52b06460d3c047bc663b40",
+    "indexRevision": "465e381197365012195e165c035a1ebabcc8bd23",
+    "portalCommit": "c194741dea8869f8e7711d58450f58bfb7887405",
+    "recordsEnabled": 13,
+    "uniqueUrls": 12,
+    "providerAuthorization": {
+      "documentedOfficial": 2,
+      "unknown": 11
+    },
+    "technicalCertification": "pending",
+    "embedded": 0,
+    "day02ResearchAssigned": false
   }
 }
