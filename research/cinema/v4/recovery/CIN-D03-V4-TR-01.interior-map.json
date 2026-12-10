@@ -15,7 +15,17 @@
     "url": "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40",
     "status": "page retrieved 2026-12-09; lists painting in Room 40 and links Level 2 floorplan"
   },
-  "priority": "official current floorplan for navigation; director map supplementary",
+  "priority": "Official visually verified November 2026 PDF replaces unverified historical GIF for navigation; retain original user link only in provenance, not recommended display.",
   "portalChanged": false,
-  "videoChanged": false
+  "videoChanged": false,
+  "officialMap": {
+    "url": "https://www.nationalgallery.org.uk/media/ryfjurlq/ng_online_map_downloadable_11november26-1.pdf#page=1",
+    "versionFromFilename": "2026-11-11",
+    "verifiedDate": "2026-12-09",
+    "page": 1,
+    "verification": "PDF opened and page 1 screenshot visually inspected",
+    "room40": "green, immediately below room 36, right of Annenberg Court on map",
+    "room34": "teal, rightmost upper gallery",
+    "paintingConfirmation": "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40"
+  }
 }
