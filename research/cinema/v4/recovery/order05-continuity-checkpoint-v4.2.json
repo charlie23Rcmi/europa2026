@@ -1,0 +1,96 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "status": "continuity_checkpoint_incomplete",
+  "scope": "Days 02–04; 34 existing opportunities; no expansion until practical closure or explicit exceptions",
+  "directorDecisions": {
+    "gps": "one useful navigable scene pin, with source and precision; no camera triangulation",
+    "walkingRoutes": "not required",
+    "video": "Alfred Video owns audiovisual research",
+    "deduplication": "no redundant visual display; retain history",
+    "presentation": "direct original image links; embedded images not required"
+  },
+  "references": [
+    {
+      "path": "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "blobSha": "c9f255feec948a485a07be8ad9d3fd0dd17abea0"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-geography-practical-pass-v4.2.json",
+      "blobSha": "d3f14088f7e85c4cf78ef694317e501f66c8bcf7"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+      "blobSha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-visual-correction-pass-v4.2.json",
+      "blobSha": "0bcab6cf4cb50c12e3adc43e53f56ae4fdac8913"
+    }
+  ],
+  "latestIndependentWebReview": [
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "sources": [
+        "https://moviemaps.org/episodes/7mc",
+        "https://extstreet.com/Ted_Lasso.html"
+      ],
+      "finding": "Pilot Terminal 2 confirmed, Ext.Street reported 00:06:15; exact corridor not established; forward existing anchor to Video without duplicating work"
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "sources": [
+        "https://www.filmaps.com/films/the-counselor-filming-locations",
+        "https://moviemaps.org/movies/3yg"
+      ],
+      "finding": "Terminal 5 corroborated; exact escalator and B unresolved"
+    },
+    {
+      "sceneIds": [
+        "CIN-D02-P01-05-S01",
+        "CIN-D02-P01-05-S02",
+        "CIN-D02-P01-05-S03",
+        "CIN-D02-P01-05-S04"
+      ],
+      "sources": [
+        "https://www.moviemaps.org/movies/462"
+      ],
+      "finding": "Real T5 stands for T5 and T2; car park and perimeter road entries corroborated; no safe stop proposed on perimeter road"
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+      ],
+      "finding": "Darwin statue scene confirmed; exact A not recovered"
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.atlasofwonders.com/2017/06/the-mummy-filming-locations.html"
+      ],
+      "finding": "Museum gallery filming corroborated; published gallery filming image is BTS, not proven theatrical frame"
+    }
+  ],
+  "counts": {
+    "inventory": 34,
+    "referencePins": 30,
+    "documentedNoPin": 4,
+    "generatedStreetViewLinks": 16,
+    "verifiedStreetViewPanoramasThisPass": 0,
+    "newExactABThisPass": 0
+  },
+  "nextActions": [
+    "resolve visual reference conflicts, especially You, without changing approved image",
+    "prioritize exact A/B for practical opportunities, use official indoor plans when Street View unavailable",
+    "audit each remaining access condition, GPS source and precision",
+    "consolidate deduplication and explicit exceptions in per-scene closure matrix",
+    "request independent coordinator audit before expanding beyond day 04"
+  ],
+  "limitations": [
+    "This is a continuity checkpoint, not technical certification or final closure. Earlier checkpoint claims inherited, not independently repeated here.",
+    "No portal, original master, or audiovisual file changed."
+  ]
+}
