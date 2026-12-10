@@ -1,0 +1,780 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "consolidated_gap_matrix_not_final_closure",
+  "sources": [
+    {
+      "path": "research/cinema/v4/recovery/order05-geography-practical-pass-v4.2.json",
+      "blobSha": "d3f14088f7e85c4cf78ef694317e501f66c8bcf7"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-targeted-venue-landmark-addendum-v4.2.json",
+      "blobSha": "3c4375977dfc47160f956dd85a5115b9e945f4ea"
+    }
+  ],
+  "records": [
+    {
+      "sceneId": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "production": "Die Another Day",
+      "priorPin": null,
+      "update": null,
+      "geographyDisposition": "documented_exception",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "production": "Love Actually",
+      "priorPin": {
+        "coordinates": [
+          51.470833,
+          -0.46
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_3",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.470833,-0.46",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "production": "Love Actually",
+      "priorPin": null,
+      "update": null,
+      "geographyDisposition": "documented_exception",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "production": "Edge of Tomorrow",
+      "priorPin": null,
+      "update": null,
+      "geographyDisposition": "documented_exception",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "production": "The Counselor",
+      "priorPin": {
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "priorPin": {
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "priorPin": {
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "priorPin": {
+        "coordinates": [
+          51.47173,
+          -0.49013
+        ],
+        "precision": "building_reference_not_aerial_camera",
+        "source": "https://mapcarta.com/W23479811",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47173,-0.49013",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "priorPin": null,
+      "update": null,
+      "geographyDisposition": "documented_exception",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "production": "Ted Lasso",
+      "priorPin": {
+        "coordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "production": "The Gentlemen",
+      "priorPin": {
+        "coordinates": [
+          51.5064,
+          -0.241
+        ],
+        "precision": "venue_reference",
+        "source": "https://www.scenefound.com/locations/places/429",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5064,-0.241",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "production": "Kingsman: The Secret Service",
+      "priorPin": {
+        "coordinates": [
+          51.493255,
+          -0.181014
+        ],
+        "precision": "postcode_reference",
+        "source": "https://www.getthedata.com/postcode/SW7-4TF",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.493255,-0.181014",
+        "exactSceneCertified": false
+      },
+      "update": {
+        "access": "Exterior only; address corroborated by FilmingMap and Sceen It; private residence, no entry. Sceen It requires login for numeric GPS, so do not claim independent exact pin",
+        "source": "https://filmingmap.com/movie/kingsman-the-secret-service",
+        "secondary": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house"
+      },
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "new_source_review",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "production": "You",
+      "priorPin": {
+        "coordinates": [
+          51.497257,
+          -0.185681
+        ],
+        "precision": "postcode_reference",
+        "source": "https://www.getthedata.com/postcode/SW7-4AW",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.497257,-0.185681",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "production": "Skyfall",
+      "priorPin": {
+        "coordinates": [
+          51.501032,
+          -0.17743413
+        ],
+        "precision": "venue_reference",
+        "source": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.501032,-0.17743413",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "priorPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "priorPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "production": "Eternals",
+      "priorPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "production": "The Mummy",
+      "priorPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "production": "Paddington",
+      "priorPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "production": "Argylle",
+      "priorPin": {
+        "coordinates": [
+          51.5026,
+          -0.1775
+        ],
+        "precision": "monument_reference",
+        "source": "https://ipfs.basearchive.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/List_of_public_art_in_Kensington_Gardens.html",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5026,-0.1775",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "priorPin": {
+        "coordinates": [
+          51.5008,
+          -0.1218
+        ],
+        "precision": "bridge_reference_not_door",
+        "source": "https://jamesbondlocations.co.uk/territories/england/",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5008,-0.1218",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "production": "Skyfall",
+      "priorPin": {
+        "coordinates": [
+          51.5012,
+          -0.126
+        ],
+        "precision": "station_reference",
+        "source": "https://www.scenefound.com/locations/places/168",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5012,-0.126",
+        "exactSceneCertified": false
+      },
+      "update": {
+        "pin": [
+          51.5014,
+          -0.1249
+        ],
+        "precision": "published station-exit reference; not exact camera; external geodata source only",
+        "source": "https://www.framepin.co/en/location/westminster-station",
+        "filmSources": [
+          "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "https://www.sceen-it.com/sceen/1290/Skyfall/Westminster-Station"
+        ],
+        "maps": "https://www.google.com/maps?q=51.5014,-0.1249",
+        "comparison": "007 Travelers page offers photographs; individual direct B identity not verified"
+      },
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "priorPin": {
+        "coordinates": [
+          51.514,
+          -0.098
+        ],
+        "precision": "inventory_reference_only",
+        "source": "research/inventory.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+        "exactSceneCertified": false
+      },
+      "update": {
+        "pin": [
+          51.5145,
+          -0.0984388889
+        ],
+        "precision": "published alley reference, not exact frame",
+        "source": "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+        "filmSources": [
+          "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "https://moviemaps.org/movies/3m3"
+        ],
+        "maps": "https://www.google.com/maps?q=51.514500,-0.098439"
+      },
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "priorPin": {
+        "coordinates": [
+          51.514,
+          -0.098
+        ],
+        "precision": "inventory_reference_only",
+        "source": "research/inventory.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+        "exactSceneCertified": false
+      },
+      "update": {
+        "access": "Cathedral side entrance sequence corroborated; exact doorway pin remains pending; retain existing approximate cathedral reference",
+        "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly"
+      },
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "new_source_review",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "production": "The Dark Knight",
+      "priorPin": {
+        "coordinates": [
+          51.51,
+          -0.13417
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "production": "Skyfall",
+      "priorPin": {
+        "coordinates": [
+          51.5088,
+          -0.1283
+        ],
+        "precision": "historical_venue_reference",
+        "source": "historical master CIN-D03-V4-TR-01.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5088,-0.1283",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "priorPin": {
+        "coordinates": [
+          51.50094,
+          -0.14289
+        ],
+        "precision": "palace_reference",
+        "source": "https://www.geonames.org/2654409",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.50094,-0.14289",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-01",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "priorPin": {
+        "coordinates": [
+          51.754397,
+          -1.254148
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-01.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-02",
+      "day": 4,
+      "production": "The Saint",
+      "priorPin": {
+        "coordinates": [
+          51.754444,
+          -1.254444
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-02.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254444",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-03",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "priorPin": {
+        "coordinates": [
+          51.754444,
+          -1.254722
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-03.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254722",
+        "exactSceneCertified": false
+      },
+      "update": {
+        "access": "Closed to visitors 2026-12-21 through 2027-01-18 inclusive per official announcement; exterior public viewpoints only on 2026-12-23",
+        "source": "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours"
+      },
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "new_source_review",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-OX-01",
+      "day": 4,
+      "production": "Tomorrow Never Dies",
+      "priorPin": {
+        "coordinates": [
+          51.7549086,
+          -1.2516265
+        ],
+        "precision": "college_reference_not_courtyard",
+        "source": "https://www.parksandgardens.org/places/new-college-oxford",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "no_link_or_indoor_exception",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "production": "The Riot Club",
+      "priorPin": {
+        "coordinates": [
+          51.754326,
+          -1.255166
+        ],
+        "precision": "historical_photo_B_context_only",
+        "source": "historical master CIN-D04-V4-RC-02.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754326,-1.255166",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "production": "The Riot Club",
+      "priorPin": {
+        "coordinates": [
+          51.754397,
+          -1.254148
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-RC-03.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "production": "King Ralph",
+      "priorPin": {
+        "coordinates": [
+          51.483699,
+          -0.609071
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-KR-01.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+        "exactSceneCertified": false
+      },
+      "update": null,
+      "geographyDisposition": "reference_pin_available_not_exact",
+      "streetViewDisposition": "link_generated_panorama_not_verified",
+      "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+      "accessDisposition": "prior access documentation retained",
+      "videoDisposition": "delegated",
+      "walkingRouteDisposition": "excluded"
+    }
+  ],
+  "counts": {
+    "total": 34,
+    "referencePins": 30,
+    "exceptions": 4,
+    "newRefinedPins": 2,
+    "sourceReviewedScenes": 5,
+    "newExactAB": 0,
+    "newVerifiedPanoramas": 0
+  },
+  "limitations": [
+    "New sources actually queried in this pass; Sceen It numeric coordinates login restricted. Framepin used only as geographic reference, not new approved cinema portal.",
+    "No final per-scene A/B audit or actual panorama inspection. Prior data preserved, not all reverified. No closure claimed."
+  ],
+  "portalChanged": false,
+  "videoChanged": false
+}
