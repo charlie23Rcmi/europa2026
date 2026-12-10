@@ -1,0 +1,1431 @@
+{
+  "version": "4.2",
+  "order": "05-geography-completion-pass",
+  "date": "2026-12-09",
+  "status": "partial_practical_completion",
+  "sources": {
+    "inventory": {
+      "path": "research/inventory.json",
+      "sha": "42788033c82c8397b04521b9fe9a26fd1e7c15d3"
+    },
+    "audit": {
+      "path": "research/cinema/v4/recovery/order05-phase01-02-audit.json",
+      "sha": "fcb92a3a95dfb6eaa7beddf863c13c7a297df2c2"
+    },
+    "handoff": {
+      "path": "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "sha": "c9f255feec948a485a07be8ad9d3fd0dd17abea0"
+    }
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "production": "Die Another Day",
+      "description": "Martini de Bond",
+      "locationPin": null,
+      "noPinReason": "no_pin_restricted",
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Cabina de avión en hangar; no acceso; solo homenaje durante vuelo.",
+        "source": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": null,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "production": "Love Actually",
+      "description": "Reencuentro inicial",
+      "locationPin": {
+        "coordinates": [
+          51.470833,
+          -0.46
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_3",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.470833,-0.46",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "T3 llegadas; ubicación exacta de sala pendiente; traslado desde T2; zona pública solamente.",
+        "source": "https://www.heathrow.com/customer-support/faq/travelling-to-and-from-heathrow-faqs",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": 550,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "production": "Love Actually",
+      "description": "Reencuentros finales",
+      "locationPin": null,
+      "noPinReason": "location_disputed",
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Rodaje exacto del fotograma de actores no corroborado; no sugerir traslado.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": null,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "production": "Edge of Tomorrow",
+      "description": "Torre de control",
+      "locationPin": null,
+      "noPinReason": "vfx_not_navigable",
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Composición VFX; no pin de escena certificable; conservar homenaje.",
+        "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": null,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "production": "The Counselor",
+      "description": "Escalera mecánica",
+      "locationPin": {
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "T5; escalera y lado de seguridad no determinados; traslado gratuito entre terminales; no garantizar acceso.",
+        "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": 2480,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Mostrador de información",
+      "locationPin": {
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "T5; mostrador exacto pendiente; acceso condicionado; traslado entre terminales.",
+        "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": 2480,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Escaleras mecánicas",
+      "locationPin": {
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "T5 real representa T2; escalera y acceso pendientes.",
+        "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": 2480,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Panorámica aérea",
+      "locationPin": {
+        "coordinates": [
+          51.47173,
+          -0.49013
+        ],
+        "precision": "building_reference_not_aerial_camera",
+        "source": "https://mapcarta.com/W23479811",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47173,-0.49013",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Aparcamiento como referencia, no cámara aérea; no sugerir subir para recrear; parking de pago si se usa con vehículo.",
+        "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": 2640,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "description": "Carretera perimetral",
+      "locationPin": null,
+      "noPinReason": "no_safe_scene_pin",
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Carretera perimetral; no proponer parada ni recreación en vía; solo observación desde transporte autorizado.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": null,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "production": "Ted Lasso",
+      "description": "Llegada a Londres",
+      "locationPin": {
+        "coordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "T2; confirmar Avianca en fecha; pasillo y acceso exactos pendientes; prioridad alta.",
+        "source": "https://moviemaps.org/locations/c27",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "lhr",
+        "originCoordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "originSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "straightLineMeters": 0,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": null
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "production": "The Gentlemen",
+      "description": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "locationPin": {
+        "coordinates": [
+          51.5064,
+          -0.241
+        ],
+        "precision": "venue_reference",
+        "source": "https://www.scenefound.com/locations/places/429",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5064,-0.241",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5064,-0.241",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Pub, acceso como cliente y permiso para fotografía interior; consumo según carta; confirmar horario 21 diciembre.",
+        "source": "https://princessvictoria.co.uk/contact-us/",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "hi-west",
+        "originCoordinates": [
+          51.520911,
+          -0.261806
+        ],
+        "originSource": "https://www.ukpostcodecheck.com/address/57604492/marygo-uk-limited_holiday-inn-london-west_4-portal-way_london_w3-6rt",
+        "straightLineMeters": 2160,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.520911,-0.261806&destination=51.5064,-0.241&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "production": "Kingsman: The Secret Service",
+      "description": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+      "locationPin": {
+        "coordinates": [
+          51.493255,
+          -0.181014
+        ],
+        "precision": "postcode_reference",
+        "source": "https://www.getthedata.com/postcode/SW7-4TF",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.493255,-0.181014",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.493255,-0.181014",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "11 Stanhope Mews South; exterior desde vía pública, respetar residentes; no entrar.",
+        "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-0",
+        "originCoordinates": [
+          51.494,
+          -0.174
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 490,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.494,-0.174&destination=51.493255,-0.181014&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "production": "You",
+      "description": "Joe caminando por Cornwall Gardens",
+      "locationPin": {
+        "coordinates": [
+          51.497257,
+          -0.185681
+        ],
+        "precision": "postcode_reference",
+        "source": "https://www.getthedata.com/postcode/SW7-4AW",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.497257,-0.185681",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.497257,-0.185681",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Cornwall Gardens SW7 4AW; número 21 candidato histórico, no exacto; exterior público.",
+        "source": "https://www.ukpostcodecheck.com/address/6eb14282/flat-2_21-cornwall-gardens_london_sw7-4aw",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-0",
+        "originCoordinates": [
+          51.494,
+          -0.174
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 890,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.494,-0.174&destination=51.497257,-0.185681&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "production": "Skyfall",
+      "description": "Pose individual durante estreno mundial",
+      "locationPin": {
+        "coordinates": [
+          51.501032,
+          -0.17743413
+        ],
+        "precision": "venue_reference",
+        "source": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.501032,-0.17743413",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.501032,-0.17743413",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Exterior Royal Albert Hall; alfombra roja histórica no disponible; interior sujeto a entrada/evento.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d3-1",
+        "originCoordinates": [
+          51.501,
+          -0.178
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 40,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.178&destination=51.501032,-0.17743413&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "description": "Recepción en la embajada",
+      "locationPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Hintze Hall; entrada general gratuita, reservar si procede; posición interior pendiente.",
+        "source": "https://www.nhm.ac.uk/visit.html",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-3",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 30,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.496,-0.176&destination=51.49611,-0.17639&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "description": "Reencuentro con Grace",
+      "locationPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Hintze Hall; reunión Grace; posición interior pendiente.",
+        "source": "https://www.nhm.ac.uk/visit.html",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-3",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 30,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.496,-0.176&destination=51.49611,-0.17639&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "production": "Eternals",
+      "description": "Sersi y la estatua de Darwin",
+      "locationPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Hintze Hall, estatua de Darwin; entrada gratuita; ubicación interior por señalización.",
+        "source": "https://www.nhm.ac.uk/visit.html",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-3",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 30,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.496,-0.176&destination=51.49611,-0.17639&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "production": "The Mummy",
+      "description": "Galería de minerales",
+      "locationPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Galería de minerales; primera planta; entrada general gratuita; A de rodaje no teatral.",
+        "source": "https://www.nhm.ac.uk/visit.html",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-3",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 30,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.496,-0.176&destination=51.49611,-0.17639&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "production": "Paddington",
+      "description": "Bajo los arcos de Hintze Hall",
+      "locationPin": {
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Hintze Hall, arcos; exposiciones han cambiado; entrada gratuita.",
+        "source": "https://www.nhm.ac.uk/visit.html",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-3",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 30,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.496,-0.176&destination=51.49611,-0.17639&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "production": "Argylle",
+      "description": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+      "locationPin": {
+        "coordinates": [
+          51.5026,
+          -0.1775
+        ],
+        "precision": "monument_reference",
+        "source": "https://ipfs.basearchive.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/List_of_public_art_in_Kensington_Gardens.html",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5026,-0.1775",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5026,-0.1775",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Albert Memorial, exterior; acceso sujeto a horario de Kensington Gardens.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d3-2",
+        "originCoordinates": [
+          51.502,
+          -0.177
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 80,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.502,-0.177&destination=51.5026,-0.1775&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "description": "Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente.",
+      "locationPin": {
+        "coordinates": [
+          51.5008,
+          -0.1218
+        ],
+        "precision": "bridge_reference_not_door",
+        "source": "https://jamesbondlocations.co.uk/territories/england/",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5008,-0.1218",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5008,-0.1218",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Extremo sur/oriental Westminster Bridge; exterior público únicamente; pin del puente no de puerta.",
+        "source": "https://londonbondmap.co.uk/die-another-day-abandoned-door-for-abandoned-agents",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-14",
+        "originCoordinates": [
+          51.501,
+          -0.124
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 150,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5008,-0.1218&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "production": "Skyfall",
+      "description": "Bond emerges from station and runs towards Whitehall",
+      "locationPin": {
+        "coordinates": [
+          51.5012,
+          -0.126
+        ],
+        "precision": "station_reference",
+        "source": "https://www.scenefound.com/locations/places/168",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5012,-0.126",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5012,-0.126",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Westminster Station salida hacia Whitehall/Parliament Street; vía pública; salida exacta pendiente.",
+        "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-14",
+        "originCoordinates": [
+          51.501,
+          -0.124
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 140,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5012,-0.126&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "description": "Ethan Hunt turns while escaping pursuers in alley",
+      "locationPin": {
+        "coordinates": [
+          51.514,
+          -0.098
+        ],
+        "precision": "inventory_reference_only",
+        "source": "research/inventory.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.514,-0.098",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Canon Alley, lateral de catedral; pin aproximado del itinerario, no corroborado numéricamente; parada opcional.",
+        "source": "https://moviemaps.org/movies/3m3",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "opt-3-6",
+        "originCoordinates": [
+          51.514,
+          -0.098
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 0,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.514,-0.098&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "description": "Ethan runs into cathedral via columned entrance",
+      "locationPin": {
+        "coordinates": [
+          51.514,
+          -0.098
+        ],
+        "precision": "inventory_reference_only",
+        "source": "research/inventory.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.514,-0.098",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Entrada por lateral Canon Alley; pin de catedral aproximado, no puerta; exterior público, interior sujeto a entrada.",
+        "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "opt-3-6",
+        "originCoordinates": [
+          51.514,
+          -0.098
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 0,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.514,-0.098&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "production": "The Dark Knight",
+      "description": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+      "locationPin": {
+        "coordinates": [
+          51.51,
+          -0.13417
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "Criterion Restaurant, 224 Piccadilly; interior sujeto a operador y permiso, no garantía de acceso.",
+        "source": "https://historicengland.org.uk/listing/the-list/list-entry/1265753",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d3-10",
+        "originCoordinates": [
+          51.51,
+          -0.134
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 10,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.134&destination=51.51,-0.13417&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "production": "Skyfall",
+      "description": "Bond meets Q in front of The Fighting Temeraire",
+      "locationPin": {
+        "coordinates": [
+          51.5088,
+          -0.1283
+        ],
+        "precision": "historical_venue_reference",
+        "source": "historical master CIN-D03-V4-TR-01.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5088,-0.1283",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "National Gallery; sala y ubicación actual de pintura por verificar; acceso interior sujeto a horario.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d3-11",
+        "originCoordinates": [
+          51.508,
+          -0.128
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 90,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.5088,-0.1283&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "description": "Gustav Graves parachute arrival",
+      "locationPin": {
+        "coordinates": [
+          51.50094,
+          -0.14289
+        ],
+        "precision": "palace_reference",
+        "source": "https://www.geonames.org/2654409",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.50094,-0.14289",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50094,-0.14289",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Buckingham Palace; exterior público únicamente; no reproducir salto.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d3-15",
+        "originCoordinates": [
+          51.501,
+          -0.142
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 60,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.142&destination=51.50094,-0.14289&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-01",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "description": "Conversación exterior junto al Bridge of Sighs",
+      "locationPin": {
+        "coordinates": [
+          51.754397,
+          -1.254148
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-01.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Bridge of Sighs; vía pública, referencia fotográfica no cámara original.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d4-1",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 50,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.754397,-1.254148&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-02",
+      "day": 4,
+      "production": "The Saint",
+      "description": "Persecución hacia las verjas de Clarendon",
+      "locationPin": {
+        "coordinates": [
+          51.754444,
+          -1.254444
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-02.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254444",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254444",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Verjas Clarendon; exterior público, no entrar.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d4-1",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 60,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.754444,-1.254444&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-03",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "description": "Secuencia del Sheldonian Theatre",
+      "locationPin": {
+        "coordinates": [
+          51.754444,
+          -1.254722
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-03.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254722",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254722",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Sheldonian Theatre; exterior público; interior sujeto a horario/entrada.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d4-1",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 70,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.754444,-1.254722&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-OX-01",
+      "day": 4,
+      "production": "Tomorrow Never Dies",
+      "description": "Aston Martin DB5 en New College",
+      "locationPin": {
+        "coordinates": [
+          51.7549086,
+          -1.2516265
+        ],
+        "precision": "college_reference_not_courtyard",
+        "source": "https://www.parksandgardens.org/places/new-college-oxford",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": null,
+        "status": "interior_or_not_safe_or_no_pin"
+      },
+      "access": {
+        "description": "New College cerrado del 23 dic al 4 ene; visita prevista 23 dic, no acceso al patio; solo exterior alternativo, no réplica exacta.",
+        "source": "https://www.new.ox.ac.uk/planned-closures",
+        "status": "source_review_partial"
+      },
+      "distance": {
+        "originPointId": "d4-1",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 190,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.7549086,-1.2516265&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "production": "The Riot Club",
+      "description": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+      "locationPin": {
+        "coordinates": [
+          51.754326,
+          -1.255166
+        ],
+        "precision": "historical_photo_B_context_only",
+        "source": "historical master CIN-D04-V4-RC-02.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754326,-1.255166",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754326,-1.255166",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Broad Street; pin Sheldonian de contexto, no punto de abandono confirmado.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d4-1",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 90,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.754326,-1.255166&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "production": "The Riot Club",
+      "description": "Daylight handshake beside convertible with Bridge of Sighs behind",
+      "locationPin": {
+        "coordinates": [
+          51.754397,
+          -1.254148
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-RC-03.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Bridge of Sighs; foto editorial, inclusión en película pendiente; comparte pin con X-Men.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d4-1",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 50,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.754397,-1.254148&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "production": "King Ralph",
+      "description": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "locationPin": {
+        "coordinates": [
+          51.483699,
+          -0.609071
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-KR-01.json",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+        "exactSceneCertified": false
+      },
+      "noPinReason": null,
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071",
+        "status": "navigation_link_not_panorama_verified"
+      },
+      "access": {
+        "description": "Windsor Castle exterior; pin de B, no confundir con A02 Castle Hill; no recrear caravana.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "distance": {
+        "originPointId": "d4-5",
+        "originCoordinates": [
+          51.484,
+          -0.604
+        ],
+        "originSource": "research/inventory.json",
+        "straightLineMeters": 350,
+        "method": "approximate straight-line; not walking route; rounded 10m; shared building markers cannot measure interior distance",
+        "walkingMeters": null,
+        "walkingMinutes": null,
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&origin=51.484,-0.604&destination=51.483699,-0.609071&travelmode=walking"
+      },
+      "photoABStatus": "existing dossier retained; not revalidated in this geographic pass",
+      "videoStatus": "unchanged; Alfred Video responsibility",
+      "technicalCertification": "pending"
+    }
+  ],
+  "counts": {
+    "total": 34,
+    "pins": 30,
+    "noPin": 4,
+    "streetViewLinks": 16,
+    "straightLineDistances": 30,
+    "exactSceneCertified": 0,
+    "walkingRoutesVerified": 0
+  },
+  "limitations": [
+    "Pins are venue, terminal, postcode, inventory or historical photo references; not exact scene camera coordinates.",
+    "Street View links are generated navigation links, not verified panoramas.",
+    "Access sources are partial; precise visit date opening hours and prices still pending except New College closure.",
+    "No new A/B research completed in this geographic pass. Existing masters, videos and portal unchanged."
+  ],
+  "portalChanged": false,
+  "videoChanged": false
+}
