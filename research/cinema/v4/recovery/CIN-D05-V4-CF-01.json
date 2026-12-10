@@ -1,0 +1,94 @@
+{
+  "version": "4.2",
+  "day": 5,
+  "pointId": "opt-5-2",
+  "sceneId": "CIN-D05-V4-CF-01",
+  "production": "The Claus Family",
+  "year": 2020,
+  "sceneDescription": "Trayecto hacia casa del abuelo, Jules y Suzanne en puente; acción exacta del montaje pendiente",
+  "location": {
+    "address": "Groeninge 6, 8000 Brugge, Belgium",
+    "coordinates": [
+      51.204912,
+      3.225376
+    ],
+    "precision": "bridge object location, not filming camera",
+    "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_Bonifatius-Br%C3%BCcke_--_2018_--_8605.jpg",
+    "mapsUrl": "https://www.google.com/maps?q=51.204912,3.225376",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.204912,3.225376",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "missing exact theatrical frame"
+  },
+  "contextFilmStills": [
+    {
+      "url": "https://filmoffice.visitbruges.be/sites/default/files/styles/media_s/public/media/images/kerstfilm%20Familie%20Claus.jpg.webp?h=cd2a7045&itok=CWXl5qj5",
+      "type": "behind the scenes, clapperboard visible",
+      "credit": "Dingie"
+    },
+    {
+      "url": "https://filmoffice.visitbruges.be/sites/default/files/styles/media_s/public/media/images/DSC_0232_lr_0.jpg.webp?h=a1e1a043&itok=n6SbLsrH",
+      "type": "set photograph with artificial snow",
+      "credit": "Stad Brugge - Marie Meire"
+    }
+  ],
+  "realPhotos": [
+    {
+      "url": "https://www.visitbruges.be/sites/default/files/styles/map/public/media/tdms/428/card/_jan3546-jandarthet.jpg.webp?h=6f3285a6&itok=ZI_AbIST",
+      "source": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/bonifaciusbrug-boniface-bridge",
+      "match": "bridge and buildings recognizable; wide view not equivalent to actor photo",
+      "verified": "image visually inspected",
+      "approval": "candidate only"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Markt Bruges reference, itinerary point d5-3",
+    "originCoordinates": [
+      51.20833,
+      3.22444
+    ],
+    "originSource": "https://en.wikipedia.org/wiki/Markt,_Bruges",
+    "straightLineMeters": 386,
+    "method": "haversine, approximate, not walking route"
+  },
+  "access": {
+    "cost": 0,
+    "public": "exterior pedestrian bridge",
+    "hours": "specific December 24 access not confirmed",
+    "limitations": "steps; potential seasonal restrictions",
+    "source": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/bonifaciusbrug-boniface-bridge"
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "sceneDescription": "Trayecto hacia casa del abuelo, Jules y Suzanne en puente; acción exacta del montaje pendiente",
+    "delegated": true
+  },
+  "sourceUrls": [
+    "https://filmoffice.visitbruges.be/en/filmed/productions/familie-claus",
+    "https://thecinemaholic.com/where-was-the-claus-family-filmed/",
+    "https://www.imdb.com/title/tt12459520/locations/",
+    "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_Bonifatius-Br%C3%BCcke_--_2018_--_8605.jpg",
+    "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/bonifaciusbrug-boniface-bridge"
+  ],
+  "userApproval": {
+    "production": "approved",
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact A absent; B contextual only; Street View not inspected; December 24 access not specifically confirmed.",
+    "No video research assigned or completed in this pass."
+  ],
+  "parent": {
+    "path": "research/cinema/v4/recovery/day05-approved-productions-scene-screening-v4.2.json",
+    "sha": "e7885dfc7899b58960718f2cac2a12be5f4a3f7e"
+  }
+}
