@@ -86,3 +86,7 @@
 ## V0.7.54t — 2026-12-09
 - Día 03: habilitados 13 botones hacia 12 URLs únicas exactas de Orden 04, con autorización expresa del director para navegación externa. Ocho expedientes cotejados contra maestros, índice y handoff. SP-01 y SP-02 independientes; BP-01 V02 alternativa; WB-01 sin clip por cierre autorizado. Sin sustituciones ni incrustación.
 - Día 02, Día 04, fotografías, mapas, maestros e índice intactos. No se asigna investigación adicional. Certificación técnica, derechos y reproducción efectiva pendientes. Portal `c194741dea8869f8e7711d58450f58bfb7887405`.
+
+## V0.7.54u — 2026-12-10
+- Cine D02–04: 34 tarjetas actualizadas con Orden 05 y criterio GPS funcional del director; 23 enlaces de destino y 7 mapas de contexto. Puntos en conflicto no presentados como exactos. Enlace de director Westminster preservado; sala 40 y mapas interiores integrados. Todas las tarjetas disponibles para revisión familiar; dependencia de hotel visible.
+- 21 botones de video en 12 oportunidades (19 anteriores intactos + 2 aprobados del museo); ningún candidato audiovisual pendiente publicado. Referencias visuales originales conservadas; 13 complementarias separadas y etiquetadas como no aprobadas individualmente. Cobertura documental 65/68 no equivale a certificación técnica. Render simulado 34 tarjetas/21 botones; no prueba de reproducción real. Portal `c9cf99152a9bbf7aa1a8b862263ebef8c40e0e61`.
