@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "baseline": 110,
+  "indexed": 110,
+  "explicitCandidateApprovals": 36,
+  "regularized": 0,
+  "completeV42": 0,
+  "independentAudits": 0,
+  "checkpoints": [
+    28,
+    55,
+    83,
+    110
+  ],
+  "next": "Reconcile official individual and video schemas; regularize approved Bond/DC first, then Batman/Marvel/Notting Hill; verify actual sources and itinerary anchors.",
+  "portalChanged": false
+}
