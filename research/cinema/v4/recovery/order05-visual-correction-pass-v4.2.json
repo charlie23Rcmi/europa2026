@@ -1,0 +1,104 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "targeted_visual_review_partial",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+    "blobSha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d"
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "status": "hold_frame_location_match",
+      "A": {
+        "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+        "source": "https://www.designmynight.com/london/blog/you-season-four-filming-london",
+        "directImageObserved": true,
+        "description": "Man walking along pavement, white columns right, parked cars and trees left",
+        "sourceCaption": "Kynance Mews"
+      },
+      "sources": [
+        "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+        "https://www.countryandtownhouse.com/travel/you-filming-locations/"
+      ],
+      "finding": "Netflix confirms Cornwall Gardens exterior of Kate flat, Country & Town House confirms Joe walks along street, but actual A source captions image Kynance Mews. Caption is not conclusive geographic proof. Historic number 21 and postcode pin are not certified for exact image.",
+      "BResearch": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Gardens_-_geograph.org.uk_-_8002335.jpg",
+          "coordinates": [
+            51.496973,
+            -0.185261
+          ],
+          "author": "Mr Ignavy",
+          "license": "CC BY-SA 2.0",
+          "status": "metadata reviewed only; no image match certified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Gardens_-_Kensington_-_geograph.org.uk_-_7189631.jpg",
+          "coordinates": [
+            51.496655,
+            -0.18801
+          ],
+          "author": "James Emmans",
+          "license": "CC BY-SA 2.0",
+          "status": "metadata reviewed only; no image match certified"
+        }
+      ],
+      "action": "Preserve approval, do not publish postcode as exact scene; no new scene."
+    },
+    {
+      "sceneId": "CIN-D03-P01-V4-01",
+      "status": "architectural_pair_corroborated",
+      "A": {
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+        "directImageObserved": true
+      },
+      "B": {
+        "url": "https://www.movie-locations.com/movies/k/Kingsman-Stanhope-Mews.jpg",
+        "source": "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+        "directImageObserved": true,
+        "approval": "candidate_pending",
+        "match": "same end-of-mews facade, gable, circular window, balcony, central street axis; daytime versus night, framing differs; no character in A"
+      },
+      "historicalBSource": "https://www.flickr.com/photos/27086504%40N06/16778040071",
+      "sources": [
+        "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "https://tokyofox.net/2020/10/25/london-filming-locations-kingsman-the-secret-service-2014/"
+      ],
+      "action": "Preserve historic B and new candidate separately; no approval inferred."
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "status": "terminal_confirmed_exact_corridor_unresolved",
+      "A": {
+        "source": "https://moviemaps.org/images/1sa9",
+        "sourcePageReopened": true
+      },
+      "BContext": {
+        "url": "https://filming.heathrow.com/assets/uploads/static_content/media_samples/media_samples-14.jpg",
+        "source": "https://filming.heathrow.com/Static_content/view/47",
+        "directImageObserved": true,
+        "match": "T2A atrium walkways, not exact corridor; contextual only",
+        "rights": "personal/noncommercial terms; do not republish without authorization"
+      },
+      "action": "Do not infer exact corridor or security access from atrium photograph."
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "status": "scene_location_confirmed_still_missing",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+      ],
+      "finding": "Museum explicitly confirms walk through Hintze Hall past Darwin statue; no exact direct A recovered."
+    }
+  ],
+  "limitations": [
+    "No Street View panorama inspected; links from earlier pass remain unverified.",
+    "No exact technical A/B certification, no new approvals, no changes to portal or video records.",
+    "Only four targeted scenes reviewed in this pass."
+  ],
+  "portalChanged": false,
+  "videoChanged": false
+}
