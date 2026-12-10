@@ -9,14 +9,14 @@
   "location": {
     "address": "35 Maiden Lane, London, UK",
     "coordinates": [
-      51.5108,
-      -0.1232
+      51.5107,
+      -0.1236
     ],
-    "precision": "published venue reference, not camera",
-    "source": "https://en.wikipedia.org/wiki/Rules_%28restaurant%29",
-    "mapsUrl": "https://www.google.com/maps?q=51.5108,-0.1232",
+    "precision": "venue facade; corroborates prior approximate pin",
+    "source": "https://licencetolocate.com/locations/spectre-rules",
+    "mapsUrl": "https://www.google.com/maps?q=51.5107,-0.1236",
     "streetView": {
-      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5108,-0.1232",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5107,-0.1236",
       "verified": false
     }
   },
@@ -27,7 +27,24 @@
     "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://licencetolocate.com/photos/spectre-rules-1.webp",
+      "source": "https://licencetolocate.com/locations/spectre-rules",
+      "credit": "Ewan-M, CC BY-SA 2.0",
+      "match": "facade context",
+      "verified": "image opened and visually inspected 2026-12-10",
+      "approval": "candidate only"
+    },
+    {
+      "url": "https://www.007travelers.com/wp-content/uploads/2019/02/COPY2IMG_20171111_154236-576x1024.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-rules-restaurant-spectre-2015/",
+      "credit": "007 Travelers, rights reserved",
+      "match": "male portrait outside window, contextual",
+      "verified": "image opened and visually inspected 2026-12-10",
+      "approval": "candidate only"
+    }
+  ],
   "geometry": {
     "exactMatch": false,
     "camera": null,
@@ -41,8 +58,8 @@
       -0.124
     ],
     "originSource": "research/inventory.json#opt-3-1",
-    "straightLineMeters": 144,
-    "method": "haversine, approximate inventory anchor, not walking",
+    "straightLineMeters": 147,
+    "method": "haversine; approximate inventory anchor and published location reference; not walking",
     "walkingMeters": null
   },
   "access": {
@@ -70,7 +87,8 @@
     "https://www.extstreet.com/Spectre.html",
     "https://www.007travelers.com/filming-location/007-filming-location-rules-restaurant-spectre-2015/",
     "https://rules.co.uk/contact/",
-    "https://en.wikipedia.org/wiki/Rules_%28restaurant%29"
+    "https://en.wikipedia.org/wiki/Rules_%28restaurant%29",
+    "https://licencetolocate.com/locations/spectre-rules"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -80,7 +98,8 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "Exact B and video not recovered; poster pending; Street View not inspected; individual historical deduplication pending."
+    "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
+    "Video clip pending."
   ],
   "duplicateControl": {
     "status": "partial",
@@ -89,5 +108,9 @@
       "research/cinema/video/index.json"
     ],
     "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+  },
+  "photoOpportunity": {
+    "instructions": "Pose individual frente al ventanal desde acera, sin bloquear entrada; no equivale a mesa interior.",
+    "exactMatch": false
   }
 }

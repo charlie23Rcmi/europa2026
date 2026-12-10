@@ -325,7 +325,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-006.json"
     },
@@ -338,7 +338,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-007.json"
     },
@@ -351,7 +351,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-008.json"
     },
@@ -364,7 +364,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_indexed_frame_unavailable",
+      "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-009.json"
     },
@@ -572,7 +572,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-025.json"
     },

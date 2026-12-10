@@ -8,12 +8,15 @@
   "sceneDescription": "Bond y compañeros salen del refugio hacia Spring Gardens.",
   "location": {
     "address": "35 Spring Gardens, London, UK",
-    "coordinates": null,
-    "precision": null,
-    "source": null,
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35%20Spring%20Gardens%2C%20London%2C%20UK",
+    "coordinates": [
+      51.5065,
+      -0.1279
+    ],
+    "precision": "street reference not camera or rooftop",
+    "source": "https://ventureapp.world/film-locations/spectre/spring-gardens/",
+    "mapsUrl": "https://www.google.com/maps?q=51.5065,-0.1279",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5065,-0.1279",
       "verified": false
     }
   },
@@ -24,7 +27,24 @@
     "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://www.007travelers.com/wp-content/uploads/2023/03/SPECTRE-Madeleine-leaves-Bond-movie-shot-scaled.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
+      "credit": "007 Travelers / film rights holders",
+      "match": "composite A/B for later farewell, not exact 01:59:41",
+      "verified": "image opened and visually inspected 2026-12-10",
+      "approval": "candidate only"
+    },
+    {
+      "url": "https://www.007travelers.com/wp-content/uploads/2023/03/SPECTRE-Madeleine-leaves-Bond-movie-shot2-scaled.jpg.webp",
+      "source": "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
+      "credit": "007 Travelers / film rights holders",
+      "match": "reverse farewell comparison",
+      "verified": "image opened and visually inspected 2026-12-10",
+      "approval": "candidate only"
+    }
+  ],
   "geometry": {
     "exactMatch": false,
     "camera": null,
@@ -38,8 +58,8 @@
       -0.128
     ],
     "originSource": "research/inventory.json#d3-11",
-    "straightLineMeters": null,
-    "method": null,
+    "straightLineMeters": 167,
+    "method": "haversine; approximate inventory anchor and published location reference; not walking",
     "walkingMeters": null
   },
   "access": {
@@ -66,7 +86,8 @@
   "sourceUrls": [
     "https://www.extstreet.com/Spectre.html",
     "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
-    "https://www.sceen-it.com/sceen/877/Spectre/35-Spring-Gardens-house"
+    "https://www.sceen-it.com/sceen/877/Spectre/35-Spring-Gardens-house",
+    "https://ventureapp.world/film-locations/spectre/spring-gardens/"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -76,8 +97,9 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "Exact B and video not recovered; poster pending; Street View not inspected; individual historical deduplication pending.",
-    "GPS and distance not verified."
+    "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
+    "Video clip pending.",
+    "Farewell comparison belongs to related sequence; avoid duplication with DISC-007-014."
   ],
   "duplicateControl": {
     "status": "partial",
@@ -86,5 +108,12 @@
       "research/cinema/video/index.json"
     ],
     "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
-  }
+  },
+  "photoOpportunity": {
+    "instructions": "Orientar hacia National Gallery desde Spring Gardens, usar acera; referencias de despedida vinculadas a 007-014, no asumir mismo fotograma.",
+    "exactMatch": false
+  },
+  "relatedDiscoveryIds": [
+    "DISC-007-014"
+  ]
 }
