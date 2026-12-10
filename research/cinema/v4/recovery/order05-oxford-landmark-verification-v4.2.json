@@ -1,0 +1,85 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "order": "05",
+  "status": "targeted_location_corroboration",
+  "records": [
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+      "sha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+      "coordinates": [
+        51.75445,
+        -1.25409
+      ],
+      "source": "https://movieloci.com/1845-X-Men-First-Class",
+      "sourceType": "supplementary community reported scene pin; not certified camera position",
+      "mapsUrl": "https://www.google.com/maps?q=51.754450,-1.254090",
+      "corroboration": [
+        "https://moviemaps.org/movies/86",
+        "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+      ],
+      "candidateA": {
+        "url": "https://storage.filmovamista.cz/filmovamista-images/img/1069-X-Men--First-Class/22015-Out-of-the-pub@thumb.webp",
+        "observed": true,
+        "description": "wide night exterior, bridge and temporary pub frontage",
+        "role": "context only; do not duplicate existing establishing shot or replace approved A02",
+        "approval": "not proposed for display"
+      },
+      "access": "public street; temporary facade removed",
+      "panoramaVerified": false
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-02.json",
+      "sha": "81d0b4a168db449785a36894992a11192b1fd435",
+      "coordinates": [
+        51.7545,
+        -1.2542
+      ],
+      "source": "https://britishlistedbuildings.co.uk/101047148-the-screen-between-the-clarendon-building-and-the-bodleian-library-fronting-catte-street-oxford-holywell-ward",
+      "sourceType": "approximate listed iron gate and screen location",
+      "mapsUrl": "https://www.google.com/maps?q=51.754500,-1.254200",
+      "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754500,-1.254200",
+      "corroboration": [
+        "https://www.movie-locations.com/movies/s/Saint-1997.php",
+        "https://moviemaps.org/movies/489"
+      ],
+      "access": "public street only",
+      "panoramaVerified": false
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-01.json",
+      "sha": "66040ec15861ce3412a2c3408fa546a382a10083",
+      "sources": [
+        "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+        "https://www.filminginengland.co.uk/over-25-years-of-007-filming-locations-in-england/",
+        "https://www.new.ox.ac.uk/planned-closures",
+        "https://www.new.ox.ac.uk/directions"
+      ],
+      "finding": "Courtyard at college entrance corroborated; Christmas closure Dec 23 through Jan 4 confirmed on official 2026 list. Main entrance Holywell Street distinct from original New College Lane entrance. No exact courtyard pin newly verified. Do not present exterior alternative as equivalent.",
+      "disposition": "access_exception_confirmed",
+      "panoramaVerified": false
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+      "sha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+      "source": "https://www.reelstreets.com/films/king-ralph/",
+      "finding": "Capture 18 explicitly confirms Castle Hill turn and Queen Victoria statue; no contemporary comparison supplied by ReelStreets; prior landmark addendum retained.",
+      "disposition": "prior_landmark_corroborated",
+      "panoramaVerified": false
+    }
+  ],
+  "counts": {
+    "reviewed": 4,
+    "newSpecificReferencePins": 2,
+    "confirmedAccessExceptions": 1,
+    "newVerifiedStreetView": 0,
+    "newCertifiedAB": 0
+  },
+  "limitations": [
+    "No interactive Street View panorama observed. MovieLoci used as complementary coordinate evidence, not formal authorization of new image candidates. Existing approvals, masters, videos and portal unchanged."
+  ]
+}
