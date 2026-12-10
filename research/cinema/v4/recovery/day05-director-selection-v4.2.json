@@ -1,0 +1,80 @@
+{
+  "version": "4.2",
+  "day": 5,
+  "date": "2026-12-10",
+  "status": "director_production_selection",
+  "approved": [
+    {
+      "id": 9,
+      "title": "The Claus Family",
+      "year": 2020,
+      "sector": "Bruges"
+    },
+    {
+      "id": 11,
+      "title": "Johnny English",
+      "year": 2003,
+      "sector": "Dover"
+    },
+    {
+      "id": 12,
+      "title": "Kraven the Hunter",
+      "year": 2024,
+      "sector": "Dover The Citadel"
+    }
+  ],
+  "rejected": [
+    {
+      "id": 1,
+      "title": "In Bruges"
+    },
+    {
+      "id": 2,
+      "title": "The Tunnel: Sabotage"
+    },
+    {
+      "id": 3,
+      "title": "The White Queen"
+    },
+    {
+      "id": 4,
+      "title": "PK"
+    },
+    {
+      "id": 5,
+      "title": "Annette"
+    },
+    {
+      "id": 6,
+      "title": "Welcome"
+    },
+    {
+      "id": 7,
+      "title": "Invasion"
+    },
+    {
+      "id": 8,
+      "title": "The Great Escaper"
+    },
+    {
+      "id": 10,
+      "title": "Before We Die"
+    },
+    {
+      "id": 13,
+      "title": "Les Vengeances de Maître Poutifard"
+    },
+    {
+      "id": 14,
+      "title": "Diamonds Are Forever"
+    }
+  ],
+  "counts": {
+    "total": 14,
+    "approved": 3,
+    "rejected": 11
+  },
+  "scope": "Production selection only; no scene approval, exact GPS, access or A/B certification implied. Dover is conditional itinerary alternative. Preserve prior research as history; do not pursue rejected productions.",
+  "portalChanged": false,
+  "videoChanged": false
+}
