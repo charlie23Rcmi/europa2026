@@ -1,0 +1,21 @@
+{
+  "version": "4.2",
+  "sceneId": "CIN-D03-V4-TR-01",
+  "date": "2026-12-09",
+  "venue": "National Gallery",
+  "historicRoom": 34,
+  "currentRoom": 40,
+  "level": 2,
+  "painting": "The Fighting Temeraire",
+  "directorSuppliedMap": {
+    "url": "https://chipsnorice.wordpress.com/wp-content/uploads/2010/05/floorplan-level-2-full-width1.gif",
+    "status": "reference supplied by director; image could not be opened; potentially historical 2010 URL; not validated as current"
+  },
+  "officialRoom": {
+    "url": "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40",
+    "status": "page retrieved 2026-12-09; lists painting in Room 40 and links Level 2 floorplan"
+  },
+  "priority": "official current floorplan for navigation; director map supplementary",
+  "portalChanged": false,
+  "videoChanged": false
+}
