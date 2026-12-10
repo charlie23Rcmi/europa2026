@@ -1,0 +1,129 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "landmark_review_partial",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+    "blobSha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f"
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D03-V4-WB-01",
+      "landmark": "South Bank Lion pedestal, east end Westminster Bridge",
+      "coordinates": [
+        51.5009,
+        -0.1198
+      ],
+      "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101068742-the-south-bank-lion-at-east-end-of-westminster-bridge-bishops-ward",
+      "officialLandmarkSource": "https://historicengland.org.uk/listing/the-list/list-entry/1068742?section=official-list-entry",
+      "filmSources": [
+        "https://bondlocations.com/2023/03/11/die-another-day-secret-entrance-to-mi6-base/",
+        "https://londonbondmap.co.uk/die-another-day-abandoned-door-for-abandoned-agents",
+        "https://www.sceen-it.com/sceen/581/Die-Another-Day/Westminster-Bridge-Door"
+      ],
+      "mapsUrl": "https://www.google.com/maps?q=51.500900,-0.119800",
+      "precision": "published monument location rounded to four decimals, not camera or door GPS",
+      "access": "public exterior only; no entry",
+      "status": "landmark_corroborated_text_sources_not_panorama_verified",
+      "previous": {
+        "coordinates": [
+          51.5008,
+          -0.1218
+        ],
+        "precision": "bridge_reference_not_door",
+        "source": "https://jamesbondlocations.co.uk/territories/england/",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5008,-0.1218",
+        "exactSceneCertified": false
+      }
+    },
+    {
+      "sceneId": "CIN-D03-P01-V4-01",
+      "landmark": "11 Stanhope Mews South, end-of-mews house",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=11+Stanhope+Mews+South+London",
+      "sources": [
+        "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "https://filmingmap.com/movie/kingsman-the-secret-service",
+        "https://www.flickr.com/photos/27086504@N06/16778040071",
+        "https://movie-locations.com/movies/k/Kingsman-The-Secret-Service.php"
+      ],
+      "precision": "specific address corroborated; previous postcode GPS not certified as house; new numeric GPS not extracted",
+      "access": "public street only; private house",
+      "status": "address_corroborated_not_panorama_verified",
+      "previous": {
+        "access": "Exterior only; address corroborated by FilmingMap and Sceen It; private residence, no entry. Sceen It requires login for numeric GPS, so do not claim independent exact pin",
+        "source": "https://filmingmap.com/movie/kingsman-the-secret-service",
+        "secondary": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house"
+      }
+    },
+    {
+      "sceneId": "CIN-D03-P03-01-S01",
+      "landmark": "Albert Memorial",
+      "coordinates": [
+        51.502357,
+        -0.177806
+      ],
+      "coordinateSource": "https://www.latlong.net/location/argylle-locations-1972",
+      "filmSources": [
+        "https://www.imdb.com/title/tt15009428/locations/",
+        "https://www.thetrainline.com/en-us/via/europe/where-was-argylle-filmed-and-how-to-get-around-by-train"
+      ],
+      "mapsUrl": "https://www.google.com/maps?q=51.502357,-0.177806",
+      "precision": "secondary published monument reference, not exact scene viewpoint; source explicitly disclaims accuracy",
+      "status": "landmark_corroborated_not_panorama_verified",
+      "previous": {
+        "coordinates": [
+          51.5026,
+          -0.1775
+        ],
+        "precision": "monument_reference",
+        "source": "https://ipfs.basearchive.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/List_of_public_art_in_Kensington_Gardens.html",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.5026,-0.1775",
+        "exactSceneCertified": false
+      }
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-01",
+      "landmark": "Canon Alley",
+      "sources": [
+        "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+        "https://moviemaps.org/movies/3m3"
+      ],
+      "status": "alley corroborated, retain prior alley reference; exact position not independently verified",
+      "previous": {
+        "pin": [
+          51.5145,
+          -0.0984388889
+        ],
+        "precision": "published alley reference, not exact frame",
+        "source": "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+        "filmSources": [
+          "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "https://moviemaps.org/movies/3m3"
+        ],
+        "maps": "https://www.google.com/maps?q=51.514500,-0.098439"
+      }
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "landmark": "St Paul's Cathedral, Canon Alley side",
+      "sources": [
+        "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+        "https://moviemaps.org/movies/3m3"
+      ],
+      "status": "entrance sequence corroborated; exact doorway still pending",
+      "previous": {
+        "access": "Cathedral side entrance sequence corroborated; exact doorway pin remains pending; retain existing approximate cathedral reference",
+        "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly"
+      }
+    }
+  ],
+  "counts": {
+    "targeted": 5,
+    "newNumericReferences": 2,
+    "exactPanoramasVerified": 0
+  },
+  "limitations": [
+    "Independent web text source corroboration only in this pass; no direct visual panorama verification or new A/B certification. No prior masters, portal or video changed. Director-approved Westminster Station link unaffected. Do not reduce count of pending visual GPS checks on basis of text corroboration."
+  ]
+}
