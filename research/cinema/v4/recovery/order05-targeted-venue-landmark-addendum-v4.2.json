@@ -1,0 +1,88 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "order": "05",
+  "status": "targeted_verified_addendum_not_closure",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-continuity-checkpoint-v4.2.json",
+    "blobSha": "633e7b826814c3ae16cdeaf73efacff511a30174"
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "frameId": "A02",
+      "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+      "frameSource": "https://www.reelstreets.com/films/king-ralph/",
+      "frameObserved": true,
+      "sceneLandmark": {
+        "name": "Queen Victoria statue, Castle Hill, Windsor",
+        "coordinates": [
+          51.482586,
+          -0.607517
+        ],
+        "source": "https://commons.wikimedia.org/wiki/Category:Statue_of_Queen_Victoria,_Windsor",
+        "precision": "statue location converted from 51°28′57.31″N 0°36′27.06″W",
+        "googleMapsUrl": "https://www.google.com/maps?q=51.482586,-0.607517"
+      },
+      "newB": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Castle_Hill_and_Queen_Victoria_Statue%2C_Windsor_-_geograph.org.uk_-_25684.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Castle_Hill_and_Queen_Victoria_Statue,_Windsor_-_geograph.org.uk_-_25684.jpg",
+        "author": "Darren Smith",
+        "license": "CC BY-SA 2.0",
+        "date": "2005-07-10",
+        "directImageObserved": true,
+        "match": "same statue and street but different viewing angle; not equivalent A02; contextual candidate only",
+        "approval": "pending"
+      },
+      "access": "public exterior; no road reenactment",
+      "preserveA01": true
+    },
+    {
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "currentVenue": "Masala Zone Piccadilly Circus",
+      "address": "224 Piccadilly Circus, London W1J 9HP",
+      "sources": [
+        "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+        "https://www.masalazone.com/locations/piccadilly-circus/",
+        "https://www.masalazone.com/locations/piccadilly-circus/menu/lunch/"
+      ],
+      "hours": "Tuesday published 12:00–22:00; special visit-day changes unconfirmed",
+      "costExamples": "Lunch biryani £20.50–23.00; small plates from £7.50; menu subject to change",
+      "access": "customer access; photography permission and table equivalence unconfirmed",
+      "finding": "Owner confirms Masala Zone tenant since 2023 and preservation of historic interior. No exact B added."
+    },
+    {
+      "sceneId": "CIN-D02-P02-01-S01",
+      "sources": [
+        "https://www.movie-locations.com/movies/g/Gentlemen.php",
+        "https://princessvictoria.co.uk/the-gentleman/"
+      ],
+      "finding": "Pub and rear dining room confirmed; film jukebox absent per Movie Locations. Original approved A attachments still lack public direct links; do not replace."
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+      "finding": "Official gallery page confirms original oak cabinets, first floor, free access, closed Dec 24–26; no new exact theatrical frame."
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "sources": [
+        "https://www.designmynight.com/london/blog/you-season-four-filming-london",
+        "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+        "https://www.netflix.com/tudum/articles/you-season-4-filming-locations"
+      ],
+      "finding": "Distinguish Joe flat at Kynance Mews from Kate facade and approach walking shots at Cornwall Gardens. A caption says Kynance Mews, exact A location remains unverified. Do not publish historic postcode as exact scene."
+    }
+  ],
+  "counts": {
+    "targetedRecords": 5,
+    "newLandmarkPins": 1,
+    "newDirectBCandidates": 1,
+    "newExactPairsCertified": 0,
+    "newStreetViewPanoramasVerified": 0
+  },
+  "limitations": [
+    "No exact new A/B certifications; no actual Street View panorama verified. Not a final closure matrix. Historical approvals and audiovisual records unchanged."
+  ],
+  "portalChanged": false
+}
