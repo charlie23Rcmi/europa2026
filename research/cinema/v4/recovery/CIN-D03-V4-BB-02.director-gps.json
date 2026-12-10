@@ -1,0 +1,44 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "sceneId": "CIN-D03-V4-BB-02",
+  "production": "Skyfall",
+  "location": "Exterior Westminster Station, 5 Parliament Street, London",
+  "directorApproval": {
+    "status": "approved",
+    "scope": "Use director-supplied Google Maps Street View link as preferred navigable scene point, replacing generic station navigation"
+  },
+  "preferredMapsUrl": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+  "evidence": {
+    "type": "director-supplied Street View screenshot",
+    "captureDate": "2024-07",
+    "visibleElements": [
+      "Westminster Station public subway sign",
+      "black railings",
+      "bollards",
+      "arched facade",
+      "Palace of Westminster tower"
+    ],
+    "addressVisible": "5 Parliament St",
+    "perspective": "different angle from film frame; scene entrance identified"
+  },
+  "coordinates": null,
+  "previousReferencePin": [
+    51.5014,
+    -0.1249
+  ],
+  "coordinateStatus": "Exact numerical coordinates of shared link not extracted; do not equate previous station pin with approved exterior perspective",
+  "comparisonSources": [
+    "https://www.reelstreets.com/films/skyfall/",
+    "https://www.reelstreets.com/wp-content/uploads/2022/11/0E12C36C-BDC4-4FC1-953D-0DA2F58CCDB4.jpeg",
+    "https://www.reelstreets.com/wp-content/uploads/2022/10/skyfall33n.jpg"
+  ],
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+    "blobSha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f"
+  },
+  "portalChanged": false,
+  "videoChanged": false,
+  "masterChanged": false
+}
