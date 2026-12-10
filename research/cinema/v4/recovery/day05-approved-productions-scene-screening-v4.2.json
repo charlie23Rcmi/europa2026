@@ -1,0 +1,103 @@
+{
+  "version": "4.2",
+  "day": 5,
+  "date": "2026-12-10",
+  "status": "initial_scene_candidates_not_approved",
+  "parent": {
+    "path": "research/cinema/v4/recovery/day05-director-selection-v4.2.json",
+    "sha": "2ee118dff4b0be7f70799ffad38a6237401414bd"
+  },
+  "records": [
+    {
+      "id": "CIN-D05-V4-CF-01",
+      "production": "The Claus Family",
+      "pointId": "opt-5-2",
+      "location": "Bonifaciusbrug, Bruges",
+      "scene": "route to grandfather's house (secondary source)",
+      "sources": [
+        "https://filmoffice.visitbruges.be/en/filmed/productions/familie-claus",
+        "https://thecinemaholic.com/where-was-the-claus-family-filmed/"
+      ],
+      "BSource": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/bonifaciusbrug-boniface-bridge",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bonifaciusbrug+Brugge+Belgium",
+      "access": "public pedestrian bridge; visit optional in itinerary",
+      "A": null,
+      "B": null,
+      "precision": "named landmark, not exact frame"
+    },
+    {
+      "id": "CIN-D05-V4-CF-02",
+      "production": "The Claus Family",
+      "pointId": null,
+      "location": "Walplein 3, Bruges",
+      "scene": "exterior near restaurant 't Nieuw Walnutje; scene action unresolved",
+      "sources": [
+        "https://filmoffice.visitbruges.be/en/filmed/productions/familie-claus",
+        "https://thecinemaholic.com/where-was-the-claus-family-filmed/"
+      ],
+      "BSource": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/walplein",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Walplein+3+Brugge+Belgium",
+      "access": "public square; not a confirmed separate itinerary point",
+      "A": null,
+      "B": null,
+      "precision": "address reported by secondary source"
+    },
+    {
+      "id": "CIN-D05-V4-JE-01",
+      "production": "Johnny English",
+      "pointId": "dover",
+      "location": "A2 towards Jubilee Way, Dover",
+      "scene": "car journey towards France",
+      "sources": [
+        "https://kentfilmoffice.co.uk/filmed-in-kent/2003/11/johnny-english-2003/"
+      ],
+      "access": "conditional ferry route; no roadside stop or reenactment",
+      "A": null,
+      "B": null,
+      "precision": "road segment only",
+      "maps": null
+    },
+    {
+      "id": "CIN-D05-V4-JE-02",
+      "production": "Johnny English",
+      "pointId": "dover",
+      "location": "Marine Parade, Port of Dover",
+      "scene": "car passes port sign",
+      "sources": [
+        "https://kentfilmoffice.co.uk/filmed-in-kent/2003/11/johnny-english-2003/",
+        "https://mapsofmovies.com/f/johnny-english/"
+      ],
+      "access": "conditional ferry route; exact sign and public pedestrian access not confirmed",
+      "A": null,
+      "B": null,
+      "precision": "street only",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Marine+Parade+Dover+UK"
+    },
+    {
+      "id": "CIN-D05-V4-KH-01",
+      "production": "Kraven the Hunter",
+      "pointId": "dover",
+      "location": "The Citadel, Western Heights, Dover",
+      "scene": "opening sequence",
+      "sources": [
+        "https://kentfilmoffice.co.uk/filmed-in-kent/2024/12/kraven-the-hunter-2024/",
+        "https://heritage.kent.gov.uk/Monument/MKE16724",
+        "https://www.english-heritage.org.uk/visit/places/western-heights-dover"
+      ],
+      "access": "Citadel public access not established; Western Heights public areas do not prove access to filming site. No detour recommended without permission.",
+      "A": null,
+      "B": null,
+      "precision": "venue only",
+      "maps": "https://www.google.com/maps/search/?api=1&query=The+Citadel+Western+Heights+Dover+UK"
+    }
+  ],
+  "counts": {
+    "productions": 3,
+    "candidates": 5,
+    "exactAB": 0,
+    "numericGPS": 0
+  },
+  "limitations": [
+    "Web textual sources consulted this turn. No direct images or panoramas inspected. No exact numeric GPS or distances yet. Two Dover productions depend on alternate ferry crossing; no access to Citadel established. IDs provisional; no new video assignments or portal changes."
+  ]
+}
