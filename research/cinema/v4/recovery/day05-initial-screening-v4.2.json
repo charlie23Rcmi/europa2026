@@ -1,0 +1,99 @@
+{
+  "version": "4.2",
+  "date": "2026-12-10",
+  "day": 5,
+  "visitDate": "2026-12-24",
+  "status": "initial_screening_not_approved",
+  "inventorySource": "research/photo-spots/points/D05",
+  "inventory": [
+    "brussels-hotel",
+    "calais",
+    "d5-0",
+    "d5-1",
+    "d5-2",
+    "d5-3",
+    "dover",
+    "extra-d5-pdf-1",
+    "extra-d5-pdf-2",
+    "extra-d5-pdf-3",
+    "extra-d5-pdf-4",
+    "green-brugge",
+    "ibis-brugge",
+    "opt-5-0",
+    "opt-5-1",
+    "opt-5-2"
+  ],
+  "primaryProduction": {
+    "title": "In Bruges",
+    "year": 2008,
+    "sources": [
+      "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
+      "https://www.focusfeatures.com/article/production_notes___in_bruges_?film=in_bruges",
+      "https://www.sceen-it.com/movie/1102/In-Bruges"
+    ],
+    "officialMap": {
+      "url": "https://filmoffice.visitbruges.be/sites/default/files/downloads/moviemap-a3_uk_2020_0.pdf",
+      "edition": "April 2020",
+      "pages": 2,
+      "visualInspection": "Both pages inspected; first contains scene descriptions and photos, second numbered city map."
+    }
+  },
+  "candidates": [
+    {
+      "point": "d5-3",
+      "location": "Markt",
+      "scene": "Ken and Harry talk",
+      "source": "https://www.sceen-it.com/sceen/3900/In-Bruges/Market-Square",
+      "status": "scene corroborated; A/B and GPS pending"
+    },
+    {
+      "point": "extra-d5-pdf-1",
+      "location": "Minnewater Bridge",
+      "scene": "Harry walking",
+      "source": "https://www.sceen-it.com/sceen/3905/In-Bruges/Minnewater-Bridge",
+      "status": "scene corroborated; A/B and GPS pending"
+    },
+    {
+      "point": "extra-d5-pdf-2",
+      "location": "Dijver canal",
+      "scene": "boat sequence, exact bridge pending",
+      "source": "https://mapsofmovies.com/f/in-bruges/",
+      "status": "candidate"
+    },
+    {
+      "point": "opt-5-2",
+      "location": "Bonifacius Bridge / Arentshof",
+      "source": "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
+      "status": "site corroborated; exact scene pending"
+    },
+    {
+      "point": "opt-5-0",
+      "location": "Basilica of Holy Blood",
+      "status": "exterior candidate only; official film map expressly identifies Jerusalem Chapel as substitute for relic interior; do not associate interior scene with actual Basilica"
+    },
+    {
+      "point": "opt-5-1",
+      "location": "Burg",
+      "status": "exact scene pending"
+    },
+    {
+      "point": "extra-d5-pdf-3",
+      "location": "canals and bridges",
+      "status": "screen scene candidates; deduplicate with Dijver and Bonifacius"
+    }
+  ],
+  "secondaryLeads": [
+    {
+      "production": "The Tunnel: Sabotage",
+      "source": "https://kentfilmoffice.co.uk/filmed-in-kent/tag/euro-tunnel/",
+      "points": [
+        "d5-1",
+        "dover"
+      ],
+      "status": "regional filming confirmed, actual passenger-accessible scene not established"
+    }
+  ],
+  "limitations": [
+    "No new numerical GPS, A/B pairs or video assignments yet. Map published 2020 not current access confirmation. No changes to portal or previous days."
+  ]
+}
