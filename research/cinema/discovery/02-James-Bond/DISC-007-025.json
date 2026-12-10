@@ -1,0 +1,90 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneId": "DISC-007-025",
+  "production": "No Time to Die",
+  "year": 2021,
+  "sceneDescription": "Madeleine cruza The Mall hacia Carlton House Terrace.",
+  "location": {
+    "address": "The Mall near Carlton House Terrace, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Mall%20near%20Carlton%20House%20Terrace%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://extstreet.com/stills/57054576164825372243107410409.jpg",
+    "source": "https://extstreet.com/No_Time_To_Die.html",
+    "status": "source image opened and visually inspected; match to source caption, not independent playback",
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false,
+    "camera": null,
+    "subject": null,
+    "orientation": null
+  },
+  "distance": {
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": null,
+    "method": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Exterior; homenaje individual masculino posible, no recrear cruce fuera de paso seguro.",
+    "hours": null,
+    "cost": null,
+    "limitations": "specific travel-date conditions not verified"
+  },
+  "filmTimestamp": {
+    "value": "01:13:13",
+    "source": "https://extstreet.com/No_Time_To_Die.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Madeleine cruza The Mall hacia Carlton House Terrace.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://extstreet.com/No_Time_To_Die.html",
+    "https://bondlocations.com/2023/11/12/no-time-to-die-at-the-mall-in-london/",
+    "https://www.sceen-it.com/sceen/5846/No-Time-to-Die/The-Mall"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved",
+    "technical": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact B and video not recovered; poster pending; Street View not inspected; individual historical deduplication pending.",
+    "GPS and distance not verified."
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/video/index.json"
+    ],
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+  }
+}

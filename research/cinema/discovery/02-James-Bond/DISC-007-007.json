@@ -1,0 +1,90 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneId": "DISC-007-007",
+  "production": "Spectre",
+  "year": 2015,
+  "sceneDescription": "Bond y compañeros salen del refugio hacia Spring Gardens.",
+  "location": {
+    "address": "35 Spring Gardens, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35%20Spring%20Gardens%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/2203460084214007750.jpg",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "status": "source image opened and visually inspected; match to source caption, not independent playback",
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false,
+    "camera": null,
+    "subject": null,
+    "orientation": null
+  },
+  "distance": {
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": null,
+    "method": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Exterior desde la calle; encuadre nocturno, acceso al refugio no supuesto.",
+    "hours": null,
+    "cost": null,
+    "limitations": "specific travel-date conditions not verified"
+  },
+  "filmTimestamp": {
+    "value": "01:59:41",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Bond y compañeros salen del refugio hacia Spring Gardens.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Spectre.html",
+    "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
+    "https://www.sceen-it.com/sceen/877/Spectre/35-Spring-Gardens-house"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved",
+    "technical": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact B and video not recovered; poster pending; Street View not inspected; individual historical deduplication pending.",
+    "GPS and distance not verified."
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/video/index.json"
+    ],
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+  }
+}

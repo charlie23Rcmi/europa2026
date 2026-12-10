@@ -1,0 +1,89 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "d3-14",
+  "sceneId": "DISC-007-009",
+  "production": "Spectre",
+  "year": 2015,
+  "sceneDescription": "Bond se enfrenta a Blofeld en Westminster Bridge.",
+  "location": {
+    "address": "Westminster Bridge, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Bridge%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/2203460084214038347.jpg",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "status": "indexed image URL; retrieval failed",
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false,
+    "camera": null,
+    "subject": null,
+    "orientation": null
+  },
+  "distance": {
+    "origin": "Big Ben",
+    "originCoordinates": [
+      51.501,
+      -0.124
+    ],
+    "originSource": "research/inventory.json#d3-14",
+    "straightLineMeters": null,
+    "method": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Puente público; perspectiva exacta no inspeccionada, no posar en calzada.",
+    "hours": null,
+    "cost": null,
+    "limitations": "specific travel-date conditions not verified"
+  },
+  "filmTimestamp": {
+    "value": "02:17:11",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Bond se enfrenta a Blofeld en Westminster Bridge.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Spectre.html"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved",
+    "technical": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact B and video not recovered; poster pending; Street View not inspected; individual historical deduplication pending.",
+    "GPS and distance not verified.",
+    "A image retrieval failed."
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/video/index.json"
+    ],
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+  }
+}

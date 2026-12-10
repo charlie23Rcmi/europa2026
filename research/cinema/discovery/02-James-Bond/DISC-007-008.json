@@ -1,0 +1,90 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "d3-12",
+  "sceneId": "DISC-007-008",
+  "production": "No Time to Die",
+  "year": 2021,
+  "sceneDescription": "Bond cruza hacia el Ministerio de Defensa; fotograma muestra a Bond de espaldas y autobús rojo.",
+  "location": {
+    "address": "Horse Guards Avenue, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Horse%20Guards%20Avenue%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://extstreet.com/stills/57054576164825372243107386108.jpg",
+    "source": "https://extstreet.com/No_Time_To_Die.html",
+    "status": "source image opened and visually inspected; match to source caption, not independent playback",
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false,
+    "camera": null,
+    "subject": null,
+    "orientation": null
+  },
+  "distance": {
+    "origin": "Downing Street",
+    "originCoordinates": [
+      51.503,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#d3-12",
+    "straightLineMeters": null,
+    "method": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Exterior desde acera; no entrar a zonas restringidas ni posar en calzada.",
+    "hours": null,
+    "cost": null,
+    "limitations": "specific travel-date conditions not verified"
+  },
+  "filmTimestamp": {
+    "value": "01:05:06",
+    "source": "https://extstreet.com/No_Time_To_Die.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Bond cruza hacia el Ministerio de Defensa; fotograma muestra a Bond de espaldas y autobús rojo.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://extstreet.com/No_Time_To_Die.html",
+    "https://licencetolocate.com/locations/nttd-horse-guards-avenue",
+    "https://www.framepin.co/en/title/no-time-to-die/scene/bond-goes-to-see-m"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved",
+    "technical": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact B and video not recovered; poster pending; Street View not inspected; individual historical deduplication pending.",
+    "GPS and distance not verified."
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/video/index.json"
+    ],
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+  }
+}

@@ -12,6 +12,7 @@
     83,
     110
   ],
-  "next": "Reconcile official individual and video schemas; regularize approved Bond/DC first, then Batman/Marvel/Notting Hill; verify actual sources and itinerary anchors.",
-  "portalChanged": false
+  "next": "Complete B/GPS/access/video and individual dedup for DISC-007-006/007/008/009/025; continue approved Bond.",
+  "portalChanged": false,
+  "individualDrafts": 5
 }
