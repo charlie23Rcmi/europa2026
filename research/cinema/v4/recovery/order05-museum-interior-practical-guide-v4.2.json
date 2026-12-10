@@ -1,0 +1,93 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "official_interior_navigation_and_photo_policy_verified",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-conditional-priority-review-v4.2.json",
+    "sha": "0b5b0e2f43abfad5665ca281f2868ccffa7d7914"
+  },
+  "venue": {
+    "name": "Natural History Museum",
+    "visitDate": "2026-12-22",
+    "entrance": "Central Entrance, Cromwell Road",
+    "hours": "10:00–17:50",
+    "lastEntry": "17:30",
+    "admission": "free general galleries",
+    "closure": "24–26 December",
+    "personalPhotography": "permitted for personal noncommercial use subject to posted restrictions and visitor privacy",
+    "sources": [
+      "https://www.nhm.ac.uk/visit.html",
+      "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+      "https://www.nhm.ac.uk/visit/visual-guide.html"
+    ]
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D03-P04-01-S01",
+      "floor": "ground floor reference",
+      "gallery": "Hintze Hall",
+      "landmark": "main hall and staircase",
+      "sources": [
+        "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "https://www.visitbritain.com/en/things-to-do/visit-mission-impossible-filming-locations",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "precision": "hall corroborated; ground floor orientation reference not exact frame position",
+      "disposition": "C"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S02",
+      "gallery": "Hintze Hall candidate inherited",
+      "floor": null,
+      "precision": "exact reunion position not independently determined; no new video work",
+      "disposition": "C"
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "gallery": "Hintze Hall",
+      "floor": "staircase toward floor 1 middle balcony",
+      "landmark": "Charles Darwin statue",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/nature-and-us/visual-guide-for-nature-and-us-gallery.html"
+      ],
+      "precision": "official location and landmark confirmed; theatrical A missing",
+      "disposition": "C"
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "gallery": "Minerals Gallery",
+      "floor": "1",
+      "landmark": "historic display cabinets",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.nhm.ac.uk/visit/quiet-galleries-spaces-in-the-museum.html"
+      ],
+      "precision": "gallery and access orientation confirmed; existing A behind the scenes not theatrical",
+      "disposition": "C"
+    },
+    {
+      "sceneId": "CIN-D03-P04-05-S01",
+      "gallery": "Hintze Hall",
+      "floor": "ground floor orientation reference",
+      "landmark": "hall arches",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "precision": "museum and historical Hintze Hall film imagery corroborated; exact arch not confirmed; Dippy historical exhibit changed to Hope whale",
+      "disposition": "C"
+    }
+  ],
+  "counts": {
+    "reviewed": 5,
+    "newVerifiedPhotoPolicy": 1,
+    "newCertifiedAB": 0,
+    "reclassified": 0,
+    "remainingConditional": 17
+  },
+  "limitations": [
+    "Official sources directly consulted in this turn; no direct image or panorama inspection. Interior floor references are orientation aids not exact camera positions. Opening hours subject to change; no portal, masters or video modifications. No additional film scenes added."
+  ]
+}
