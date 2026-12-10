@@ -1,0 +1,93 @@
+{
+  "version": "4.2",
+  "day": 5,
+  "date": "2026-12-10",
+  "status": "scene_first_gate_partial",
+  "parent": {
+    "path": "research/cinema/v4/recovery/day05-approved-productions-scene-screening-v4.2.json",
+    "sha": "e7885dfc7899b58960718f2cac2a12be5f4a3f7e"
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D05-V4-JE-02",
+      "description": "Arrival at Dover Eastern Docks during Johnny and Lorna journey to France; establishing shot, no actors visible",
+      "primaryFilmStill": {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/johnny_english/johen050.jpg",
+        "capture": 51,
+        "verifiedVisual": true
+      },
+      "realPhotos": [
+        {
+          "url": "https://www.reelstreets.com/wp-content/uploads/Films/johnny_english/johen050n.jpg",
+          "date": "2014-02-09",
+          "verifiedVisual": true,
+          "match": "same sign, retaining wall and white Athol Terrace facades; framing differs; current sign existence not verified"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.reelstreets.com/films/johnny-english/",
+        "https://kentfilmoffice.co.uk/filmed-in-kent/2003/11/johnny-english-2003/"
+      ],
+      "gps": null,
+      "status": "pair_identified_not_complete",
+      "limitations": [
+        "No actors in frame. Current sign and safe pedestrian viewpoint unknown; ferry alternative only."
+      ]
+    },
+    {
+      "sceneId": "CIN-D05-V4-JE-01",
+      "primaryFilmStill": {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/johnny_english/johen049.jpg",
+        "capture": 50,
+        "verifiedVisual": true
+      },
+      "description": "Establishing road shot on journey to Dover",
+      "sourceUrls": [
+        "https://www.reelstreets.com/films/johnny-english/",
+        "https://kentfilmoffice.co.uk/filmed-in-kent/2003/11/johnny-english-2003/"
+      ],
+      "status": "A_recovered_B_pending",
+      "limitations": [
+        "ReelStreets labels A20 Aycliffe; Kent Film Office labels A2 leading to Jubilee Way. No numeric pin until resolved; no roadside recreation."
+      ]
+    },
+    {
+      "sceneId": "CIN-D05-V4-CF-01",
+      "status": "exact_frame_pending",
+      "finding": "IMDb and The Cinemaholic report bridge on way to grandfather's house; official film office confirms location; no final-cut still identified.",
+      "sourceUrls": [
+        "https://filmoffice.visitbruges.be/en/filmed/productions/familie-claus",
+        "https://thecinemaholic.com/where-was-the-claus-family-filmed/",
+        "https://www.imdb.com/title/tt12459520/locations/",
+        "https://www.flandersimage.com/titles/the-claus-family-1"
+      ]
+    },
+    {
+      "sceneId": "CIN-D05-V4-CF-02",
+      "status": "exact_frame_pending",
+      "finding": "The Cinemaholic reports early sequences outside Walplein 3; no exact action or A found.",
+      "sourceUrls": [
+        "https://thecinemaholic.com/where-was-the-claus-family-filmed/",
+        "https://filmoffice.visitbruges.be/en/filmed/productions/familie-claus"
+      ]
+    },
+    {
+      "sceneId": "CIN-D05-V4-KH-01",
+      "status": "sequence_identified_frame_pending",
+      "finding": "Opening sequence depicts arrival at fictional Russian prison; Kent Film Office confirms The Citadel; exact frame attributable to specific part of site not selected.",
+      "sourceUrls": [
+        "https://kentfilmoffice.co.uk/filmed-in-kent/2024/12/kraven-the-hunter-2024/",
+        "https://www.radiotimes.com/movies/scifi/aaron-taylor-johnson-kraven-the-hunter-opening-scene-newsupdate/"
+      ]
+    }
+  ],
+  "counts": {
+    "total": 5,
+    "exactA": 2,
+    "identifiedHistoricalAB": 1,
+    "strictComplete": 0
+  },
+  "limitations": [
+    "No GPS changes, no new video assignments, no portal changes. Strict scene-first gate; historical comparison does not prove present access."
+  ]
+}
