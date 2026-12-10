@@ -1,0 +1,63 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "order": "05",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+    "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+  },
+  "status": "targeted_external_source_review",
+  "records": [
+    {
+      "sceneId": "CIN-D03-V4-TR-01",
+      "finding": "Official National Gallery film page identifies original filming room 34; current painting catalogue and level 2 plan identify room 40. Distinguish historic room from current painting. No assurance of matching bench or current room access.",
+      "sources": [
+        "https://www.nationalgallery.org.uk/venue-hire/starring-the-national-gallery",
+        "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+        "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40"
+      ],
+      "disposition": "C",
+      "newPracticalCorrection": true
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "finding": "Netflix confirms Kate exterior Cornwall Gardens; Country and Town House confirms walking establishing shots there; DesignMyNight caption associates exact historical image with Kynance Mews. Neither exact house nor image position resolved.",
+      "sources": [
+        "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+        "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+        "https://www.designmynight.com/london/blog/you-season-four-filming-london",
+        "https://www.capitalfm.com/news/tv-film/you/season-4-where-joe-apartment-filming-location-london/"
+      ],
+      "disposition": "C"
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "finding": "Ext.Street pilot 00:06:15 and MovieMaps corroborate T2; precise passage not determined; timestamp is source reported not independent video validation.",
+      "sources": [
+        "https://extstreet.com/Ted_Lasso.html",
+        "https://moviemaps.org/episodes/7mc"
+      ],
+      "disposition": "C"
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "finding": "Official NHM confirms Sersi walks Hintze Hall past Darwin statue; separate Oxford classroom claims not applicable to specific walk. Exact still absent.",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+      ],
+      "disposition": "C"
+    }
+  ],
+  "counts": {
+    "reviewed": 4,
+    "newPracticalCorrections": 1,
+    "reclassified": 0,
+    "remainingConditional": 17,
+    "newExactAB": 0,
+    "newPanorama": 0
+  },
+  "limitations": [
+    "Actual external textual searches completed; no image or panorama inspection in this pass. No new video research, no portal or master changes. Three findings corroborate existing evidence rather than resolving the blocker."
+  ]
+}
