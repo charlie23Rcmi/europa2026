@@ -1,0 +1,83 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-09",
+  "status": "interior_navigation_review_partial",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-oxford-landmark-verification-v4.2.json",
+    "blobSha": "19dc9b5a50862ac9f6aaf17fea76ef8cf183e641"
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "finding": "Official museum visual guide explicitly identifies Charles Darwin statue on staircase leading toward middle balcony of Hintze Hall on floor 1.",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/nature-and-us/visual-guide-for-nature-and-us-gallery.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html"
+      ],
+      "status": "interior_landmark_identified_not_frame_matched"
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "finding": "Official self-guided tour identifies Minerals Gallery entrance and index near Vault, complementing existing first floor reference.",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/exhibits-impact-adults-self-guided-tour.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html"
+      ],
+      "status": "interior_gallery_identified_not_frame_matched"
+    },
+    {
+      "sceneIds": [
+        "CIN-D03-P04-01-S01",
+        "CIN-D03-P04-01-S02",
+        "CIN-D03-P04-05-S01"
+      ],
+      "finding": "Official central building guide and Hintze Hall page corroborate central entrance Cromwell Road and hall layout. No exact individual scene positions determined.",
+      "sources": [
+        "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html"
+      ],
+      "status": "shared_hall_reference_no_duplicate_photo_proposed"
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "finding": "MovieMaps pilot and Ext.Street corroborate Terminal 2, independent fan site also corroborates airport terminal; no exact corridor evidence.",
+      "sources": [
+        "https://moviemaps.org/episodes/7mc",
+        "https://extstreet.com/Ted_Lasso.html",
+        "https://lassoism.com/Ted-Lasso-filming-locations.php"
+      ],
+      "status": "terminal_only_exact_corridor_pending"
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "finding": "Filmaps and MovieMaps corroborate T5, exact escalator unresolved.",
+      "sources": [
+        "https://www.filmaps.com/films/the-counselor-filming-locations",
+        "https://moviemaps.org/movies/3yg"
+      ],
+      "status": "terminal_only"
+    },
+    {
+      "sceneIds": [
+        "CIN-D02-P01-05-S01",
+        "CIN-D02-P01-05-S02",
+        "CIN-D02-P01-05-S03"
+      ],
+      "finding": "MovieMaps corroborates T5 and short stay car park; no new precise scene points.",
+      "sources": [
+        "https://moviemaps.org/movies/462"
+      ],
+      "status": "terminal_or_building_only"
+    }
+  ],
+  "counts": {
+    "scenesCovered": 10,
+    "newInteriorLandmarkReferences": 2,
+    "newExactAB": 0,
+    "newVerifiedPanoramas": 0
+  },
+  "limitations": [
+    "Official HTML guides consulted; no actual Street View panorama or exact A/B comparison verified in this pass. Airport source corroboration repeats known terminal-level evidence and does not close any outstanding airport scene. No portal or video changes."
+  ]
+}
