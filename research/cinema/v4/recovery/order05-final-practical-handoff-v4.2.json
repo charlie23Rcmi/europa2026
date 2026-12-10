@@ -1,0 +1,645 @@
+{
+  "version": "4.2",
+  "order": "05",
+  "date": "2026-12-10",
+  "status": "documentary_stop_rule_applied_proposed_handoff",
+  "sources": [
+    {
+      "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-conditional-stop-rule-review-v4.2.json",
+      "sha": "21f19b5bfb8510590e97792dc6db56f826fe0d4e"
+    },
+    {
+      "path": "research/cinema/v4/recovery/CIN-D03-V4-TR-01.interior-map.json",
+      "sha": "e600410a63b34d2a59b1dcd45d3b36bdd4f43b80"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-museum-interior-practical-guide-v4.2.json",
+      "sha": "07a6d923e87ef1e9bcabf14554245ae855f43c0a"
+    },
+    {
+      "path": "research/cinema/v4/recovery/order05-conditional-priority-review-v4.2.json",
+      "sha": "0b5b0e2f43abfad5665ca281f2868ccffa7d7914"
+    }
+  ],
+  "counts": {
+    "historical_exception": 9,
+    "optional_on_site": 10,
+    "priority_on_site": 1,
+    "usable_landmark": 12,
+    "hold_exact_location": 2
+  },
+  "byDay": {
+    "2": {
+      "historical_exception": 5,
+      "optional_on_site": 5,
+      "priority_on_site": 1
+    },
+    "3": {
+      "usable_landmark": 8,
+      "optional_on_site": 5,
+      "historical_exception": 2,
+      "hold_exact_location": 1
+    },
+    "4": {
+      "usable_landmark": 4,
+      "historical_exception": 2,
+      "hold_exact_location": 1
+    }
+  },
+  "records": [
+    {
+      "sceneId": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "production": "Die Another Day",
+      "title": "Martini de Bond",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar"
+      },
+      "unresolved": "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "production": "Love Actually",
+      "title": "Reencuentro inicial",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si ya se visita T3; no traslado exclusivo; sala exacta no identificada."
+      },
+      "unresolved": "T3 llegadas, sala y B pendientes",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "production": "Love Actually",
+      "title": "Reencuentros finales",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Conflicto Heathrow/Epsom; no desplazamiento específico"
+      },
+      "unresolved": "Conflicto Heathrow/Epsom; no desplazamiento específico",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "production": "Edge of Tomorrow",
+      "title": "Torre de control",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Composición VFX; no escena replicable"
+      },
+      "unresolved": "Composición VFX; no escena replicable",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "production": "The Counselor",
+      "title": "Escalera mecánica",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si itinerario pasa por T5 y zona permitida; no búsqueda exclusiva."
+      },
+      "unresolved": "T5 escalera y acceso exactos desconocidos; B ausente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Mostrador de información",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si ya está en T5; no garantizar mostrador actual."
+      },
+      "unresolved": "T5 mostrador no identificado; B ausente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Escaleras mecánicas",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si ya está en T5; no buscar en T2 por ficción."
+      },
+      "unresolved": "T5 representa T2; escalera y B pendientes",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Panorámica aérea",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Toma aérea no replicable a pie"
+      },
+      "unresolved": "Toma aérea no replicable a pie",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Carretera perimetral",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Vía perimetral; no parada ni réplica"
+      },
+      "unresolved": "Vía perimetral; no parada ni réplica",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "production": "Ted Lasso",
+      "title": "Llegada a Londres",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "priority_on_site",
+        "instruction": "T2 llegadas; usar fotograma aprobado y guía oficial durante tránsito normal; no desvíos a zonas restringidas."
+      },
+      "unresolved": "T2 pasillo exacto y B pendientes; prioridad por llegada",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "production": "The Gentlemen",
+      "title": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Pub identificado; consultar permiso; conservar adjuntos originales sin sustitución."
+      },
+      "unresolved": "Pub identificado; A originales sin URL; permiso interior",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "production": "Argylle",
+      "title": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Monumento y referencias A/B históricas; perspectiva no certificada"
+      },
+      "unresolved": "Monumento y referencias A/B históricas; perspectiva no certificada",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "title": "Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente.",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Pedestal South Bank Lion; exterior; referencias históricas"
+      },
+      "unresolved": "Pedestal South Bank Lion; exterior; referencias históricas",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "production": "Skyfall",
+      "title": "Bond emerges from station and runs towards Whitehall",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Enlace exterior aprobado por director; coordenada numérica no extraída"
+      },
+      "unresolved": "Enlace exterior aprobado por director; coordenada numérica no extraída",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "title": "Ethan Hunt turns while escaping pursuers in alley",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Canon Alley identificado; A/B históricos; perspectiva no certificada"
+      },
+      "unresolved": "Canon Alley identificado; A/B históricos; perspectiva no certificada",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "title": "Ethan runs into cathedral via columned entrance",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Canon Alley; reconocer entrada lateral con referencias A/B; no afirmar puerta exacta."
+      },
+      "unresolved": "Entrada lateral corroborada; puerta exacta pendiente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "production": "The Dark Knight",
+      "title": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Masala Zone; solo como cliente y con permiso; mesa exacta desconocida."
+      },
+      "unresolved": "Masala Zone; interior y permiso condicionados",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "production": "Skyfall",
+      "title": "Bond meets Q in front of The Fighting Temeraire",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Sala 40 nivel 2 frente al cuadro; sala 34 histórica; no garantizar banco. Mapa oficial enlazado."
+      },
+      "unresolved": "Pintura y museo identificados; confirmar sala; B ausente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "title": "Gustav Graves parachute arrival",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Llegada en paracaídas no replicable; homenaje exterior"
+      },
+      "unresolved": "Llegada en paracaídas no replicable; homenaje exterior",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "production": "Kingsman: The Secret Service",
+      "title": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Dirección específica; A/B históricos; B directo no reabierto"
+      },
+      "unresolved": "Dirección específica; A/B históricos; B directo no reabierto",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "pending",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "production": "You",
+      "title": "Joe caminando por Cornwall Gardens",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "hold_exact_location",
+        "instruction": "No dirigir al número 21 como confirmado; conservar escena y conflicto documental."
+      },
+      "unresolved": "Conflicto Kynance Mews/Cornwall Gardens; no afirmar número exacto",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "production": "Skyfall",
+      "title": "Pose individual durante estreno mundial",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Estreno histórico, no alfombra roja actual; B rechazadas"
+      },
+      "unresolved": "Estreno histórico, no alfombra roja actual; B rechazadas",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "title": "Recepción en la embajada",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Hintze Hall; comparar A protegido; B solo orientación."
+      },
+      "unresolved": "Hintze Hall; A protegido; B orientativa",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "title": "Reencuentro con Grace",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Agrupar con recepción; no presentar B repetida ni afirmar lugar exacto."
+      },
+      "unresolved": "A exacta ausente; B compartida suprimida",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "production": "Eternals",
+      "title": "Sersi y la estatua de Darwin",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Estatua Darwin, Hintze Hall; homenaje reconocible; A exacta ausente, no réplica certificada."
+      },
+      "unresolved": "Estatua Darwin identificada; A ausente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "production": "The Mummy",
+      "title": "Galería de minerales",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Minerals Gallery planta 1; vitrinas históricas; A detrás de cámaras, no fotograma teatral."
+      },
+      "unresolved": "Galería minerales identificada; A solo detrás de cámaras",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "production": "Paddington",
+      "title": "Bajo los arcos de Hintze Hall",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Hintze Hall arcos; A histórica; usar orientación común sin duplicar B."
+      },
+      "unresolved": "Arcos Hintze Hall; A histórica; B compartida suprimida",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "previously_approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-01",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "title": "Conversación exterior junto al Bridge of Sighs",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Puente y A/B históricos; pub temporal desaparecido"
+      },
+      "unresolved": "Puente y A/B históricos; pub temporal desaparecido",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-02",
+      "day": 4,
+      "production": "The Saint",
+      "title": "Persecución hacia las verjas de Clarendon",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Verjas identificadas y A/B históricos"
+      },
+      "unresolved": "Verjas identificadas y A/B históricos",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-BS-03",
+      "day": 4,
+      "production": "X-Men: First Class",
+      "title": "Secuencia del Sheldonian Theatre",
+      "priorDisposition": "U",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Exterior accesible; interior cerrado; A/B históricos"
+      },
+      "unresolved": "Exterior accesible; interior cerrado; A/B históricos",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-OX-01",
+      "day": 4,
+      "production": "Tomorrow Never Dies",
+      "title": "Aston Martin DB5 en New College",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Patio cerrado durante visita; exterior no equivalente"
+      },
+      "unresolved": "Patio cerrado durante visita; exterior no equivalente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "production": "The Riot Club",
+      "title": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "hold_exact_location",
+        "instruction": "Broad Street contexto; no dirigir a punto de abandono como confirmado."
+      },
+      "unresolved": "Broad Street contexto; abandono exacto pendiente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "production": "The Riot Club",
+      "title": "Daylight handshake beside convertible with Bridge of Sighs behind",
+      "priorDisposition": "H",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Foto editorial; inclusión en montaje final no confirmada; B duplicada"
+      },
+      "unresolved": "Foto editorial; inclusión en montaje final no confirmada; B duplicada",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "production": "King Ralph",
+      "title": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "priorDisposition": "C",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Castle Hill estatua Victoria; foto exterior segura; B no equivalente; no recrear caravana."
+      },
+      "unresolved": "Castle Hill y estatua identificados; B candidata no equivalente",
+      "technicalStatus": "not newly certified",
+      "historicalApproval": "approved_by_scope_authorization",
+      "preferredDirectorLink": null,
+      "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "changeToMaster": false
+    }
+  ],
+  "coordinatorInstructions": [
+    "Use approved Westminster Station link in preference to old pin.",
+    "For Skyfall use current room 40 and official PDF, historical room 34 distinct.",
+    "Do not present contextual A or B as exact frame match. Preserve historical approvals and avoid duplicate images.",
+    "Optional scenes are not dedicated detours. Priority Ted Lasso remains unresolved.",
+    "No Time to Die legacy discrepancy remains separate for inventory reconciliation."
+  ],
+  "limitations": [
+    "No new web or visual verification in this consolidation turn. Decisions are recommendations based on existing records, not new director approvals or technical certifications.",
+    "29 visual GPS checks not certified; no exhaustive pixel-level duplicate audit; no exact A/B count certified. Documentary stop-rule closure does not erase unresolved evidence.",
+    "No portal, master or video modified; coordinator audit pending."
+  ]
+}
