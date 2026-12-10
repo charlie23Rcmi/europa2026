@@ -111,5 +111,32 @@
     "technicalCertification": "pending",
     "embedded": 0,
     "day02ResearchAssigned": false
+  },
+  "order05PortalIntegration": {
+    "date": "2026-12-10",
+    "portalVersion": "V0.7.54u",
+    "sourceCommit": "fceb663cc3977000b6d386aabf73e0bcd646ee0b",
+    "portalCommit": "c9cf99152a9bbf7aa1a8b862263ebef8c40e0e61",
+    "directorDecision": "Director accepts functional destination GPS as sufficient and requests portal update for review with brother.",
+    "scope": "34 existing opportunities, practical GPS and interior guides, preserved original photos, supplementary photo candidates explicitly pending, two individually accepted museum video records integrated as external links only under current portal update authorization; no other candidate video published.",
+    "newExternalLinks": [
+      "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+      "https://www.youtube.com/watch?v=1pBbFU20kK0"
+    ],
+    "technicalCertification": "not claimed",
+    "counts": {
+      "scenes": 34,
+      "documentedComponents": 65,
+      "totalComponents": 68,
+      "videoButtons": 21,
+      "scenesWithVideo": 12,
+      "locationLinks": 23,
+      "contextMaps": 7
+    },
+    "limitations": [
+      "No live playback or panorama verification; master revision updates not recertified against older video records.",
+      "All hotel alternatives retained for family review; hotel-dependent opportunity labeled.",
+      "No new investigations assigned."
+    ]
   }
 }
