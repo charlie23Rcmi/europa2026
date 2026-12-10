@@ -1,0 +1,237 @@
+{
+  "version": "4.2",
+  "date": "2026-12-09",
+  "order": "05",
+  "parent": {
+    "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+    "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+  },
+  "status": "targeted_source_review_and_stop_rule_proposal",
+  "evidence": [
+    {
+      "sceneId": "CIN-D03-V4-TR-01",
+      "sources": [
+        "https://fromtailorswithlove.co.uk/skyfall-the-national-gallery-the-fighting-temeraire-with-james-bond",
+        "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40",
+        "https://www.nationalgallery.org.uk/venue-hire/starring-the-national-gallery"
+      ],
+      "finding": "2020 comparison reports film bench differed from gallery seating. Current Room 40 confirmed. No current bench or exact B certified.",
+      "proposal": "U for recognizable painting visit only, conditional seated reenactment"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-01",
+      "sources": [
+        "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php"
+      ],
+      "finding": "Source identifies unmarked hideout door on Canon Alley, distinct from cathedral entrance. Retain separate B references."
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "sources": [
+        "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php",
+        "https://www.stpauls.co.uk/filming-st-pauls",
+        "https://extstreet.com/Mission_Impossible_-_Fallout.html"
+      ],
+      "finding": "Cathedral exterior filming corroborated; exact doorway not newly resolved."
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "sources": [
+        "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide",
+        "https://filming.heathrow.com/static_content/image_library",
+        "https://moviemaps.org/locations/c27"
+      ],
+      "finding": "Official guide includes arrival path from plane to public arrivals; official image library has T2 filter. No exact corridor or B match verified."
+    },
+    {
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "sources": [
+        "https://www.foodinspace.net/project/masala-zone-london-england/",
+        "https://www.masalazone.com/locations/piccadilly-circus/",
+        "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/"
+      ],
+      "finding": "Post-refurbishment interior design project provides contemporary photo references; protected architectural fabric retained; exact table unverified."
+    }
+  ],
+  "conditionalInventory": [
+    {
+      "sceneId": "CIN-D02-P01-02-S01",
+      "production": "Love Actually",
+      "title": "Reencuentro inicial",
+      "existingBlocker": "T3 llegadas, sala y B pendientes",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D02-P01-04-S01",
+      "production": "The Counselor",
+      "title": "Escalera mecánica",
+      "existingBlocker": "T5 escalera y acceso exactos desconocidos; B ausente",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S01",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Mostrador de información",
+      "existingBlocker": "T5 mostrador no identificado; B ausente",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D02-P01-05-S02",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "title": "Escaleras mecánicas",
+      "existingBlocker": "T5 representa T2; escalera y B pendientes",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D02-P01-40-S01",
+      "production": "Ted Lasso",
+      "title": "Llegada a Londres",
+      "existingBlocker": "T2 pasillo exacto y B pendientes; prioridad por llegada",
+      "reviewThisTurn": {
+        "sceneId": "CIN-D02-P01-40-S01",
+        "sources": [
+          "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide",
+          "https://filming.heathrow.com/static_content/image_library",
+          "https://moviemaps.org/locations/c27"
+        ],
+        "finding": "Official guide includes arrival path from plane to public arrivals; official image library has T2 filter. No exact corridor or B match verified."
+      },
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D02-P02-01-S01",
+      "production": "The Gentlemen",
+      "title": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "existingBlocker": "Pub identificado; A originales sin URL; permiso interior",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-V4-SP-02",
+      "production": "Mission: Impossible — Fallout",
+      "title": "Ethan runs into cathedral via columned entrance",
+      "existingBlocker": "Entrada lateral corroborada; puerta exacta pendiente",
+      "reviewThisTurn": {
+        "sceneId": "CIN-D03-V4-SP-02",
+        "sources": [
+          "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php",
+          "https://www.stpauls.co.uk/filming-st-pauls",
+          "https://extstreet.com/Mission_Impossible_-_Fallout.html"
+        ],
+        "finding": "Cathedral exterior filming corroborated; exact doorway not newly resolved."
+      },
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "production": "The Dark Knight",
+      "title": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+      "existingBlocker": "Masala Zone; interior y permiso condicionados",
+      "reviewThisTurn": {
+        "sceneId": "CIN-D03-V4-PIC-01",
+        "sources": [
+          "https://www.foodinspace.net/project/masala-zone-london-england/",
+          "https://www.masalazone.com/locations/piccadilly-circus/",
+          "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/"
+        ],
+        "finding": "Post-refurbishment interior design project provides contemporary photo references; protected architectural fabric retained; exact table unverified."
+      },
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-V4-TR-01",
+      "production": "Skyfall",
+      "title": "Bond meets Q in front of The Fighting Temeraire",
+      "existingBlocker": "Pintura y museo identificados; confirmar sala; B ausente",
+      "reviewThisTurn": {
+        "sceneId": "CIN-D03-V4-TR-01",
+        "sources": [
+          "https://fromtailorswithlove.co.uk/skyfall-the-national-gallery-the-fighting-temeraire-with-james-bond",
+          "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40",
+          "https://www.nationalgallery.org.uk/venue-hire/starring-the-national-gallery"
+        ],
+        "finding": "2020 comparison reports film bench differed from gallery seating. Current Room 40 confirmed. No current bench or exact B certified.",
+        "proposal": "U for recognizable painting visit only, conditional seated reenactment"
+      },
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-P01-09-S01",
+      "production": "You",
+      "title": "Joe caminando por Cornwall Gardens",
+      "existingBlocker": "Conflicto Kynance Mews/Cornwall Gardens; no afirmar número exacto",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S01",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "title": "Recepción en la embajada",
+      "existingBlocker": "Hintze Hall; A protegido; B orientativa",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-P04-01-S02",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "title": "Reencuentro con Grace",
+      "existingBlocker": "A exacta ausente; B compartida suprimida",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-P04-02-S01",
+      "production": "Eternals",
+      "title": "Sersi y la estatua de Darwin",
+      "existingBlocker": "Estatua Darwin identificada; A ausente",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-P04-03-S01",
+      "production": "The Mummy",
+      "title": "Galería de minerales",
+      "existingBlocker": "Galería minerales identificada; A solo detrás de cámaras",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D03-P04-05-S01",
+      "production": "Paddington",
+      "title": "Bajo los arcos de Hintze Hall",
+      "existingBlocker": "Arcos Hintze Hall; A histórica; B compartida suprimida",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D04-V4-RC-02",
+      "production": "The Riot Club",
+      "title": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+      "existingBlocker": "Broad Street contexto; abandono exacto pendiente",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    },
+    {
+      "sceneId": "CIN-D04-V4-KR-01",
+      "production": "King Ralph",
+      "title": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "existingBlocker": "Castle Hill y estatua identificados; B candidata no equivalente",
+      "reviewThisTurn": null,
+      "disposition": "retain conditional until coordinator acceptance or concrete new evidence"
+    }
+  ],
+  "counts": {
+    "conditional": 17,
+    "conditionalReviewedThisTurn": 4,
+    "otherReviewed": 1,
+    "newExactAB": 0,
+    "newPanoramas": 0
+  },
+  "limitations": [
+    "Current turn web text results consulted, no image pixels or panorama inspected. No certification or reclassification applied. Remaining 13 conditional records consolidated from prior matrix rather than newly researched. No portal, master or video modification."
+  ]
+}
