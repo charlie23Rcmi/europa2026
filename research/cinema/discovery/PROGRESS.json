@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Proceed with Wonder Woman timestamp research and Flash geographic closure; verify previously reported timestamps independently as needed.",
+  "next": "Wonder Woman remaining timestamps, GPS and dedup; verify Old Square exact frame.",
   "portalChanged": false,
   "individualDrafts": 36,
   "batch002": {
@@ -151,6 +151,12 @@
     "newSubtitleAnchors": 1,
     "flashRecordsWithReportedTemporalAnchors": 4,
     "exactFrameVerified": 0,
+    "regularizedAdded": 0
+  },
+  "batch019": {
+    "newPublishedTimeReferences": 3,
+    "sceneCorrelated": 2,
+    "dialogueCandidate": 1,
     "regularizedAdded": 0
   }
 }

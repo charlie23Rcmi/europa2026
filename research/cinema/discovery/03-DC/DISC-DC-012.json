@@ -57,16 +57,23 @@
     "hours": null,
     "limitations": "visit-date and exact access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:51:45",
+    "source": "https://clip.cafe/wonder-woman-2017/promise-me-you-will-protect-it-with-your-life/",
+    "precision": "published film-time reference in search result",
+    "verification": "search index consulted; direct clip page inaccessible in this session; no playback",
+    "edition": "unspecified",
+    "sceneMatchSource": "https://moviemaps.org/movies/22b",
+    "sceneCue": "Diana entrusts sword and shield to Etta"
+  },
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
-    "duration": null,
-    "sceneOffset": null
+    "url": "https://clip.cafe/wonder-woman-2017/promise-me-you-will-protect-it-with-your-life/",
+    "status": "indexed matching clip, playback not verified"
   },
   "sourceUrls": [
     "https://findthatlocation.com/film-title/wonder-woman",
-    "https://moviemaps.org/movies/22b"
+    "https://moviemaps.org/movies/22b",
+    "https://clip.cafe/wonder-woman-2017/promise-me-you-will-protect-it-with-your-life/"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

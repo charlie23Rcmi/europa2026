@@ -34,3 +34,5 @@
 - 2026-12-11: lote 017, dos anclas de subtítulos indexados para The Flash, 00:16:26 y 02:13:24; locaciones contrastadas en página abierta; página completa de subtítulos no accesible, sin reproducción ni cierre.
 
 - 2026-12-11: lote 018, DC-009 ancla de diálogo 00:52:48 y ventana 00:52:48–00:53:22, subtítulos indexados y fuente de locación contrastados; flashback posterior 00:53:42. Sin reproducción ni cierre.
+
+- 2026-12-11: lote 019, tres referencias temporales indexadas Wonder Woman, dos escenas correlacionadas y una candidata de diálogo; sin reproducción ni cierre.

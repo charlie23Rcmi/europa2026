@@ -57,7 +57,13 @@
     "hours": null,
     "limitations": "visit-date and exact access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:47:54",
+    "source": "https://clip.cafe/wonder-woman-2017/you-come-with-me-first-to-deliver-this-and-then-well-get-you-a-ticket-uh/",
+    "precision": "published dialogue anchor; precise Old Square frame unverified",
+    "verification": "indexed Timestamp in Movie and matching transcript; no playback",
+    "sceneMatchSource": "https://moviemaps.org/movies/22b"
+  },
   "videoEvidence": {
     "url": null,
     "status": "pending",
@@ -67,7 +73,8 @@
   "sourceUrls": [
     "https://moviemaps.org/locations/8ed",
     "https://moviemaps.org/movies/22b",
-    "https://findthatlocation.com/film-title/wonder-woman"
+    "https://findthatlocation.com/film-title/wonder-woman",
+    "https://clip.cafe/wonder-woman-2017/you-come-with-me-first-to-deliver-this-and-then-well-get-you-a-ticket-uh/"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
