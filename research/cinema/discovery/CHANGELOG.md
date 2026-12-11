@@ -10,3 +10,5 @@
 - 2026-12-10: lote 004, ocho expedientes parciales Bond Londres; cinco fotogramas abiertos y tiempos de fuente contrastados; veinte candidatas aprobadas con borrador individual. Sin cierre V4.2.
 
 - 2026-12-10: lote 005, auditoría retroactiva de 20 expedientes y 31 URL únicas. 9 recuperadas, 22 no recuperadas por herramienta; ninguna certificada para incrustación en portal. Sin alterar aprobación histórica. Control visual obligatorio y reportes sin galerías.
+
+- 2026-12-10: lote 006 recuperado tras corregir ruta DISC-007-027/028; seis B candidatas y seis tiempos reportados en el chat, video alternativo Westminster, sin revalidación independiente en esta escritura ni cierre V4.2.

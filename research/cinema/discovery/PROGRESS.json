@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Recover failed image references using source pages and alternatives; verify exact pairs and browser embedding before release; continue V4.2 regularization.",
+  "next": "Independently verify Amsterdam alternatives and original failed links, then exact A/B and video; maintain release hold.",
   "portalChanged": false,
   "individualDrafts": 20,
   "batch002": {
@@ -62,5 +62,14 @@
     "uniqueReturned": 9,
     "uniqueFailed": 22,
     "portalCertified": 0
+  },
+  "batch006": {
+    "recordsEnriched": 3,
+    "newDirectBCandidates": 6,
+    "publishedTimeAnchorsReported": 6,
+    "originalFailedUrlsResolved": 0,
+    "portalCertified": 0,
+    "persistence": "recovered after path error (missing leading zero)",
+    "independentRetrievalRepeated": false
   }
 }

@@ -39,6 +39,42 @@
       "match": "URL indexada, apertura fallida",
       "verified": "opening failed",
       "approval": "candidate only"
+    },
+    {
+      "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/11/the-skinny-bridge-magere-brug-from-west-daytime.jpg",
+      "source": "https://www.diamondsareforever.info/locations/",
+      "credit": "DiamondsAreForever.info; individual photographer not established",
+      "match": "west approach daytime",
+      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
+    },
+    {
+      "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-looking-from-north.jpg",
+      "source": "https://www.diamondsareforever.info/locations/",
+      "credit": "DiamondsAreForever.info; individual photographer not established",
+      "match": "north view across river",
+      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
+    },
+    {
+      "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-south-side.jpg",
+      "source": "https://www.diamondsareforever.info/locations/",
+      "credit": "DiamondsAreForever.info; individual photographer not established",
+      "match": "south view at night",
+      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
+    },
+    {
+      "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-east-side-e1572052374663.jpg",
+      "source": "https://www.diamondsareforever.info/locations/",
+      "credit": "DiamondsAreForever.info; individual photographer not established",
+      "match": "east approach at night",
+      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
     }
   ],
   "geometry": {
@@ -66,7 +102,16 @@
     "instructions": "Foto de hermanos en puente desde zona peatonal; comparar con fotograma antes de orientar.",
     "exactMatch": false
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:16:54",
+    "alternatives": [
+      "00:16:20",
+      "00:16:26",
+      "00:16:54"
+    ],
+    "source": "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
+    "verification": "prior chat reported published captions; independent playback and revalidation pending"
+  },
   "videoSearchHints": {
     "sceneDescription": "Wint y Kidd observan desde puente; escena del barco en Amstel.",
     "delegated": false
@@ -80,7 +125,9 @@
   "sourceUrls": [
     "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
     "https://www.eyefilm.nl/en/whats-on/diamonds-are-forever/1366496",
-    "https://licencetolocate.com/locations/daf-magere-brug"
+    "https://licencetolocate.com/locations/daf-magere-brug",
+    "https://www.diamondsareforever.info/locations/",
+    "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -93,5 +140,13 @@
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "visualRecovery": {
+    "status": "partial_prior_chat_recovery_persisted",
+    "newDirectBCandidates": 4,
+    "originalFailedUrlsPreserved": true,
+    "exactA": "pending",
+    "portalEmbedding": "untested",
+    "date": "2026-12-10"
   }
 }

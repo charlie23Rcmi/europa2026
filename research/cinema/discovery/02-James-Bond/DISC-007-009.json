@@ -79,7 +79,10 @@
   "sourceUrls": [
     "https://www.extstreet.com/Spectre.html",
     "https://licencetolocate.com/locations/spectre-westminster-bridge",
-    "https://www.youtube.com/watch?v=EWf3GoGSYGw"
+    "https://www.youtube.com/watch?v=EWf3GoGSYGw",
+    "https://www.007travelers.com/filming-location/007-filming-location-bridge-where/",
+    "https://locationledger.co.uk/guides/james-bond/locations/westminster-bridge/",
+    "https://www.youtube.com/watch?v=ay2IsrqnIbU"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -103,5 +106,10 @@
   "photoOpportunity": {
     "instructions": "Foto homenaje desde paseo peatonal con Parlamento; no reproducir acción en calzada. Rodaje real y réplica Pinewood.",
     "exactMatch": false
+  },
+  "alternativeVideoEvidence": {
+    "url": "https://www.youtube.com/watch?v=ay2IsrqnIbU",
+    "publisher": "James Bond 007 (reported in prior lot)",
+    "status": "prior chat listing; independent verification, playback and offset pending"
   }
 }

@@ -39,6 +39,24 @@
       "match": "URL indexada, apertura fallida",
       "verified": "opening failed",
       "approval": "candidate only"
+    },
+    {
+      "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/tiffany-case-apartment-across-canal-e1572138610178.jpg",
+      "source": "https://www.diamondsareforever.info/locations/",
+      "credit": "DiamondsAreForever.info; individual photographer not established",
+      "match": "facade across canal",
+      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
+    },
+    {
+      "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/tiffany-case-apartment-looking-left.png",
+      "source": "https://www.diamondsareforever.info/locations/",
+      "credit": "DiamondsAreForever.info; individual photographer not established",
+      "match": "street and bridge context",
+      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
     }
   ],
   "geometry": {
@@ -66,7 +84,16 @@
     "instructions": "Retrato desde vía pública frente a fachada; no ingresar vivienda privada.",
     "exactMatch": false
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:17:21",
+    "alternatives": [
+      "00:17:07",
+      "00:17:15",
+      "00:17:21"
+    ],
+    "source": "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
+    "verification": "prior chat reported published captions; independent playback and revalidation pending"
+  },
   "videoSearchHints": {
     "sceneDescription": "Bond llega al exterior de la casa de Tiffany; interiores y detalle de timbre rodados en estudio según fuente.",
     "delegated": false
@@ -80,7 +107,9 @@
   "sourceUrls": [
     "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
     "https://www.eyefilm.nl/en/whats-on/diamonds-are-forever/1366496",
-    "https://www.jamesbondlocations.co.uk/location/tiffany-cases-apartment-amsterdam/"
+    "https://www.jamesbondlocations.co.uk/location/tiffany-cases-apartment-amsterdam/",
+    "https://www.diamondsareforever.info/locations/",
+    "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -93,5 +122,13 @@
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "visualRecovery": {
+    "status": "partial_prior_chat_recovery_persisted",
+    "newDirectBCandidates": 2,
+    "originalFailedUrlsPreserved": true,
+    "exactA": "pending",
+    "portalEmbedding": "untested",
+    "date": "2026-12-10"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "baseCommit": "5a1be5ab0d84de3156e66a656a50f79c02d04862",
+  "records": [
+    {
+      "id": "DISC-007-027",
+      "images": [
+        "https://www.diamondsareforever.info/wp-content/uploads/2019/11/the-skinny-bridge-magere-brug-from-west-daytime.jpg",
+        "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-looking-from-north.jpg",
+        "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-south-side.jpg",
+        "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-east-side-e1572052374663.jpg"
+      ],
+      "retrieval": "reported in preceding chat; needs independent recheck",
+      "timingSource": "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
+      "times": [
+        "00:16:20",
+        "00:16:26",
+        "00:16:54"
+      ],
+      "portalEmbedding": "untested"
+    },
+    {
+      "id": "DISC-007-028",
+      "images": [
+        "https://www.diamondsareforever.info/wp-content/uploads/2019/10/tiffany-case-apartment-across-canal-e1572138610178.jpg",
+        "https://www.diamondsareforever.info/wp-content/uploads/2019/10/tiffany-case-apartment-looking-left.png"
+      ],
+      "retrieval": "reported in preceding chat; needs independent recheck",
+      "timingSource": "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
+      "times": [
+        "00:17:07",
+        "00:17:15",
+        "00:17:21"
+      ],
+      "portalEmbedding": "untested"
+    }
+  ],
+  "limitations": [
+    "No fresh web retrieval in this persistence pass; no raw HTTP headers, embedding or exact A certification.",
+    "Original failed URLs preserved."
+  ]
+}
