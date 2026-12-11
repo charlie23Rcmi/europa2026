@@ -800,11 +800,11 @@
       "locationLabel": "Trafalgar Square",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-005.json"
     },
     {
       "id": "DISC-DC-006",
@@ -813,11 +813,11 @@
       "locationLabel": "Louvre",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-006.json"
     },
     {
       "id": "DISC-DC-007",
@@ -878,11 +878,11 @@
       "locationLabel": "Sicilian Avenue",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-011.json"
     },
     {
       "id": "DISC-DC-012",
@@ -891,11 +891,11 @@
       "locationLabel": "Bloomsbury Square",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-012.json"
     },
     {
       "id": "DISC-DC-013",
@@ -917,11 +917,11 @@
       "locationLabel": "British Museum galería asiria",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-014.json"
     },
     {
       "id": "DISC-DC-015",
@@ -956,11 +956,11 @@
       "locationLabel": "Stone Buildings",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-017.json"
     },
     {
       "id": "DISC-DC-018",
@@ -969,11 +969,11 @@
       "locationLabel": "Old Square",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-018.json"
     },
     {
       "id": "DISC-DC-019",

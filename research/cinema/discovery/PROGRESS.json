@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Continue other approved Bond and DC records; no repeat of Amsterdam image checks; exact video and portal compatibility remain open.",
+  "next": "Retrieve actual A/B links for Wonder Woman DC lot, GPS and video; verify Flash and Justice League; retain Bond gaps.",
   "portalChanged": false,
-  "individualDrafts": 20,
+  "individualDrafts": 27,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -112,6 +112,12 @@
     "gpsReferences": 2,
     "distances": 2,
     "videoListingInaccessible": 1,
+    "regularizedAdded": 0
+  },
+  "batch013": {
+    "newDCDrafts": 7,
+    "sourceTextVerified": 7,
+    "imageLinksVerified": 0,
     "regularizedAdded": 0
   }
 }

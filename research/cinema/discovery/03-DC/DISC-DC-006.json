@@ -1,0 +1,85 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-DC-006",
+  "production": "Wonder Woman",
+  "year": 2017,
+  "day": 10,
+  "pointId": "extra-d10-proposal-8",
+  "sceneDescription": "Diana camina hacia su trabajo mientras llega un vehículo de Wayne Enterprises.",
+  "characters": [
+    {
+      "character": "Diana Prince",
+      "actor": "Gal Gadot"
+    }
+  ],
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "location": {
+    "address": "Musée du Louvre, Paris, France",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://moviemaps.org/movies/22b",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20du%20Louvre%2C%20Paris%2C%20France",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://moviemaps.org/movies/22b",
+    "status": "gallery source identified; direct image not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Louvre exterior",
+    "originCoordinates": null,
+    "originSource": "research/inventory.json#extra-d10-proposal-8",
+    "originStatus": "proposed_extra",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": null,
+    "hours": null,
+    "limitations": "visit-date and exact access pending"
+  },
+  "filmTimestamp": null,
+  "videoEvidence": {
+    "url": null,
+    "status": "pending",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/movies/22b",
+    "https://findthatlocation.com/film-title/wonder-woman"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-11",
+    "status": "source text inspected",
+    "match": "Exterior confirmed; interior London"
+  },
+  "photoOpportunity": {
+    "instructions": "Contextual portrait; exact pose pending image retrieval.",
+    "exactMatch": false
+  },
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified."
+  ]
+}

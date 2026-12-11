@@ -1,0 +1,89 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-DC-005",
+  "production": "Wonder Woman",
+  "year": 2017,
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneDescription": "Diana y el equipo durante celebración del armisticio.",
+  "characters": [
+    {
+      "character": "Diana Prince",
+      "actor": "Gal Gadot"
+    }
+  ],
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "location": {
+    "address": "Trafalgar Square, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://moviemaps.org/movies/22b",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trafalgar%20Square%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://moviemaps.org/movies/22b",
+    "status": "gallery source identified; direct image not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "originStatus": "propuesto",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": null,
+    "hours": null,
+    "limitations": "visit-date and exact access pending"
+  },
+  "filmTimestamp": null,
+  "videoEvidence": {
+    "url": null,
+    "status": "pending",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/movies/22b",
+    "https://findthatlocation.com/film-title/wonder-woman",
+    "https://www.screenglobalproduction.com/news/2017/06/05/wonder-woman-filmed-the-uk-and-italys-amalfi-coast"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-11",
+    "status": "source text inspected",
+    "match": "Scene and location supported by production reporting"
+  },
+  "photoOpportunity": {
+    "instructions": "Contextual portrait; exact pose pending image retrieval.",
+    "exactMatch": false
+  },
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified."
+  ]
+}

@@ -22,3 +22,5 @@
 - 2026-12-11: lote 011: cuatro imágenes A/B de Reelstreets recuperadas visualmente en esta consulta, corroboración independiente de minutos 16/17, escaleras Tiffany eliminadas, video turístico localizado. Sin cierre V4.2 ni prueba de portal.
 
 - 2026-12-11: lote 012, GPS y distancia Somerset House para dos escenas, dos fotogramas recuperados mediante clic de fuente, alternativa exterior Strand y video GoldenEye indexado pero no accesible. Sin cierre V4.2.
+
+- 2026-12-11: lote 013, siete expedientes parciales Wonder Woman con fuentes textuales contrastadas; sin afirmar imágenes recuperadas ni cierre V4.2.
