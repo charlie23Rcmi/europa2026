@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Complete geographic and A/B evidence for eight new Bond drafts; prioritize closure of approved candidates and DC; verify existing claims and audiovisual.",
+  "next": "Recover failed image references using source pages and alternatives; verify exact pairs and browser embedding before release; continue V4.2 regularization.",
   "portalChanged": false,
   "individualDrafts": 20,
   "batch002": {
@@ -36,5 +36,31 @@
     "sourceLocations": 8,
     "openedPrimaryA": 5,
     "publishedTimestamps": 5
+  },
+  "visualAudit": {
+    "records": 20,
+    "A": {
+      "returned": 4,
+      "failed": 11,
+      "missing": 5
+    },
+    "B": {
+      "returned": 3,
+      "failed": 10,
+      "recordsWithoutB": 10
+    },
+    "poster": {
+      "returnedReferences": 4,
+      "failedReferences": 1,
+      "missingRecords": 15,
+      "uniqueUrls": 2
+    },
+    "context": {
+      "returned": 1
+    },
+    "uniqueUrls": 31,
+    "uniqueReturned": 9,
+    "uniqueFailed": 22,
+    "portalCertified": 0
   }
 }

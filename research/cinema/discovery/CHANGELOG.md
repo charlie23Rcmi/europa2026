@@ -8,3 +8,5 @@
 - 2026-12-10: lote 003, siete expedientes parciales París/Ámsterdam, 12 acumulados. Corrección estudio/restaurante Eiffel y discrepancia de escalones. Cuatro distancias calculadas; tres orígenes sin coordenadas. Sin cierre técnico.
 
 - 2026-12-10: lote 004, ocho expedientes parciales Bond Londres; cinco fotogramas abiertos y tiempos de fuente contrastados; veinte candidatas aprobadas con borrador individual. Sin cierre V4.2.
+
+- 2026-12-10: lote 005, auditoría retroactiva de 20 expedientes y 31 URL únicas. 9 recuperadas, 22 no recuperadas por herramienta; ninguna certificada para incrustación en portal. Sin alterar aprobación histórica. Control visual obligatorio y reportes sin galerías.

@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-10",
+  "baseCommit": "57f9e1b1ad52935844ecbc147725f24203d273cc",
+  "method": "Opened all distinct stored image URLs using web retrieval; successful responses visibly returned image pixels; failed responses indicate inaccessible through this method, not confirmed HTTP 404. No raw HTTP status/MIME headers or browser embedding test available. Historical inspection assertions preserved as historical, superseded for release by this audit.",
+  "counts": {
+    "records": 20,
+    "A": {
+      "returned": 4,
+      "failed": 11,
+      "missing": 5
+    },
+    "B": {
+      "returned": 3,
+      "failed": 10,
+      "recordsWithoutB": 10
+    },
+    "poster": {
+      "returnedReferences": 4,
+      "failedReferences": 1,
+      "missingRecords": 15,
+      "uniqueUrls": 2
+    },
+    "context": {
+      "returned": 1
+    },
+    "uniqueUrls": 31,
+    "uniqueReturned": 9,
+    "uniqueFailed": 22,
+    "portalCertified": 0
+  },
+  "records": [
+    {
+      "id": "DISC-007-001",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "A": "missing",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "image_returned",
+      "context": "image_returned_studio_not_exterior",
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-002",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 1,
+        "returned": 0,
+        "failed": 1,
+        "exactPairCertified": false
+      },
+      "poster": "image_returned",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-003",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "A": "missing",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-004",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-005",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "A": "missing",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-006",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "A": "image_returned_visual_inspection",
+      "B": {
+        "listed": 2,
+        "returned": 0,
+        "failed": 2,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-007",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "A": "image_returned_visual_inspection",
+      "B": {
+        "listed": 2,
+        "returned": 2,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-008",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 1,
+        "returned": 0,
+        "failed": 1,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-009",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 1,
+        "returned": 0,
+        "failed": 1,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-010",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "A": "missing",
+      "B": {
+        "listed": 1,
+        "returned": 1,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "image_returned",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-012",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "A": "image_returned_visual_inspection",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-013",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "A": "image_returned_visual_inspection",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-016",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-018",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-019",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "A": "missing",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-020",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 0,
+        "returned": 0,
+        "failed": 0,
+        "exactPairCertified": false
+      },
+      "poster": "image_returned",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-025",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 2,
+        "returned": 0,
+        "failed": 2,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-026",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 1,
+        "returned": 0,
+        "failed": 1,
+        "exactPairCertified": false
+      },
+      "poster": "retrieval_failed",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-027",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 1,
+        "returned": 0,
+        "failed": 1,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    },
+    {
+      "id": "DISC-007-028",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "A": "retrieval_failed_not_proof_of_broken_url",
+      "B": {
+        "listed": 1,
+        "returned": 0,
+        "failed": 1,
+        "exactPairCertified": false
+      },
+      "poster": "missing",
+      "context": null,
+      "portalEmbedding": "untested",
+      "httpStatus": null,
+      "mimeHeader": null,
+      "eligibleForVisualRelease": false
+    }
+  ],
+  "releaseRule": "Require direct retrieval, visual matching, actual browser embedding or explicit permitted link-only exception; no failed or missing evidence marked complete; preserve original URLs and candidate approvals."
+}

@@ -262,7 +262,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-001.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-002",
@@ -275,7 +280,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-002.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-003",
@@ -288,7 +298,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "location_source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-003.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-004",
@@ -301,7 +316,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-004.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-005",
@@ -314,7 +334,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "location_source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-005.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-006",
@@ -327,7 +352,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-006.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-007",
@@ -340,7 +370,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-007.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-008",
@@ -353,7 +388,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-008.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-009",
@@ -366,7 +406,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-009.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-010",
@@ -379,7 +424,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-010.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-011",
@@ -405,7 +455,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-012.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-013",
@@ -418,7 +473,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-013.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-014",
@@ -457,7 +517,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-016.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-017",
@@ -483,7 +548,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-018.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-019",
@@ -496,7 +566,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "location_source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-019.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-020",
@@ -509,7 +584,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-020.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-021",
@@ -574,7 +654,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "partial_geography_and_real_photo_recovered",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-025.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-026",
@@ -587,7 +672,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-026.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-027",
@@ -600,7 +690,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-028",
@@ -613,7 +708,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "DISC-007-029",
