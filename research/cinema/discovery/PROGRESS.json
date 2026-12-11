@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Recover exact A and video offsets for Flash, then GPS and access; retain historical approval and release hold.",
+  "next": "Prioritize published film timestamps and geographic evidence across approved records; images and videos complementary. DC-008/009/010 timestamps pending.",
   "portalChanged": false,
   "individualDrafts": 36,
   "batch002": {
@@ -134,5 +134,11 @@
     "videoListings": 1,
     "regularizedAdded": 0,
     "portalCertified": 0
+  },
+  "methodology": "V3.0",
+  "batch016": {
+    "publishedSecondAnchors": 1,
+    "sourcePagesAccessible": 1,
+    "regularizedAdded": 0
   }
 }

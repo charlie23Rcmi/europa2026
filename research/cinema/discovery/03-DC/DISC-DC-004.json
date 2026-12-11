@@ -57,16 +57,23 @@
     "hours": null,
     "limitations": "visit-date access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "02:11:43",
+    "source": "https://clip.cafe/the-flash-2023/mr-allen-mr-allen-can-you-tell-us-a-bit-more-about-what-happened-please-well-um-the-tomato/",
+    "verification": "published clip start, source page read 2026-12-11; not independent playback",
+    "precision": "published second",
+    "edition": "unspecified"
+  },
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
-    "duration": null,
-    "sceneOffset": null
+    "url": "https://clip.cafe/the-flash-2023/mr-allen-mr-allen-can-you-tell-us-a-bit-more-about-what-happened-please-well-um-the-tomato/",
+    "duration": 51,
+    "sceneOffset": null,
+    "status": "source page and matching transcript accessible; playback not tested"
   },
   "sourceUrls": [
     "https://www.movie-locations.com/movies/f/Flash-2023.php",
-    "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/"
+    "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/",
+    "https://clip.cafe/the-flash-2023/mr-allen-mr-allen-can-you-tell-us-a-bit-more-about-what-happened-please-well-um-the-tomato/"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
