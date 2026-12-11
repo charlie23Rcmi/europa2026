@@ -1,0 +1,82 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-DC-009",
+  "production": "The Flash",
+  "year": 2023,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Barry Prime explains alternate universe to younger Barry while walking beside market.",
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "location": {
+    "address": "Smithfield Street / Cowcross Street, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smithfield%20Street%20%2F%20Cowcross%20Street%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "status": "direct image not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "originStatus": "alternativo",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": null,
+    "hours": null,
+    "limitations": "visit-date access pending"
+  },
+  "filmTimestamp": null,
+  "videoEvidence": {
+    "url": null,
+    "status": "pending",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/f/Flash-2023.php"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-11",
+    "status": "source text inspected",
+    "match": "specific scene supported"
+  },
+  "photoOpportunity": {
+    "instructions": "Two brothers walking side by side on public sidewalk; pose and orientation pending exact frame.",
+    "exactMatch": false
+  },
+  "relatedDiscoveryIds": [],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+  ]
+}

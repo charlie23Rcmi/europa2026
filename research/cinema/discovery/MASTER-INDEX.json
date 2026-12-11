@@ -748,11 +748,11 @@
       "locationLabel": "Old Bailey",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-001.json"
     },
     {
       "id": "DISC-DC-002",
@@ -761,11 +761,11 @@
       "locationLabel": "Old Bailey",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-002.json"
     },
     {
       "id": "DISC-DC-003",
@@ -774,11 +774,11 @@
       "locationLabel": "British Museum Diana",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-003.json"
     },
     {
       "id": "DISC-DC-004",
@@ -787,11 +787,11 @@
       "locationLabel": "St Paul's tribunal",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-004.json"
     },
     {
       "id": "DISC-DC-005",
@@ -826,11 +826,11 @@
       "locationLabel": "Torre Eiffel",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-007.json"
     },
     {
       "id": "DISC-DC-008",
@@ -839,11 +839,11 @@
       "locationLabel": "Senate House",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-008.json"
     },
     {
       "id": "DISC-DC-009",
@@ -852,11 +852,11 @@
       "locationLabel": "Smithfield Street",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-009.json"
     },
     {
       "id": "DISC-DC-010",
@@ -865,11 +865,11 @@
       "locationLabel": "St Paul's George Clooney",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-010.json"
     },
     {
       "id": "DISC-DC-011",
@@ -904,11 +904,11 @@
       "locationLabel": "Torrington Square",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_text_verified_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-013.json"
     },
     {
       "id": "DISC-DC-014",

@@ -1,0 +1,81 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-DC-007",
+  "production": "Superman II",
+  "year": 1980,
+  "day": 10,
+  "pointId": "extra-d10-proposal-1",
+  "sceneDescription": "Press gather during opening Paris sequence; precise exterior camera pending.",
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "location": {
+    "address": "Eiffel Tower, Paris, France",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.extstreet.com/Superman_II.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eiffel%20Tower%2C%20Paris%2C%20France",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://www.extstreet.com/Superman_II.html",
+    "status": "direct image not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Torre Eiffel",
+    "originCoordinates": null,
+    "originSource": "research/inventory.json#extra-d10-proposal-1",
+    "originStatus": "proposed_extra",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": null,
+    "hours": null,
+    "limitations": "visit-date access pending"
+  },
+  "filmTimestamp": null,
+  "videoEvidence": {
+    "url": null,
+    "status": "pending",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Superman_II.html",
+    "https://catalog.afi.com/Film/56701-SUPERMAN-II?cxt=filmography",
+    "https://mapsofmovies.com/f/superman-ii/"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-11",
+    "status": "source text inspected",
+    "match": "Paris production and sequence supported; exact tower shot not established"
+  },
+  "photoOpportunity": {
+    "instructions": "Potential contextual portrait; exact pose pending.",
+    "exactMatch": false
+  },
+  "relatedDiscoveryIds": [],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+  ]
+}

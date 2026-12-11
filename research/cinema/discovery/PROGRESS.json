@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Retrieve actual A/B links for Wonder Woman DC lot, GPS and video; verify Flash and Justice League; retain Bond gaps.",
+  "next": "Recover DC direct A/B and geographic evidence; prioritize Flash two-Barry and St Paul's; close dossiers only when requirements met.",
   "portalChanged": false,
-  "individualDrafts": 27,
+  "individualDrafts": 36,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -117,6 +117,12 @@
   "batch013": {
     "newDCDrafts": 7,
     "sourceTextVerified": 7,
+    "imageLinksVerified": 0,
+    "regularizedAdded": 0
+  },
+  "batch014": {
+    "newDCDrafts": 9,
+    "sourceTextVerified": 9,
     "imageLinksVerified": 0,
     "regularizedAdded": 0
   }

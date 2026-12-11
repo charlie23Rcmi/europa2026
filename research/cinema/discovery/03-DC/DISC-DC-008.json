@@ -1,0 +1,83 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-DC-008",
+  "production": "The Flash",
+  "year": 2023,
+  "day": 3,
+  "pointId": "opt-3-0",
+  "sceneDescription": "Barry approached by Iris West outside research centre; digital alteration moves building closer to street.",
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "location": {
+    "address": "Senate House, southwest side of Russell Square, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senate%20House%2C%20southwest%20side%20of%20Russell%20Square%2C%20London%2C%20UK",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "status": "direct image not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "British Museum",
+    "originCoordinates": [
+      51.519,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#opt-3-0",
+    "originStatus": "alternativo",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "access": {
+    "public": null,
+    "hours": null,
+    "limitations": "visit-date access pending"
+  },
+  "filmTimestamp": null,
+  "videoEvidence": {
+    "url": null,
+    "status": "pending",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "https://www.london.ac.uk/news-events/blogs/still-sending-out-bat-signal-new-filming-partnership-film-fixer"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-11",
+    "status": "source text inspected",
+    "match": "specific entrance supported"
+  },
+  "photoOpportunity": {
+    "instructions": "Potential contextual portrait; exact pose pending.",
+    "exactMatch": false
+  },
+  "relatedDiscoveryIds": [],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+  ]
+}

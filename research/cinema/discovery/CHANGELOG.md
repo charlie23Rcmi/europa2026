@@ -24,3 +24,5 @@
 - 2026-12-11: lote 012, GPS y distancia Somerset House para dos escenas, dos fotogramas recuperados mediante clic de fuente, alternativa exterior Strand y video GoldenEye indexado pero no accesible. Sin cierre V4.2.
 
 - 2026-12-11: lote 013, siete expedientes parciales Wonder Woman con fuentes textuales contrastadas; sin afirmar imágenes recuperadas ni cierre V4.2.
+
+- 2026-12-11: lote 014, nueve expedientes DC parciales, fuentes textuales contrastadas, vínculos Old Bailey y St Paul's. 36 candidatas aprobadas con borrador individual; sin cierre V4.2.
