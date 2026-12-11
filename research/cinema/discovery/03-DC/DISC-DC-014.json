@@ -53,7 +53,13 @@
     "hours": null,
     "limitations": "visit-date and exact access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:00:49",
+    "precision": "opening narration anchor only; not destination-specific timestamp",
+    "source": "https://clip.cafe/wonder-woman-2017/i-dont-fight/",
+    "verification": "opened source explicitly states Timestamp in Movie 00:00:49, duration 30 seconds; MovieMaps identifies opening locations separately; no playback",
+    "sceneMatchSource": "https://moviemaps.org/movies/22b"
+  },
   "videoEvidence": {
     "url": null,
     "status": "pending",
@@ -63,7 +69,8 @@
   "sourceUrls": [
     "https://moviemaps.org/locations/8e1",
     "https://moviemaps.org/movies/22b",
-    "https://www.britishmuseum.org/commercial/filming"
+    "https://www.britishmuseum.org/commercial/filming",
+    "https://clip.cafe/wonder-woman-2017/i-dont-fight/"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

@@ -59,14 +59,16 @@
   },
   "filmTimestamp": null,
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
-    "duration": null,
+    "url": "https://www.youtube.com/watch?v=EYjQBFCbRbE",
+    "publisher": "Warner Bros. Entertainment",
+    "published": "2022-03-16",
+    "status": "official verified channel listing retrieved; playback and offset not tested",
     "sceneOffset": null
   },
   "sourceUrls": [
     "https://moviemaps.org/locations/8e7",
-    "https://findthatlocation.com/film-title/wonder-woman"
+    "https://findthatlocation.com/film-title/wonder-woman",
+    "https://www.youtube.com/watch?v=EYjQBFCbRbE"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

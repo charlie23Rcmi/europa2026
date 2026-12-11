@@ -36,3 +36,5 @@
 - 2026-12-11: lote 018, DC-009 ancla de diálogo 00:52:48 y ventana 00:52:48–00:53:22, subtítulos indexados y fuente de locación contrastados; flashback posterior 00:53:42. Sin reproducción ni cierre.
 
 - 2026-12-11: lote 019, tres referencias temporales indexadas Wonder Woman, dos escenas correlacionadas y una candidata de diálogo; sin reproducción ni cierre.
+
+- 2026-12-11: lote 020, clip oficial Warner Bros de Steve y Diana perseguidos; ancla de narración inicial 00:00:49 para secuencia Louvre/British Museum, no segundos exactos de edificios. Sin reproducción ni cierre.

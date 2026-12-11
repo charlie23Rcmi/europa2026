@@ -815,7 +815,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "opening_sequence_anchor_specific_frame_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-006.json"
     },
@@ -880,7 +880,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "official_scene_clip_listing_absolute_time_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-011.json"
     },
@@ -919,7 +919,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "opening_sequence_anchor_specific_frame_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-014.json"
     },
