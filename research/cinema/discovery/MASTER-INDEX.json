@@ -284,11 +284,11 @@
       "locationLabel": "Somerset House",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "location_source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-003.json"
     },
     {
       "id": "DISC-007-004",
@@ -297,11 +297,11 @@
       "locationLabel": "Somerset House",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-004.json"
     },
     {
       "id": "DISC-007-005",
@@ -310,11 +310,11 @@
       "locationLabel": "Bank Junction",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "location_source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-005.json"
     },
     {
       "id": "DISC-007-006",
@@ -401,11 +401,11 @@
       "locationLabel": "Whitehall Place",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-012.json"
     },
     {
       "id": "DISC-007-013",
@@ -414,11 +414,11 @@
       "locationLabel": "Trinity Square",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-013.json"
     },
     {
       "id": "DISC-007-014",
@@ -453,11 +453,11 @@
       "locationLabel": "Malaysia House",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-016.json"
     },
     {
       "id": "DISC-007-017",
@@ -479,11 +479,11 @@
       "locationLabel": "Sotheby's",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_frame_inspected_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-018.json"
     },
     {
       "id": "DISC-007-019",
@@ -492,11 +492,11 @@
       "locationLabel": "College of Arms",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "location_source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-019.json"
     },
     {
       "id": "DISC-007-020",

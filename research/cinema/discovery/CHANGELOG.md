@@ -6,3 +6,5 @@
 - 2026-12-10: lote 002: cinco GPS de referencia y distancias directas recalculadas; ocho imágenes reales/contextuales inspeccionadas, una publicación audiovisual oficial localizada. Sin certificar A/B exacto ni cerrar expedientes.
 
 - 2026-12-10: lote 003, siete expedientes parciales París/Ámsterdam, 12 acumulados. Corrección estudio/restaurante Eiffel y discrepancia de escalones. Cuatro distancias calculadas; tres orígenes sin coordenadas. Sin cierre técnico.
+
+- 2026-12-10: lote 004, ocho expedientes parciales Bond Londres; cinco fotogramas abiertos y tiempos de fuente contrastados; veinte candidatas aprobadas con borrador individual. Sin cierre V4.2.

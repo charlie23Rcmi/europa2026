@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Resolve Paris exterior vs studio and conflicting stairs; recover exact A/B and audiovisual, regularize remaining eight approved Bond and DC. Keep provisional itinerary extras distinct.",
+  "next": "Complete geographic and A/B evidence for eight new Bond drafts; prioritize closure of approved candidates and DC; verify existing claims and audiovisual.",
   "portalChanged": false,
-  "individualDrafts": 12,
+  "individualDrafts": 20,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -30,5 +30,11 @@
     "openedB": 3,
     "failedImageLinks": 5,
     "distances": 4
+  },
+  "batch004": {
+    "draftsAdded": 8,
+    "sourceLocations": 8,
+    "openedPrimaryA": 5,
+    "publishedTimestamps": 5
   }
 }

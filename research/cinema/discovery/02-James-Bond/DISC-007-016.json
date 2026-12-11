@@ -1,0 +1,79 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneId": "DISC-007-016",
+  "production": "The Living Daylights",
+  "year": 1987,
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "sceneDescription": "Fachada con rótulo ficticio Universal Exports.",
+  "location": {
+    "address": "Malaysia House, Trafalgar Square, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.extstreet.com/The_Living_Daylights.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Malaysia%20House%2C%20Trafalgar%20Square%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/54261972425246020626153121153400272816.jpg",
+    "source": "https://www.extstreet.com/The_Living_Daylights.html",
+    "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
+    "credit": "film rights holders; linked via Ext.Street"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "access": {
+    "public": "exterior proposed, specific access pending",
+    "hours": null,
+    "cost": null
+  },
+  "filmTimestamp": {
+    "value": "00:22:24",
+    "source": "https://www.extstreet.com/The_Living_Daylights.html",
+    "verification": "published index, not independent playback"
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/The_Living_Daylights.html",
+    "https://tokyofox.net/2011/02/17/london-pt-007-james-bond-filming-locations/",
+    "https://jamesbond007.se/eng/event/30-arsjubileum_iskallt_uppdrag_film"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

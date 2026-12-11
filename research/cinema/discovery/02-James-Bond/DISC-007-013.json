@@ -1,0 +1,79 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "opt-3-4",
+  "sceneId": "DISC-007-013",
+  "production": "Skyfall",
+  "year": 2012,
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "sceneDescription": "Bond corre hacia audiencia; fotograma de espaldas ante columnas.",
+  "location": {
+    "address": "Trinity Square, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.extstreet.com/Skyfall.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trinity%20Square%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/2199892766031112542.jpg",
+    "source": "https://www.extstreet.com/Skyfall.html",
+    "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
+    "credit": "film rights holders; linked via Ext.Street"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Tower of London",
+    "originCoordinates": [
+      51.508,
+      -0.076
+    ],
+    "originSource": "research/inventory.json#opt-3-4",
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "access": {
+    "public": "exterior proposed, specific access pending",
+    "hours": null,
+    "cost": null
+  },
+  "filmTimestamp": {
+    "value": "01:41:07",
+    "source": "https://www.extstreet.com/Skyfall.html",
+    "verification": "published index, not independent playback"
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Skyfall.html",
+    "https://lifeofbond.com/skyfall-filming-locations/",
+    "https://www.cinemovie.tv/index.php/behind-the-scenes/skyfall-movie-production-notes?highlight=WyJlcGljIl0%3D"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

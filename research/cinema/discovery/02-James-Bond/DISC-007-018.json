@@ -1,0 +1,78 @@
+{
+  "version": "4.2",
+  "day": 3,
+  "pointId": "d3-9",
+  "sceneId": "DISC-007-018",
+  "production": "Octopussy",
+  "year": 1983,
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "sceneDescription": "Bond sale de subasta con catálogo; fachada número 35 visible.",
+  "location": {
+    "address": "34–35 New Bond Street, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.extstreet.com/Octopussy.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=34%E2%80%9335%20New%20Bond%20Street%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/2010006199448562915294.jpg",
+    "source": "https://www.extstreet.com/Octopussy.html",
+    "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
+    "credit": "film rights holders; linked via Ext.Street"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Mayfair",
+    "originCoordinates": [
+      51.51,
+      -0.148
+    ],
+    "originSource": "research/inventory.json#d3-9",
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "access": {
+    "public": "exterior proposed, specific access pending",
+    "hours": null,
+    "cost": null
+  },
+  "filmTimestamp": {
+    "value": "00:23:54",
+    "source": "https://www.extstreet.com/Octopussy.html",
+    "verification": "published index, not independent playback"
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Octopussy.html",
+    "https://tokyofox.net/2011/02/17/london-pt-007-james-bond-filming-locations/"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}
