@@ -32,3 +32,5 @@
 - 2026-12-11: lote 016, protocolo V3.0 autorizado, prioridad temporal y geográfica; DC-004 ancla publicada 02:11:43 y duración 51 s en Clip.Cafe, reproducción no comprobada. Sin cierre.
 
 - 2026-12-11: lote 017, dos anclas de subtítulos indexados para The Flash, 00:16:26 y 02:13:24; locaciones contrastadas en página abierta; página completa de subtítulos no accesible, sin reproducción ni cierre.
+
+- 2026-12-11: lote 018, DC-009 ancla de diálogo 00:52:48 y ventana 00:52:48–00:53:22, subtítulos indexados y fuente de locación contrastados; flashback posterior 00:53:42. Sin reproducción ni cierre.

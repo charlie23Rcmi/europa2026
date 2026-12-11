@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Find Smithfield timed dialogue after Zod broadcast; prioritize other missing timestamps and geographic closure. Do not treat subtitle dialogue as exact frame.",
+  "next": "Proceed with Wonder Woman timestamp research and Flash geographic closure; verify previously reported timestamps independently as needed.",
   "portalChanged": false,
   "individualDrafts": 36,
   "batch002": {
@@ -145,6 +145,12 @@
     "newSubtitleAnchors": 2,
     "locationSourceOpened": 1,
     "fullSubtitlePageAccessible": false,
+    "regularizedAdded": 0
+  },
+  "batch018": {
+    "newSubtitleAnchors": 1,
+    "flashRecordsWithReportedTemporalAnchors": 4,
+    "exactFrameVerified": 0,
     "regularizedAdded": 0
   }
 }

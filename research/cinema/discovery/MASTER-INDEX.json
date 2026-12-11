@@ -854,7 +854,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "real_B_and_poster_pixels_verified_A_pending",
+      "evidenceStatus": "subtitle_anchor_location_correlated_exact_frame_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-009.json"
     },

@@ -65,7 +65,20 @@
     "hours": null,
     "limitations": "visit-date access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:52:48",
+    "range": "00:52:48–00:53:22",
+    "precision": "published subtitle dialogue anchor; proposed viewing interval, not exact camera frame",
+    "source": "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html",
+    "edition": "1080p UHD MA WEB-DL",
+    "verification": "indexed subtitle cues 824–838 read; full subtitle page inaccessible; location source and separate untimed transcript corroborate sequence; independent playback not performed",
+    "sceneCue": "Older Barry explains Superman and Zod to younger Barry after TV broadcast",
+    "boundary": {
+      "value": "00:53:42",
+      "source": "https://clip.cafe/the-flash-2023/this-thing-zods-world-engine-it-started-destroying-metropolis-so-i-just-went-there-and-i-started/",
+      "description": "subsequent Metropolis flashback clip; not Smithfield frame"
+    }
+  },
   "videoEvidence": {
     "url": null,
     "status": "pending",
@@ -73,7 +86,10 @@
     "sceneOffset": null
   },
   "sourceUrls": [
-    "https://www.movie-locations.com/movies/f/Flash-2023.php"
+    "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html",
+    "https://clip.cafe/the-flash-2023/this-thing-zods-world-engine-it-started-destroying-metropolis-so-i-just-went-there-and-i-started/",
+    "https://www.subtitlecat.com/subs/520/The.Flash.2023.1080p.WEBRip.DD5.1.x264-GalaxyRG-English.html"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
