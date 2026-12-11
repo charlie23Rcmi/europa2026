@@ -57,7 +57,16 @@
     "hours": null,
     "limitations": "visit-date access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "02:13:24",
+    "source": "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html",
+    "precision": "published subtitle dialogue anchor",
+    "range": "02:13:24.747–02:13:26.165",
+    "edition": "1080p UHD MA WEB-DL, user-uploaded subtitles",
+    "verification": "search index returned timed dialogue; full subtitle page inaccessible, independent playback not performed",
+    "sceneMatchSource": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "sceneCue": "Barry reacts to unexpected Bruce Wayne"
+  },
   "videoEvidence": {
     "url": "https://www.youtube.com/watch?v=sq2UzSVOisw",
     "status": "search listing matches ending; playback and offset not verified",
@@ -67,7 +76,8 @@
   "sourceUrls": [
     "https://www.movie-locations.com/movies/f/Flash-2023.php",
     "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/",
-    "https://www.thewrap.com/the-flash-2023-movie-ending-explained/"
+    "https://www.thewrap.com/the-flash-2023-movie-ending-explained/",
+    "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

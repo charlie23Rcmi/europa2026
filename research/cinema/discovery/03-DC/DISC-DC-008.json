@@ -57,7 +57,16 @@
     "hours": null,
     "limitations": "visit-date access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:16:26",
+    "source": "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html",
+    "precision": "published subtitle dialogue anchor",
+    "range": "00:16:26.235–00:16:28.404",
+    "edition": "1080p UHD MA WEB-DL, user-uploaded subtitles",
+    "verification": "search index returned timed dialogue; full subtitle page inaccessible, independent playback not performed",
+    "sceneMatchSource": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "sceneCue": "Barry and Iris identify each other"
+  },
   "videoEvidence": {
     "url": null,
     "status": "pending",
@@ -66,7 +75,8 @@
   },
   "sourceUrls": [
     "https://www.movie-locations.com/movies/f/Flash-2023.php",
-    "https://www.london.ac.uk/news-events/blogs/still-sending-out-bat-signal-new-filming-partnership-film-fixer"
+    "https://www.london.ac.uk/news-events/blogs/still-sending-out-bat-signal-new-filming-partnership-film-fixer",
+    "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

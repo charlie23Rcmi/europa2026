@@ -30,3 +30,5 @@
 - 2026-12-11: lote 015, cinco fotografías B y un póster de The Flash abiertos mediante enlaces de Movie Locations; cuatro expedientes enriquecidos. Video final indexado, no reproducido; sin cierre V4.2.
 
 - 2026-12-11: lote 016, protocolo V3.0 autorizado, prioridad temporal y geográfica; DC-004 ancla publicada 02:11:43 y duración 51 s en Clip.Cafe, reproducción no comprobada. Sin cierre.
+
+- 2026-12-11: lote 017, dos anclas de subtítulos indexados para The Flash, 00:16:26 y 02:13:24; locaciones contrastadas en página abierta; página completa de subtítulos no accesible, sin reproducción ni cierre.

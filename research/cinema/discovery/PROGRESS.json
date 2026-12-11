@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Prioritize published film timestamps and geographic evidence across approved records; images and videos complementary. DC-008/009/010 timestamps pending.",
+  "next": "Find Smithfield timed dialogue after Zod broadcast; prioritize other missing timestamps and geographic closure. Do not treat subtitle dialogue as exact frame.",
   "portalChanged": false,
   "individualDrafts": 36,
   "batch002": {
@@ -139,6 +139,12 @@
   "batch016": {
     "publishedSecondAnchors": 1,
     "sourcePagesAccessible": 1,
+    "regularizedAdded": 0
+  },
+  "batch017": {
+    "newSubtitleAnchors": 2,
+    "locationSourceOpened": 1,
+    "fullSubtitlePageAccessible": false,
     "regularizedAdded": 0
   }
 }
