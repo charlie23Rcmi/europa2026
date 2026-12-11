@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Recover DC direct A/B and geographic evidence; prioritize Flash two-Barry and St Paul's; close dossiers only when requirements met.",
+  "next": "Recover exact A and video offsets for Flash, then GPS and access; retain historical approval and release hold.",
   "portalChanged": false,
   "individualDrafts": 36,
   "batch002": {
@@ -125,5 +125,14 @@
     "sourceTextVerified": 9,
     "imageLinksVerified": 0,
     "regularizedAdded": 0
+  },
+  "batch015": {
+    "recordsEnriched": 4,
+    "uniqueBImagesOpened": 5,
+    "uniquePostersOpened": 1,
+    "newA": 0,
+    "videoListings": 1,
+    "regularizedAdded": 0,
+    "portalCertified": 0
   }
 }

@@ -26,3 +26,5 @@
 - 2026-12-11: lote 013, siete expedientes parciales Wonder Woman con fuentes textuales contrastadas; sin afirmar imágenes recuperadas ni cierre V4.2.
 
 - 2026-12-11: lote 014, nueve expedientes DC parciales, fuentes textuales contrastadas, vínculos Old Bailey y St Paul's. 36 candidatas aprobadas con borrador individual; sin cierre V4.2.
+
+- 2026-12-11: lote 015, cinco fotografías B y un póster de The Flash abiertos mediante enlaces de Movie Locations; cuatro expedientes enriquecidos. Video final indexado, no reproducido; sin cierre V4.2.

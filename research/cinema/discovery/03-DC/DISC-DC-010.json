@@ -7,8 +7,9 @@
   "pointId": "opt-3-6",
   "sceneDescription": "Barry meets alternate Bruce Wayne; statue digitally modified.",
   "poster": {
-    "url": null,
-    "status": "pending"
+    "url": "https://www.movie-locations.com/movies/f/Flash-2023.jpg",
+    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "status": "visible pixels returned via source link 2026-12-11; poster rights not cleared"
   },
   "location": {
     "address": "Queen Anne statue, St Paul's Churchyard, London, UK",
@@ -26,7 +27,16 @@
     "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
     "status": "direct image not retrieved"
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://www.movie-locations.com/movies/f/Flash-St-Pauls-Churchyard-monument.jpg",
+      "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+      "credit": "The Worldwide Guide To Movie Locations (watermark); photographer not independently identified",
+      "match": "Queen Anne statue and surrounding facades; statue altered digitally",
+      "verified": "actual pixels returned via source click 2026-12-11",
+      "portalEmbedding": "untested"
+    }
+  ],
   "contextFilmStills": [],
   "geometry": {
     "exactMatch": false
@@ -49,14 +59,15 @@
   },
   "filmTimestamp": null,
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
+    "url": "https://www.youtube.com/watch?v=sq2UzSVOisw",
+    "status": "search listing matches ending; playback and offset not verified",
     "duration": null,
     "sceneOffset": null
   },
   "sourceUrls": [
     "https://www.movie-locations.com/movies/f/Flash-2023.php",
-    "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/"
+    "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/",
+    "https://www.thewrap.com/the-flash-2023-movie-ending-explained/"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
@@ -81,5 +92,22 @@
   },
   "limitations": [
     "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
-  ]
+  ],
+  "characters": [
+    {
+      "character": "Barry Allen",
+      "actor": "Ezra Miller"
+    },
+    {
+      "character": "Bruce Wayne",
+      "actor": "George Clooney"
+    }
+  ],
+  "visualRecovery": {
+    "date": "2026-12-11",
+    "B": 1,
+    "poster": "pixels returned",
+    "A": "pending",
+    "portalEmbedding": "untested"
+  }
 }

@@ -789,7 +789,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "real_B_and_poster_pixels_verified_A_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-004.json"
     },
@@ -841,7 +841,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "real_B_and_poster_pixels_verified_A_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-008.json"
     },
@@ -854,7 +854,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "real_B_and_poster_pixels_verified_A_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-009.json"
     },
@@ -867,7 +867,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "source_text_verified_partial",
+      "evidenceStatus": "real_B_and_poster_pixels_verified_A_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/03-DC/DISC-DC-010.json"
     },

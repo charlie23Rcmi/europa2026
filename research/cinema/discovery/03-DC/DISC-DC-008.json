@@ -7,8 +7,9 @@
   "pointId": "opt-3-0",
   "sceneDescription": "Barry approached by Iris West outside research centre; digital alteration moves building closer to street.",
   "poster": {
-    "url": null,
-    "status": "pending"
+    "url": "https://www.movie-locations.com/movies/f/Flash-2023.jpg",
+    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "status": "visible pixels returned via source link 2026-12-11; poster rights not cleared"
   },
   "location": {
     "address": "Senate House, southwest side of Russell Square, London, UK",
@@ -26,7 +27,16 @@
     "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
     "status": "direct image not retrieved"
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://www.movie-locations.com/movies/f/Flash-Senate-House.jpg",
+      "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+      "credit": "The Worldwide Guide To Movie Locations (watermark); photographer not independently identified",
+      "match": "Russell Square entrance; digital repositioning in film",
+      "verified": "actual pixels returned via source click 2026-12-11",
+      "portalEmbedding": "untested"
+    }
+  ],
   "contextFilmStills": [],
   "geometry": {
     "exactMatch": false
@@ -79,5 +89,22 @@
   },
   "limitations": [
     "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
-  ]
+  ],
+  "characters": [
+    {
+      "character": "Barry Allen",
+      "actor": "Ezra Miller"
+    },
+    {
+      "character": "Iris West",
+      "actor": "Kiersey Clemons"
+    }
+  ],
+  "visualRecovery": {
+    "date": "2026-12-11",
+    "B": 1,
+    "poster": "pixels returned",
+    "A": "pending",
+    "portalEmbedding": "untested"
+  }
 }

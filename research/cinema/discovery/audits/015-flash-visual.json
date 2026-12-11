@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "baseCommit": "f3bc6500fd6e9a0045896163927c4a7ff02e6b16",
+  "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
+  "results": {
+    "recordsEnriched": 4,
+    "uniqueBImagesOpened": 5,
+    "uniquePostersOpened": 1,
+    "newA": 0,
+    "videoListings": 1,
+    "regularizedAdded": 0,
+    "portalCertified": 0
+  },
+  "images": [
+    {
+      "id": "DISC-DC-004",
+      "url": "https://www.movie-locations.com/movies/f/Flash-St-Pauls-Churchyard-steps.jpg",
+      "result": "visible pixels returned"
+    },
+    {
+      "id": "DISC-DC-008",
+      "url": "https://www.movie-locations.com/movies/f/Flash-Senate-House.jpg",
+      "result": "visible pixels returned"
+    },
+    {
+      "id": "DISC-DC-009",
+      "url": "https://www.movie-locations.com/movies/f/Flash-Smithfield-1.jpg",
+      "result": "visible pixels returned"
+    },
+    {
+      "id": "DISC-DC-009",
+      "url": "https://www.movie-locations.com/movies/f/Flash-Smithfield-Street.jpg",
+      "result": "visible pixels returned"
+    },
+    {
+      "id": "DISC-DC-010",
+      "url": "https://www.movie-locations.com/movies/f/Flash-St-Pauls-Churchyard-monument.jpg",
+      "result": "visible pixels returned"
+    }
+  ],
+  "poster": "https://www.movie-locations.com/movies/f/Flash-2023.jpg",
+  "limitations": [
+    "No A recovered; no HTTP headers or portal embedding test; video listing only. Previous lot visual certifications not independently reassessed here."
+  ]
+}
