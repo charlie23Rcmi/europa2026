@@ -27,7 +27,15 @@
     "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
     "credit": "film rights holders; linked via Ext.Street"
   },
-  "contextFilmStills": [],
+  "contextFilmStills": [
+    {
+      "url": "https://bondlocations.com/wp-content/uploads/2023/04/tomorroneverdies-2.jpg",
+      "source": "https://bondlocations.com/2019/12/22/tomorrow-never-dies-locations-gallery/",
+      "type": "combined A/B, 2023 photo",
+      "status": "visible image inspected",
+      "credit": "Piotr Zając / film rights holders"
+    }
+  ],
   "realPhotos": [],
   "geometry": {
     "exactMatch": false
@@ -46,7 +54,9 @@
   "access": {
     "public": "exterior proposed, specific access pending",
     "hours": null,
-    "cost": null
+    "cost": null,
+    "limitations": "Seasonal ice rink and tree may alter courtyard perspective",
+    "source": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house"
   },
   "filmTimestamp": {
     "value": "00:24:02",
@@ -61,7 +71,9 @@
   },
   "sourceUrls": [
     "https://www.extstreet.com/Tomorrow_Never_Dies.html",
-    "https://londononlocation.co.uk/films/tomorrow-never-dies/"
+    "https://londononlocation.co.uk/films/tomorrow-never-dies/",
+    "https://www.somersethouse.org.uk/whats-on/skate-somerset-house",
+    "https://bondlocations.com/2019/12/22/tomorrow-never-dies-locations-gallery/"
   ],
   "userApproval": {
     "production": "candidate_approved",

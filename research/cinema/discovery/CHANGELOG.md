@@ -14,3 +14,5 @@
 - 2026-12-10: lote 006 recuperado tras corregir ruta DISC-007-027/028; seis B candidatas y seis tiempos reportados en el chat, video alternativo Westminster, sin revalidación independiente en esta escritura ni cierre V4.2.
 
 - 2026-12-10: lote 008: seis B de Ámsterdam visualmente recuperadas (cuatro tras reintento desde fuente); dos A contextuales y un póster único abiertos. Tiempos previos corroborados en fuente. Sin certificar encuadres equivalentes ni portal.
+
+- 2026-12-11: lote 009: tres pares A/B con personajes, par panorámico adicional GoldenEye, fotograma temporizado adicional y comparación Tomorrow Never Dies; diez imágenes abiertas. Westminster A sigue inaccesible. Advertencia pista de hielo Somerset House. Sin cierre técnico.

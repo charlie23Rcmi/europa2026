@@ -26,11 +26,11 @@
     }
   },
   "primaryFilmStill": {
-    "url": "https://extstreet.com/stills/44354427971247925407248722581229784932.jpg",
-    "source": "https://extstreet.com/Diamonds_Are_Forever.html",
-    "status": "image visibly returned and inspected 2026-12-10; contextual exact film frame, not actor pose",
-    "credit": "film rights holders; link only",
-    "match": "upper facade through trees, not actor portrait",
+    "url": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf012.jpg",
+    "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+    "status": "visible image returned and visually inspected 2026-12-11",
+    "credit": "film rights holders; Reelstreets capture",
+    "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
     "portalEmbedding": "untested"
   },
   "contextFilmStills": [
@@ -40,6 +40,15 @@
       "status": "indexed URL, opening failed",
       "credit": "Film rights holders; link only",
       "role": "prior inaccessible candidate retained"
+    },
+    {
+      "url": "https://extstreet.com/stills/44354427971247925407248722581229784932.jpg",
+      "source": "https://extstreet.com/Diamonds_Are_Forever.html",
+      "status": "image visibly returned and inspected 2026-12-10; contextual exact film frame, not actor pose",
+      "credit": "film rights holders; link only",
+      "match": "upper facade through trees, not actor portrait",
+      "portalEmbedding": "untested",
+      "role": "previous candidate retained"
     }
   ],
   "realPhotos": [
@@ -68,10 +77,20 @@
       "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry",
       "portalEmbedding": "untested",
       "approval": "candidate only"
+    },
+    {
+      "url": "https://www.reelstreets.com/wp-content/uploads/2018/01/diamondsareforever12n-535x301.jpg",
+      "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+      "credit": "Holger Braune (2024)",
+      "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
+      "verified": "visible image returned and visually inspected 2026-12-11",
+      "portalEmbedding": "untested",
+      "approval": "candidate only"
     }
   ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "comparison": "recognizable architectural correspondence; camera not certified"
   },
   "distance": {
     "origin": "Holocaust Names Monument",
@@ -126,7 +145,8 @@
     "https://www.diamondsareforever.info/locations/",
     "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
     "https://extstreet.com/Diamonds_Are_Forever.html",
-    "https://www.iamsterdam.com/en/whats-on/cinema-and-film/amsterdam-in-the-movies"
+    "https://www.iamsterdam.com/en/whats-on/cinema-and-film/amsterdam-in-the-movies",
+    "https://www.reelstreets.com/films/diamonds-are-forever/"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -141,10 +161,8 @@
     "status": "pending"
   },
   "visualRecovery": {
-    "status": "contextual_A_and_B_returned",
-    "date": "2026-12-10",
-    "newA": 1,
-    "newB": 2,
+    "status": "actor_specific_A_and_comparative_B_retrieved",
+    "date": "2026-12-11",
     "exactPairCertified": false,
     "portalEmbedding": "untested"
   }

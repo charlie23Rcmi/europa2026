@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "baseCommit": "2b421a67f4dacdae99af6b11ee339f6d3866692e",
+  "pairs": [
+    {
+      "id": "DISC-007-027",
+      "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+      "a": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006.jpg",
+      "b": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006n.jpg",
+      "match": "Capture 6, Wint and Kidd; bridge rail and chains match; background changed",
+      "credit": "Robin (Reelstreets)",
+      "retrieval": "visible pixels inspected"
+    },
+    {
+      "id": "DISC-007-028",
+      "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+      "a": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf012.jpg",
+      "b": "https://www.reelstreets.com/wp-content/uploads/2018/01/diamondsareforever12n-535x301.jpg",
+      "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
+      "credit": "Holger Braune (2024)",
+      "retrieval": "visible pixels inspected"
+    },
+    {
+      "id": "DISC-007-003",
+      "source": "https://www.reelstreets.com/films/goldeneye/",
+      "a": "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde030.jpg",
+      "b": "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde030n.jpg",
+      "match": "Capture 30; Bond and Wade, facade and balustrade align approximately",
+      "credit": "Peter (Reelstreets, 2016)",
+      "retrieval": "visible pixels inspected"
+    }
+  ],
+  "additionalImages": [
+    "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde029.jpg",
+    "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde029n.jpg",
+    "https://extstreet.com/stills/1823905200681228363387.jpg",
+    "https://bondlocations.com/wp-content/uploads/2023/04/tomorroneverdies-2.jpg"
+  ],
+  "failedRetry": "https://www.extstreet.com/stills/2203460084214038347.jpg",
+  "limitations": "No raw HTTP headers or portal embedding test; no exact camera certification; no independent playback."
+}
