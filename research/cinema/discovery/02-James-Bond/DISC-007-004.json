@@ -12,12 +12,15 @@
   "sceneDescription": "Bond llega al Ministerio de Defensa ficticio; patio y fachada visibles.",
   "location": {
     "address": "Somerset House, Strand, London",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://www.extstreet.com/Tomorrow_Never_Dies.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Somerset%20House%2C%20Strand%2C%20London",
+    "coordinates": [
+      51.5114,
+      -0.1174
+    ],
+    "precision": "published building reference, not exact camera",
+    "source": "https://www.scenefound.com/locations/places/74",
+    "mapsUrl": "https://www.google.com/maps?q=51.5114,-0.1174",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5114,-0.1174",
       "verified": false
     }
   },
@@ -34,6 +37,13 @@
       "type": "combined A/B, 2023 photo",
       "status": "visible image inspected",
       "credit": "Piotr Zając / film rights holders"
+    },
+    {
+      "url": "https://londononlocation.co.uk/wp-content/uploads/2021/06/Tomorrow-Never-Dies-2-600x257.jpg",
+      "source": "https://londononlocation.co.uk/films/tomorrow-never-dies/",
+      "status": "actual image pixels returned in web source click 2026-12-11",
+      "match": "DB5 entering from Strand; distinct exterior angle",
+      "portalEmbedding": "untested"
     }
   ],
   "realPhotos": [],
@@ -47,16 +57,16 @@
       -0.124
     ],
     "originSource": "research/inventory.json#opt-3-1",
-    "straightLineMeters": null,
+    "straightLineMeters": 462,
     "walkingMeters": null,
-    "method": null
+    "method": "haversine; approximate itinerary origin and building pin; not walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
     "hours": null,
     "cost": null,
-    "limitations": "Seasonal ice rink and tree may alter courtyard perspective",
-    "source": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house"
+    "limitations": "Courtyard ice rink 11 Nov 2026–10 Jan 2027; exact camera access not verified; Strand exterior alternative",
+    "source": "https://www.somersethouse.org.uk/skate-times-tickets-faqs"
   },
   "filmTimestamp": {
     "value": "00:24:02",
@@ -73,7 +83,11 @@
     "https://www.extstreet.com/Tomorrow_Never_Dies.html",
     "https://londononlocation.co.uk/films/tomorrow-never-dies/",
     "https://www.somersethouse.org.uk/whats-on/skate-somerset-house",
-    "https://bondlocations.com/2019/12/22/tomorrow-never-dies-locations-gallery/"
+    "https://bondlocations.com/2019/12/22/tomorrow-never-dies-locations-gallery/",
+    "https://www.scenefound.com/locations/places/74",
+    "https://www.somersethouse.org.uk/skate-times-tickets-faqs",
+    "https://www.visitbritain.com/en/things-to-do/james-bond-filming-locations",
+    "https://londonbondmap.co.uk/goldeneye-somerset-house-wades-car-repair-scene"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -82,9 +96,13 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+    "Portal embedding and Street View not tested; original video and offset unverified; exact B and full historical dedup pending; seasonal access uncertain."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "photoOpportunity": {
+    "instructions": "Photograph entrance from public Strand sidewalk, using stone facade and entrance as reference; no roadway posing.",
+    "exactMatch": false
   }
 }

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "baseCommit": "0eedf1468ea5f8cb74bc1f9a0ecc3805b11db96f",
+  "results": {
+    "recordsEnriched": 2,
+    "sourceClickImagesReturned": 2,
+    "gpsReferences": 2,
+    "distances": 2,
+    "videoListingInaccessible": 1,
+    "regularizedAdded": 0
+  },
+  "coordinates": [
+    51.5114,
+    -0.1174
+  ],
+  "meters": 462,
+  "source": "https://www.scenefound.com/locations/places/74",
+  "imageChecks": [
+    {
+      "url": "https://extstreet.com/stills/1823905200681228363387.jpg",
+      "result": "pixels returned"
+    },
+    {
+      "url": "https://londononlocation.co.uk/wp-content/uploads/2021/06/Tomorrow-Never-Dies-2-600x257.jpg",
+      "result": "pixels returned"
+    }
+  ],
+  "portalEmbedding": "untested"
+}

@@ -12,12 +12,15 @@
   "sceneDescription": "Wade y Bond; patio representa San Petersburgo, avería del coche.",
   "location": {
     "address": "Somerset House, Strand, London",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://locationledger.co.uk/guides/james-bond/locations/somerset-house/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Somerset%20House%2C%20Strand%2C%20London",
+    "coordinates": [
+      51.5114,
+      -0.1174
+    ],
+    "precision": "published building reference, not exact camera",
+    "source": "https://www.scenefound.com/locations/places/74",
+    "mapsUrl": "https://www.google.com/maps?q=51.5114,-0.1174",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5114,-0.1174",
       "verified": false
     }
   },
@@ -40,6 +43,13 @@
       "url": "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde029.jpg",
       "source": "https://www.reelstreets.com/films/goldeneye/",
       "status": "visible image inspected"
+    },
+    {
+      "url": "https://extstreet.com/stills/1823905200681228363387.jpg",
+      "source": "https://extstreet.com/GoldenEye.html",
+      "status": "actual image pixels returned in web source click 2026-12-11",
+      "match": "Bond and Wade at smoking vehicle",
+      "portalEmbedding": "untested"
     }
   ],
   "realPhotos": [
@@ -71,16 +81,16 @@
       -0.124
     ],
     "originSource": "research/inventory.json#opt-3-1",
-    "straightLineMeters": null,
+    "straightLineMeters": 462,
     "walkingMeters": null,
-    "method": null
+    "method": "haversine; approximate itinerary origin and building pin; not walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
     "hours": null,
     "cost": null,
-    "limitations": "Seasonal ice rink and tree in courtyard 11 Nov 2026–10 Jan 2027; exact photo access not confirmed",
-    "source": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house"
+    "limitations": "Courtyard ice rink 11 Nov 2026–10 Jan 2027; exact camera access not verified; Strand exterior alternative",
+    "source": "https://www.somersethouse.org.uk/skate-times-tickets-faqs"
   },
   "filmTimestamp": {
     "value": "00:55:48",
@@ -88,8 +98,8 @@
     "verification": "published time for adjacent frame, not exact Reelstreets capture 30"
   },
   "videoEvidence": {
-    "status": "pending",
-    "url": null,
+    "url": "https://www.youtube.com/watch?v=pIDRFxlLA5g",
+    "status": "search listing found for meeting Wade; opening failed; car repair scene and offset unverified",
     "duration": null,
     "sceneOffset": null
   },
@@ -98,7 +108,11 @@
     "https://www.scenefound.com/locations/places/74",
     "https://www.reelstreets.com/films/goldeneye/",
     "https://extstreet.com/GoldenEye.html",
-    "https://www.somersethouse.org.uk/whats-on/skate-somerset-house"
+    "https://www.somersethouse.org.uk/whats-on/skate-somerset-house",
+    "https://www.somersethouse.org.uk/skate-times-tickets-faqs",
+    "https://www.visitbritain.com/en/things-to-do/james-bond-filming-locations",
+    "https://londonbondmap.co.uk/goldeneye-somerset-house-wades-car-repair-scene",
+    "https://londononlocation.co.uk/films/tomorrow-never-dies/"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -107,7 +121,7 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+    "Portal embedding and Street View not tested; original video and offset unverified; exact B and full historical dedup pending; seasonal access uncertain."
   ],
   "duplicateControl": {
     "status": "pending"
@@ -117,5 +131,9 @@
     "date": "2026-12-11",
     "exactPairCertified": false,
     "portalEmbedding": "untested"
+  },
+  "photoOpportunity": {
+    "instructions": "Two-person portrait at accessible courtyard edge, using stone facade as backdrop; rink may prevent matching original.",
+    "exactMatch": false
   }
 }

@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue vertical closure; original exact clips not located for Amsterdam, browser embedding not tested. Advance to GoldenEye and DC while retaining explicit gaps.",
+  "next": "Continue other approved Bond and DC records; no repeat of Amsterdam image checks; exact video and portal compatibility remain open.",
   "portalChanged": false,
   "individualDrafts": 20,
   "batch002": {
@@ -104,6 +104,14 @@
     "newTourListing": 1,
     "architecturalCorrections": 1,
     "portalCertified": 0,
+    "regularizedAdded": 0
+  },
+  "batch012": {
+    "recordsEnriched": 2,
+    "sourceClickImagesReturned": 2,
+    "gpsReferences": 2,
+    "distances": 2,
+    "videoListingInaccessible": 1,
     "regularizedAdded": 0
   }
 }

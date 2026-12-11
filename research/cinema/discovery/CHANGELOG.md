@@ -20,3 +20,5 @@
 - 2026-12-11: lote 010, corrección de preferencia visual del director; revalidación real de cuatro imágenes vía enlaces de Reelstreets (capturas 6 y 12), dos fallos directos recuperados vía fuente; video turístico localizado, no clip original. Sin cierre ni prueba de incrustación.
 
 - 2026-12-11: lote 011: cuatro imágenes A/B de Reelstreets recuperadas visualmente en esta consulta, corroboración independiente de minutos 16/17, escaleras Tiffany eliminadas, video turístico localizado. Sin cierre V4.2 ni prueba de portal.
+
+- 2026-12-11: lote 012, GPS y distancia Somerset House para dos escenas, dos fotogramas recuperados mediante clic de fuente, alternativa exterior Strand y video GoldenEye indexado pero no accesible. Sin cierre V4.2.
