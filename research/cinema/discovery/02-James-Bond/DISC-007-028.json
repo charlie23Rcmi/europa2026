@@ -6,8 +6,9 @@
   "production": "Diamonds Are Forever",
   "year": 1971,
   "poster": {
-    "url": null,
-    "status": "pending"
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/77/Diamonds_Are_Forever_-_UK_cinema_poster.jpg/250px-Diamonds_Are_Forever_-_UK_cinema_poster.jpg",
+    "source": "https://extstreet.com/Diamonds_Are_Forever.html",
+    "status": "image visibly returned 2026-12-10; rights not cleared; link only"
   },
   "sceneDescription": "Bond llega al exterior de la casa de Tiffany; interiores y detalle de timbre rodados en estudio según fuente.",
   "location": {
@@ -25,12 +26,22 @@
     }
   },
   "primaryFilmStill": {
-    "url": "https://surlestracesdejamesbond.fr/wp-content/uploads/2025/12/31b808_7fe19846fe674db799d16f8b1894301amv2.avif",
-    "source": "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
-    "status": "indexed URL, opening failed",
-    "credit": "Film rights holders; link only"
+    "url": "https://extstreet.com/stills/44354427971247925407248722581229784932.jpg",
+    "source": "https://extstreet.com/Diamonds_Are_Forever.html",
+    "status": "image visibly returned and inspected 2026-12-10; contextual exact film frame, not actor pose",
+    "credit": "film rights holders; link only",
+    "match": "upper facade through trees, not actor portrait",
+    "portalEmbedding": "untested"
   },
-  "contextFilmStills": [],
+  "contextFilmStills": [
+    {
+      "url": "https://surlestracesdejamesbond.fr/wp-content/uploads/2025/12/31b808_7fe19846fe674db799d16f8b1894301amv2.avif",
+      "source": "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
+      "status": "indexed URL, opening failed",
+      "credit": "Film rights holders; link only",
+      "role": "prior inaccessible candidate retained"
+    }
+  ],
   "realPhotos": [
     {
       "url": "https://surlestracesdejamesbond.fr/wp-content/uploads/2025/12/TCHouse6.png",
@@ -45,7 +56,7 @@
       "source": "https://www.diamondsareforever.info/locations/",
       "credit": "DiamondsAreForever.info; individual photographer not established",
       "match": "facade across canal",
-      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry",
       "portalEmbedding": "untested",
       "approval": "candidate only"
     },
@@ -54,7 +65,7 @@
       "source": "https://www.diamondsareforever.info/locations/",
       "credit": "DiamondsAreForever.info; individual photographer not established",
       "match": "street and bridge context",
-      "verified": "reported recovered in prior chat lot 006; independent retrieval not repeated in this persistence pass",
+      "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry",
       "portalEmbedding": "untested",
       "approval": "candidate only"
     }
@@ -92,7 +103,11 @@
       "00:17:21"
     ],
     "source": "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
-    "verification": "prior chat reported published captions; independent playback and revalidation pending"
+    "verification": "source captions independently read 2026-12-10, not playback",
+    "additionalFrame": {
+      "value": "00:17:13",
+      "source": "https://extstreet.com/Diamonds_Are_Forever.html"
+    }
   },
   "videoSearchHints": {
     "sceneDescription": "Bond llega al exterior de la casa de Tiffany; interiores y detalle de timbre rodados en estudio según fuente.",
@@ -109,7 +124,9 @@
     "https://www.eyefilm.nl/en/whats-on/diamonds-are-forever/1366496",
     "https://www.jamesbondlocations.co.uk/location/tiffany-cases-apartment-amsterdam/",
     "https://www.diamondsareforever.info/locations/",
-    "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html"
+    "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
+    "https://extstreet.com/Diamonds_Are_Forever.html",
+    "https://www.iamsterdam.com/en/whats-on/cinema-and-film/amsterdam-in-the-movies"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -124,11 +141,11 @@
     "status": "pending"
   },
   "visualRecovery": {
-    "status": "partial_prior_chat_recovery_persisted",
-    "newDirectBCandidates": 2,
-    "originalFailedUrlsPreserved": true,
-    "exactA": "pending",
-    "portalEmbedding": "untested",
-    "date": "2026-12-10"
+    "status": "contextual_A_and_B_returned",
+    "date": "2026-12-10",
+    "newA": 1,
+    "newB": 2,
+    "exactPairCertified": false,
+    "portalEmbedding": "untested"
   }
 }

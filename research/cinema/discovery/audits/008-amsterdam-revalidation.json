@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "baseCommit": "9803ee6c1ea21569490e642b871d15e6d23b2f81",
+  "sourcePages": [
+    "https://extstreet.com/Diamonds_Are_Forever.html",
+    "https://www.diamondsareforever.info/locations/",
+    "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html"
+  ],
+  "results": {
+    "recheckedB": 6,
+    "firstAttemptFailures": 4,
+    "recoveredViaSourceClick": 4,
+    "newA": 2,
+    "newUniquePoster": 1,
+    "exactPairsCertified": 0,
+    "portalCertified": 0
+  },
+  "records": [
+    {
+      "id": "DISC-007-027",
+      "imageA": "https://extstreet.com/stills/1430787999072513722814474921975162289.jpg",
+      "time": "00:16:25",
+      "match": "tour boat and bridge, not the Wint/Kidd portrait",
+      "B": [
+        {
+          "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/11/the-skinny-bridge-magere-brug-from-west-daytime.jpg",
+          "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry"
+        },
+        {
+          "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-looking-from-north.jpg",
+          "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry"
+        },
+        {
+          "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-south-side.jpg",
+          "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry"
+        },
+        {
+          "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/the-skinny-bridge-magere-brug-east-side-e1572052374663.jpg",
+          "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry"
+        }
+      ]
+    },
+    {
+      "id": "DISC-007-028",
+      "imageA": "https://extstreet.com/stills/44354427971247925407248722581229784932.jpg",
+      "time": "00:17:13",
+      "match": "upper facade through trees, not actor portrait",
+      "B": [
+        {
+          "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/tiffany-case-apartment-across-canal-e1572138610178.jpg",
+          "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry"
+        },
+        {
+          "url": "https://www.diamondsareforever.info/wp-content/uploads/2019/10/tiffany-case-apartment-looking-left.png",
+          "verified": "visible image returned and inspected 2026-12-10; some required source-page click retry"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No HTTP headers captured; no portal browser test; no actor-specific A/B exact match; no independent film playback."
+  ]
+}
