@@ -16,3 +16,5 @@
 - 2026-12-10: lote 008: seis B de Ámsterdam visualmente recuperadas (cuatro tras reintento desde fuente); dos A contextuales y un póster único abiertos. Tiempos previos corroborados en fuente. Sin certificar encuadres equivalentes ni portal.
 
 - 2026-12-11: lote 009: tres pares A/B con personajes, par panorámico adicional GoldenEye, fotograma temporizado adicional y comparación Tomorrow Never Dies; diez imágenes abiertas. Westminster A sigue inaccesible. Advertencia pista de hielo Somerset House. Sin cierre técnico.
+
+- 2026-12-11: lote 010, corrección de preferencia visual del director; revalidación real de cuatro imágenes vía enlaces de Reelstreets (capturas 6 y 12), dos fallos directos recuperados vía fuente; video turístico localizado, no clip original. Sin cierre ni prueba de incrustación.

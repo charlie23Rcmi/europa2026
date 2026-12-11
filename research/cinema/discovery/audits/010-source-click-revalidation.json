@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11",
+  "baseCommit": "59e9690e964b92467683a4937965ccb6ab710adc",
+  "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+  "captures": [
+    6,
+    12
+  ],
+  "actualPixelInspection": 4,
+  "directFailures": 2,
+  "sourceClickSuccesses": 4,
+  "portalEmbedding": "untested",
+  "rawHttpHeaders": "not available",
+  "originalVideo": "pending",
+  "regularized": 0
+}

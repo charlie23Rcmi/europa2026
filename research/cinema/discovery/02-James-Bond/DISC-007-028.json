@@ -28,7 +28,7 @@
   "primaryFilmStill": {
     "url": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf012.jpg",
     "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
-    "status": "visible image returned and visually inspected 2026-12-11",
+    "status": "Revalidated 2026-12-11 via source-page image link; actual pixels inspected; direct retrieval failed for 027 A",
     "credit": "film rights holders; Reelstreets capture",
     "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
     "portalEmbedding": "untested"
@@ -83,7 +83,7 @@
       "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
       "credit": "Holger Braune (2024)",
       "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
-      "verified": "visible image returned and visually inspected 2026-12-11",
+      "verified": "Revalidated 2026-12-11 via source-page link; actual pixels inspected",
       "portalEmbedding": "untested",
       "approval": "candidate only"
     }
@@ -111,7 +111,7 @@
     "limitations": "travel-date access not verified"
   },
   "photoOpportunity": {
-    "instructions": "Retrato desde vía pública frente a fachada; no ingresar vivienda privada.",
+    "instructions": "Profile portrait facing door from public sidewalk; respect private residence, do not touch bell or enter steps without permission; changed doorbell acknowledged.",
     "exactMatch": false
   },
   "filmTimestamp": {
@@ -165,5 +165,22 @@
     "date": "2026-12-11",
     "exactPairCertified": false,
     "portalEmbedding": "untested"
-  }
+  },
+  "visualRevalidation": {
+    "date": "2026-12-11",
+    "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+    "capture": 12,
+    "primaryA": "visible pixels returned via source click",
+    "comparativeB": "visible pixels returned via source click",
+    "directRetrieval": "not independently tested",
+    "portalEmbedding": "untested",
+    "httpStatus": null,
+    "mimeHeader": null
+  },
+  "characters": [
+    {
+      "character": "James Bond",
+      "actor": "Sean Connery"
+    }
+  ]
 }

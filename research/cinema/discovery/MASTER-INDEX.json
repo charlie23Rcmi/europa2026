@@ -688,7 +688,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "actor_A_comparative_B_retrieved_pending_release",
+      "evidenceStatus": "source_click_visual_pair_revalidated_portal_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
       "visualAudit": {
@@ -706,7 +706,7 @@
       "autonomousPreselection": "not_evaluated",
       "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "actor_A_comparative_B_retrieved_pending_release",
+      "evidenceStatus": "source_click_visual_pair_revalidated_portal_pending",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
       "visualAudit": {

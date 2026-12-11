@@ -28,7 +28,7 @@
   "primaryFilmStill": {
     "url": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006.jpg",
     "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
-    "status": "visible image returned and visually inspected 2026-12-11",
+    "status": "Revalidated 2026-12-11 via source-page image link; actual pixels inspected; direct retrieval failed for 027 A",
     "credit": "film rights holders; Reelstreets capture",
     "match": "Capture 6, Wint and Kidd; bridge rail and chains match; background changed",
     "portalEmbedding": "untested"
@@ -101,7 +101,7 @@
       "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
       "credit": "Robin (Reelstreets)",
       "match": "Capture 6, Wint and Kidd; bridge rail and chains match; background changed",
-      "verified": "visible image returned and visually inspected 2026-12-11",
+      "verified": "Revalidated 2026-12-11 via source-page link; actual pixels inspected",
       "portalEmbedding": "untested",
       "approval": "candidate only"
     }
@@ -129,7 +129,7 @@
     "limitations": "travel-date access not verified"
   },
   "photoOpportunity": {
-    "instructions": "Foto de hermanos en puente desde zona peatonal; comparar con fotograma antes de orientar.",
+    "instructions": "Stand on public pedestrian bridge near white beam and chains, looking toward Blauwbrug; two brothers side by side; no obstruction or climbing; changed background acknowledged.",
     "exactMatch": false
   },
   "filmTimestamp": {
@@ -151,10 +151,11 @@
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
-    "url": null,
-    "sceneOffset": null,
-    "duration": null
+    "status": "location-tour listing confirmed; not verified as original scene clip",
+    "url": "https://www.youtube.com/watch?v=zigFKHzaPgw",
+    "publisher": "The James Bond Dossier",
+    "duration": null,
+    "sceneOffset": null
   },
   "sourceUrls": [
     "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
@@ -164,7 +165,9 @@
     "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
     "https://extstreet.com/Diamonds_Are_Forever.html",
     "https://www.iamsterdam.com/en/whats-on/cinema-and-film/amsterdam-in-the-movies",
-    "https://www.reelstreets.com/films/diamonds-are-forever/"
+    "https://www.reelstreets.com/films/diamonds-are-forever/",
+    "https://www.sceen-it.com/sceen/1956/Diamonds-Are-Forever/Skinny-Bridge",
+    "https://www.thejamesbonddossier.com/features/video-amsterdam-filming-locations-from-diamonds-are-forever.htm"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -183,5 +186,26 @@
     "date": "2026-12-11",
     "exactPairCertified": false,
     "portalEmbedding": "untested"
-  }
+  },
+  "visualRevalidation": {
+    "date": "2026-12-11",
+    "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+    "capture": 6,
+    "primaryA": "visible pixels returned via source click",
+    "comparativeB": "visible pixels returned via source click",
+    "directRetrieval": "both direct requests failed in web tool; source clicks succeeded",
+    "portalEmbedding": "untested",
+    "httpStatus": null,
+    "mimeHeader": null
+  },
+  "characters": [
+    {
+      "character": "Mr. Wint",
+      "actor": "Bruce Glover"
+    },
+    {
+      "character": "Mr. Kidd",
+      "actor": "Putter Smith"
+    }
+  ]
 }
