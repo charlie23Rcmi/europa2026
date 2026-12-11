@@ -1,0 +1,100 @@
+{
+  "version": "4.2",
+  "day": 10,
+  "pointId": "extra-d10-proposal-2",
+  "sceneId": "DISC-007-026",
+  "production": "Thunderball",
+  "year": 1965,
+  "poster": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/Thunderball_-_UK_cinema_poster.jpg/250px-Thunderball_-_UK_cinema_poster.jpg",
+    "status": "opened, rights not cleared"
+  },
+  "sceneDescription": "Largo llega a sede de SPECTRE, con torre al fondo.",
+  "location": {
+    "address": "35 Avenue d'Eylau, Paris",
+    "coordinates": [
+      48.8651,
+      2.2835
+    ],
+    "precision": "published landmark reference, not camera",
+    "source": "https://licencetolocate.com/locations/thunderball-avenue-eylau",
+    "mapsUrl": "https://www.google.com/maps?q=48.8651,2.2835",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8651,2.2835",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://extstreet.com/stills/66217751584888673376434.jpg",
+    "source": "https://extstreet.com/Thunderball.html",
+    "status": "image opened and visually inspected; source match, not playback",
+    "credit": "Film rights holders; link only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/thunderball/thun006n.jpg",
+      "source": "https://www.reelstreets.com/films/thunderball/",
+      "credit": "Reelstreets / SJ",
+      "match": "misma calle y perspectiva hacia torre; no cámara exacta",
+      "verified": "opened and visually inspected",
+      "approval": "candidate only"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Trocadéro",
+    "originCoordinates": null,
+    "originSource": "research/inventory.json#extra-d10-proposal-2",
+    "originStatus": "proposed_extra",
+    "straightLineMeters": null,
+    "method": "inventory origin coordinates absent",
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Retrato masculino desde acera mirando hacia torre; edificio privado.",
+    "hours": null,
+    "cost": null,
+    "limitations": "travel-date access not verified"
+  },
+  "photoOpportunity": {
+    "instructions": "Retrato masculino desde acera mirando hacia torre; edificio privado.",
+    "exactMatch": false
+  },
+  "filmTimestamp": {
+    "value": "00:08:02",
+    "source": "https://extstreet.com/Thunderball.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Largo llega a sede de SPECTRE, con torre al fondo.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "sceneOffset": null,
+    "duration": null
+  },
+  "sourceUrls": [
+    "https://extstreet.com/Thunderball.html",
+    "https://www.reelstreets.com/films/thunderball/",
+    "https://licencetolocate.com/locations/thunderball-avenue-eylau",
+    "https://www.movie-locations.com/movies/t/Thunderball.php"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "Proposed itinerary point without coordinate; no distance fabricated."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

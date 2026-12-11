@@ -1,0 +1,92 @@
+{
+  "version": "4.2",
+  "day": 10,
+  "pointId": "opt-10-0",
+  "sceneId": "DISC-007-020",
+  "production": "A View to a Kill",
+  "year": 1985,
+  "poster": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/A_View_to_a_Kill_-_UK_cinema_poster.jpg/250px-A_View_to_a_Kill_-_UK_cinema_poster.jpg",
+    "status": "opened, rights not cleared"
+  },
+  "sceneDescription": "May Day aterriza sobre barco según índice cinematográfico.",
+  "location": {
+    "address": "Pont des Invalides, Paris",
+    "coordinates": [
+      48.86281,
+      2.31037
+    ],
+    "precision": "published landmark reference, not camera",
+    "source": "https://opendata.paris.fr/explore/dataset/bilan-donnees-annuelles-par-site/table/",
+    "mapsUrl": "https://www.google.com/maps?q=48.86281,2.31037",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.86281,2.31037",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/44422408227105044821954279997855.jpg",
+    "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "status": "indexed URL, opening failed",
+    "credit": "Film rights holders; link only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Bateaux Mouches París",
+    "originCoordinates": [
+      48.864,
+      2.306
+    ],
+    "originSource": "research/inventory.json#opt-10-0",
+    "originStatus": "alternativo",
+    "straightLineMeters": 346,
+    "method": "haversine, approximate inventory origin and landmark pin",
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Puente o ribera pública; encuadre pendiente.",
+    "hours": null,
+    "cost": null,
+    "limitations": "travel-date access not verified"
+  },
+  "photoOpportunity": {
+    "instructions": "Puente o ribera pública; encuadre pendiente.",
+    "exactMatch": false
+  },
+  "filmTimestamp": {
+    "value": "00:20:38",
+    "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "May Day aterriza sobre barco según índice cinematográfico.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "sceneOffset": null,
+    "duration": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+    "https://opendata.paris.fr/explore/dataset/bilan-donnees-annuelles-par-site/table/"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

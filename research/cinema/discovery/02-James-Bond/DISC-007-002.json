@@ -1,0 +1,101 @@
+{
+  "version": "4.2",
+  "day": 10,
+  "pointId": "opt-10-0",
+  "sceneId": "DISC-007-002",
+  "production": "A View to a Kill",
+  "year": 1985,
+  "poster": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/A_View_to_a_Kill_-_UK_cinema_poster.jpg/250px-A_View_to_a_Kill_-_UK_cinema_poster.jpg",
+    "status": "opened, rights not cleared"
+  },
+  "sceneDescription": "Bond alcanza el barco desde el puente; fotograma muestra arco y barco.",
+  "location": {
+    "address": "Pont Alexandre III, Paris",
+    "coordinates": [
+      48.8637,
+      2.3136
+    ],
+    "precision": "published landmark reference, not camera",
+    "source": "https://www.jamesbondlocations.co.uk/operations/a-view-to-a-kill/",
+    "mapsUrl": "https://www.google.com/maps?q=48.8637,2.3136",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8637,2.3136",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/44422408227105044821954279997917.jpg",
+    "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "status": "image opened and visually inspected; source match, not playback",
+    "credit": "Film rights holders; link only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "url": "https://bondlocations.com/wp-content/uploads/2026/03/paris-1560.jpg",
+      "source": "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+      "credit": "Piotr Zając",
+      "match": "vista desde Esplanade, contextual",
+      "verified": "opened and visually inspected",
+      "approval": "candidate only"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Bateaux Mouches París",
+    "originCoordinates": [
+      48.864,
+      2.306
+    ],
+    "originSource": "research/inventory.json#opt-10-0",
+    "originStatus": "alternativo",
+    "straightLineMeters": 557,
+    "method": "haversine, approximate inventory origin and landmark pin",
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Retrato desde paseo peatonal; no reproducir salto.",
+    "hours": null,
+    "cost": null,
+    "limitations": "travel-date access not verified"
+  },
+  "photoOpportunity": {
+    "instructions": "Retrato desde paseo peatonal; no reproducir salto.",
+    "exactMatch": false
+  },
+  "filmTimestamp": {
+    "value": "00:20:58",
+    "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "verification": "published source, not independent playback"
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Bond alcanza el barco desde el puente; fotograma muestra arco y barco.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "sceneOffset": null,
+    "duration": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+    "https://www.jamesbondlocations.co.uk/operations/a-view-to-a-kill/"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

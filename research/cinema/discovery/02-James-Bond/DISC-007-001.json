@@ -1,0 +1,94 @@
+{
+  "version": "4.2",
+  "day": 10,
+  "pointId": "extra-d10-proposal-1",
+  "sceneId": "DISC-007-001",
+  "production": "A View to a Kill",
+  "year": 1985,
+  "poster": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/A_View_to_a_Kill_-_UK_cinema_poster.jpg/250px-A_View_to_a_Kill_-_UK_cinema_poster.jpg",
+    "status": "opened, rights not cleared"
+  },
+  "sceneDescription": "Restaurante con Aubergine a 00:15:34 atribuido a estudio por Bondlocations; exterior y salto de May Day sí filmados en París. Reorientar a exterior, mantener aprobación histórica.",
+  "location": {
+    "address": "Torre Eiffel, Paris",
+    "coordinates": [
+      48.8584,
+      2.2945
+    ],
+    "precision": "published landmark reference, not camera",
+    "source": "https://www.jamesbondlocations.co.uk/operations/a-view-to-a-kill/",
+    "mapsUrl": "https://www.google.com/maps?q=48.8584,2.2945",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8584,2.2945",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "status": "pending",
+    "credit": "Film rights holders; link only"
+  },
+  "contextFilmStills": [
+    {
+      "url": "https://www.extstreet.com/stills/1432980910551775639417880007649.jpg",
+      "timestamp": "00:15:34",
+      "status": "opened; studio restaurant attribution conflict; not exterior A",
+      "source": "https://www.extstreet.com/A_View_to_a_Kill.html"
+    }
+  ],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Torre Eiffel",
+    "originCoordinates": null,
+    "originSource": "research/inventory.json#extra-d10-proposal-1",
+    "originStatus": "proposed_extra",
+    "straightLineMeters": null,
+    "method": "inventory origin coordinates absent",
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Exterior contextual, sin recrear acrobacias; referencia A del restaurante no es evidencia del exterior.",
+    "hours": null,
+    "cost": null,
+    "limitations": "travel-date access not verified"
+  },
+  "photoOpportunity": {
+    "instructions": "Exterior contextual, sin recrear acrobacias; referencia A del restaurante no es evidencia del exterior.",
+    "exactMatch": false
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "sceneDescription": "Restaurante con Aubergine a 00:15:34 atribuido a estudio por Bondlocations; exterior y salto de May Day sí filmados en París. Reorientar a exterior, mantener aprobación histórica.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "sceneOffset": null,
+    "duration": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/A_View_to_a_Kill.html",
+    "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+    "https://www.jamesbondlocations.co.uk/operations/a-view-to-a-kill/"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "Proposed itinerary point without coordinate; no distance fabricated.",
+    "Exterior timestamp and frame missing; restaurant studio attribution conflict."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

@@ -258,11 +258,11 @@
       "locationLabel": "Torre Eiffel",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-001.json"
     },
     {
       "id": "DISC-007-002",
@@ -271,11 +271,11 @@
       "locationLabel": "Pont Alexandre III",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-002.json"
     },
     {
       "id": "DISC-007-003",
@@ -375,11 +375,11 @@
       "locationLabel": "Pont d'Iéna",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-010.json"
     },
     {
       "id": "DISC-007-011",
@@ -505,11 +505,11 @@
       "locationLabel": "Pont des Invalides",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-020.json"
     },
     {
       "id": "DISC-007-021",
@@ -583,11 +583,11 @@
       "locationLabel": "Avenue d'Eylau",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-026.json"
     },
     {
       "id": "DISC-007-027",
@@ -596,11 +596,11 @@
       "locationLabel": "Magere Brug",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json"
     },
     {
       "id": "DISC-007-028",
@@ -609,11 +609,11 @@
       "locationLabel": "Reguliersgracht 36",
       "userApproval": "candidate_approved",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json"
     },
     {
       "id": "DISC-007-029",

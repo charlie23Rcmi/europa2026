@@ -1,0 +1,95 @@
+{
+  "version": "4.2",
+  "day": 10,
+  "pointId": "extra-d10-proposal-1",
+  "sceneId": "DISC-007-010",
+  "production": "A View to a Kill",
+  "year": 1985,
+  "poster": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/A_View_to_a_Kill_-_UK_cinema_poster.jpg/250px-A_View_to_a_Kill_-_UK_cinema_poster.jpg",
+    "status": "opened, rights not cleared"
+  },
+  "sceneDescription": "Referencia de escalones de persecución; fuentes describen sectores distintos: pin Trocadéro vs escalones Quai Branly/Port de la Bourdonnais. No asumir equivalencia.",
+  "location": {
+    "address": "Pont d'Iéna, Paris",
+    "coordinates": [
+      48.8598,
+      2.2924
+    ],
+    "precision": "conflicting sector; provisional pin",
+    "source": "https://licencetolocate.com/locations/avtak-pont-iena",
+    "mapsUrl": "https://www.google.com/maps?q=48.8598,2.2924",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8598,2.2924",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+    "status": "pending",
+    "credit": "Film rights holders; link only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "url": "https://bondlocations.com/wp-content/uploads/2016/01/paris-2-2.jpg",
+      "source": "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+      "credit": "Piotr Zając",
+      "match": "escalones ribera lado torre, no confirma pin Trocadéro",
+      "verified": "opened and visually inspected",
+      "approval": "candidate only"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Torre Eiffel",
+    "originCoordinates": null,
+    "originSource": "research/inventory.json#extra-d10-proposal-1",
+    "originStatus": "proposed_extra",
+    "straightLineMeters": null,
+    "method": "inventory origin coordinates absent",
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Sólo homenaje desde área pública; resolver discrepancia antes de fijar cámara.",
+    "hours": null,
+    "cost": null,
+    "limitations": "travel-date access not verified"
+  },
+  "photoOpportunity": {
+    "instructions": "Sólo homenaje desde área pública; resolver discrepancia antes de fijar cámara.",
+    "exactMatch": false
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "sceneDescription": "Referencia de escalones de persecución; fuentes describen sectores distintos: pin Trocadéro vs escalones Quai Branly/Port de la Bourdonnais. No asumir equivalencia.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "sceneOffset": null,
+    "duration": null
+  },
+  "sourceUrls": [
+    "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+    "https://licencetolocate.com/locations/avtak-pont-iena"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "Proposed itinerary point without coordinate; no distance fabricated.",
+    "Conflicting riverbank references."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}

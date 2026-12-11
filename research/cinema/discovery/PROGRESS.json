@@ -12,13 +12,23 @@
     83,
     110
   ],
-  "next": "Continue approved Bond dossiers; complete exact A/B equivalence, video offsets, poster and historical dedup for first five. Do not count contextual B as exact.",
+  "next": "Resolve Paris exterior vs studio and conflicting stairs; recover exact A/B and audiovisual, regularize remaining eight approved Bond and DC. Keep provisional itinerary extras distinct.",
   "portalChanged": false,
-  "individualDrafts": 5,
+  "individualDrafts": 12,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
     "officialVideoListings": 1,
     "exactPairsCertified": 0
+  },
+  "batch003": {
+    "draftsAdded": 7,
+    "gpsReferences": 7,
+    "publishedTimestamps": 3,
+    "openedPrimaryA": 2,
+    "openedContextA": 1,
+    "openedB": 3,
+    "failedImageLinks": 5,
+    "distances": 4
   }
 }

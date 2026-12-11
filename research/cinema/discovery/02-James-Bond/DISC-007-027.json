@@ -1,0 +1,97 @@
+{
+  "version": "4.2",
+  "day": 7,
+  "pointId": "d7-8",
+  "sceneId": "DISC-007-027",
+  "production": "Diamonds Are Forever",
+  "year": 1971,
+  "poster": {
+    "url": null,
+    "status": "pending"
+  },
+  "sceneDescription": "Wint y Kidd observan desde puente; escena del barco en Amstel.",
+  "location": {
+    "address": "Magere Brug, Amsterdam",
+    "coordinates": [
+      52.3634,
+      4.9025
+    ],
+    "precision": "published landmark reference, not camera",
+    "source": "https://licencetolocate.com/locations/daf-magere-brug",
+    "mapsUrl": "https://www.google.com/maps?q=52.3634,4.9025",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=52.3634,4.9025",
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": "https://surlestracesdejamesbond.fr/wp-content/uploads/2025/12/31b808_60161353491f44d8ac7ed1ed201e29a6mv2.avif",
+    "source": "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
+    "status": "indexed URL, opening failed",
+    "credit": "Film rights holders; link only"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "url": "https://surlestracesdejamesbond.fr/wp-content/uploads/2025/12/Pont2.png",
+      "source": "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
+      "credit": "Julien Abauzit",
+      "match": "URL indexada, apertura fallida",
+      "verified": "opening failed",
+      "approval": "candidate only"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false
+  },
+  "distance": {
+    "origin": "Holocaust Names Monument",
+    "originCoordinates": [
+      52.365,
+      4.904
+    ],
+    "originSource": "research/inventory.json#d7-8",
+    "originStatus": "propuesto",
+    "straightLineMeters": 205,
+    "method": "haversine, approximate inventory origin and landmark pin",
+    "walkingMeters": null
+  },
+  "access": {
+    "public": "Foto de hermanos en puente desde zona peatonal; comparar con fotograma antes de orientar.",
+    "hours": null,
+    "cost": null,
+    "limitations": "travel-date access not verified"
+  },
+  "photoOpportunity": {
+    "instructions": "Foto de hermanos en puente desde zona peatonal; comparar con fotograma antes de orientar.",
+    "exactMatch": false
+  },
+  "filmTimestamp": null,
+  "videoSearchHints": {
+    "sceneDescription": "Wint y Kidd observan desde puente; escena del barco en Amstel.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "pending",
+    "url": null,
+    "sceneOffset": null,
+    "duration": null
+  },
+  "sourceUrls": [
+    "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
+    "https://www.eyefilm.nl/en/whats-on/diamonds-are-forever/1366496",
+    "https://licencetolocate.com/locations/daf-magere-brug"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+  ],
+  "duplicateControl": {
+    "status": "pending"
+  }
+}
