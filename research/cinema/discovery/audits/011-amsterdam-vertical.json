@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "baseCommit": "04855e2ee54eb54b753465022fd2bb7935ae1ef1",
+  "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+  "results": {
+    "sourceClickImagesVerified": 4,
+    "locationsIndependentlyCorroborated": 2,
+    "minuteCorroborations": 2,
+    "newTourListing": 1,
+    "architecturalCorrections": 1,
+    "portalCertified": 0,
+    "regularizedAdded": 0
+  },
+  "records": [
+    {
+      "date": "2026-12-11",
+      "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+      "capture": 6,
+      "A": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006.jpg",
+      "B": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006n.jpg",
+      "result": "Both images returned actual visible pixels via source page click in current lot; exact geometric match not asserted",
+      "portalEmbedding": "untested",
+      "directRequest": "not tested in this lot",
+      "httpStatus": null,
+      "mimeHeader": null
+    },
+    {
+      "date": "2026-12-11",
+      "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
+      "capture": 12,
+      "A": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf012.jpg",
+      "B": "https://www.reelstreets.com/wp-content/uploads/2018/01/diamondsareforever12n-535x301.jpg",
+      "result": "Both images returned actual visible pixels via source page click in current lot; exact geometric match not asserted",
+      "portalEmbedding": "untested",
+      "directRequest": "not tested in this lot",
+      "httpStatus": null,
+      "mimeHeader": null
+    }
+  ],
+  "limitations": [
+    "No exact original video clip, no confirmed offset, no browser embedding test, historical dedup incomplete."
+  ]
+}

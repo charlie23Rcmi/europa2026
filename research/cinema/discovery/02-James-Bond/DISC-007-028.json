@@ -28,7 +28,7 @@
   "primaryFilmStill": {
     "url": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf012.jpg",
     "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
-    "status": "Revalidated 2026-12-11 via source-page image link; actual pixels inspected; direct retrieval failed for 027 A",
+    "status": "pixels visually inspected in lot 011 via source link",
     "credit": "film rights holders; Reelstreets capture",
     "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
     "portalEmbedding": "untested"
@@ -83,7 +83,7 @@
       "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
       "credit": "Holger Braune (2024)",
       "match": "Capture 12; Bond at door, facade and doorway align, bell hardware differs; possible studio insert not resolved",
-      "verified": "Revalidated 2026-12-11 via source-page link; actual pixels inspected",
+      "verified": "pixels visually inspected in lot 011 via source link",
       "portalEmbedding": "untested",
       "approval": "candidate only"
     }
@@ -108,10 +108,11 @@
     "public": "Retrato desde vía pública frente a fachada; no ingresar vivienda privada.",
     "hours": null,
     "cost": null,
-    "limitations": "travel-date access not verified"
+    "limitations": "Private residence, public sidewalk only; original entrance steps removed, documented May 2017.",
+    "source": "https://jamesbond.nl/diamonds-are-forever-trap-huis-tiffany-amsterdam-verdwenen/"
   },
   "photoOpportunity": {
-    "instructions": "Profile portrait facing door from public sidewalk; respect private residence, do not touch bell or enter steps without permission; changed doorbell acknowledged.",
+    "instructions": "Profile portrait on public sidewalk facing facade. Original entrance steps removed by May 2017; no exact elevation match. Do not approach or touch private door.",
     "exactMatch": false
   },
   "filmTimestamp": {
@@ -126,7 +127,12 @@
     "additionalFrame": {
       "value": "00:17:13",
       "source": "https://extstreet.com/Diamonds_Are_Forever.html"
-    }
+    },
+    "independentMinuteCorroboration": {
+      "minute": 17,
+      "source": "https://cinetrotter.com/en/movies/diamonds-are-forever-1971-t2uufgqy7czyaijsde6q"
+    },
+    "exactCaptureSecondStatus": "not independently verified"
   },
   "videoSearchHints": {
     "sceneDescription": "Bond llega al exterior de la casa de Tiffany; interiores y detalle de timbre rodados en estudio según fuente.",
@@ -136,7 +142,13 @@
     "status": "pending",
     "url": null,
     "sceneOffset": null,
-    "duration": null
+    "duration": null,
+    "originalSceneStatus": "not located in searched sources",
+    "alternativeTour": {
+      "url": "https://www.youtube.com/watch?v=M2B69hEFvag",
+      "publisher": "James Bond Radio",
+      "status": "listing description confirms both places; playback and offset not verified"
+    }
   },
   "sourceUrls": [
     "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
@@ -146,7 +158,10 @@
     "https://shotonlocation-eng.blogspot.com/2015/02/amsterdam-netherlands.html",
     "https://extstreet.com/Diamonds_Are_Forever.html",
     "https://www.iamsterdam.com/en/whats-on/cinema-and-film/amsterdam-in-the-movies",
-    "https://www.reelstreets.com/films/diamonds-are-forever/"
+    "https://www.reelstreets.com/films/diamonds-are-forever/",
+    "https://cinetrotter.com/en/movies/diamonds-are-forever-1971-t2uufgqy7czyaijsde6q",
+    "https://jamesbond.nl/diamonds-are-forever-trap-huis-tiffany-amsterdam-verdwenen/",
+    "https://www.youtube.com/watch?v=M2B69hEFvag"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -170,10 +185,11 @@
     "date": "2026-12-11",
     "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
     "capture": 12,
-    "primaryA": "visible pixels returned via source click",
-    "comparativeB": "visible pixels returned via source click",
-    "directRetrieval": "not independently tested",
+    "A": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf012.jpg",
+    "B": "https://www.reelstreets.com/wp-content/uploads/2018/01/diamondsareforever12n-535x301.jpg",
+    "result": "Both images returned actual visible pixels via source page click in current lot; exact geometric match not asserted",
     "portalEmbedding": "untested",
+    "directRequest": "not tested in this lot",
     "httpStatus": null,
     "mimeHeader": null
   },

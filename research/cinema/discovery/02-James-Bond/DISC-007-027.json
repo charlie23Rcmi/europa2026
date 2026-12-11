@@ -28,7 +28,7 @@
   "primaryFilmStill": {
     "url": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006.jpg",
     "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
-    "status": "Revalidated 2026-12-11 via source-page image link; actual pixels inspected; direct retrieval failed for 027 A",
+    "status": "pixels visually inspected in lot 011 via source link",
     "credit": "film rights holders; Reelstreets capture",
     "match": "Capture 6, Wint and Kidd; bridge rail and chains match; background changed",
     "portalEmbedding": "untested"
@@ -101,7 +101,7 @@
       "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
       "credit": "Robin (Reelstreets)",
       "match": "Capture 6, Wint and Kidd; bridge rail and chains match; background changed",
-      "verified": "Revalidated 2026-12-11 via source-page link; actual pixels inspected",
+      "verified": "pixels visually inspected in lot 011 via source link",
       "portalEmbedding": "untested",
       "approval": "candidate only"
     }
@@ -126,10 +126,11 @@
     "public": "Foto de hermanos en puente desde zona peatonal; comparar con fotograma antes de orientar.",
     "hours": null,
     "cost": null,
-    "limitations": "travel-date access not verified"
+    "limitations": "Public bridge; exact visit date conditions not confirmed.",
+    "source": "https://cinetrotter.com/en/movies/diamonds-are-forever-1971-t2uufgqy7czyaijsde6q"
   },
   "photoOpportunity": {
-    "instructions": "Stand on public pedestrian bridge near white beam and chains, looking toward Blauwbrug; two brothers side by side; no obstruction or climbing; changed background acknowledged.",
+    "instructions": "Two-person portrait beside the white bridge structure and chains, looking toward Blauwbrug. Reproduce posture from capture 6, remain on public pedestrian area.",
     "exactMatch": false
   },
   "filmTimestamp": {
@@ -144,7 +145,12 @@
     "additionalFrame": {
       "value": "00:16:25",
       "source": "https://extstreet.com/Diamonds_Are_Forever.html"
-    }
+    },
+    "independentMinuteCorroboration": {
+      "minute": 16,
+      "source": "https://cinetrotter.com/en/movies/diamonds-are-forever-1971-t2uufgqy7czyaijsde6q"
+    },
+    "exactCaptureSecondStatus": "not independently verified"
   },
   "videoSearchHints": {
     "sceneDescription": "Wint y Kidd observan desde puente; escena del barco en Amstel.",
@@ -155,7 +161,13 @@
     "url": "https://www.youtube.com/watch?v=zigFKHzaPgw",
     "publisher": "The James Bond Dossier",
     "duration": null,
-    "sceneOffset": null
+    "sceneOffset": null,
+    "originalSceneStatus": "not located in searched sources",
+    "alternativeTour": {
+      "url": "https://www.youtube.com/watch?v=M2B69hEFvag",
+      "publisher": "James Bond Radio",
+      "status": "listing description confirms both places; playback and offset not verified"
+    }
   },
   "sourceUrls": [
     "https://surlestracesdejamesbond.fr/en/index.php/2025/12/20/diamonds-are-forever-amsterdam-lieux-tournage/",
@@ -167,7 +179,10 @@
     "https://www.iamsterdam.com/en/whats-on/cinema-and-film/amsterdam-in-the-movies",
     "https://www.reelstreets.com/films/diamonds-are-forever/",
     "https://www.sceen-it.com/sceen/1956/Diamonds-Are-Forever/Skinny-Bridge",
-    "https://www.thejamesbonddossier.com/features/video-amsterdam-filming-locations-from-diamonds-are-forever.htm"
+    "https://www.thejamesbonddossier.com/features/video-amsterdam-filming-locations-from-diamonds-are-forever.htm",
+    "https://cinetrotter.com/en/movies/diamonds-are-forever-1971-t2uufgqy7czyaijsde6q",
+    "https://jamesbond.nl/diamonds-are-forever-trap-huis-tiffany-amsterdam-verdwenen/",
+    "https://www.youtube.com/watch?v=M2B69hEFvag"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -191,10 +206,11 @@
     "date": "2026-12-11",
     "source": "https://www.reelstreets.com/films/diamonds-are-forever/",
     "capture": 6,
-    "primaryA": "visible pixels returned via source click",
-    "comparativeB": "visible pixels returned via source click",
-    "directRetrieval": "both direct requests failed in web tool; source clicks succeeded",
+    "A": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006.jpg",
+    "B": "https://www.reelstreets.com/wp-content/uploads/Films/diamonds_are_forever/daf006n.jpg",
+    "result": "Both images returned actual visible pixels via source page click in current lot; exact geometric match not asserted",
     "portalEmbedding": "untested",
+    "directRequest": "not tested in this lot",
     "httpStatus": null,
     "mimeHeader": null
   },

@@ -18,3 +18,5 @@
 - 2026-12-11: lote 009: tres pares A/B con personajes, par panorámico adicional GoldenEye, fotograma temporizado adicional y comparación Tomorrow Never Dies; diez imágenes abiertas. Westminster A sigue inaccesible. Advertencia pista de hielo Somerset House. Sin cierre técnico.
 
 - 2026-12-11: lote 010, corrección de preferencia visual del director; revalidación real de cuatro imágenes vía enlaces de Reelstreets (capturas 6 y 12), dos fallos directos recuperados vía fuente; video turístico localizado, no clip original. Sin cierre ni prueba de incrustación.
+
+- 2026-12-11: lote 011: cuatro imágenes A/B de Reelstreets recuperadas visualmente en esta consulta, corroboración independiente de minutos 16/17, escaleras Tiffany eliminadas, video turístico localizado. Sin cierre V4.2 ni prueba de portal.
