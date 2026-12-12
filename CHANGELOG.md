@@ -90,3 +90,9 @@
 ## V0.7.54u — 2026-12-10
 - Cine D02–04: 34 tarjetas actualizadas con Orden 05 y criterio GPS funcional del director; 23 enlaces de destino y 7 mapas de contexto. Puntos en conflicto no presentados como exactos. Enlace de director Westminster preservado; sala 40 y mapas interiores integrados. Todas las tarjetas disponibles para revisión familiar; dependencia de hotel visible.
 - 21 botones de video en 12 oportunidades (19 anteriores intactos + 2 aprobados del museo); ningún candidato audiovisual pendiente publicado. Referencias visuales originales conservadas; 13 complementarias separadas y etiquetadas como no aprobadas individualmente. Cobertura documental 65/68 no equivale a certificación técnica. Render simulado 34 tarjetas/21 botones; no prueba de reproducción real. Portal `c9cf99152a9bbf7aa1a8b862263ebef8c40e0e61`.
+
+
+## V0.7.54v — 2026-12-11 — Cine de Acción (fase 1)
+- Autorización del director: añadir únicamente el acceso principal de Cine de Acción y una pantalla provisional para validar navegación; integración de expedientes diferida hasta aprobación visual del director.
+- Nuevo módulo `#cine-accion`, versión V0.7.54v; encabezado global sincronizado. Se conserva Cine y gaming V0.7.54u, Photo Spots V0.7.54m, investigaciones JSON, datos y demás módulos sin modificación funcional.
+- Punto de restauración: `1cb75dfb74c9a4308444b711f5818b5561dbacc7`. No se publican escenas ni multimedia de Discovery en esta fase. Validación visual y despliegue pendientes de comprobación.
