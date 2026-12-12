@@ -122,3 +122,7 @@
 
 ## V0.7.55 — 2026-12-11 — Vuelos: consultas externas gratuitas
 - Director decide aplazar API automática para evitar cuentas, claves, cuotas y mantenimiento. Conserva seis vuelos y terminales de boleto, sin sobrescribirlos con información externa. Búsqueda Google por vuelo/ruta/fecha, enlaces de aerolínea y paneles oficiales de salida/llegada por aeropuerto; mapas de terminal programada cuando existe fuente específica. GUA enlace informativo DGAC, no panel directo certificado; BOG mapa interno conservado. CDG/GVA panel combinado. Sin alertas automáticas ni garantía de datos en tiempo real en Google. No se modifican hoteles, itinerario ni Discovery. Base 5ee8f28b9f1ab16a431575360c442838bda3218a. Despliegue y prueba en navegador pendientes.
+
+
+## V0.7.56 — 2026-12-11 — Vuelos: visibilidad de consultas
+- Director reporta que V0.7.55 aparece en encabezado pero no ve botones. Código anterior contiene enlaces; no se pudo verificar página pública desde herramienta. Bloque de consultas explícito por vuelo, botones de ancho completo, marcador de versión en módulo, caché de JSON versionada, fallback Google por vuelo/fecha. Sin alterar horarios, terminales ni otros módulos. Validación visual y despliegue pendientes. Base 98dba1410cc8bd2058eb319ba317bd3c428821c2.

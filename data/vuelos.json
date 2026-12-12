@@ -184,7 +184,7 @@
     }
   ],
   "confirmedDate": "2026-12-11",
-  "moduleVersion": "V0.7.55",
+  "moduleVersion": "V0.7.56",
   "liveStatus": {
     "connected": false,
     "mode": "manual_external_lookup",
