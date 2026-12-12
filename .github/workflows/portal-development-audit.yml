@@ -1,7 +1,7 @@
 name: Portal development audit
 on:
   push:
-    branches: ['refactor/estandarizacion-portal']
+    branches: ['refactor/estandarizacion-portal', 'redesign/sistema-visual']
   workflow_dispatch:
 permissions:
   contents: read

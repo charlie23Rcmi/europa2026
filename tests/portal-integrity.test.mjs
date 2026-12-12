@@ -57,3 +57,11 @@ test('operational alerts, budget and panorama catalogs',()=>{
  for(const item of a.operationalAlerts){if(item.flightRef){const f=v.flights.find(x=>x.number===item.flightRef.number);assert(f,item.id);assert(f[item.flightRef.event+'Date']);assert(f[item.flightRef.event+'Time'])}else assert(item.date||Number.isInteger(item.dayIndex),item.id)}
  assert.equal(b.cats.length,11);assert.equal(b.curr.length,6);assert.equal(b.countries.length,9);assert.equal(p.dayNames.length,12)
 });
+
+test('visual menu catalog covers all existing destinations and calendar',()=>{
+ const m=json('data/menu.json'),days=json('data/itinerario.json').days;
+ const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','cine-accion','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots'];
+ assert.deepEqual(m.modules.map(x=>x.id),expected);
+ assert.deepEqual(m.groups.flatMap(g=>g.items).sort(),[...expected].sort());
+ assert.equal(days.length,13);assert.equal(days[0].date,'2026-12-20');assert.equal(days.at(-1).date,'2027-01-01');
+});

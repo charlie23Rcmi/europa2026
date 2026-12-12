@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "version": "V0.7.66-dev",
+  "groups": [
+    {
+      "id": "explorar",
+      "title": "Descubrí Europa",
+      "subtitle": "Momentos que vale la pena recordar",
+      "items": [
+        "panoramica",
+        "photo-spots",
+        "cine-gaming",
+        "cine-accion"
+      ]
+    },
+    {
+      "id": "ruta",
+      "title": "En ruta",
+      "subtitle": "Todo lo necesario para movernos",
+      "items": [
+        "itinerario",
+        "mapas",
+        "hoteles",
+        "vuelos",
+        "clima"
+      ]
+    },
+    {
+      "id": "organizar",
+      "title": "Organizá tu viaje",
+      "subtitle": "Planes, comidas y gastos",
+      "items": [
+        "viaje-confirmado",
+        "actividades",
+        "alimentacion",
+        "presupuesto",
+        "pendientes"
+      ]
+    },
+    {
+      "id": "ayuda",
+      "title": "Asistencia y control",
+      "subtitle": "Documentos y avisos importantes",
+      "items": [
+        "alertas",
+        "documentos",
+        "emergencias"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "viaje-confirmado",
+      "label": "Mi viaje confirmado",
+      "description": "Documentación del programa",
+      "icon": "M5 3h14v18H5z M8 7h8 M8 11h8 M8 15h5"
+    },
+    {
+      "id": "itinerario",
+      "label": "Itinerario",
+      "description": "Tu programa día a día",
+      "icon": "M3 5h18v16H3z M3 10h18 M7 3v4 M17 3v4"
+    },
+    {
+      "id": "mapas",
+      "label": "Rutas y mapas",
+      "description": "Ubicaciones y recorridos",
+      "icon": "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15"
+    },
+    {
+      "id": "vuelos",
+      "label": "Vuelos",
+      "description": "Trayectos y aeropuertos",
+      "icon": "M2 12l20-9-7 19-3-8z M12 14l10-11"
+    },
+    {
+      "id": "hoteles",
+      "label": "Hoteles",
+      "description": "Alojamientos y alternativas",
+      "icon": "M3 21V4h18v17 M7 8h2 M15 8h2 M7 12h2 M15 12h2 M10 21v-5h4v5"
+    },
+    {
+      "id": "clima",
+      "label": "Clima",
+      "description": "Pronóstico y ropa",
+      "icon": "M7 17h11a4 4 0 0 0 0-8 6 6 0 0 0-11-1 5 5 0 0 0 0 9 M4 3v2 M1 7h2"
+    },
+    {
+      "id": "actividades",
+      "label": "Actividades",
+      "description": "Excursiones y visitas",
+      "icon": "M3 5h18v14H3z M8 5v14 M16 5v14"
+    },
+    {
+      "id": "cine-gaming",
+      "label": "Cine y gaming",
+      "description": "Escenas y locaciones",
+      "icon": "M3 7h4l2-3h6l2 3h4v14H3z M16 14a4 4 0 1 1-8 0 4 4 0 0 1 8 0"
+    },
+    {
+      "id": "cine-accion",
+      "label": "Cine de Acción",
+      "description": "Misiones cinematográficas",
+      "icon": "M3 7h18v14H3z M3 7l3-4h18l-3 4 M9 3l-3 4 M15 3l-3 4 M10 11l6 3-6 3z"
+    },
+    {
+      "id": "alimentacion",
+      "label": "Alimentación",
+      "description": "Dónde comer",
+      "icon": "M4 3v7a3 3 0 0 0 6 0V3 M7 3v18 M19 3v18 M19 3c-5 3-5 9 0 10"
+    },
+    {
+      "id": "presupuesto",
+      "label": "Presupuesto",
+      "description": "Control de gastos",
+      "icon": "M3 5h18v15H3z M21 10h-6v5h6"
+    },
+    {
+      "id": "alertas",
+      "label": "Alertas",
+      "description": "Avisos del viaje",
+      "icon": "M5 17h14l-2-4V8a5 5 0 0 0-10 0v5z M10 21h4"
+    },
+    {
+      "id": "documentos",
+      "label": "Documentación",
+      "description": "Preparación y requisitos",
+      "icon": "M3 5h7l2 3h9v12H3z"
+    },
+    {
+      "id": "emergencias",
+      "label": "Emergencias",
+      "description": "Asistencia y seguridad",
+      "icon": "M3 12h4l3-6 4 12 3-6h4 M12 22C-6 11 4-3 12 6 20-3 30 11 12 22"
+    },
+    {
+      "id": "pendientes",
+      "label": "Pendientes",
+      "description": "Tareas por revisar",
+      "icon": "M5 4h14v18H5z M9 4V2h6v2 M8 10h8 M8 15h8"
+    },
+    {
+      "id": "panoramica",
+      "label": "Panorámica",
+      "description": "Descubrí cada destino",
+      "icon": "M4 4v16 M4 6h16 M4 12h12 M4 18h16"
+    },
+    {
+      "id": "photo-spots",
+      "label": "Photo Spots",
+      "description": "Inspiración para tus fotos",
+      "icon": "M3 7h4l2-3h6l2 3h4v14H3z M16 14a4 4 0 1 1-8 0 4 4 0 0 1 8 0"
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.66-dev — 2026-12-12 — Rediseño en rama independiente, no publicado
+- Sistema visual v1: tokens de color, contraste, radios, tipografía y foco; estilos acotados al menú para proteger los módulos existentes.
+- Inicio: portada, resumen dinámico, calendario de 13 días, 17 accesos agrupados en cuatro categorías. Catálogo de menú separado; sin modificar los destinos originales.
+- QA: se conserva la batería de V0.7.65 y se añaden controles de navegación, cobertura y desbordamiento horizontal del menú. Pendiente ejecución y revisión visual.
+- V0.7.65 se conserva como base independiente. Producción y Firebase no modificados.
+
 ## V0.7.65-dev — 2026-12-12 — Rama de desarrollo, no publicada
 - Arquitectura: extracción de 22 bloques JS y 62 bloques CSS del HTML, catálogos JSON y arranque coordinado.
 - Hoteles, Alimentación, Panorámica, Rutas: referencias comunes y eliminación de galerías duplicadas; Firebase sin modificaciones.

@@ -36,6 +36,14 @@ async function visit(page,hash,selector,initial=false){
  const text=await page.locator('#app').innerText();
  assert(text.length>30,hash+' empty app');
  assert(!/No se pudo completar la carga de los datos del viaje/.test(text),hash+' bootstrap failed');
+ if(hash==='#inicio'){
+  assert.equal(await page.locator('#app .eu-menu-tile').count(),17);
+  assert.equal(await page.locator('#app .eu-day-chip').count(),13);
+  assert.equal(await page.locator('#app .eu-menu-section').count(),4);
+  const links=await page.locator('#app .eu-menu-tile').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+  assert.equal(new Set(links).size,17);
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Home horizontal overflow');
+ }
  if(hash==='#viaje-confirmado'){
   assert.equal(await page.locator('#excursiones-paquete tbody tr').count(),10);
   assert.equal(await page.locator('#app .vc-time').count(),176);
