@@ -162,3 +162,9 @@
 - Conserva Nuestros hoteles, administración, datos, fichas y colores; actualiza las vistas dependientes mediante el mecanismo de selección existente. Versión global visible V0.7.64.
 - Commits: módulo `056eeb4375e87a32e8c97f2edad2260494a69467`; integración `02dbc29674174604468084052ae05cccdeba0963`.
 - Estado: integración en main; publicación de Pages, autenticación real, pruebas de permisos, sincronización entre dispositivos y validación visual pendientes. Reglas completas no auditadas desde la consola; el director confirmó su publicación mediante captura.
+
+### Validación funcional — 2026-12-12
+- El director confirmó mediante capturas la publicación V0.7.64, conexión activa, autenticación Google y escritura inicial confirmada por Firebase.
+- El director confirmó posteriormente que al cambiar un hotel en un dispositivo se refleja en todos los dispositivos probados. Fase 7 aprobada por el director para sincronización funcional.
+- Pendientes de certificación: prueba negativa de escritura sin autorización, acceso de Allan y comprobación de que quedaron seleccionados los cinco hoteles definitivos. No se certifica lo no probado.
+- Sin cambios de código ni nueva versión del portal en este registro.
