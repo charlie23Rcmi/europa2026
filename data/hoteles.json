@@ -679,5 +679,126 @@
     "amsterdam-hotel",
     "frankfurt-hotel",
     "paris-hotel"
-  ]
+  ],
+  "diningByPointId": {
+    "hi-west": {
+      "restaurant": "The Kitchen",
+      "hours": "06:00–22:00",
+      "currency": "GBP",
+      "price": null,
+      "sourceUrl": "https://www.ihg.com/holidayinn/hotels/gb/en/london/lonpw/hoteldetail/dining",
+      "note": "Room service anunciado 24 h."
+    },
+    "pp-royal": {
+      "restaurant": "Westway Bar & Kitchen",
+      "hours": "12:00–22:30",
+      "currency": "GBP",
+      "price": null,
+      "sourceUrl": "https://www.radissonhotels.com/en-us/hotels/park-plaza-london-park-royal/services",
+      "note": "Room service 24 h."
+    },
+    "ibis-brugge": {
+      "displayName": "ibis Styles Brugge Centrum",
+      "restaurant": "Servicio de cena por confirmar",
+      "hours": "Pendiente",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "",
+      "note": "Confirmar si hay cocina propia o restaurante asociado."
+    },
+    "green-brugge": {
+      "restaurant": "Be Twisted",
+      "hours": "12:00–21:00",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "https://www.greenparkhotelbrugge.com/en/food-and-drink",
+      "note": "Room service 06:30–23:00; suplemento €5; tienda 24 h."
+    },
+    "corendon": {
+      "restaurant": "All You Can Eat",
+      "hours": "17:00–22:00",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "https://www.corendonhotels.com/corendon-amsterdam-schiphol-airport/restaurant-bars/",
+      "note": "Cena navideña anunciada €59; confirmar fecha y disponibilidad."
+    },
+    "ibis-schiphol": {
+      "displayName": "ibis Schiphol Amsterdam Airport",
+      "restaurant": "Buffet / Burger Bar",
+      "hours": "18:00–22:00 / 16:00–23:00",
+      "currency": "EUR",
+      "price": 24.95,
+      "sourceUrl": "https://www.ibisschipholamsterdamairport.com/",
+      "note": "Buffet habitual €24.95; take away 24 h; festivos por confirmar."
+    },
+    "novotel": {
+      "restaurant": "Restaurante del hotel",
+      "hours": "Pendiente",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "",
+      "note": "Confirmar servicio dominical."
+    },
+    "messe": {
+      "displayName": "Frankfurt Messe Affiliated by Meliá",
+      "restaurant": "Frankfurt Messe Restaurant",
+      "hours": "Pendiente",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "https://www.melia.com/en/hotels/germany/frankfurt/hotel-frankfurt-messe-by-melia/restaurants",
+      "note": "Restaurante a la carta confirmado; horario dominical pendiente."
+    },
+    "mercure": {
+      "restaurant": "Restaurante del hotel",
+      "hours": "Pendiente",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "",
+      "note": "Confirmar servicio dominical."
+    },
+    "novotel-paris-defense": {
+      "restaurant": "Greem",
+      "hours": "19:00–22:00",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "https://all.accor.com/hotel/0747/index.en.shtml",
+      "note": "Horario habitual; confirmar 28–31 dic y desayuno temprano."
+    },
+    "ibis-nanterre": {
+      "displayName": "ibis Nanterre La Défense",
+      "restaurant": "Charlie’s Corner",
+      "hours": "19:00–22:00 lun–vie",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "https://all.accor.com/hotel/1554/index.en.shtml",
+      "note": "Horario habitual; regreso de excursiones por confirmar."
+    },
+    "ibis-defense": {
+      "displayName": "ibis Paris La Défense Courbevoie",
+      "restaurant": "Servicio de cena por confirmar",
+      "hours": "Pendiente",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "",
+      "note": "Confirmar cocina y horario."
+    },
+    "bb-nanterre": {
+      "restaurant": "Servicio de cena por confirmar",
+      "hours": "Pendiente",
+      "currency": "EUR",
+      "price": null,
+      "sourceUrl": "",
+      "note": "No asumir restaurante completo."
+    }
+  },
+  "diningPhotoIndices": {
+    "hi-west": [
+      0,
+      1
+    ],
+    "pp-royal": [
+      0,
+      2
+    ]
+  }
 }

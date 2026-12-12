@@ -41,3 +41,12 @@ Se trasladaron literalmente los 18 bloques JavaScript restantes y los 53 bloques
 
 ## Lote 3 — extracción de catálogos estáticos
 11 catálogos de negocio extraídos de 12 scripts. El bootstrap carga JSON antes de los scripts clásicos en su orden original; conserva los nombres y formatos posicionales utilizados por los estados locales, sin cambiar claves. Los perfiles hoteleros usan pointId; se eliminó una duplicación de créditos idénticos. Los IDs de grupos referencian rutas.json, no duplican sus opciones. Se mantienen discrepancias de fuentes sin resolver automáticamente. Se añadió recuperación por recarga ante error de carga. Pendiente: validación funcional del bootstrap, dependencia de datos globales, catálogos restantes, conciliación de fuentes y fotos y esquema normalizado. No se modificó main ni hotel-cloud.js.
+
+## Lote 4 — fuente única de hoteles
+- Las 12 galerías duplicadas entre Panorámica y Hoteles eran idénticas. Eliminadas del catálogo panorámico; se conservan todas las URL en hoteles.json.
+- Las dos selecciones de imágenes de Alimentación eran subconjuntos exactos de la galería (índices 0/1 y 0/2); se referencian sin repetir URLs ni cambiar el orden.
+- 13 fichas de alimentación hotelera migradas a diningByPointId, con etiquetas alternativas solo cuando difieren del nombre de rutas.json. Adaptador de filas preserva los siete campos y el orden original; se verificó equivalencia completa.
+- Los cinco grupos de alimentación se derivan de las alternativas de rutas.json filtradas por disponibilidad de ficha de alimentación. Se conserva la exclusión de Bruselas sin ficha, no se elimina su alternativa de rutas ni de Firebase.
+- Los nombres de los hoteles de Londres usados por Rutas, Photo Spots y Cine histórico proceden del mismo catálogo de rutas.
+- Verificación de integridad: 13 perfiles resuelven a puntos válidos, cinco grupos y opciones coinciden con la lista permitida del código Firebase; no se modifican hotel-cloud.js, reglas ni producción. El registro documental de viaje confirmado se mantiene como evidencia independiente, no se sobreescribe con alternativas operativas.
+- Pendientes: revisión de otras fuentes duplicadas (itinerarios, vuelos, excursiones), datos restantes, pruebas de carga y regresión.

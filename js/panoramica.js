@@ -1,5 +1,5 @@
 
-const panoramaHotelPics=window.europaCatalogs["panoramica"]["panoramaHotelPics"];
+const panoramaHotelPics=window.europaCatalogs.hoteles.photosByPointId;
 let panoramaOpen=new Set([3]),panoramaGeneration=0;
 const panoramaAliases=window.europaCatalogs["panoramica"]["panoramaAliases"];
 const panoramaAuditLocations=window.europaCatalogs["panoramica"]["panoramaAuditLocations"];function panoramaMapPoint(p,d,data){if(Object.prototype.hasOwnProperty.call(panoramaAuditLocations[d]||{},p.name))return panoramaAuditLocations[d][p.name];const name=panoramaAliases[d]?.[p.name]||p.name;return data.points.find(x=>x.day===d&&x.name.toLowerCase()===name.toLowerCase())?.query||null}

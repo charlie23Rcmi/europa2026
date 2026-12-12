@@ -21,7 +21,7 @@ async function psPreviewRender(){
  function link(parent,label,url){const v=safeUrl(url);if(!v)return;const a=e('a',label,parent);a.href=v;a.target='_blank';a.rel='noopener noreferrer'}
  function loadImage(url,cors=false,timeout=12000){return new Promise(resolve=>{const im=new Image();let done=false;const finish=ok=>{if(done)return;done=true;clearTimeout(t);im.onload=im.onerror=null;resolve(ok&&im.naturalWidth>0?im:null)};const t=setTimeout(()=>{finish(false);im.removeAttribute('src')},timeout);im.referrerPolicy='no-referrer';if(cors)im.crossOrigin='anonymous';im.onload=()=>finish(true);im.onerror=()=>finish(false);im.src=url})}
  function fingerprint(im){try{const cv=document.createElement('canvas');cv.width=24;cv.height=24;const cx=cv.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0,24,24);const a=cx.getImageData(0,0,24,24).data;let h1=2166136261,h2=0;for(let k=0;k<a.length;k+=4){const v=(a[k]>>3)*1024+(a[k+1]>>3)*32+(a[k+2]>>3);h1=Math.imul(h1^v,16777619);h2=(Math.imul(h2,31)+v)>>>0}return [Math.round(im.naturalWidth/im.naturalHeight*100),h1>>>0,h2].join(':')}catch{return null}}
- const chosen=routeRead()['london-hotel'];const hotels={'hi-west':'Holiday Inn London West','pp-royal':'Park Plaza London Park Royal'};
+ const chosen=routeRead()['london-hotel'];const hotels=window.europaCatalogs.hoteles.namesByGroup['london-hotel'];
  e('p',hotels[chosen]?'Hotel seleccionado: '+hotels[chosen]+'. Se oculta la alternativa no seleccionada en el día 02.':'Hotel sin selección: se muestran ambas alternativas del día 02.',page,'ps-note');
  const output=e('div',null,page);const seenUrls=new Set(),seenPixels=new Set();let accepted=0,failed=0,duplicates=0,processed=0,total=0,documentErrors=0;
  const dayStats=new Map();const pointNodes=new Map();

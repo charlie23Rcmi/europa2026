@@ -59,53 +59,6 @@
     "11": "Versailles / Paris",
     "12": "Paris / Geneva / London"
   },
-  "panoramaHotelPics": {
-    "corendon": [
-      "https://edge.sitecorecloud.io/aaacluballi1493-aaacluballi9b10-production-179a/media/Images/Global/AAA-Content-Hub/Prepare/Travel/These-Airport-Hotels-Are-Your-Ultimate-Layover-Solution/body-Corendon-hotel-Amsterdam_768.jpg",
-      "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/m/32144a30265d9355/original/Corendon-Plaza-Amsterdam-Schiphol-Airport-Hotel-Room-21.jpg"
-    ],
-    "ibis-schiphol": [
-      "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/m/46cbbc7768d1173e/original/ibis-Schiphol-Amsterdam-Airport-Netherlands-BADHOEVEDORP-General-view-1.jpg",
-      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/144301882.jpg?hp=1&k=a5b200a3f8286a2e502f74b59fdf55874c7f9b8ed202476d02892d2cae2897ac&o="
-    ],
-    "novotel": [
-      "https://www.ahstatic.com/photos/1049_rodfc_00_p_1024x768.jpg"
-    ],
-    "messe": [
-      "https://dam.melia.com/melia/accounts/f8/4000018/projects/127/assets/bc/63030/154c52507c94010b2e08dec643e0e80c-1631266189.jpg?im=RegionOfInterestCrop%3D%281280",
-      "https://dam.melia.com/melia/accounts/f8/4000018/projects/127/assets/69/63134/fbe96da1b75569f4968a61c1ff48c5fb-1631534116.jpg?im=RegionOfInterestCrop%3D%281020"
-    ],
-    "mercure": [
-      "https://www.ahstatic.com/photos/b4g0_rodbe_00_p_3000x2250.jpg"
-    ],
-    "ibis-nanterre": [
-      "https://www.ahstatic.com/photos/1554_rosae_00_p_3000x2250.jpg"
-    ],
-    "ibis-defense": [
-      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/251886902.jpg?hp=1&k=e247832cd99d52aee944d736de968bc55480b5dd409dbded9bd2a356f3e2879b&o="
-    ],
-    "bb-nanterre": [
-      "https://images.luxuryescapes.com/q_auto%3Abest/mbnrdxmweapdk4up717n",
-      "https://res.cloudinary.com/hzekpb1cg/image/upload/c_fill%2Ch_1000%2Cw_1600%2Cf_auto/s3/public/prod/s3fs-public/hotel-nanterre-rueil-malmaison_4600_double-room-31194_0.jpg"
-    ],
-    "ibis-brugge": [
-      "https://www.ahstatic.com/photos/1047_ho_00_p_1024x768.jpg",
-      "https://www.ahstatic.com/photos/1047_rodbb_00_p_1024x768.jpg"
-    ],
-    "green-brugge": [
-      "https://www.visitbruges.be/sites/default/files/styles/map/public/media/tdms/3326/card/GreenParkHotelBrugge_Lobby_werkende_vrouw_wachtende_gasten_LD.jpg.webp?h=56d0ca2e&itok=uqKsIpoN"
-    ],
-    "hi-west": [
-      "https://digital.ihg.com/is/image/ihg/holiday-inn-london-10340813832-4x3",
-      "https://digital.ihg.com/is/image/ihg/holiday-inn-london-3052434429-4x3",
-      "https://digital.ihg.com/is/image/ihg/holiday-inn-london-4678022039-4x3"
-    ],
-    "pp-royal": [
-      "https://media.radissonhotels.net/image/park-plaza-london-park-royal/exterior/16256-114927-f84409470_3XL.jpg?impolicy=HomeHero",
-      "https://media.radissonhotels.net/image/park-plaza-london-park-royal/guest-room/16256-114927-f63604178_3XL.jpg?impolicy=HomeHero",
-      "https://media.radissonhotels.net/image/park-plaza-london-park-royal/barlounge/16256-114927-f63604184_3XL.jpg?impolicy=HomeHero"
-    ]
-  },
   "panoramaAliases": {
     "2": {
       "Llegada prevista a Londres": "Aeropuerto Heathrow"

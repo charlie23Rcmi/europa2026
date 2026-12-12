@@ -1,16 +1,23 @@
 /* Transitional bootstrap: JSON is the runtime source; legacy scripts retain original order. */
 (async()=>{
- const catalogNames=["itinerario-detalle","actividades","clima","documentacion","emergencias","alimentacion","panoramica","cine-legado","aeropuertos","hoteles","referencias-visuales"];
- const scripts=[{"src":"js/inicio.js?v=0765-dev2","module":false},{"src":"js/itinerario.js?v=0765-dev2","module":false},{"src":"js/rutas.js?v=0765-dev2","module":false},{"src":"js/clima.js?v=0765-dev2","module":false},{"src":"js/vuelos.js?v=0765-dev2","module":false},{"src":"js/aeropuertos.js?v=0765-dev2","module":false},{"src":"js/vip-init.js?v=0765-dev2","module":false},{"src":"js/hoteles.js?v=0765-dev2","module":false},{"src":"js/actividades.js?v=0765-dev2","module":false},{"src":"js/documentacion.js?v=0765-dev2","module":false},{"src":"js/emergencias.js?v=0765-dev2","module":false},{"src":"js/alimentacion.js?v=0765-dev2","module":false},{"src":"js/presupuesto.js?v=0765-dev2","module":false},{"src":"js/alertas.js?v=0765-dev2","module":false},{"src":"js/panoramica-model.js?v=0765-dev2","module":false},{"src":"js/actividad-plan.js?v=0765-dev2","module":false},{"src":"js/cine-legado.js?v=0765-dev2","module":false},{"src":"js/panoramica.js?v=0765-dev2","module":false},{"src":"js/pendientes.js?v=0765-dev2","module":false},{"src":"js/photo-spots.js?v=0765-dev2","module":false},{"src":"js/cine-historico.js?v=0765-dev2","module":false},{"src":"js/cine-v42.js?v=0765-dev2","module":false},{"src":"js/cine-discovery.js?v=054y","module":false},{"src":"js/viaje-confirmado.js?v=0762","module":false},{"src":"js/hotel-cloud.js?v=0764","module":true}];
+ const catalogNames=["rutas","itinerario-detalle","actividades","clima","documentacion","emergencias","alimentacion","panoramica","cine-legado","aeropuertos","hoteles","referencias-visuales"];
+ const scripts=[{"src":"js/inicio.js?v=0765-dev3","module":false},{"src":"js/itinerario.js?v=0765-dev3","module":false},{"src":"js/rutas.js?v=0765-dev3","module":false},{"src":"js/clima.js?v=0765-dev3","module":false},{"src":"js/vuelos.js?v=0765-dev3","module":false},{"src":"js/aeropuertos.js?v=0765-dev3","module":false},{"src":"js/vip-init.js?v=0765-dev3","module":false},{"src":"js/hoteles.js?v=0765-dev3","module":false},{"src":"js/actividades.js?v=0765-dev3","module":false},{"src":"js/documentacion.js?v=0765-dev3","module":false},{"src":"js/emergencias.js?v=0765-dev3","module":false},{"src":"js/alimentacion.js?v=0765-dev3","module":false},{"src":"js/presupuesto.js?v=0765-dev3","module":false},{"src":"js/alertas.js?v=0765-dev3","module":false},{"src":"js/panoramica-model.js?v=0765-dev3","module":false},{"src":"js/actividad-plan.js?v=0765-dev3","module":false},{"src":"js/cine-legado.js?v=0765-dev3","module":false},{"src":"js/panoramica.js?v=0765-dev3","module":false},{"src":"js/pendientes.js?v=0765-dev3","module":false},{"src":"js/photo-spots.js?v=0765-dev3","module":false},{"src":"js/cine-historico.js?v=0765-dev3","module":false},{"src":"js/cine-v42.js?v=0765-dev3","module":false},{"src":"js/cine-discovery.js?v=054y","module":false},{"src":"js/viaje-confirmado.js?v=0762","module":false},{"src":"js/hotel-cloud.js?v=0764","module":true}];
  const root=document.getElementById('app');
  const status=document.createElement('p');status.setAttribute('role','status');status.textContent='Cargando datos del viaje…';root.append(status);
  try{
   const entries=await Promise.all(catalogNames.map(async name=>{
-    const r=await fetch('data/'+name+'.json?v=0765-dev2',{cache:'no-cache'});if(!r.ok)throw Error(name+' HTTP '+r.status);
-    const d=await r.json();if(d.schemaVersion!==1)throw Error(name+': versión de catálogo incompatible');return [name,d];
+    const r=await fetch('data/'+name+'.json?v=0765-dev3',{cache:'no-cache'});if(!r.ok)throw Error(name+' HTTP '+r.status);
+    const d=await r.json();if(d.schemaVersion!==(name==="rutas"?2:1))throw Error(name+': versión de catálogo incompatible');return [name,d];
   }));
   const data=Object.fromEntries(entries);
   data.hoteles.profilesByPointId=Object.fromEntries(data.hoteles.hotels.map(({pointId,...p})=>[pointId,p]));
+  const points=Object.fromEntries(data.rutas.points.map(p=>[p.id,p]));
+  const groups=data.rutas.alternatives.filter(g=>data.hoteles.alternativeGroups.includes(g.id));
+  const dining=data.hoteles.diningByPointId;
+  data.hoteles.namesByGroup=Object.fromEntries(groups.map(g=>[g.id,Object.fromEntries(g.options.map(o=>[o.id,points[o.pointId].name]))]));
+  data.hoteles.diningGroups=Object.fromEntries(groups.map(g=>[g.id,g.options.filter(o=>Object.hasOwn(dining,o.pointId)).map(o=>o.id)]));
+  data.hoteles.diningRows=Object.fromEntries(Object.entries(dining).map(([id,x])=>[id,[x.displayName??points[id].name,x.restaurant,x.hours,x.currency,x.price,x.sourceUrl,x.note]]));
+  data.hoteles.diningPhotos=Object.fromEntries(Object.entries(data.hoteles.diningPhotoIndices).map(([id,indices])=>[id,indices.map(i=>data.hoteles.photosByPointId[id][i])]));
   window.europaCatalogs=data;
   status.remove();
   for(const spec of scripts){await new Promise((resolve,reject)=>{

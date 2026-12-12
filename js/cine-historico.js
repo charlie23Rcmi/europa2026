@@ -12,7 +12,7 @@ async function ciResearchRender(){
  const status=e('p','Cargando investigación…',page);status.setAttribute('role','status');
  const stats=e('div',null,page,'ci-stats');const counters={};for(const [k,label] of [['scenes','Escenas aprobadas'],['approved','Imágenes aprobadas'],['loaded','Imágenes visibles'],['missing','Sin URL'],['failed','Sin carga'],['duplicate','Repetidas'],['unapproved','No aprobadas']]){const b=e('div',null,stats);counters[k]=e('strong','0',b);e('small',label,b)}
  const totals={scenes:0,approved:0,loaded:0,missing:0,failed:0,duplicate:0,unapproved:0};function refresh(){for(const k in totals)counters[k].textContent=String(totals[k])}
- const chosen=routeRead()['london-hotel'];const hotelNames={'hi-west':'Holiday Inn London West','pp-royal':'Park Plaza London Park Royal'};e('p',hotelNames[chosen]?'Hotel seleccionado: '+hotelNames[chosen]+' · se oculta la otra alternativa.':'Sin hotel seleccionado · se consideran ambas alternativas.',page);
+ const chosen=routeRead()['london-hotel'];const hotelNames=window.europaCatalogs.hoteles.namesByGroup['london-hotel'];e('p',hotelNames[chosen]?'Hotel seleccionado: '+hotelNames[chosen]+' · se oculta la otra alternativa.':'Sin hotel seleccionado · se consideran ambas alternativas.',page);
  const output=e('div',null,page);const safe=v=>{try{const u=new URL(v);if(u.protocol!=='https:')return null;u.hash='';return u.href}catch{return null}};
  const link=(p,t,url)=>{const v=safe(url);if(v){const a=e('a',t,p);a.href=v;a.target='_blank';a.rel='noopener noreferrer'}};
  const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
