@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "version": "V0.7.59",
+  "source": "Páginas de itinerario Special Tours emitidas 30/11/2026, sin datos personales",
+  "days": [
+    {
+      "day": 2,
+      "notes": "Llegada, traslado, WHSmith T2; seguro 2PR 21–31 dic, asistencia +34 915 141 304; comprobar cobertura 20 dic y 1 ene."
+    },
+    {
+      "day": 3,
+      "notes": "Panorámica y London by Night contratadas; puntos nocturnos conservar como ruta incluida sin descenso garantizado."
+    },
+    {
+      "day": 4,
+      "notes": "Oxford y Windsor contratado; Bridge of Sighs, Saint Mary, Cornmarket, High Street, centro Windsor y exterior castillo coinciden."
+    },
+    {
+      "day": 5,
+      "notes": "Desayuno temprano y billete Folkestone–Calais; ferry contingencia; conservar excursión Brujas."
+    },
+    {
+      "day": 6,
+      "notes": "Bruselas sightseeing contratado; Sablon, Palacio Justicia, Parlamento Europeo, Atomium, Cincuentenario, Laeken, Plaza España, Manneken Pis, Grand Place, Casa Rey, Gremios y Ayuntamiento; La Haya tiempo libre, Palacio Paz, Parlamento, Palacio Real, TIJ; coinciden. Cena Co/Si según categoría."
+    },
+    {
+      "day": 7,
+      "notes": "Amsterdam sightseeing contratado; conservar canales, Marken y Volendam."
+    },
+    {
+      "day": 8,
+      "notes": "Colonia tiempo libre, catedral, crucero Boppard–St Goar contratado, Loreley, Römerberg recomendado; sin hora real ni muelle certificado. Cena Co/Si según categoría."
+    },
+    {
+      "day": 9,
+      "notes": "Verdún paso, Reims, Iluminaciones contratada. Novotel París agregado."
+    },
+    {
+      "day": 10,
+      "notes": "Paris sightseeing contratado; conservar Sena y Barrio Latino."
+    },
+    {
+      "day": 11,
+      "notes": "Versalles visita y entrada contratadas; conservar Montmartre."
+    },
+    {
+      "day": 12,
+      "notes": "Traslado CDG incluido; desayuno temprano pendiente; vuelos cotejados."
+    }
+  ],
+  "packageRule": "Usuario confirma que las excursiones opcionales vienen con su paquete. Conservar todas; distinguir servicios enumerados expresamente y confirmación del usuario; no eliminar ni asumir horarios. Cenas no inferidas.",
+  "pending": [
+    "Corregir clasificación geográfica puntos nocturnos sin alterar IDs compartidos",
+    "Complementar puntos geográficos Lago del Amor, Dijver, Concertgebouw, galeón y otros faltantes; no inventar coordenadas",
+    "Verificar integración visual hotel en navegador, fotos directas y restaurantes específicos; enlaces de búsqueda disponibles",
+    "Seguro en sección operativa y cobertura fuera del circuito",
+    "Revisar todas las etiquetas opcionales en módulos derivados sin modificar Discovery pausado"
+  ],
+  "sourceHotel": "https://all.accor.com/hotel/0747/index.en.shtml"
+}

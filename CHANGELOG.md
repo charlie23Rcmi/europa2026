@@ -134,3 +134,7 @@
 
 ## V0.7.58 — 2026-12-12 — Navegación punto de encuentro AV120
 - Añadido enlace Google Maps a WHSmith T2 llegadas con origen actual del dispositivo y modo a pie; destino por búsqueda textual, ruta interior no certificada. Contraste con https://www.heathrow.com/es/arrivals/meeting-points. Se conserva mapa oficial y contingencias del voucher. Solo Vuelos; despliegue pendiente de validación. Base ba9dd8d1597a0691a7af53cdd894bdfc004d44f2.
+
+
+## V0.7.59 — 2026-12-12 — Conciliación itinerario y Novotel París
+- 11 días del circuito cotejados documentalmente; auditoría data/conciliacion-itinerario-2026.json. Se incorpora cuarta alternativa Novotel Paris La Défense con GPS oficial Accor, ficha, servicios, alimentación y grupo compartido; no se cambia selección local ni alternativas. Se ajustan cronograma de encuentro, desayuno temprano, Oxford/Windsor, crucero Boppard–St Goar, entrada Versalles y etiqueta vuelo de regreso. Se preservan horarios estimados y excursiones. Pendientes geográficos, seguro y validación visual detallados en auditoría. No se publica documento ni datos de pasajeros. Discovery intacto. Base 67f636e6515ce5812744c1aeb9eb1700e8b68445.

@@ -1468,6 +1468,20 @@
       ],
       "note": "Destino del vuelo nocturno AV121; llegada prevista el 1 de enero, no el 31 de diciembre.",
       "geoValidation": "context normalized; exact location pending"
+    },
+    {
+      "day": 9,
+      "id": "novotel-paris-defense",
+      "name": "Novotel Paris La Défense Esplanade",
+      "query": "Novotel Paris La Défense Esplanade, 2 Boulevard de Neuilly, Courbevoie, France",
+      "coords": [
+        48.88805,
+        2.253039
+      ],
+      "status": "alternativo",
+      "note": "Asignado según listado Special Tours 30/11/2026; selección manual conservada para contingencias.",
+      "geoValidation": "GPS publicado por Accor",
+      "source": "https://all.accor.com/hotel/0747/index.en.shtml"
     }
   ],
   "segments": [
@@ -2350,6 +2364,16 @@
       "status": "propuesto",
       "distance": null,
       "duration": "11 h 50 min"
+    },
+    {
+      "day": 9,
+      "id": "to-novotel-paris-defense",
+      "from": "d9-3",
+      "to": "novotel-paris-defense",
+      "mode": "driving",
+      "duration": null,
+      "distance": null,
+      "status": "alternativo"
     }
   ],
   "alternatives": [
@@ -2473,6 +2497,11 @@
           "id": "bb-nanterre",
           "pointId": "bb-nanterre",
           "segmentId": "to-bb-nanterre"
+        },
+        {
+          "id": "novotel-paris-defense",
+          "pointId": "novotel-paris-defense",
+          "segmentId": "to-novotel-paris-defense"
         }
       ]
     }
