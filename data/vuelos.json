@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 2,
-  "status": "preliminar",
-  "source": "Planificación previa basada en cotización de agencia; pendiente cotejo con boletos",
+  "schemaVersion": 3,
+  "status": "confirmado_documental",
+  "source": "Seis vuelos cotejados con documentación de agencia el 11/12/2026. Horarios y terminales programados sujetos a cambios; equipaje y puertas pendientes.",
   "baggage": {
     "checkedKg": 23,
     "cabinKg": 10,
@@ -44,7 +44,15 @@
       "connectionMinutes": 305,
       "terminal": null,
       "gate": null,
-      "notes": null
+      "notes": null,
+      "departureTerminal": null,
+      "arrivalTerminal": "1",
+      "departureGate": null,
+      "arrivalGate": null,
+      "documentStatus": "confirmado",
+      "fareClass": "L",
+      "operatingAirline": "Avianca",
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
     },
     {
       "id": 2,
@@ -60,7 +68,15 @@
       "connectionMinutes": null,
       "terminal": null,
       "gate": null,
-      "notes": null
+      "notes": null,
+      "departureTerminal": "1",
+      "arrivalTerminal": "2",
+      "departureGate": null,
+      "arrivalGate": null,
+      "documentStatus": "confirmado",
+      "fareClass": "L",
+      "operatingAirline": "Avianca",
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
     },
     {
       "id": 3,
@@ -76,7 +92,16 @@
       "connectionMinutes": 100,
       "terminal": null,
       "gate": null,
-      "notes": "Operador efectivo por confirmar"
+      "notes": "Comercializado por SWISS; operado por Air France. Número operativo AF pendiente de confirmar.",
+      "departureTerminal": "2F",
+      "arrivalTerminal": "1",
+      "departureGate": null,
+      "arrivalGate": null,
+      "documentStatus": "confirmado",
+      "fareClass": "L",
+      "operatingAirline": "Air France",
+      "statusUrl": "https://www.swiss.com/us/en/fly/flight-information/arrival-departure",
+      "operatingStatusUrl": "https://cuba.airfrance.com/flight-status"
     },
     {
       "id": 4,
@@ -92,7 +117,16 @@
       "connectionMinutes": 475,
       "terminal": null,
       "gate": null,
-      "notes": null
+      "notes": null,
+      "departureTerminal": "1",
+      "arrivalTerminal": "2",
+      "departureGate": null,
+      "arrivalGate": null,
+      "documentStatus": "confirmado",
+      "fareClass": "L",
+      "operatingAirline": "SWISS",
+      "statusUrl": "https://www.swiss.com/us/en/fly/flight-information/arrival-departure",
+      "connectionStatus": "Conexión entre reservas distintas: verificar equipaje, tránsito y check-in."
     },
     {
       "id": 5,
@@ -103,12 +137,20 @@
       "departureDate": "2026-12-31",
       "departureTime": "21:35",
       "arrivalDate": "2027-01-01",
-      "arrivalTime": "03:25",
-      "durationMinutes": 650,
-      "connectionMinutes": 435,
+      "arrivalTime": "03:35",
+      "durationMinutes": 660,
+      "connectionMinutes": 425,
       "terminal": null,
       "gate": null,
-      "notes": "Hora alternativa preliminar 03:35; escala resultante 7 h 05 min"
+      "notes": null,
+      "departureTerminal": "2",
+      "arrivalTerminal": "1",
+      "departureGate": null,
+      "arrivalGate": null,
+      "documentStatus": "confirmado",
+      "fareClass": "P",
+      "operatingAirline": "Avianca",
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
     },
     {
       "id": 6,
@@ -124,7 +166,21 @@
       "connectionMinutes": null,
       "terminal": null,
       "gate": null,
-      "notes": null
+      "notes": null,
+      "departureTerminal": "1",
+      "arrivalTerminal": null,
+      "departureGate": null,
+      "arrivalGate": null,
+      "documentStatus": "confirmado",
+      "fareClass": "P",
+      "operatingAirline": "Avianca",
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
     }
-  ]
+  ],
+  "confirmedDate": "2026-12-11",
+  "moduleVersion": "V0.7.54z",
+  "liveStatus": {
+    "connected": false,
+    "mode": "official_external_links"
+  }
 }

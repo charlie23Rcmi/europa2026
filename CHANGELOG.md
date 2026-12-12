@@ -113,3 +113,8 @@
 - Integración de referencias candidatas para revisión: 13 A, 14 B, 15 complementarias y un cartel único. Control exacto de URL: 42 imágenes de escenas distintas y un cartel repetido en siete expedientes, mostrado una vez en catálogo. No equivale a deduplicación de píxeles ni aprobación visual.
 - Lectura dinámica de photographicRecovery y lista de publicación por expediente; fuentes originales, carga diferida, enlace alternativo si falla vista previa, complementarias contraíbles. Sin alterar diseño compacto, orígenes, GPS, minutos, disposiciones, Cine y gaming ni Photo Spots. No se habilitan videos nuevos ni se alojan imágenes.
 - Punto de restauración `6530976394ddce91a13700b3226e2bc3d1e4bfd2`. Verificación documental; carga en navegador, derechos y despliegue pendientes.
+
+
+## V0.7.54z — 2026-12-11 — Vuelos confirmados
+- 6/6 números, rutas y fechas cotejados con tres documentos de agencia. AV121 llega 03:35, duración 660 min, conexión 425 min. LX4605 operado por Air France; número operativo AF pendiente. Diez de doce terminales documentadas; GUA no indicado en ambos extremos. Puertas y equipaje pendientes. Datos personales, asientos y documentos excluidos del repositorio.
+- data/vuelos.json schema 3 y render de Vuelos: terminal/puerta separadas por extremo, clase, operador, enlaces oficiales. Se conserva seguimiento automático explícitamente desconectado; enlace externo no equivale a integración. Se corrigen referencias horarias AV121 conocidas en cronología embebida. No se revisan hoteles ni itinerario general todavía. Punto de restauración af426e6d6bad86cf5c4bbff72019cc73ab459a37. Despliegue y prueba de navegador pendientes.
