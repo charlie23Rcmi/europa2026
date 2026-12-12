@@ -1,0 +1,2941 @@
+{
+  "date": "2026-12-12",
+  "baseCommit": "682d50a16b27855b770864815f6309436207202d",
+  "portalVersion": "V0.7.59",
+  "status": "initial_inventory_screen_not_full_individual_audit",
+  "scope": "Three portals; no removal or portal change authorized by this audit",
+  "flights": [
+    {
+      "number": "AV35",
+      "from": "GUA",
+      "to": "BOG",
+      "departureDate": "2026-12-20",
+      "arrivalDate": "2026-12-20",
+      "departureTerminal": null,
+      "arrivalTerminal": "1"
+    },
+    {
+      "number": "AV120",
+      "from": "BOG",
+      "to": "LHR",
+      "departureDate": "2026-12-20",
+      "arrivalDate": "2026-12-21",
+      "departureTerminal": "1",
+      "arrivalTerminal": "2"
+    },
+    {
+      "number": "LX4605",
+      "from": "CDG",
+      "to": "GVA",
+      "departureDate": "2026-12-31",
+      "arrivalDate": "2026-12-31",
+      "departureTerminal": "2F",
+      "arrivalTerminal": "1"
+    },
+    {
+      "number": "LX354",
+      "from": "GVA",
+      "to": "LHR",
+      "departureDate": "2026-12-31",
+      "arrivalDate": "2026-12-31",
+      "departureTerminal": "1",
+      "arrivalTerminal": "2"
+    },
+    {
+      "number": "AV121",
+      "from": "LHR",
+      "to": "BOG",
+      "departureDate": "2026-12-31",
+      "arrivalDate": "2027-01-01",
+      "departureTerminal": "2",
+      "arrivalTerminal": "1"
+    },
+    {
+      "number": "AV34",
+      "from": "BOG",
+      "to": "GUA",
+      "departureDate": "2027-01-01",
+      "arrivalDate": "2027-01-01",
+      "departureTerminal": "1",
+      "arrivalTerminal": null
+    }
+  ],
+  "selectedHotels": [
+    "pp-royal",
+    "ibis-brugge",
+    "ibis-schiphol",
+    "novotel",
+    "novotel-paris-defense"
+  ],
+  "crossing": "shuttle; ferry contingency",
+  "cinemaRows": [
+    {
+      "id": "CIN-D02-P01-01-S01",
+      "production": "Die Another Day",
+      "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "day": 2,
+      "disposition": "historical_not_active_replica",
+      "access": "Cabina de avión en hangar; no acceso; solo homenaje durante vuelo."
+    },
+    {
+      "id": "CIN-D02-P01-02-S01",
+      "production": "Love Actually",
+      "location": "Terminal 3, llegadas",
+      "day": 2,
+      "disposition": "exclude_nonassigned_terminal",
+      "access": "T3 llegadas; ubicación exacta de sala pendiente; traslado desde T2; zona pública solamente."
+    },
+    {
+      "id": "CIN-D02-P01-02-S02",
+      "production": "Love Actually",
+      "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+      "day": 2,
+      "disposition": "historical_not_active_replica",
+      "access": "Rodaje exacto del fotograma de actores no corroborado; no sugerir traslado."
+    },
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "production": "Edge of Tomorrow",
+      "location": "Heathrow como referencia visual/VFX",
+      "day": 2,
+      "disposition": "historical_not_active_replica",
+      "access": "Composición VFX; no pin de escena certificable; conservar homenaje."
+    },
+    {
+      "id": "CIN-D02-P01-04-S01",
+      "production": "The Counselor",
+      "location": "Terminal 5",
+      "day": 2,
+      "disposition": "exclude_nonassigned_terminal",
+      "access": "T5; escalera y lado de seguridad no determinados; traslado gratuito entre terminales; no garantizar acceso."
+    },
+    {
+      "id": "CIN-D02-P01-05-S01",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "location": "Terminal 5",
+      "day": 2,
+      "disposition": "exclude_nonassigned_terminal",
+      "access": "T5; mostrador exacto pendiente; acceso condicionado; traslado entre terminales."
+    },
+    {
+      "id": "CIN-D02-P01-05-S02",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "location": "Terminal 5 representa Terminal 2",
+      "day": 2,
+      "disposition": "exclude_nonassigned_terminal",
+      "access": "T5 real representa T2; escalera y acceso pendientes."
+    },
+    {
+      "id": "CIN-D02-P01-05-S03",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "location": "Terminal 5 Short Stay Car Park",
+      "day": 2,
+      "disposition": "exclude_nonassigned_terminal",
+      "access": "Aparcamiento como referencia, no cámara aérea; no sugerir subir para recrear; parking de pago si se usa con vehículo."
+    },
+    {
+      "id": "CIN-D02-P01-05-S04",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+      "day": 2,
+      "disposition": "historical_not_active_replica",
+      "access": "Carretera perimetral; no proponer parada ni recreación en vía; solo observación desde transporte autorizado."
+    },
+    {
+      "id": "CIN-D02-P01-40-S01",
+      "production": "Ted Lasso",
+      "location": "Terminal 2",
+      "day": 2,
+      "disposition": "conditional_access",
+      "access": "T2; confirmar Avianca en fecha; pasillo y acceso exactos pendientes; prioridad alta."
+    },
+    {
+      "id": "CIN-D02-P02-01-S01",
+      "production": "The Gentlemen",
+      "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "day": 2,
+      "disposition": "inactive_hotel_branch",
+      "access": "Pub, acceso como cliente y permiso para fotografía interior; consumo según carta; confirmar horario 21 diciembre."
+    },
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "production": "Argylle",
+      "location": "Albert Memorial, Kensington Gardens, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Albert Memorial, exterior; acceso sujeto a horario de Kensington Gardens."
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "production": "Die Another Day",
+      "location": "Westminster Bridge, extremo oriental, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Extremo sur/oriental Westminster Bridge; exterior público únicamente; pin del puente no de puerta."
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "production": "Skyfall",
+      "location": "Westminster Station, Parliament Street, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Westminster Station salida hacia Whitehall/Parliament Street; vía pública; salida exacta pendiente."
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "production": "Mission: Impossible — Fallout",
+      "location": "Canon Alley, St Paul's Cathedral, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Canon Alley, lateral de catedral; pin aproximado del itinerario, no corroborado numéricamente; parada opcional."
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "production": "Mission: Impossible — Fallout",
+      "location": "St Paul's Cathedral, Canon Alley side, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Entrada por lateral Canon Alley; pin de catedral aproximado, no puerta; exterior público, interior sujeto a entrada."
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "production": "The Dark Knight",
+      "location": "Criterion Restaurant, 224 Piccadilly, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Criterion Restaurant, 224 Piccadilly; interior sujeto a operador y permiso, no garantía de acceso. · Masala Zone Piccadilly Circus · Tuesday published 12:00–22:00; special visit-day changes unconfirmed · customer access; photography permission and table equivalence unconfirmed"
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "production": "Skyfall",
+      "location": "National Gallery, Sackler room, Trafalgar Square, London",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "National Gallery; sala y ubicación actual de pintura por verificar; acceso interior sujeto a horario."
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "production": "Die Another Day",
+      "location": "Buckingham Palace, London",
+      "day": 3,
+      "disposition": "historical_not_active_replica",
+      "access": "Buckingham Palace; exterior público únicamente; no reproducir salto."
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "production": "Kingsman: The Secret Service",
+      "location": "11 Stanhope Mews South, London SW7",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "11 Stanhope Mews South; exterior desde vía pública, respetar residentes; no entrar."
+    },
+    {
+      "id": "CIN-D03-P01-09-S01",
+      "production": "You",
+      "location": "Frente al 21 Cornwall Gardens, London SW7 4AW, United Kingdom",
+      "day": 3,
+      "disposition": "hold_exact_location",
+      "access": "Cornwall Gardens SW7 4AW; número 21 candidato histórico, no exacto; exterior público."
+    },
+    {
+      "id": "CIN-D03-P02-02-E02",
+      "production": "Skyfall",
+      "location": "Royal Albert Hall, South Steps, Prince Consort Road, London, United Kingdom",
+      "day": 3,
+      "disposition": "historical_not_active_replica",
+      "access": "Exterior Royal Albert Hall; alfombra roja histórica no disponible; interior sujeto a entrada/evento."
+    },
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "location": "Hintze Hall",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Hintze Hall; entrada general gratuita, reservar si procede; posición interior pendiente. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones."
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "location": "Hintze Hall",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Hintze Hall; reunión Grace; posición interior pendiente. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones."
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "production": "Eternals",
+      "location": "Hintze Hall, Charles Darwin statue",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Hintze Hall, estatua de Darwin; entrada gratuita; ubicación interior por señalización. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones."
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "production": "The Mummy",
+      "location": "Minerals Gallery",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Galería de minerales; primera planta; entrada general gratuita; A de rodaje no teatral. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones."
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "production": "Paddington",
+      "location": "Hintze Hall",
+      "day": 3,
+      "disposition": "conditional_access",
+      "access": "Hintze Hall, arcos; exposiciones han cambiado; entrada gratuita. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones."
+    },
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "production": "X-Men: First Class",
+      "location": "New College Lane and Catte Street, Oxford",
+      "day": 4,
+      "disposition": "conditional_access",
+      "access": "Bridge of Sighs; vía pública, referencia fotográfica no cámara original."
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "production": "The Saint",
+      "location": "Clarendon precinct facing Catte Street, Oxford",
+      "day": 4,
+      "disposition": "conditional_access",
+      "access": "Verjas Clarendon; exterior público, no entrar."
+    },
+    {
+      "id": "CIN-D04-V4-BS-03",
+      "production": "X-Men: First Class",
+      "location": "Sheldonian Theatre, Broad Street, Oxford",
+      "day": 4,
+      "disposition": "conditional_access",
+      "access": "Sheldonian Theatre; exterior público; interior sujeto a horario/entrada."
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "production": "Tomorrow Never Dies",
+      "location": "New College, Holywell Street, Oxford",
+      "day": 4,
+      "disposition": "historical_not_active_replica",
+      "access": "New College cerrado del 23 dic al 4 ene; visita prevista 23 dic, no acceso al patio; solo exterior alternativo, no réplica exacta."
+    },
+    {
+      "id": "CIN-D04-V4-RC-02",
+      "production": "The Riot Club",
+      "location": "Broad Street, Oxford",
+      "day": 4,
+      "disposition": "hold_exact_location",
+      "access": "Broad Street; pin Sheldonian de contexto, no punto de abandono confirmado."
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "production": "The Riot Club",
+      "location": "Bridge of Sighs, Oxford",
+      "day": 4,
+      "disposition": "historical_not_active_replica",
+      "access": "Bridge of Sighs; foto editorial, inclusión en película pendiente; comparte pin con X-Men."
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "production": "King Ralph",
+      "location": "Windsor Castle, Windsor",
+      "day": 4,
+      "disposition": "conditional_access",
+      "access": "Windsor Castle exterior; pin de B, no confundir con A02 Castle Hill; no recrear caravana."
+    }
+  ],
+  "photoRows": [
+    {
+      "id": "lhr",
+      "name": "Aeropuerto Heathrow",
+      "day": 2,
+      "document": "research/photo-spots/points/D02/lhr.json",
+      "opportunities": 8,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 4,
+      "disposition": "conditional_T2_access"
+    },
+    {
+      "id": "hi-west",
+      "name": "Holiday Inn London West",
+      "day": 2,
+      "document": "research/photo-spots/points/D02/hi-west.json",
+      "opportunities": 8,
+      "approved": 3,
+      "preselected": 0,
+      "rejected": 5,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "pp-royal",
+      "name": "Park Plaza London Park Royal",
+      "day": 2,
+      "document": "research/photo-spots/points/D02/pp-royal.json",
+      "opportunities": 3,
+      "approved": 2,
+      "preselected": 0,
+      "rejected": 1,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-0",
+      "name": "South Kensington",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-0.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-1",
+      "name": "Royal Albert Hall",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-1.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-2",
+      "name": "Albert Memorial",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-2.json",
+      "opportunities": 3,
+      "approved": 2,
+      "preselected": 0,
+      "rejected": 1,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-3",
+      "name": "Natural History Museum",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-3.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-4",
+      "name": "Victoria and Albert Museum",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-4.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-5",
+      "name": "Harrods",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-5.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-6",
+      "name": "Hyde Park",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-6.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-7",
+      "name": "Chelsea",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-7.json",
+      "opportunities": 4,
+      "approved": 3,
+      "preselected": 0,
+      "rejected": 1,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-8",
+      "name": "Belgravia",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-8.json",
+      "opportunities": 3,
+      "approved": 3,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-9",
+      "name": "Mayfair",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-9.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-10",
+      "name": "Piccadilly Circus",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-10.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-11",
+      "name": "Trafalgar Square",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-11.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-12",
+      "name": "Downing Street",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-12.json",
+      "opportunities": 3,
+      "approved": 3,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-13",
+      "name": "Westminster Abbey",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-13.json",
+      "opportunities": 6,
+      "approved": 6,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-14",
+      "name": "Big Ben",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-14.json",
+      "opportunities": 6,
+      "approved": 6,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d3-15",
+      "name": "Buckingham Palace",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/d3-15.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-0",
+      "name": "British Museum",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-0.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-1",
+      "name": "Covent Garden",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-1.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-2",
+      "name": "Soho Londres",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-2.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-3",
+      "name": "Leicester Square",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-3.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-4",
+      "name": "Tower of London",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-4.json",
+      "opportunities": 2,
+      "approved": 2,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-5",
+      "name": "Tower Bridge",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-5.json",
+      "opportunities": 9,
+      "approved": 9,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-3-6",
+      "name": "St Paul's Cathedral",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/opt-3-6.json",
+      "opportunities": 8,
+      "approved": 8,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d3-pdf-1",
+      "name": "Palacio de Westminster y Parlamento",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/extra-d3-pdf-1.json",
+      "opportunities": 6,
+      "approved": 6,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d3-pdf-2",
+      "name": "Río Támesis",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/extra-d3-pdf-2.json",
+      "opportunities": 5,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d3-pdf-3",
+      "name": "City de Londres",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/extra-d3-pdf-3.json",
+      "opportunities": 8,
+      "approved": 8,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d3-proposal-1",
+      "name": "Westminster Bridge",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/extra-d3-proposal-1.json",
+      "opportunities": 2,
+      "approved": 2,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d3-proposal-2",
+      "name": "London Eye",
+      "day": 3,
+      "document": "research/photo-spots/points/D03/extra-d3-proposal-2.json",
+      "opportunities": 4,
+      "approved": 4,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-0",
+      "name": "Londres",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-1",
+      "name": "Bridge of Sighs Oxford",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-1.json",
+      "opportunities": 7,
+      "approved": 6,
+      "preselected": 0,
+      "rejected": 1,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-2",
+      "name": "University Church of St Mary Oxford",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-2.json",
+      "opportunities": 4,
+      "approved": 2,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-3",
+      "name": "Cornmarket Street Oxford",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-3.json",
+      "opportunities": 3,
+      "approved": 2,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-4",
+      "name": "High Street Oxford",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-4.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-5",
+      "name": "Windsor Castle",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-5.json",
+      "opportunities": 3,
+      "approved": 2,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d4-6",
+      "name": "Londres",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/d4-6.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d4-pdf-1",
+      "name": "Centro histórico de Oxford",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/extra-d4-pdf-1.json",
+      "opportunities": 7,
+      "approved": 5,
+      "preselected": 0,
+      "rejected": 2,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d4-pdf-2",
+      "name": "Centro histórico de Windsor",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/extra-d4-pdf-2.json",
+      "opportunities": 6,
+      "approved": 6,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d4-pdf-3",
+      "name": "Plaza central de Windsor",
+      "day": 4,
+      "document": "research/photo-spots/points/D04/extra-d4-pdf-3.json",
+      "opportunities": 6,
+      "approved": 3,
+      "preselected": 0,
+      "rejected": 3,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d5-0",
+      "name": "Londres",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/d5-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d5-1",
+      "name": "Folkestone Eurotunnel",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/d5-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d5-2",
+      "name": "Coquelles Eurotunnel",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/d5-2.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "dover",
+      "name": "Puerto de Dover, Reino Unido",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/dover.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "contingency_ferry_only"
+    },
+    {
+      "id": "calais",
+      "name": "Puerto de Calais, Francia",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/calais.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "contingency_ferry_only"
+    },
+    {
+      "id": "ibis-brugge",
+      "name": "Ibis Styles Brugge Centrum",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/ibis-brugge.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "green-brugge",
+      "name": "Green Park Hotel Brugge",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/green-brugge.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "brussels-hotel",
+      "name": "Bruselas — hotel pendiente",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/brussels-hotel.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "d5-3",
+      "name": "Brujas Markt",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/d5-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-5-0",
+      "name": "Basílica de la Santa Sangre Brujas",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/opt-5-0.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-5-1",
+      "name": "Burg Brujas",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/opt-5-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-5-2",
+      "name": "Puente de San Bonifacio Brujas",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/opt-5-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d5-pdf-1",
+      "name": "Minnewater (Lago del Amor)",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d5-pdf-2",
+      "name": "Canal Dijver",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-2.json",
+      "opportunities": 3,
+      "approved": 0,
+      "preselected": 3,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d5-pdf-3",
+      "name": "Canales y puentes de Brujas",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d5-pdf-4",
+      "name": "Región de Flandes",
+      "day": 5,
+      "document": "research/photo-spots/points/D05/extra-d5-pdf-4.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-0",
+      "name": "Brujas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-1",
+      "name": "Sablon Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-2",
+      "name": "Palacio de Justicia Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-3",
+      "name": "Parlamento Europeo Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-3.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-4",
+      "name": "Atomium",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-4.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-5",
+      "name": "Parque del Cincuentenario",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-5.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-6",
+      "name": "Laeken Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-6.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-7",
+      "name": "Plaza de España Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-7.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-8",
+      "name": "Manneken Pis",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-8.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-9",
+      "name": "Grand Place",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-9.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d6-pdf-1",
+      "name": "Ayuntamiento de Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d6-pdf-2",
+      "name": "Casas de los gremios",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d6-pdf-3",
+      "name": "Casa del Rey",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d6-pdf-4",
+      "name": "Centro histórico de Bruselas",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/extra-d6-pdf-4.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-10",
+      "name": "Palacio de la Paz La Haya",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-10.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-11",
+      "name": "Binnenhof La Haya",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-11.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-12",
+      "name": "Palacio Noordeinde",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-12.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d6-13",
+      "name": "Ámsterdam",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/d6-13.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "corendon",
+      "name": "Corendon Plaza Amsterdam Schiphol Airport",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/corendon.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "ibis-schiphol",
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "day": 6,
+      "document": "research/photo-spots/points/D06/ibis-schiphol.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-0",
+      "name": "Riekermolen Ámsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-0.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-1",
+      "name": "RAI Amsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-2",
+      "name": "Museumplein",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-3",
+      "name": "Rijksmuseum",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-4",
+      "name": "Stedelijk Museum",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-4.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-5",
+      "name": "Van Gogh Museum",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-5.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-6",
+      "name": "Leidseplein",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-6.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-7",
+      "name": "Heineken Experience",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-7.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-8",
+      "name": "Holocaust Names Monument",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-8.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-9",
+      "name": "Sinagoga Portuguesa Ámsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-9.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-10",
+      "name": "Waterlooplein",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-10.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-11",
+      "name": "NEMO Science Museum",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-11.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d7-12",
+      "name": "Museo Marítimo Ámsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/d7-12.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-7-0",
+      "name": "Marken Países Bajos",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/opt-7-0.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-7-1",
+      "name": "Volendam Países Bajos",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/opt-7-1.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d7-pdf-1",
+      "name": "Concertgebouw",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/extra-d7-pdf-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d7-pdf-2",
+      "name": "Barrio judío",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/extra-d7-pdf-2.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d7-pdf-3",
+      "name": "Puerto de Ámsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/extra-d7-pdf-3.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d7-pdf-4",
+      "name": "Réplica del galeón Amsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/extra-d7-pdf-4.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d7-pdf-5",
+      "name": "Canales de Ámsterdam",
+      "day": 7,
+      "document": "research/photo-spots/points/D07/extra-d7-pdf-5.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d8-0",
+      "name": "Ámsterdam",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/d8-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d8-1",
+      "name": "Catedral de Colonia",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/d8-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d8-2",
+      "name": "Boppard",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/d8-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d8-3",
+      "name": "St Goar",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/d8-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d8-proposal-1",
+      "name": "Centro histórico de Colonia",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/extra-d8-proposal-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d8-4",
+      "name": "Römerberg Frankfurt",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/d8-4.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "novotel",
+      "name": "Novotel Frankfurt City",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/novotel.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "messe",
+      "name": "Frankfurt Messe affiliated by Meliá",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/messe.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "mercure",
+      "name": "Mercure Frankfurt Langen Airport",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/mercure.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "extra-d8-pdf-1",
+      "name": "Valle de Loreley",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/extra-d8-pdf-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d8-pdf-2",
+      "name": "Castillos y pueblos del Rin",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/extra-d8-pdf-2.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d8-proposal-2",
+      "name": "Distrito financiero de Frankfurt",
+      "day": 8,
+      "document": "research/photo-spots/points/D08/extra-d8-proposal-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d9-0",
+      "name": "Frankfurt",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/d9-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d9-1",
+      "name": "Verdún región",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/d9-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d9-2",
+      "name": "Catedral de Reims",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/d9-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d9-3",
+      "name": "París",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/d9-3.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d9-pdf-3",
+      "name": "Iluminaciones de París",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/extra-d9-pdf-3.json",
+      "opportunities": 2,
+      "approved": 0,
+      "preselected": 2,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d9-pdf-1",
+      "name": "Centro histórico de Reims",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/extra-d9-pdf-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d9-pdf-2",
+      "name": "Región de Champagne",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/extra-d9-pdf-2.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "ibis-nanterre",
+      "name": "Ibis Nanterre",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/ibis-nanterre.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "ibis-defense",
+      "name": "Ibis Paris La Défense Courbevoie",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/ibis-defense.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "bb-nanterre",
+      "name": "B&B Nanterre Rueil Malmaison",
+      "day": 9,
+      "document": "research/photo-spots/points/D09/bb-nanterre.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "d10-0",
+      "name": "Place de la Concorde",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/d10-0.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d10-1",
+      "name": "Opéra Garnier",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/d10-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d10-2",
+      "name": "Champs Élysées",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/d10-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d10-3",
+      "name": "Arc de Triomphe",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/d10-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d10-4",
+      "name": "Saint Germain des Prés",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/d10-4.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d10-5",
+      "name": "Grands Boulevards París",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/d10-5.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-1",
+      "name": "Torre Eiffel",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-2",
+      "name": "Trocadéro",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-3",
+      "name": "Champ de Mars",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-3.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-4",
+      "name": "Rue de l’Université",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-4.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-5",
+      "name": "Avenue de Camoëns",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-5.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-6",
+      "name": "Pont de Bir-Hakeim",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-6.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-10-0",
+      "name": "Bateaux Mouches París",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/opt-10-0.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-10-1",
+      "name": "Barrio Latino París",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/opt-10-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-pdf-1",
+      "name": "Río Sena",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-pdf-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-7",
+      "name": "Notre-Dame de París",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-7.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d10-proposal-8",
+      "name": "Louvre exterior",
+      "day": 10,
+      "document": "research/photo-spots/points/D10/extra-d10-proposal-8.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d11-0",
+      "name": "París",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/d11-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d11-1",
+      "name": "Palacio de Versalles",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/d11-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d11-2",
+      "name": "Jardines de Versalles",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/d11-2.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d11-3",
+      "name": "París",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/d11-3.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-11-0",
+      "name": "Montmartre París",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/opt-11-0.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "opt-11-1",
+      "name": "Sacré-Cœur París",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/opt-11-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d11-pdf-1",
+      "name": "Galería de los Espejos",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/extra-d11-pdf-1.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d11-pdf-2",
+      "name": "Capilla Real de Versalles",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/extra-d11-pdf-2.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d11-pdf-3",
+      "name": "Aposentos visitables",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/extra-d11-pdf-3.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "extra-d11-pdf-4",
+      "name": "Calles de Montmartre",
+      "day": 11,
+      "document": "research/photo-spots/points/D11/extra-d11-pdf-4.json",
+      "opportunities": 1,
+      "approved": 0,
+      "preselected": 1,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d12-0",
+      "name": "París",
+      "day": 12,
+      "document": "research/photo-spots/points/D12/d12-0.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "pending_individual_access_review"
+    },
+    {
+      "id": "d12-1",
+      "name": "Aeropuerto Charles de Gaulle",
+      "day": 12,
+      "document": "research/photo-spots/points/D12/d12-1.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "exclude_candidate_2E_hall_L"
+    },
+    {
+      "id": "d12-2",
+      "name": "Aeropuerto Ginebra",
+      "day": 12,
+      "document": "research/photo-spots/points/D12/d12-2.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "conditional_transit_no_exit_for_photo"
+    },
+    {
+      "id": "d12-3",
+      "name": "Heathrow",
+      "day": 12,
+      "document": "research/photo-spots/points/D12/d12-3.json",
+      "opportunities": 0,
+      "approved": 0,
+      "preselected": 0,
+      "rejected": 0,
+      "disposition": "conditional_T2_access"
+    }
+  ],
+  "discoveryRows": [
+    {
+      "id": "DISC-BAT-001",
+      "production": "Batman Begins",
+      "location": "Senate House tribunal",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-002",
+      "production": "The Dark Knight Rises",
+      "location": "Senate House baile",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-003",
+      "production": "The Dark Knight Rises",
+      "location": "Senate House rescate",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-004",
+      "production": "The Batman",
+      "location": "Lethaby Building",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-005",
+      "production": "The Batman Part II",
+      "location": "St Paul's Cathedral",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
+      "published": true,
+      "disposition": "conditional_access_or_evidence"
+    },
+    {
+      "id": "DISC-BAT-006",
+      "production": "The Batman Part II",
+      "location": "Bank Junction",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-006.json",
+      "published": true,
+      "disposition": "conditional_access_or_evidence"
+    },
+    {
+      "id": "DISC-BAT-007",
+      "production": "The Batman Part II",
+      "location": "Canary Wharf",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-007.json",
+      "published": true,
+      "disposition": "inactive_detour"
+    },
+    {
+      "id": "DISC-BAT-008",
+      "production": "Batman Begins",
+      "location": "CityPoint",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-009",
+      "production": "Batman Begins",
+      "location": "Farmiloe Building",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-010",
+      "production": "The Dark Knight Rises",
+      "location": "Palace Theatre atribución errónea",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-011",
+      "production": "Batman Begins",
+      "location": "Garrick Theatre",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-012",
+      "production": "The Batman",
+      "location": "Somerset House",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-013",
+      "production": "The Batman Part II",
+      "location": "Freemasons' Hall",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-013.json",
+      "published": true,
+      "disposition": "conditional_access_or_evidence"
+    },
+    {
+      "id": "DISC-BAT-014",
+      "production": "The Batman",
+      "location": "Two Temple Place residencia",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-015",
+      "production": "The Batman",
+      "location": "Kingsway Tram Tunnel",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-016",
+      "production": "Batman Begins",
+      "location": "Antigua fábrica Guinness",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-017",
+      "production": "The Dark Knight",
+      "location": "University of Westminster",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-018",
+      "production": "The Batman",
+      "location": "Two Temple Place conferencia",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-BAT-019",
+      "production": "The Batman Part II",
+      "location": "Central Hall Westminster",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
+      "published": true,
+      "disposition": "conditional_access_or_evidence"
+    },
+    {
+      "id": "DISC-007-001",
+      "production": "A View to a Kill",
+      "location": "Torre Eiffel",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-002",
+      "production": "A View to a Kill",
+      "location": "Pont Alexandre III",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-003",
+      "production": "GoldenEye",
+      "location": "Somerset House",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-004",
+      "production": "Tomorrow Never Dies",
+      "location": "Somerset House",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-005",
+      "production": "Tomorrow Never Dies",
+      "location": "Bank Junction",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-006",
+      "production": "Spectre",
+      "location": "Rules Restaurant",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-007",
+      "production": "Spectre",
+      "location": "Hildebrand Safe House",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-008",
+      "production": "No Time to Die",
+      "location": "Horse Guards Avenue",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-009",
+      "production": "Spectre",
+      "location": "Westminster Bridge",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-010",
+      "production": "A View to a Kill",
+      "location": "Pont d'Iéna",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-011",
+      "production": "Skyfall",
+      "location": "Cadogan Square",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-012",
+      "production": "Skyfall",
+      "location": "Whitehall Place",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-013",
+      "production": "Skyfall",
+      "location": "Trinity Square",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-014",
+      "production": "Spectre",
+      "location": "Admiralty Place",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-015",
+      "production": "GoldenEye",
+      "location": "The Langham",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-016",
+      "production": "The Living Daylights",
+      "location": "Malaysia House",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-017",
+      "production": "A View to a Kill",
+      "location": "Old War Office",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-018",
+      "production": "Octopussy",
+      "location": "Sotheby's",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-019",
+      "production": "On Her Majesty's Secret Service",
+      "location": "College of Arms",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-020",
+      "production": "A View to a Kill",
+      "location": "Pont des Invalides",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-021",
+      "production": "Quantum of Solace",
+      "location": "Barbican",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-022",
+      "production": "Quantum of Solace",
+      "location": "The Water Gardens",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-023",
+      "production": "The World Is Not Enough",
+      "location": "St Saviour's Dock",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-024",
+      "production": "Spectre",
+      "location": "1 Stanley Gardens",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-025",
+      "production": "No Time to Die",
+      "location": "The Mall",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-026",
+      "production": "Thunderball",
+      "location": "Avenue d'Eylau",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-027",
+      "production": "Diamonds Are Forever",
+      "location": "Magere Brug",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-028",
+      "production": "Diamonds Are Forever",
+      "location": "Reguliersgracht 36",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-029",
+      "production": "Spectre",
+      "location": "City Hall",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-007-030",
+      "production": "No Time to Die",
+      "location": "Buttersteep Forest",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-001",
+      "production": "Justice League",
+      "location": "Old Bailey",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-001.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-002",
+      "production": "Zack Snyder's Justice League",
+      "location": "Old Bailey",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-002.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-003",
+      "production": "Justice League",
+      "location": "British Museum Diana",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-003.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-004",
+      "production": "The Flash",
+      "location": "St Paul's tribunal",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-004.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-005",
+      "production": "Wonder Woman",
+      "location": "Trafalgar Square",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-005.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-006",
+      "production": "Wonder Woman",
+      "location": "Louvre",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-006.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-007",
+      "production": "Superman II",
+      "location": "Torre Eiffel",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-007.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-008",
+      "production": "The Flash",
+      "location": "Senate House",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-008.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-009",
+      "production": "The Flash",
+      "location": "Smithfield Street",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-009.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-010",
+      "production": "The Flash",
+      "location": "St Paul's George Clooney",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-010.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-011",
+      "production": "Wonder Woman",
+      "location": "Sicilian Avenue",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-011.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-012",
+      "production": "Wonder Woman",
+      "location": "Bloomsbury Square",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-012.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-013",
+      "production": "Wonder Woman 1984",
+      "location": "Torrington Square",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-013.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-014",
+      "production": "Wonder Woman",
+      "location": "British Museum galería asiria",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-014.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-015",
+      "production": "Superman IV",
+      "location": "Aldwych",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-016",
+      "production": "Aquaman and the Lost Kingdom",
+      "location": "Piccadilly",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-017",
+      "production": "Wonder Woman",
+      "location": "Stone Buildings",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-017.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-018",
+      "production": "Wonder Woman",
+      "location": "Old Square",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-018.json",
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-019",
+      "production": "Superman",
+      "location": "Estreno Empire",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-020",
+      "production": "The Flash",
+      "location": "Flight Club",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-021",
+      "production": "The Flash",
+      "location": "City Road",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-DC-022",
+      "production": "The Flash",
+      "location": "Goodenough College",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-001",
+      "production": "Spider-Man: Far From Home",
+      "location": "Tower Bridge",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-002",
+      "production": "Spider-Man: Far From Home",
+      "location": "Tower Bridge Wharf",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-003",
+      "production": "Avengers: Age of Ultron",
+      "location": "St Bartholomew-the-Great",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-004",
+      "production": "Captain America: The First Avenger",
+      "location": "Trafalgar Square",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-005",
+      "production": "Captain America: The First Avenger",
+      "location": "King Charles Street",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-006",
+      "production": "Doctor Strange",
+      "location": "Exeter College",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-007",
+      "production": "Doctor Strange",
+      "location": "National Liberal Club",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-008",
+      "production": "Doctor Strange",
+      "location": "CityPoint",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-009",
+      "production": "Thor: The Dark World",
+      "location": "Ironmonger Lane",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-010",
+      "production": "Loki S02E02",
+      "location": "Noël Coward Theatre",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-011",
+      "production": "Loki S02E02",
+      "location": "Brydges Place",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-012",
+      "production": "Loki S02E02",
+      "location": "Surrey Steps",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-013",
+      "production": "Loki S02E02",
+      "location": "Somerset House",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-014",
+      "production": "X-Men: First Class",
+      "location": "Somerset House",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-015",
+      "production": "Eternals",
+      "location": "Piccadilly Circus",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-016",
+      "production": "Secret Invasion S01E02",
+      "location": "Senate House",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-017",
+      "production": "Secret Invasion S01E03",
+      "location": "Trinity House",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-018",
+      "production": "Doctor Strange",
+      "location": "Great Scotland Yard",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-019",
+      "production": "X-Men: First Class",
+      "location": "Australia House",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-020",
+      "production": "X-Men: First Class",
+      "location": "Café de Paris",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-021",
+      "production": "Agents of SHIELD S01E01",
+      "location": "Notre-Dame",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-022",
+      "production": "Agents of SHIELD S01E01",
+      "location": "Avenue de l'Opéra",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-023",
+      "production": "Agents of SHIELD S01E01",
+      "location": "Le Relais Odéon",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-024",
+      "production": "Agents of SHIELD S01E01",
+      "location": "Avenue Kléber",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-MV-025",
+      "production": "Ant-Man and the Wasp: Quantumania",
+      "location": "Design Museum",
+      "document": null,
+      "published": false,
+      "disposition": "pending_individual_review"
+    },
+    {
+      "id": "DISC-NH-001",
+      "production": "Notting Hill",
+      "location": "280 Westbourne Park Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-002",
+      "production": "Notting Hill",
+      "location": "142 Portobello Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-003",
+      "production": "Notting Hill",
+      "location": "13 Blenheim Crescent",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-004",
+      "production": "Notting Hill",
+      "location": "Portobello Road Market",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-005",
+      "production": "Notting Hill",
+      "location": "Coronet Cinema",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-006",
+      "production": "Notting Hill",
+      "location": "The Ritz",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json",
+      "published": true,
+      "disposition": "conditional_access_or_evidence"
+    },
+    {
+      "id": "DISC-NH-007",
+      "production": "Notting Hill",
+      "location": "Empire Cinema",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
+      "published": true,
+      "disposition": "hold_location_conflict"
+    },
+    {
+      "id": "DISC-NH-008",
+      "production": "Notting Hill",
+      "location": "The Savoy",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json",
+      "published": true,
+      "disposition": "conditional_access_or_evidence"
+    },
+    {
+      "id": "DISC-NH-009",
+      "production": "Notting Hill",
+      "location": "Westbourne Park / Portobello Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-010",
+      "production": "Notting Hill",
+      "location": "201 Portobello Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-011",
+      "production": "Notting Hill",
+      "location": "91 Lansdowne Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-012",
+      "production": "Notting Hill",
+      "location": "Rosmead Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-013",
+      "production": "Notting Hill",
+      "location": "105 Golborne Road",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    },
+    {
+      "id": "DISC-NH-014",
+      "production": "Notting Hill",
+      "location": "Portobello Road cuatro estaciones",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json",
+      "published": true,
+      "disposition": "reserve_no_confirmed_stop"
+    }
+  ],
+  "explicitPhotoFindings": [
+    {
+      "id": "PS-D02-HIW-01",
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "PS-D02-HIW-02",
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "PS-D02-HIW-03",
+      "disposition": "inactive_hotel_branch_not_excluded_if_other_route"
+    },
+    {
+      "id": "PS-D05-GREEN-01",
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "id": "PS-D05-GREEN-02",
+      "disposition": "inactive_hotel_branch"
+    },
+    {
+      "point": "d12-1",
+      "title": "Selfie masculina con escultura del gato",
+      "disposition": "exclude_nonassigned_terminal_2E_L",
+      "basis": "candidate evidence 2E hall L; LX4605 2F; candidate not formal spot"
+    },
+    {
+      "point": "corendon",
+      "title": "Retrato con Boeing 747 artístico",
+      "disposition": "inactive_hotel_candidate"
+    },
+    {
+      "point": "dover",
+      "titles": [
+        "Selfie entre hermanos frente a acantilados blancos",
+        "Selfie con bebida caliente en cubierta"
+      ],
+      "disposition": "contingency_ferry_candidates"
+    },
+    {
+      "point": "d12-2",
+      "title": "Retrato masculino con equipaje y rótulo Genève Aéroport",
+      "disposition": "conditional_no_exit_transit"
+    },
+    {
+      "ids": [
+        "PS-D02-LHR-01",
+        "PS-D02-LHR-02",
+        "PS-D02-LHR-03",
+        "PS-D02-LHR-04"
+      ],
+      "disposition": "conditional_T2_trajectory_and_access"
+    }
+  ],
+  "limitations": [
+    "Reviewed all master inventory rows, 34 published cinema records, 19 Discovery consolidated dispositions; not all individual photo or Discovery dossiers read. Tool call limit prevented broad individual batch.",
+    "Photo master covers 150 locations and 256 opportunities including 18 previously rejected. New Paris hotel absent from historical photo inventory; no new research authorized.",
+    "Airport gate and terminal may change; no airport transfer solely for photo. Public access, hours and exact scene geography not newly verified.",
+    "Cine historical master not fully reconciled to all underlying legacy scene files; no claim of exhaustive scene count beyond 34 published records.",
+    "No automatic deletion; no changes to portal version or Discovery paused status."
+  ]
+}
