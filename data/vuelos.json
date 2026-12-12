@@ -184,7 +184,7 @@
     }
   ],
   "confirmedDate": "2026-12-11",
-  "moduleVersion": "V0.7.57",
+  "moduleVersion": "V0.7.58",
   "liveStatus": {
     "connected": false,
     "mode": "manual_external_lookup",
@@ -240,7 +240,9 @@
       "emergencyPhone": "+34649440697",
       "emergencyEmail": "onboard@specialtours.com",
       "emergencyOnly": true,
-      "notes": "Verificar la terminal efectiva al aterrizar. Tras completar los controles y recoger equipaje, buscar el punto de encuentro indicado. Si no localizas al personal o cambia el aeropuerto, contactar al operador. Ubicación exacta de la tienda en el plano aún no certificada."
+      "notes": "Heathrow confirma punto junto a WHSmith en zona pública de llegadas T2. Verificar terminal efectiva; Google Maps puede no resolver navegación interior. Si cambia la terminal, usar punto del voucher y contactar al operador si es necesario.",
+      "officialMeetingPointUrl": "https://www.heathrow.com/es/arrivals/meeting-points",
+      "googleDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=WHSmith+Heathrow+Terminal+2+Arrivals+London&travelmode=walking"
     }
   ]
 }

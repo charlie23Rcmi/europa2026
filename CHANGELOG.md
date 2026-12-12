@@ -130,3 +130,7 @@
 
 ## V0.7.57 — 2026-12-12 — Vuelos: punto de encuentro Heathrow
 - Voucher Special Tours emitido 30/11/2026 cotejado con AV120 (21/12, 14:35, LHR T2). Punto frente a WHSmith; contingencia T3 WHSmith, T4 Costa Coffee, T5 Meeting Point North. Asistencia 24 h solo urgencias y correo del operador, mapa oficial y nota de verificar terminal real. Bloque visible únicamente en vuelo de llegada inicial; no se aplica a LX354 del regreso. Sin publicar identificadores, pasajeros, voucher ni QR. No se altera itinerario, hoteles ni demás módulos. Base 51850888dae2f3a60d6304f0b55221e5f0c89be6. Validación visual y despliegue pendientes.
+
+
+## V0.7.58 — 2026-12-12 — Navegación punto de encuentro AV120
+- Añadido enlace Google Maps a WHSmith T2 llegadas con origen actual del dispositivo y modo a pie; destino por búsqueda textual, ruta interior no certificada. Contraste con https://www.heathrow.com/es/arrivals/meeting-points. Se conserva mapa oficial y contingencias del voucher. Solo Vuelos; despliegue pendiente de validación. Base ba9dd8d1597a0691a7af53cdd894bdfc004d44f2.
