@@ -146,3 +146,7 @@
 
 ## V0.7.61 — 2026-12-12 — Comparación de excursiones en Itinerario
 - Tabla de 10 excursiones opcionales, 4 incluidas expresamente en Clásico-Vi y 6 sin inclusión expresa, según PDF original pp. 3–6. Se incorpora antes de los días en Itinerario. No cambia horarios, reservas, selección de hoteles ni inventarios de cine/foto. Validación visual pendiente.
+
+
+## V0.7.62 — 2026-12-12 — Traslado de comparación de excursiones
+- Se retira la tabla PDF vs. Clásico-Vi de Itinerario y se traslada íntegra a Mi viaje confirmado, antes de los días. Se conservan los 10 registros, leyenda y fuente; sin cambios de cronograma ni otros módulos. Validación visual pendiente.
