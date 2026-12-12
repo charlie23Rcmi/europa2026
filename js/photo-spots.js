@@ -58,4 +58,4 @@ async function psPreviewRender(){
  }catch(err){if(active())status.textContent='No se pudo cargar la investigación: '+err.message}
  document.title='Photo Spots | Europa 2026';
 }
-window.addEventListener('hashchange',psPreviewRender);window.addEventListener('storage',e=>{if(e.key===routeKey&&location.hash==='#photo-spots')psPreviewRender()});psPreviewRender();
+window.addEventListener('hashchange',psPreviewRender);window.addEventListener('storage',e=>{if(e.key===routeKey&&location.hash==='#photo-spots')psPreviewRender()});

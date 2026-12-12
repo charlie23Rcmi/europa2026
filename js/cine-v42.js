@@ -31,5 +31,4 @@ async function renderOxford(){
  }
  for(const [day,group] of groups){const b=e('button',day===2?'Día 02 · Llegada':day===3?'Día 03 · Londres':'Día 04 · Oxford y Windsor',filters,'ox-btn');b.type='button';b.onclick=()=>{for(const [d,g] of groups)g.open=d===day;group.scrollIntoView({behavior:'smooth',block:'start'})}}document.title='Cine V4.2 | Europa 2026';
 }
-window.addEventListener('hashchange',renderOxford);renderOxford();
-})();
+window.addEventListener('hashchange',renderOxford);})();
