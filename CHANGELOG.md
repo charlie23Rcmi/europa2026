@@ -7,7 +7,7 @@
 - Actividades: 32 IDs estables con compatibilidad de índices anteriores; 14 vinculadas a excursiones.
 - Photo Spots y Cine: adaptadores visuales e integridad de fuentes, 34 escenas V4.2 conservadas; expedientes originales intactos.
 - Aeropuertos, Alertas y Presupuesto: catálogos operativos externalizados sin cambiar claves de estado.
-- QA: auditoría 06 aprobada en commit `21b134eb62303218a8202af5bd44c423137a7ad1`; última migración pendiente de nueva auditoría. Validación de servicios externos y aprobación de publicación pendientes.
+- QA: auditorías 06 y 07 aprobadas. Candidato técnico certificado en entorno aislado: `288bd6e418fcec4f9b2de8940514556c1f1be82d` (run 49037823726). 5 pruebas de integridad, 38 comprobaciones de navegación, 2 entradas directas, 2 persistencias locales y recuperación/reintento de catálogo; cero fallos. Validación de servicios externos y aprobación de publicación pendientes.
 - Detalle de lotes: `docs/estandarizacion-portal.md`.
 
 ## V0.7.54i — 2026-12-04
