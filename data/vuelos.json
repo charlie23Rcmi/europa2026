@@ -184,7 +184,7 @@
     }
   ],
   "confirmedDate": "2026-12-11",
-  "moduleVersion": "V0.7.56",
+  "moduleVersion": "V0.7.57",
   "liveStatus": {
     "connected": false,
     "mode": "manual_external_lookup",
@@ -222,5 +222,25 @@
         "1": "https://www.gva.ch/en/passengers/travel-preparation/general-information/infos-t1"
       }
     }
-  }
+  },
+  "arrivalMeetings": [
+    {
+      "flightId": 2,
+      "flightNumber": "AV120",
+      "airport": "LHR",
+      "date": "2026-12-21",
+      "provider": "Special Tours",
+      "source": "Voucher de información de punto de encuentro, emitido el 30/11/2026; cotejado con boleto",
+      "terminalPoints": {
+        "2": "Frente a WHSmith",
+        "3": "Frente a WHSmith",
+        "4": "Frente a Costa Coffee",
+        "5": "Meeting Point North"
+      },
+      "emergencyPhone": "+34649440697",
+      "emergencyEmail": "onboard@specialtours.com",
+      "emergencyOnly": true,
+      "notes": "Verificar la terminal efectiva al aterrizar. Tras completar los controles y recoger equipaje, buscar el punto de encuentro indicado. Si no localizas al personal o cambia el aeropuerto, contactar al operador. Ubicación exacta de la tienda en el plano aún no certificada."
+    }
+  ]
 }
