@@ -17,7 +17,7 @@ async function psPreviewRender(){
  function applyFilter(){for(const z of cards)z.card.hidden=filter.value==='all'?z.state==='rejected':z.state!==filter.value;for(const pn of pointNodes.values()){const n=cards.filter(z=>z.pn===pn&&!z.card.hidden).length;pn.el.hidden=!n;pn.title.textContent=pn.name+' · '+n+' fotografías'}for(const d of dayStats.values()){const n=cards.filter(z=>z.d===d&&!z.card.hidden).length;d.el.hidden=!n;d.title.textContent=d.label+' · '+n+' fotografías'}note.textContent='Decisiones locales: '+Object.keys(decisions).length+' · Exporta el JSON para registrarlas en GitHub.'}
  filter.onchange=applyFilter;
  const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
- const safeUrl=v=>{try{const u=new URL(v);if(u.protocol!=='https:')return null;u.hash='';return u.href}catch{return null}};
+ const safeUrl=window.europaVisual.httpsUrl;
  function link(parent,label,url){const v=safeUrl(url);if(!v)return;const a=e('a',label,parent);a.href=v;a.target='_blank';a.rel='noopener noreferrer'}
  function loadImage(url,cors=false,timeout=12000){return new Promise(resolve=>{const im=new Image();let done=false;const finish=ok=>{if(done)return;done=true;clearTimeout(t);im.onload=im.onerror=null;resolve(ok&&im.naturalWidth>0?im:null)};const t=setTimeout(()=>{finish(false);im.removeAttribute('src')},timeout);im.referrerPolicy='no-referrer';if(cors)im.crossOrigin='anonymous';im.onload=()=>finish(true);im.onerror=()=>finish(false);im.src=url})}
  function fingerprint(im){try{const cv=document.createElement('canvas');cv.width=24;cv.height=24;const cx=cv.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0,24,24);const a=cx.getImageData(0,0,24,24).data;let h1=2166136261,h2=0;for(let k=0;k<a.length;k+=4){const v=(a[k]>>3)*1024+(a[k+1]>>3)*32+(a[k+2]>>3);h1=Math.imul(h1^v,16777619);h2=(Math.imul(h2,31)+v)>>>0}return [Math.round(im.naturalWidth/im.naturalHeight*100),h1>>>0,h2].join(':')}catch{return null}}
@@ -33,7 +33,7 @@ async function psPreviewRender(){
  if(x.userApproval?.status!=='approved'){const actions=e('div',null,c,'ps-links');for(const [v,t] of [['approved','✓ Aprobar'],['rejected','× Rechazar'],['pending','Pendiente']]){const btn=e('button',t,actions);btn.type='button';btn.dataset.psDecision=v;btn.onclick=()=>{const next={...decisions,[x.id]:{id:x.id,inventoryId:p.inventoryId,day:p.day,document:p.document,directUrl:url,status:v,decidedAt:new Date().toISOString()}};try{localStorage.setItem(decisionKey,JSON.stringify(next));decisions=next;record.state=v;paint();applyFilter()}catch{note.textContent='No se pudo guardar la decisión en este navegador.'}}}}
  paint();
  e('p',x.description||'',c);if(x.photography?.instructions)e('p',x.photography.instructions,c);
- const loc=x.cameraLocation||{};const geo=Number.isFinite(loc.latitude)&&Number.isFinite(loc.longitude);
+ const loc=x.cameraLocation||{};const visual=window.europaVisual.photoSpot(p,x);const geo=visual.coordinates!==null;
  e('small',geo?'Coordenadas registradas · '+(loc.accuracy||'precisión pendiente'):loc.accuracy==='non_fixed'?'Posición no fija (desde el avión)':'Posición exacta de cámara pendiente',c);
  if(x.logistics?.photoMinutes!=null)e('small','Tiempo fotográfico estimado: '+x.logistics.photoMinutes+' min',c);
  if(x.logistics?.access)e('small','Acceso: '+x.logistics.access,c);
