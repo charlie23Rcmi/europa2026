@@ -42,7 +42,7 @@ const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paq
 try{
  for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
   context=await createContext(viewport);
-  const page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
+  const page=await context.newPage(),errors=[];page.on('pageerror',err=>{errors.push(err.message);console.error('PAGE ERROR',err.message)});
   await visit(page,'#dia-03','#app .leaflet-container',true);
   await visit(page,'#inicio','#app .opstile');
   for(const [hash,selector] of checks.slice(1))await visit(page,hash,selector);

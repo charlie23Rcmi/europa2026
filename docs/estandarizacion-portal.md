@@ -65,3 +65,6 @@ Se añade europaVisual v1 con adaptadores de Photo Spots y localización panorá
 
 ## Lote 8 — arranque controlado y pruebas de navegador
 Auditoría anterior: GitHub Actions run 49034925525, 4 pruebas aprobadas, 0 fallidas, sobre commit 7fad4c463d0042f0dc98c6c9a1e58e1a3f4f955d. Se retiran las llamadas de render inicial de los scripts clásicos; cada módulo conserva sus escuchas de navegación. Bootstrap bloquea temporalmente hashchange mientras registra módulos, libera el evento y ejecuta una navegación única antes de cargar el módulo Firebase, cuyo archivo permanece intacto. Se añade marca portalReady. Se preserva la URL inicial. Se agrega prueba Chromium aislada con servidor local, Leaflet local y bloqueo de servicios externos (incluido Firebase); comprueba navegación directa, navegación entre módulos y carga fallida de catálogo. No equivale a certificación de login, fotografías externas ni clima real. No fusionar a main hasta revisar resultados.
+
+### Corrección del entorno de auditoría
+Run 49035303127: auditoría estática aprobada; Chromium no llegó a ejecutar las pruebas porque ubuntu-latest resolvió a Ubuntu 26.04, incompatible con Playwright 1.56.1. Se fija ubuntu-24.04 exclusivamente para browser-audit y se mejora el registro de errores. No se relajan los criterios de prueba ni se cambia el código funcional.
