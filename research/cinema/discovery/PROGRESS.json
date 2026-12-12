@@ -12,8 +12,8 @@
     83,
     110
   ],
-  "next": "Resume Discovery: reevaluate approved Bond/DC dossiers under V3.0, then Batman and Marvel priorities. Reserved NH/BAT records reopen only on new evidence or itinerary change.",
-  "portalChanged": false,
+  "next": "No ejecutar nuevas investigaciones ni cambios de portal hasta autorización expresa del director.",
+  "portalChanged": true,
   "individualDrafts": 55,
   "batch002": {
     "gpsReferences": 5,
@@ -229,5 +229,21 @@
     "portalVersion": "V0.7.54y",
     "status": "candidate_preview_committed",
     "auditPath": "research/cinema/discovery/audits/024-notting-hill-photo-review.json"
+  },
+  "projectStatus": "paused_by_director",
+  "pausedAt": "2026-12-11",
+  "continuityPath": "research/cinema/discovery/CONTINUIDAD.md",
+  "resumeCandidate": "Resume Discovery: reevaluate approved Bond/DC dossiers under V3.0, then Batman and Marvel priorities. Reserved NH/BAT records reopen only on new evidence or itinerary change.",
+  "portalState": {
+    "globalVersion": "V0.7.54y",
+    "discoveryVersion": "V0.7.54y",
+    "originalCinemaVersion": "V0.7.54u",
+    "photoSpotsVersion": "V0.7.54m",
+    "lastPortalCommit": "08a7efeabb42fd510eb052cb52de337afd42281f",
+    "recordsPublishedForReview": 19,
+    "visualReviewUrls": 43,
+    "liveDeploymentVerified": false,
+    "browserVisualValidationPending": true,
+    "scope": "Changes made under separate coordinator authorization, not investigator autonomy."
   }
 }
