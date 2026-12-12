@@ -142,3 +142,7 @@
 
 ## V0.7.60 — 2026-12-12 — Mi viaje confirmado
 - Nuevo acceso independiente con resumen documental de 13 días, cronogramas estimados, servicios, puntos turísticos, cinco hoteles, seis vuelos, seguro y contactos. Datos en JSON, JS y CSS separados. No sustituye Itinerario ni selección dinámica de hoteles. Diferencia servicios enumerados, excursiones según paquete indicado por director y estimaciones. No publica pasajeros, identificadores, boletos ni fotografías privadas. Base a7c4048e7312b7678b39469a882b03869a729fa5. Validación visual pendiente.
+
+
+## V0.7.61 — 2026-12-12 — Comparación de excursiones en Itinerario
+- Tabla de 10 excursiones opcionales, 4 incluidas expresamente en Clásico-Vi y 6 sin inclusión expresa, según PDF original pp. 3–6. Se incorpora antes de los días en Itinerario. No cambia horarios, reservas, selección de hoteles ni inventarios de cine/foto. Validación visual pendiente.
