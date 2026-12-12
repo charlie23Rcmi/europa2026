@@ -100,5 +100,33 @@
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
     "note": "Librería inspiradora; no contabilizar como rodaje."
+  },
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-01",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": null,
+    "primaryB": {
+      "url": "https://tokyofox.net/wp-content/uploads/2014/08/img_5080.jpg?h=225&w=300",
+      "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Actual inspiration bookshop at 13 Blenheim Crescent, not filming location",
+      "author": "Tokyo Fox",
+      "license": null
+    },
+    "complementary": [],
+    "posterReference": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Original film poster reference, rights not certified",
+      "author": null,
+      "license": null
+    },
+    "matchingNote": "Homage only; A not applicable.",
+    "exactPairCertified": false,
+    "publication": "not authorized yet; external source URLs only"
   }
 }

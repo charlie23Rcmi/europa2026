@@ -94,5 +94,69 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending."
-  ]
+  ],
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-01",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.extstreet.com/stills/59434371094088260596132512.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Ritz exterior, published 00:23:18",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth025n.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Arlington Street exterior, alternate angle, matched to capture 25 not timestamped A",
+      "author": "SJ",
+      "license": null
+    },
+    "complementary": [
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth025.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Alternate cinematic shot at Ritz; not same timestamp",
+        "author": null,
+        "license": null
+      },
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth010.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Arcade scene, separate sequence",
+        "author": null,
+        "license": null
+      },
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth010n.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Arcade comparison, context only",
+        "author": "SJ",
+        "license": null
+      }
+    ],
+    "posterReference": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Original film poster reference, rights not certified",
+      "author": null,
+      "license": null
+    },
+    "matchingNote": "Do not present B as precise match to timestamped A.",
+    "exactPairCertified": false,
+    "publication": "not authorized yet; external source URLs only"
+  }
 }

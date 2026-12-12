@@ -198,5 +198,15 @@
     "scope": "regularized includes justified reserves and homage; not all research complete",
     "individualDossiersUpdated": 6,
     "remainingBaseline": 91
+  },
+  "nottingHillPhotoBatch01": {
+    "records": 7,
+    "primaryA": 6,
+    "primaryB": 7,
+    "complementary": 5,
+    "posterUnique": 1,
+    "approved": 0,
+    "exactPairsCertified": 0,
+    "next": "NH-008 through NH-014; then audit and integrate candidates for visual review"
   }
 }

@@ -94,5 +94,51 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending."
-  ]
+  ],
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-01",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.extstreet.com/stills/59434371094088260596248514.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Spike outside blue door, published 01:23:28",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://tokyofox.net/wp-content/uploads/2014/08/img_5081.jpg?h=225&w=300",
+      "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Blue doorway with male visitor; contextual not same framing",
+      "author": "Tokyo Fox",
+      "license": null
+    },
+    "complementary": [
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth004.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Opening sequence, different scene; context only",
+        "author": null,
+        "license": null
+      }
+    ],
+    "posterReference": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Original film poster reference, rights not certified",
+      "author": null,
+      "license": null
+    },
+    "matchingNote": "Rejected ReelStreets 004n as primary B: visual shows coffee shop rather than door.",
+    "exactPairCertified": false,
+    "publication": "not authorized yet; external source URLs only"
+  }
 }

@@ -94,5 +94,41 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending."
-  ]
+  ],
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-01",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.extstreet.com/stills/1917237777228653567617234.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Market opening, published 00:02:35",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2010-06-05_Portobello_Road_market.jpg/960px-2010-06-05_Portobello_Road_market.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2010-06-05_Portobello_Road_market.jpg",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Street-level market context, not same elevated camera position",
+      "author": "Mario Sánchez Prada",
+      "license": "CC BY-SA 2.0"
+    },
+    "complementary": [],
+    "posterReference": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Original film poster reference, rights not certified",
+      "author": null,
+      "license": null
+    },
+    "matchingNote": "B is contextual, not exact viewpoint.",
+    "exactPairCertified": false,
+    "publication": "not authorized yet; external source URLs only"
+  }
 }

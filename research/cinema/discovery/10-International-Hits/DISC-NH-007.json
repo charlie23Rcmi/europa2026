@@ -106,5 +106,41 @@
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
     "note": "ReelStreets atribuye escena a Odeon; LatLong y Cinemaholic a Empire/Cineworld. No usar GPS Empire como confirmado para la escena."
+  },
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-01",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth029.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Capture 29, premiere entrance",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth029n.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Source identifies Odeon entrance; visual comparison supports doorway but venue discrepancy remains",
+      "author": "SJ",
+      "license": null
+    },
+    "complementary": [],
+    "posterReference": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Original film poster reference, rights not certified",
+      "author": null,
+      "license": null
+    },
+    "matchingNote": "Odeon vs Empire conflict remains unresolved; do not change GPS or timestamp.",
+    "exactPairCertified": false,
+    "publication": "not authorized yet; external source URLs only"
   }
 }

@@ -109,5 +109,41 @@
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
     "note": "Interior Coronet; fuente también sitúa otra visita al minuto 48. Exterior no replica interior."
+  },
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-01",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth012.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Capture 12, interior sci-fi film screening",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://photos.cinematreasures.org/production/photos/101242/1401455790/large.JPG?1401455790=",
+      "source": "https://cinematreasures.org/theaters/1463/photos/101242",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Historical interior auditorium 2014, different angle",
+      "author": "Ken Roe",
+      "license": null
+    },
+    "complementary": [],
+    "posterReference": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Original film poster reference, rights not certified",
+      "author": null,
+      "license": null
+    },
+    "matchingNote": "Access and current auditorium configuration not certified.",
+    "exactPairCertified": false,
+    "publication": "not authorized yet; external source URLs only"
   }
 }
