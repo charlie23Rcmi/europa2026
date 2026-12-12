@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "moduleVersion": "V0.7.54w",
+  "date": "2026-12-11",
+  "scope": "Preliminary family review; not technical certification or visual approval",
+  "indexPath": "research/cinema/discovery/MASTER-INDEX.json",
+  "auditPath": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+  "groups": [
+    {
+      "title": "Batman",
+      "productions": [
+        "The Batman Part II"
+      ]
+    },
+    {
+      "title": "Éxitos internacionales",
+      "productions": [
+        "Notting Hill"
+      ]
+    }
+  ],
+  "records": [
+    "DISC-NH-001",
+    "DISC-NH-002",
+    "DISC-NH-003",
+    "DISC-NH-004",
+    "DISC-NH-005",
+    "DISC-NH-006",
+    "DISC-NH-007",
+    "DISC-NH-008",
+    "DISC-NH-009",
+    "DISC-NH-010",
+    "DISC-NH-011",
+    "DISC-NH-012",
+    "DISC-NH-013",
+    "DISC-NH-014",
+    "DISC-BAT-005",
+    "DISC-BAT-006",
+    "DISC-BAT-007",
+    "DISC-BAT-013",
+    "DISC-BAT-019"
+  ],
+  "approvedVideoUrls": [],
+  "approvedImageUrls": []
+}

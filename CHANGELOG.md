@@ -96,3 +96,9 @@
 - Autorización del director: añadir únicamente el acceso principal de Cine de Acción y una pantalla provisional para validar navegación; integración de expedientes diferida hasta aprobación visual del director.
 - Nuevo módulo `#cine-accion`, versión V0.7.54v; encabezado global sincronizado. Se conserva Cine y gaming V0.7.54u, Photo Spots V0.7.54m, investigaciones JSON, datos y demás módulos sin modificación funcional.
 - Punto de restauración: `1cb75dfb74c9a4308444b711f5818b5561dbacc7`. No se publican escenas ni multimedia de Discovery en esta fase. Validación visual y despliegue pendientes de comprobación.
+
+
+## V0.7.54w — 2026-12-11 — Cine de Acción (fase 2)
+- Autorización de continuidad del director: integrar preliminarmente las 19 referencias del lote 023 en el acceso Cine de Acción, conservando el módulo original V0.7.54u y Photo Spots V0.7.54m.
+- Arquitectura dinámica: `js/cine-discovery.js` consume `data/cine-discovery-publicacion.json`, el índice Discovery y expedientes individuales; la lista de publicación controla altas y las disposiciones consolidadas prevalecen sobre los estados anteriores de expedientes. Sin copiar datos de escenas al HTML. 4 prioritarias, 9 reservas con evidencia esencial, 5 reservas no resueltas y 1 homenaje. Reservas contraíbles y mapas en conflicto etiquetados como contexto. Sin multimedia no aprobada ni sustituciones.
+- Encabezado global y módulo nuevo V0.7.54w. Punto de restauración `c4893c028b1f0ae3c720adfc351d6728ddc209b8`. Render simulado de 19 IDs únicos con datos de prueba, no prueba de navegador ni despliegue real. No se alteran expedientes, decisiones históricas, itinerarios ni módulos existentes. Validación visual y técnica pendiente.
