@@ -1,0 +1,114 @@
+{
+  "version": "4.2",
+  "methodology": "V3.0",
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneId": "DISC-BAT-005",
+  "production": "The Batman Part II",
+  "year": 2028,
+  "releaseStatus": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+  "poster": {
+    "url": null,
+    "status": "not verified; avoid substituting first film poster"
+  },
+  "sceneDescription": "Rodaje exterior en St Paul's Churchyard, escalinatas y manifestación ficticia; edificio caracterizado como institución jurídica de Gotham. No se afirma montaje final ni personaje exacto en encuadre.",
+  "location": {
+    "address": "St Paul's Cathedral, London, United Kingdom",
+    "coordinates": [
+      51.5138,
+      -0.0985
+    ],
+    "precision": "published reference of building or sector, not camera",
+    "source": "https://gb.britishlistedbuildings.co.uk/101079157-cathedral-church-of-st-paul-castle-baynard-ward",
+    "mapsUrl": "https://www.google.com/maps?q=51.5138,-0.0985",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5138,-0.0985",
+      "verified": false
+    }
+  },
+  "distance": {
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "straightLineMeters": 41,
+    "walkingMeters": null,
+    "method": "haversine; approximate itinerary reference; no guaranteed stop",
+    "originStatus": "alternative"
+  },
+  "filmTimestamp": null,
+  "filmTimestampStatus": "not applicable before release",
+  "productionEvidence": {
+    "status": "corroborated",
+    "dates": [
+      "2026-09-12",
+      "2026-09-13"
+    ],
+    "dateType": "reported filming",
+    "sources": [
+      "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
+      "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
+      "https://www.shortlist.com/entertainment/new-batman-movie-spotted-filming-at-st-pauls-cathedral-and-fans-have-seen-a-big-story-spoiler",
+      "https://www.youtube.com/watch?v=jqoLuQXrE2M"
+    ],
+    "finalSceneVerified": false
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not applicable before release"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "access": {
+    "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
+    "hours": null,
+    "cost": null
+  },
+  "photoOpportunity": {
+    "instructions": "Retrato individual o hermanos desde zona peatonal frente a escalinatas occidentales, sin reproducir una escena aún inédita.",
+    "exactMatch": false
+  },
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=jqoLuQXrE2M",
+    "status": "published set footage listing; playback and offset not verified",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
+    "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
+    "https://www.shortlist.com/entertainment/new-batman-movie-spotted-filming-at-st-pauls-cathedral-and-fans-have-seen-a-big-story-spoiler",
+    "https://www.youtube.com/watch?v=jqoLuQXrE2M",
+    "https://gb.britishlistedbuildings.co.uk/101079157-cathedral-church-of-st-paul-castle-baynard-ward"
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/master.json",
+      "research/cinema/video/index.json",
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order04-audit-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order03-audit-handoff-v4.2.json"
+    ],
+    "result": "No title match for Part II in six reviewed files; other selections and individual historical dossiers not exhaustively checked."
+  },
+  "userApproval": {
+    "production": "pending",
+    "scene": "pending"
+  },
+  "autonomousPreselection": "candidate",
+  "technicalCertification": "pending",
+  "status": "research_complete_pending_consolidated_audit",
+  "limitations": [
+    "No final film frame or timestamp available before release.",
+    "Direct image retrieval and playback not certified; sources retained.",
+    "No future filming attendance guaranteed.",
+    "Consolidated duplicate audit pending."
+  ]
+}

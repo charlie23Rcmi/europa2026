@@ -1,0 +1,114 @@
+{
+  "version": "4.2",
+  "methodology": "V3.0",
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneId": "DISC-BAT-013",
+  "production": "The Batman Part II",
+  "year": 2028,
+  "releaseStatus": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+  "poster": {
+    "url": null,
+    "status": "not verified; avoid substituting first film poster"
+  },
+  "sceneDescription": "MovieWalks reporta cámaras en el edificio; ComicBookMovie y otras referencias contemporáneas reportan preparación. Escena interior y vinculación narrativa no verificadas.",
+  "location": {
+    "address": "Freemasons' Hall, London, United Kingdom",
+    "coordinates": [
+      51.5151,
+      -0.1211
+    ],
+    "precision": "published reference of building or sector, not camera",
+    "source": "https://gb.britishlistedbuildings.co.uk/101113218-freemasons-hall-holborn-and-covent-garden-ward/maps",
+    "mapsUrl": "https://www.google.com/maps?q=51.5151,-0.1211",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5151,-0.1211",
+      "verified": false
+    }
+  },
+  "distance": {
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "originSource": "research/inventory.json#opt-3-1",
+    "straightLineMeters": 399,
+    "walkingMeters": null,
+    "method": "haversine; approximate itinerary reference; no guaranteed stop",
+    "originStatus": "alternative"
+  },
+  "filmTimestamp": null,
+  "filmTimestampStatus": "not applicable before release",
+  "productionEvidence": {
+    "status": "reported filming, actual scene uncorroborated",
+    "dates": [
+      "2026-09-12",
+      "2026-09-13"
+    ],
+    "dateType": "reported/preparation",
+    "sources": [
+      "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
+      "https://comicbookmovie.com/batman/the-batman-2/update-the-batman-part-ii-set-photos-reveal-bruce-waynes-new-car---court-of-owls-now-confirmed-a229865",
+      "https://www.batmannews.de/news/the-batman-part-ii-drehtagebuch-5-12-bis-15-september-2026/",
+      "https://www.ugle.org.uk/freemasons-hall/hire-freemasons-hall/hire-venue-filming"
+    ],
+    "finalSceneVerified": false
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not applicable before release"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "access": {
+    "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
+    "hours": null,
+    "cost": null
+  },
+  "photoOpportunity": {
+    "instructions": "Retrato contextual exterior en Great Queen Street; interior sujeto a condiciones del recinto.",
+    "exactMatch": false
+  },
+  "videoEvidence": {
+    "url": null,
+    "status": "source articles include or reference set media; direct clip URL not independently verified",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
+    "https://comicbookmovie.com/batman/the-batman-2/update-the-batman-part-ii-set-photos-reveal-bruce-waynes-new-car---court-of-owls-now-confirmed-a229865",
+    "https://www.batmannews.de/news/the-batman-part-ii-drehtagebuch-5-12-bis-15-september-2026/",
+    "https://www.ugle.org.uk/freemasons-hall/hire-freemasons-hall/hire-venue-filming",
+    "https://gb.britishlistedbuildings.co.uk/101113218-freemasons-hall-holborn-and-covent-garden-ward/maps"
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/master.json",
+      "research/cinema/video/index.json",
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order04-audit-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order03-audit-handoff-v4.2.json"
+    ],
+    "result": "No title match for Part II in six reviewed files; other selections and individual historical dossiers not exhaustively checked."
+  },
+  "userApproval": {
+    "production": "pending",
+    "scene": "pending"
+  },
+  "autonomousPreselection": "pending_evidence",
+  "technicalCertification": "pending",
+  "status": "essential_evidence_pending",
+  "limitations": [
+    "No final film frame or timestamp available before release.",
+    "Direct image retrieval and playback not certified; sources retained.",
+    "No future filming attendance guaranteed.",
+    "Consolidated duplicate audit pending."
+  ]
+}

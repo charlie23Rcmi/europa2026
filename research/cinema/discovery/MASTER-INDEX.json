@@ -62,12 +62,12 @@
       "production": "The Batman Part II",
       "locationLabel": "St Paul's Cathedral",
       "userApproval": "pending",
-      "autonomousPreselection": "historical_proposal",
-      "disposition": "pending_regularization",
+      "autonomousPreselection": "candidate",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "research_complete_pending_consolidated_audit",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-005.json"
     },
     {
       "id": "DISC-BAT-006",
@@ -75,12 +75,12 @@
       "production": "The Batman Part II",
       "locationLabel": "Bank Junction",
       "userApproval": "pending",
-      "autonomousPreselection": "historical_proposal",
-      "disposition": "pending_regularization",
+      "autonomousPreselection": "candidate",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "research_complete_pending_consolidated_audit",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-006.json"
     },
     {
       "id": "DISC-BAT-007",
@@ -88,12 +88,12 @@
       "production": "The Batman Part II",
       "locationLabel": "Canary Wharf",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "autonomousPreselection": "reserve_no_detour",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "research_complete_reserve_pending_consolidated_audit",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-007.json"
     },
     {
       "id": "DISC-BAT-008",
@@ -166,12 +166,12 @@
       "production": "The Batman Part II",
       "locationLabel": "Freemasons' Hall",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "autonomousPreselection": "pending_evidence",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-013.json"
     },
     {
       "id": "DISC-BAT-014",
@@ -244,12 +244,12 @@
       "production": "The Batman Part II",
       "locationLabel": "Central Hall Westminster",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "autonomousPreselection": "pending_evidence",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-019.json"
     },
     {
       "id": "DISC-007-001",

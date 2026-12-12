@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Batman Part II iteration; consolidated audit to resolve remaining Notting Hill essentials.",
+  "next": "Iteration 3: consolidated audit of 19 dossiers; resolve remaining essentials, classify reserves and update closure counters.",
   "portalChanged": false,
-  "individualDrafts": 50,
+  "individualDrafts": 55,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -175,5 +175,15 @@
     "regularizedAdded": 0,
     "duplicateAudit": "partial",
     "next": "Complete remaining timestamps and geographical/itinerary exceptions; Batman Part II then consolidated audit."
+  },
+  "batch022": {
+    "production": "The Batman Part II",
+    "draftsAdded": 5,
+    "gpsReferences": 5,
+    "corroboratedDistrictOrLocation": 3,
+    "reportedOrScheduled": 2,
+    "reserve": 1,
+    "regularizedAdded": 0,
+    "duplicateAudit": "partial"
   }
 }

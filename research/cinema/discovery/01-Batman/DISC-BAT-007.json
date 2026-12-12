@@ -1,0 +1,118 @@
+{
+  "version": "4.2",
+  "methodology": "V3.0",
+  "day": 3,
+  "pointId": "opt-3-5",
+  "sceneId": "DISC-BAT-007",
+  "production": "The Batman Part II",
+  "year": 2028,
+  "releaseStatus": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+  "poster": {
+    "url": null,
+    "status": "not verified; avoid substituting first film poster"
+  },
+  "sceneDescription": "Rodajes en Canary Wharf con nieve artificial, vehículos de Gotham y secuencia de ambulancia ante hospital ficticio; identidad del paciente no confirmada. 10 Cabot Square es referencia histórica de sector, no fachada hospitalaria certificada.",
+  "location": {
+    "address": "Canary Wharf, London, United Kingdom",
+    "coordinates": [
+      51.504805,
+      -0.023854
+    ],
+    "precision": "published reference of building or sector, not camera",
+    "source": "https://www.ukpostcodecheck.com/address/2b18f90d/s-r-i-naam_10-cabot-square_london_e14-4qq",
+    "mapsUrl": "https://www.google.com/maps?q=51.504805,-0.023854",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.504805,-0.023854",
+      "verified": false
+    }
+  },
+  "distance": {
+    "origin": "Tower Bridge",
+    "originCoordinates": [
+      51.505,
+      -0.075
+    ],
+    "originSource": "research/inventory.json#opt-3-5",
+    "straightLineMeters": 3540,
+    "walkingMeters": null,
+    "method": "haversine; approximate itinerary reference; no guaranteed stop",
+    "originStatus": "alternative"
+  },
+  "filmTimestamp": null,
+  "filmTimestampStatus": "not applicable before release",
+  "productionEvidence": {
+    "status": "district corroborated; exact building weak community report",
+    "dates": [
+      "2026-11-29",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "dateType": "reported filming",
+    "sources": [
+      "https://www.standard.co.uk/news/london/the-batman-part-ii-gotham-general-hospital-canary-wharf-b1307993.html",
+      "https://batmannews.com/2026/11/30/batman-part-2-set-videos-canary-wharf-london-snow-gotham/",
+      "https://batmannews.com/2026/12/06/gotham-central-hospital-batman-part-2-set-videos/",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1498230",
+      "https://www.reddit.com/r/TheBatmanFilm/comments/1y8mtng/my_brother_in_law_is_at_canary_wharf_right_now/"
+    ],
+    "finalSceneVerified": false
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not applicable before release"
+  },
+  "contextFilmStills": [],
+  "realPhotos": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "access": {
+    "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
+    "hours": null,
+    "cost": null
+  },
+  "photoOpportunity": {
+    "instructions": "Reserva fuera del recorrido inmediato; no recomendar desplazamiento. Si se visita por otra razón, retrato contextual desde espacio permitido.",
+    "exactMatch": false
+  },
+  "videoEvidence": {
+    "url": null,
+    "status": "source articles include or reference set media; direct clip URL not independently verified",
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.standard.co.uk/news/london/the-batman-part-ii-gotham-general-hospital-canary-wharf-b1307993.html",
+    "https://batmannews.com/2026/11/30/batman-part-2-set-videos-canary-wharf-london-snow-gotham/",
+    "https://batmannews.com/2026/12/06/gotham-central-hospital-batman-part-2-set-videos/",
+    "https://historicengland.org.uk/listing/the-list/list-entry/1498230",
+    "https://www.reddit.com/r/TheBatmanFilm/comments/1y8mtng/my_brother_in_law_is_at_canary_wharf_right_now/",
+    "https://www.ukpostcodecheck.com/address/2b18f90d/s-r-i-naam_10-cabot-square_london_e14-4qq"
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/master.json",
+      "research/cinema/video/index.json",
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order04-audit-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order03-audit-handoff-v4.2.json"
+    ],
+    "result": "No title match for Part II in six reviewed files; other selections and individual historical dossiers not exhaustively checked."
+  },
+  "userApproval": {
+    "production": "pending",
+    "scene": "pending"
+  },
+  "autonomousPreselection": "reserve_no_detour",
+  "technicalCertification": "pending",
+  "status": "research_complete_reserve_pending_consolidated_audit",
+  "limitations": [
+    "No final film frame or timestamp available before release.",
+    "Direct image retrieval and playback not certified; sources retained.",
+    "No future filming attendance guaranteed.",
+    "Consolidated duplicate audit pending.",
+    "Historical pin [51.50532,-0.02296] differs from postcode pin; retain both, no camera certainty."
+  ]
+}
