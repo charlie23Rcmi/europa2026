@@ -1082,5 +1082,25 @@
     "10": [
       "https://www.bateaux-mouches.fr/en/cruise/information"
     ]
-  }
+  },
+  "dayOnePlan": [
+    [
+      "14:00",
+      "Salida AV35 Guatemala",
+      0,
+      "boleto"
+    ],
+    [
+      "18:20",
+      "Llegada Bogotá T1",
+      0,
+      "boleto"
+    ],
+    [
+      "23:25",
+      "Salida AV120 Bogotá T1",
+      0,
+      "boleto"
+    ]
+  ]
 }

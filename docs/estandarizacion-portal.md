@@ -50,3 +50,9 @@ Se trasladaron literalmente los 18 bloques JavaScript restantes y los 53 bloques
 - Los nombres de los hoteles de Londres usados por Rutas, Photo Spots y Cine histórico proceden del mismo catálogo de rutas.
 - Verificación de integridad: 13 perfiles resuelven a puntos válidos, cinco grupos y opciones coinciden con la lista permitida del código Firebase; no se modifican hotel-cloud.js, reglas ni producción. El registro documental de viaje confirmado se mantiene como evidencia independiente, no se sobreescribe con alternativas operativas.
 - Pendientes: revisión de otras fuentes duplicadas (itinerarios, vuelos, excursiones), datos restantes, pruebas de carga y regresión.
+
+## Lote 5 — itinerario, vuelos y excursiones
+- Comparados los 6 vuelos del documento confirmado y del catálogo operativo: todos los campos de la copia documental son idénticos. El documento usa flightNumbers para resolver la fuente data/vuelos.json, conservando su orden; no se cambian horarios.
+- Los cronogramas de los días 02–13 eran idénticos (173 filas idénticas). Se conservan en itinerario-detalle.json. El día 01, previamente exclusivo del documento, se guarda como dayOnePlan para no modificar los consumidores del mapa y de alertas. Se conserva el orden y cada campo en los 13 días; viaje-confirmado usa planRef.
+- La tabla de 10 excursiones deja de estar incrustada en JS. data/excursiones.json conserva las 4 inclusiones expresas, 6 sin inclusión expresa, notas y fuente; no se interpreta como compra ni se modifica el criterio del director. IDs estables nuevos para las filas; futuras relaciones con Actividades requieren cotejo.
+- Se verificó equivalencia completa de planes y vuelos en memoria. El snapshot documental previo sigue disponible en Git, commit 002b13b88cf28a423b9dea77a3e882a2f3ff56b5. No se cambia main ni Firebase. Pendiente prueba de navegador y revisión de fuentes adicionales.
