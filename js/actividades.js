@@ -1,5 +1,5 @@
 
-const experienceData=window.europaCatalogs["actividades"]["activities"];
+const experienceData=window.europaCatalogs.actividades.legacyRows;
 const experienceCountries=window.europaCatalogs["actividades"]["experienceCountries"];
 let experienceCountry=0,experienceFilter='all',experienceAdults=2,experienceMemory={};
 function experienceRead(){try{return JSON.parse(localStorage.getItem('europa2026.experiences.v1')||'{}')}catch{return experienceMemory}}
