@@ -67,10 +67,16 @@ try{
    const selection={'london-hotel':'pp-royal','brujas-hotel':'ibis-brugge','amsterdam-hotel':'ibis-schiphol','frankfurt-hotel':'novotel','paris-hotel':'novotel-paris-defense'};
    await page.evaluate(value=>localStorage.setItem('europa2026.routes.selection.v1',JSON.stringify(value)),selection);
    await page.goto(origin+'/#hoteles',{waitUntil:'domcontentloaded'});
+   await page.reload({waitUntil:'domcontentloaded'});
    await page.locator('html[data-portal-ready="true"]').waitFor({timeout:30000});
    await page.waitForFunction(()=>document.querySelectorAll('#app .hotel-quick-card').length===5);
    assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.routes.selection.v1'))),selection);
-   assert.equal(await page.locator('#app .hotel-country-content .hoteloption[data-selection="selected"]').count(),5);
+   assert.equal(await page.locator('#app > details.hotel-country > .hotel-country-content > .hoteloption[data-selection="selected"]').count(),5);
+   assert.equal(await page.locator('#app .hotel-quick-card .hoteloption[data-selection="selected"]').count(),5);
+   assert.equal(await page.locator('#app > details.hotel-country > .hotel-country-content > .hoteloption').count(),13);
+   const actualNames=await page.locator('#app > details.hotel-country > .hotel-country-content > .hoteloption[data-selection="selected"] h3').allTextContents();
+   const quickNames=await page.locator('#app .hotel-quick-card .hoteloption h3').allTextContents();
+   assert.deepEqual(quickNames,actualNames);
    console.log('PASS',viewport.width,'hotel cache persistence')
   });
   await page.waitForTimeout(500);
@@ -81,6 +87,10 @@ try{
  await page.route('**/data/actividades.json?*',route=>route.fulfill({status:503,body:'Unavailable'}));
  await page.goto(origin+'/#actividades');await page.getByText('No se pudo completar la carga de los datos del viaje.').waitFor();
  assert.equal(await page.getByRole('button',{name:'Reintentar'}).count(),1);
- console.log('PASS catalog failure recovery');
+ await page.unroute('**/data/actividades.json?*');
+ await page.getByRole('button',{name:'Reintentar'}).click();
+ await page.locator('html[data-portal-ready="true"]').waitFor({timeout:30000});
+ await page.locator('#app .experience-page').waitFor({state:'attached'});
+ console.log('PASS catalog failure recovery and retry');
  assert.deepEqual(failures,[],'Regression failures');
 }finally{if(context)await context.close();await browser.close();await new Promise(resolve=>server.close(resolve))}
