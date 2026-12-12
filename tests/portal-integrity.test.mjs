@@ -50,3 +50,10 @@ test('visual adapter keeps uncertainty and blocks unsafe links',()=>{
  assert.equal(api.panoramaQuery({name:'A'},3,{points:[{day:3,name:'B',query:'Oxford'}]},{3:{A:'B'}},{}),'Oxford');
  assert.equal(api.panoramaQuery({name:'A'},3,{points:[]},{},{3:{A:null}}),null)
 });
+
+test('operational alerts, budget and panorama catalogs',()=>{
+ const a=json('data/alertas.json'),b=json('data/presupuesto.json'),p=json('data/panoramica.json'),v=json('data/vuelos.json');
+ assert.equal(a.operationalAlerts.length,12);ids(a.operationalAlerts,'id');assert.equal(a.dayCountry.length,13);assert.equal(a.types.length,a.icons.length);
+ for(const item of a.operationalAlerts){if(item.flightRef){const f=v.flights.find(x=>x.number===item.flightRef.number);assert(f,item.id);assert(f[item.flightRef.event+'Date']);assert(f[item.flightRef.event+'Time'])}else assert(item.date||Number.isInteger(item.dayIndex),item.id)}
+ assert.equal(b.cats.length,11);assert.equal(b.curr.length,6);assert.equal(b.countries.length,9);assert.equal(p.dayNames.length,12)
+});

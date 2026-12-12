@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "cats": [
+    "Alimentación",
+    "Actividades",
+    "Transporte",
+    "Souvenirs y regalos",
+    "Compras personales",
+    "Gustos y experiencias",
+    "Conectividad",
+    "Propinas y servicios",
+    "Comisiones",
+    "Equipaje",
+    "Imprevistos"
+  ],
+  "curr": [
+    "USD",
+    "GTQ",
+    "GBP",
+    "EUR",
+    "CHF",
+    "COP"
+  ],
+  "countries": [
+    "Guatemala",
+    "Colombia",
+    "Reino Unido",
+    "Bélgica",
+    "Países Bajos",
+    "Alemania",
+    "Francia",
+    "Suiza",
+    "En tránsito"
+  ]
+}

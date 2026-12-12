@@ -1,5 +1,15 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.65-dev — 2026-12-12 — Rama de desarrollo, no publicada
+- Arquitectura: extracción de 22 bloques JS y 62 bloques CSS del HTML, catálogos JSON y arranque coordinado.
+- Hoteles, Alimentación, Panorámica, Rutas: referencias comunes y eliminación de galerías duplicadas; Firebase sin modificaciones.
+- Itinerario, Vuelos, Mi viaje confirmado: cronogramas y seis vuelos compartidos; 10 excursiones externalizadas.
+- Actividades: 32 IDs estables con compatibilidad de índices anteriores; 14 vinculadas a excursiones.
+- Photo Spots y Cine: adaptadores visuales e integridad de fuentes, 34 escenas V4.2 conservadas; expedientes originales intactos.
+- Aeropuertos, Alertas y Presupuesto: catálogos operativos externalizados sin cambiar claves de estado.
+- QA: auditoría 06 aprobada en commit `21b134eb62303218a8202af5bd44c423137a7ad1`; última migración pendiente de nueva auditoría. Validación de servicios externos y aprobación de publicación pendientes.
+- Detalle de lotes: `docs/estandarizacion-portal.md`.
+
 ## V0.7.54i — 2026-12-04
 - Módulo: Cine y gaming. Fotografías 04 (Royal Albert Hall) y 06 (Albert Memorial) sustituidas y aprobadas por el usuario.
 - Commits de fotografías: `59640eea27a016d5a7ad40dc4a416fa67b0e0872` y `406739783390b41869c2db83444ad20002fa423a`.

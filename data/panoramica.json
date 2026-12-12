@@ -171,5 +171,19 @@
       "Capilla real": "Palace of Versailles, France",
       "Aposentos reales": "Palace of Versailles, France"
     }
-  }
+  },
+  "dayNames": [
+    "",
+    "",
+    "🇬🇧 Llegada a Londres",
+    "🇬🇧 Londres panorámico",
+    "🇬🇧 Oxford y Windsor",
+    "🇬🇧 🇫🇷 🇧🇪 Londres – Brujas",
+    "🇧🇪 🇳🇱 Bruselas – Ámsterdam",
+    "🇳🇱 Ámsterdam",
+    "🇳🇱 🇩🇪 Colonia – Rin – Frankfurt",
+    "🇩🇪 🇫🇷 Frankfurt – Reims – París",
+    "🇫🇷 París panorámico",
+    "🇫🇷 Versalles y París"
+  ]
 }
