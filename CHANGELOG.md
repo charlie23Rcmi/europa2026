@@ -150,3 +150,7 @@
 
 ## V0.7.62 — 2026-12-12 — Traslado de comparación de excursiones
 - Se retira la tabla PDF vs. Clásico-Vi de Itinerario y se traslada íntegra a Mi viaje confirmado, antes de los días. Se conservan los 10 registros, leyenda y fuente; sin cambios de cronograma ni otros módulos. Validación visual pendiente.
+
+
+## V0.7.63 — 2026-12-12 — Consulta rápida de hoteles seleccionados
+- Nueva sección Nuestros hoteles encima de Administración de hoteles. Reutiliza fichas renderizadas de la selección local, mantiene alternativas originales, enlaces, servicios y contacto. Actualización mediante hotelRender tras seleccionar/anular y eventos de almacenamiento. Estancias pendientes muestran acceso a selección; no se impone selección por defecto. Sin cambios en rutas, datos hoteleros ni otros módulos. Validación visual pendiente.
