@@ -217,5 +217,17 @@
     "approved": 0,
     "exactPairsCertified": 0,
     "next": "Audit both batches, check direct URL duplicates and correspondence, integrate candidates for visual review"
+  },
+  "nottingHillPhotoBatch03": {
+    "records": 14,
+    "uniqueUrls": 43,
+    "sceneUrls": 42,
+    "posterUnique": 1,
+    "duplicatePosterReferencesCollapsed": 6,
+    "approved": 0,
+    "exactPairsCertified": 0,
+    "portalVersion": "V0.7.54y",
+    "status": "candidate_preview_committed",
+    "auditPath": "research/cinema/discovery/audits/024-notting-hill-photo-review.json"
   }
 }

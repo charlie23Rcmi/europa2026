@@ -107,3 +107,9 @@
 ## V0.7.54x — 2026-12-11 — Cine de Acción (diseño V1 aprobado)
 - Director aprueba maqueta visual y solicita mostrar el origen de cálculo de distancia en cada tarjeta. Catálogo de películas, filtros y tarjetas compactas, detalle técnico contraíble; origen visible con nombre, ID cuando coincide con inventario, estado de parada y distancia directa. Sin recalcular ni inventar orígenes; sin garantía de descenso. Sin cambios a expedientes JSON, aprobaciones ni módulos existentes.
 - Se mantiene control de publicación de 19 referencias, medios únicamente aprobados y lectura dinámica de JSON. CSS/JS independientes, encabezado global y acceso actualizado a V0.7.54x. Punto de restauración `1ee33356f2bab0d5d06386c31c375c4a25d56b19`. Despliegue y validación visual pendientes.
+
+
+## V0.7.54y — 2026-12-11 — Cine de Acción (Notting Hill visual)
+- Integración de referencias candidatas para revisión: 13 A, 14 B, 15 complementarias y un cartel único. Control exacto de URL: 42 imágenes de escenas distintas y un cartel repetido en siete expedientes, mostrado una vez en catálogo. No equivale a deduplicación de píxeles ni aprobación visual.
+- Lectura dinámica de photographicRecovery y lista de publicación por expediente; fuentes originales, carga diferida, enlace alternativo si falla vista previa, complementarias contraíbles. Sin alterar diseño compacto, orígenes, GPS, minutos, disposiciones, Cine y gaming ni Photo Spots. No se habilitan videos nuevos ni se alojan imágenes.
+- Punto de restauración `6530976394ddce91a13700b3226e2bc3d1e4bfd2`. Verificación documental; carga en navegador, derechos y despliegue pendientes.

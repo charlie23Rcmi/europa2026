@@ -48,3 +48,5 @@
 - 2026-12-11: NH-PHOTO-01: siete expedientes enriquecidos con 6 A, 7 B, 5 complementarias y un cartel compartido; imágenes abiertas visualmente, candidatas sin aprobación ni certificación exacta. No se alteran GPS, tiempos, disposiciones ni portal. Próximo lote NH-008–014.
 
 - 2026-12-11: NH-PHOTO-02: siete expedientes enriquecidos con 7 A, 7 B y 10 complementarias, abiertas visualmente; tatuaje inicial separado de montaje estacional; discrepancias de dirección y encuadre conservadas. Sin cambios de GPS, tiempos, estados ni portal.
+
+- 2026-12-11: NH-PHOTO-03: auditoría documental 14 expedientes, 43 URLs únicas, cartel deduplicado; publicación candidata V0.7.54y; sin certificación técnica o visual.

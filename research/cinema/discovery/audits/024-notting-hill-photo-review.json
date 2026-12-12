@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-11",
+  "scope": "documentary asset URL audit and candidate portal preview; no new visual retrieval, playback, rights or exact-pair certification",
+  "baseCommit": "6530976394ddce91a13700b3226e2bc3d1e4bfd2",
+  "records": 14,
+  "primaryA": 13,
+  "primaryB": 14,
+  "complementary": 15,
+  "posterUnique": 1,
+  "uniqueUrls": 43,
+  "duplicatePosterReferencesCollapsed": 6,
+  "duplicateSceneUrls": 0,
+  "approved": 0,
+  "exactPairsCertified": 0,
+  "sceneImageUrls": {
+    "DISC-NH-001": [
+      "https://www.extstreet.com/stills/59434371094088260596248514.jpg",
+      "https://tokyofox.net/wp-content/uploads/2014/08/img_5081.jpg?h=225&w=300",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth004.jpg"
+    ],
+    "DISC-NH-002": [
+      "https://www.extstreet.com/stills/1917237777228653567619036.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth022n.jpg",
+      "https://tokyofox.net/wp-content/uploads/2012/12/christmas-trip-2011-2012-124.jpg?h=225&w=300"
+    ],
+    "DISC-NH-003": [
+      "https://tokyofox.net/wp-content/uploads/2014/08/img_5080.jpg?h=225&w=300"
+    ],
+    "DISC-NH-004": [
+      "https://www.extstreet.com/stills/1917237777228653567617234.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2010-06-05_Portobello_Road_market.jpg/960px-2010-06-05_Portobello_Road_market.jpg"
+    ],
+    "DISC-NH-005": [
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth012.jpg",
+      "https://photos.cinematreasures.org/production/photos/101242/1401455790/large.JPG?1401455790="
+    ],
+    "DISC-NH-006": [
+      "https://www.extstreet.com/stills/59434371094088260596132512.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth025n.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth025.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth010.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth010n.jpg"
+    ],
+    "DISC-NH-007": [
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth029.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth029n.jpg"
+    ],
+    "DISC-NH-008": [
+      "https://www.extstreet.com/stills/59434371094088260596285212.jpg",
+      "https://tokyofox.net/wp-content/uploads/2014/08/img_2973.jpg?h=300&w=225",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth028.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth028n.jpg"
+    ],
+    "DISC-NH-009": [
+      "https://www.extstreet.com/stills/1917237777228653567622160.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth006n.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth006.jpg"
+    ],
+    "DISC-NH-010": [
+      "https://www.sceen-it.com/Service/sceenit/sceen/thumb/61965.jpg/w/600/h/340/crop/true/nos/Schermafbeelding%202021-03-03%20om%2021.10.42.png",
+      "https://tokyofox.net/wp-content/uploads/2012/12/christmas-trip-2011-2012-130.jpg?h=300&w=225"
+    ],
+    "DISC-NH-011": [
+      "https://www.extstreet.com/stills/59434371094088260596165899.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008n.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008.jpg"
+    ],
+    "DISC-NH-012": [
+      "https://www.extstreet.com/stills/59434371094088260596167010.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth009n.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth009.jpg"
+    ],
+    "DISC-NH-013": [
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth001.jpg",
+      "https://tokyofox.net/wp-content/uploads/2014/08/img_5290.jpg?h=225&w=300",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth001n.jpg"
+    ],
+    "DISC-NH-014": [
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth016.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth016n.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth017.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth17n.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth018.jpg",
+      "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth018n.jpg"
+    ]
+  },
+  "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/NottingHillRobertsGrant.jpg/250px-NottingHillRobertsGrant.jpg",
+  "limitations": [
+    "No independent image re-fetch performed in this integration pass; prior batch retrieval notes retained.",
+    "Distinct URLs may depict duplicate pixels; no pixel deduplication certified.",
+    "All scene assets remain candidates, source-hosted; browser load and reuse rights not certified.",
+    "NH-003 homage, NH-007 venue conflict, NH-013 address conflict preserved."
+  ]
+}
