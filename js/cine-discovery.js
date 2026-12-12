@@ -1,79 +1,32 @@
-/* Europa 2026 — Cine de Acción V0.7.54w */
-(function discoveryModule(env){
-const {doc,loc,fetcher,win}=env;let generation=0;
-const statusLabels={research_complete_candidate:"Oportunidad prioritaria",reserve_verified_research:"Reserva · evidencia esencial",reserve_unresolved_evidence:"Reserva · evidencia insuficiente",closed_homage_not_filming:"Homenaje · no es rodaje"};
-const order=Object.keys(statusLabels);
-function e(tag,text,parent,cls){const n=doc.createElement(tag);if(text!=null)n.textContent=String(text);if(cls)n.className=cls;if(parent)parent.append(n);return n}
-function link(p,label,url){if(!url)return;try{const u=new URL(url);if(u.protocol!=="https:")return;const a=e("a",label,p,"ox-btn");a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";return a}catch{}}
-const get=async path=>{const r=await fetcher(path,{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);return r.json()};
-const isDocPath=(p,id)=>typeof p==="string"&&/^research\/cinema\/discovery\/[A-Za-z0-9_-]+\/DISC-[A-Z0-9-]+\.json$/.test(p)&&p.endsWith("/"+id+".json");
-const isVideo=u=>/youtube\.com|youtu\.be|tiktok\.com|vimeo\.com|dailymotion\.com|clip\.cafe/i.test(u);
-const unique=a=>[...new Set(a.filter(x=>typeof x==="string"&&x))];
-function renderCard(parent,x,d,m){
- const panel=e("section",null,parent,"ci-panel ox-scene discovery-record");panel.dataset.sceneId=x.id;
- const h=e("div",null,panel,"ox-head");const poster=e("div",null,h,"ox-poster");e("span","🎬",poster);
- if(d.poster?.url&&m.approvedImageUrls.includes(d.poster.url))link(poster,"Cartel original",d.poster.url);
- const title=e("div",null,h);e("h2",x.locationLabel,title);e("small",d.production+" · "+(d.year||"Año pendiente")+" · "+x.id,title);
- e("small",statusLabels[x.disposition]+" · validación del director pendiente",title,x.disposition===order[0]?"ci-ok":"ci-note");
- e("p",d.sceneDescription,panel);
- if(x.consolidatedAudit?.note)e("p",x.consolidatedAudit.note,panel,"ci-note");
- const pair=e("div",null,panel,"ox-pair");
- function photo(p,asset,label){e("strong",label,p);if(asset?.url&&m.approvedImageUrls.includes(asset.url)){const frame=e("div",null,p,"ox-frame");const im=e("img",null,frame);im.alt=label;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();e("span","Vista previa no disponible",frame,"ox-fail")};im.src=asset.url;link(p,"Imagen original",asset.url)}else{e("p","Sin imagen aprobada disponible",p,"ci-note");}if(asset?.source&&!isVideo(asset.source))link(p,"Fuente registrada",asset.source);if(asset?.captureNumbers)e("small","Capturas de referencia: "+asset.captureNumbers,p)}
- photo(e("div",null,pair,"ci-photo"),d.primaryFilmStill,"A · Fotograma original");photo(e("div",null,pair,"ci-photo"),d.realPhotos?.[0],"B · Lugar real");
- const v=e("div",null,panel,"ox-video");e("h3","🎬 Referencias audiovisuales",v);
- if(d.videoEvidence?.url&&m.approvedVideoUrls.includes(d.videoEvidence.url))link(v,"▶ Ver video original",d.videoEvidence.url);else e("p",d.productionEvidence?"Material de rodaje pendiente de validación audiovisual.":"Sin video aprobado disponible; usa la referencia temporal.",v,"ci-note");
- const t=e("div",null,panel,"ox-time");e("strong","Minuto de película · referencia de búsqueda",t);
- const time=x.consolidatedAudit?.temporalReference??null;
- e("small",time?time+(time.startsWith("~")?" · aproximado":" · publicado, reproducción no comprobada"):d.productionEvidence?"No aplica: película inédita":"Pendiente de confirmar / no aplica",t);
- if(time&&d.filmTimestamp?.source&&!isVideo(d.filmTimestamp.source))link(t,"Fuente temporal",d.filmTimestamp.source);
- const geo=e("div",null,panel,"ox-loc");e("h3","📍 Cómo replicar",geo);
- e("small","Día "+String(d.day||3).padStart(2,"0")+" · oportunidad propuesta, no parada garantizada",geo);
- if(d.photoOpportunity?.instructions)e("p",d.photoOpportunity.instructions,geo);
- const conflict=x.disposition===order[2]||x.disposition===order[3];
- const coords=d.location?.coordinates;
- if(Array.isArray(coords)&&coords.length===2&&coords.every(Number.isFinite)){
- e("small","GPS "+(conflict?"provisional / no certificado":"del lugar, no de cámara")+": "+coords.join(", "),geo);
- link(geo,conflict?"Mapa de contexto (no punto confirmado)":"📍 Llegar a la locación",d.location.mapsUrl);
- link(geo,"Street View de referencia (sin verificar)",d.location.streetView?.url);
- if(d.location.source&&!isVideo(d.location.source))link(geo,"Fuente del GPS",d.location.source);
- }else e("p","Sin GPS confirmado",geo,"ci-note");
- if(Number.isFinite(d.distance?.straightLineMeters))e("small",d.distance.straightLineMeters.toLocaleString("es")+" m aprox. en línea recta desde "+d.distance.origin+" · no ruta a pie"+(conflict?" · referencia provisional":""),geo);
- if(Number.isFinite(d.distance?.historicalLancasterRoadReferenceMeters))e("small",d.distance.historicalLancasterRoadReferenceMeters.toLocaleString("es")+" m desde Lancaster Road · referencia histórica, no parada confirmada",geo);
- if(d.productionEvidence){const p=e("details",null,panel);e("summary","Evidencia de rodaje",p);e("p","Película inédita; no se garantiza que la secuencia aparezca en el montaje final ni que haya rodaje durante el viaje.",p);if(d.productionEvidence.dates?.length)e("small","Fechas documentadas (reportadas o programadas según estado): "+d.productionEvidence.dates.join(", "),p);}
- const sources=e("details",null,panel);e("summary","Fuentes y limitaciones",sources);
- for(const u of unique(d.sourceUrls||[]).filter(u=>!isVideo(u))){try{link(sources,new URL(u).hostname,u)}catch{}}
- e("p","Acceso y posición de cámara no certificados. Respeta las áreas públicas y las restricciones locales.",sources);
- e("p","Control documental preliminar; certificación técnica y visual pendientes.",sources);
+/* Europa 2026 — Cine de Acción V0.7.54x */
+(function module(env){
+const {doc,loc,fetcher,win}=env;let generation=0,current=null,filter="all";
+const states={research_complete_candidate:["priority","Prioritaria"],reserve_verified_research:["reserve","Reserva"],reserve_unresolved_evidence:["pending","Pendiente"],closed_homage_not_filming:["homage","Homenaje"]};
+const order=Object.keys(states);
+const e=(tag,t,p,c)=>{const n=doc.createElement(tag);if(t!=null)n.textContent=String(t);if(c)n.className=c;if(p)p.append(n);return n};
+const get=async p=>{const r=await fetcher(p,{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);return r.json()};
+const video=u=>/youtube\.com|youtu\.be|tiktok\.com|vimeo\.com|dailymotion\.com|clip\.cafe/i.test(u);
+function link(p,t,u){try{const z=new URL(u);if(z.protocol!=="https:")return;const a=e("a",t,p);a.href=z.href;a.target="_blank";a.rel="noopener noreferrer";return a}catch{}}
+const fmt=n=>Number.isFinite(n)?n>=1000?(n/1000).toLocaleString("es",{maximumFractionDigits:2})+" km":n+" m":"—";
+const valid=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite);
+const isDoc=(p,id)=>typeof p==="string"&&/^research\/cinema\/discovery\/[A-Za-z0-9_-]+\/DISC-[A-Z0-9-]+\.json$/.test(p)&&p.endsWith("/"+id+".json");
+function origin(d,inventory){const dist=d.distance||{};const pt=inventory.points.find(p=>p.id===d.pointId&&p.name===dist.origin)||inventory.points.find(p=>p.day===d.day&&p.name===dist.origin&&valid(p.coordinates)&&valid(dist.originCoordinates)&&p.coordinates.every((v,i)=>Math.abs(v-dist.originCoordinates[i])<0.000001));return {name:dist.origin||null,id:pt?.id||null,status:pt?.status==="alternativo"?"Punto alternativo · sujeto a visita":pt?.status==="propuesto"?"Punto propuesto · parada no garantizada":pt?.status==="confirmado"?"Punto confirmado en inventario":"Referencia de cálculo · parada no confirmada",coords:dist.originCoordinates,meters:dist.straightLineMeters};}
+function card(p,x,d,m,inv){
+const [state,label]=states[x.disposition],o=origin(d,inv),conflict=state==="pending"||state==="homage";const panel=e("article",null,p,"dx-point "+state);panel.dataset.sceneId=x.id;const main=e("div",null,panel,"dx-main"),h=e("div",null,main,"dx-head");e("div",d.productionEvidence?"🏙️":"🎬",h,"dx-icon");const names=e("div",null,h);e("div",x.locationLabel,names,"dx-name");e("div","Día "+String(d.day||3).padStart(2,"0")+" · 🇬🇧 Reino Unido · Londres",names,"dx-sub");const distance=e("div",fmt(o.meters),h,"dx-distance");e("small",Number.isFinite(o.meters)?"Distancia directa":"Sin distancia",distance);
+const from=e("div",null,main,"dx-origin");e("strong",o.name?"Desde: "+o.name:"Origen: sin punto asignado",from);e("small",o.name?(o.id?o.id+" · ":"")+o.status:"No calcular distancia ni asumir parada",from);
+const st=e("div",null,main,"dx-state");e("span",null,st,"dx-dot");e("span",label+" · "+(state==="homage"?"No es rodaje":state==="pending"?"Evidencia insuficiente":d.productionEvidence?"Rodaje documentado":"Referencia documentada"),st);
+const actions=e("div",null,main,"dx-actions");if(valid(d.location?.coordinates))link(actions,conflict?"Mapa de contexto":"📍 Maps",d.location.mapsUrl);const toggle=e("button","Ver escena ↓",actions);toggle.type="button";toggle.setAttribute("aria-expanded","false");
+const detail=e("div",null,panel,"dx-detail");detail.hidden=true;toggle.onclick=()=>{detail.hidden=!detail.hidden;toggle.textContent=detail.hidden?"Ver escena ↓":"Cerrar ↑";toggle.setAttribute("aria-expanded",String(!detail.hidden))};
+e("div","REFERENCIA CINEMATOGRÁFICA",detail,"dx-eye");e("p",d.sceneDescription,detail);if(x.consolidatedAudit?.note)e("p",x.consolidatedAudit.note,detail);
+e("h4","⏱ Minuto de la película",detail);const time=x.consolidatedAudit?.temporalReference;e("strong",time?time+(time.startsWith("~")?" · aproximado":" · publicado"):d.productionEvidence?"No aplica · película inédita":state==="homage"?"No aplica":"Pendiente",detail);if(time&&d.filmTimestamp?.source&&!video(d.filmTimestamp.source))link(detail,"Fuente temporal",d.filmTimestamp.source);
+const pair=e("div",null,detail,"dx-pair");for(const [title,asset,icon] of [["Fotograma",d.primaryFilmStill,"🎬"],["Lugar real",d.realPhotos?.[0],"📷"]]){const a=e("div",null,pair,"dx-placeholder");if(asset?.url&&m.approvedImageUrls.includes(asset.url)){const im=e("img",null,a);im.src=asset.url;im.alt=title;im.loading="lazy";im.referrerPolicy="no-referrer";link(a,"Imagen original",asset.url)}else{e("span",icon,a);e("div",title+" · Pendiente",a)}if(asset?.source&&!video(asset.source))link(a,"Fuente",asset.source);if(asset?.captureNumbers)e("small","Capturas "+asset.captureNumbers,a)}
+e("h4","📍 Ubicación y oportunidad",detail);if(d.photoOpportunity?.instructions)e("p",d.photoOpportunity.instructions,detail);if(d.location?.address)e("p",d.location.address,detail);if(valid(d.location?.coordinates))e("p","GPS "+(conflict?"provisional":"del lugar, no de cámara")+": "+d.location.coordinates.join(", "),detail);if(Number.isFinite(o.meters))e("p",fmt(o.meters)+" desde "+o.name+" · línea recta, no ruta a pie",detail);if(valid(o.coords))link(detail,"Mapa del punto de origen","https://www.google.com/maps?q="+o.coords.join(","));if(valid(d.location?.coordinates))link(detail,"Street View de referencia (sin verificar)",d.location.streetView?.url);if(Number.isFinite(d.distance?.historicalLancasterRoadReferenceMeters))e("p",fmt(d.distance.historicalLancasterRoadReferenceMeters)+" desde Lancaster Road · referencia histórica, no parada confirmada",detail);
+e("h4","🎬 Video",detail);if(d.videoEvidence?.url&&m.approvedVideoUrls.includes(d.videoEvidence.url))link(detail,"Ver video original",d.videoEvidence.url);else e("p","Sin video aprobado disponible",detail);
+const tech=e("details",null,detail);e("summary","Información técnica y fuentes",tech);e("p","ID: "+x.id+" · certificación técnica y aprobación visual pendientes.",tech);if(d.productionEvidence?.dates?.length)e("p","Fechas reportadas o programadas: "+d.productionEvidence.dates.join(", ")+". No garantiza rodaje durante el viaje.",tech);if(d.access?.public)e("p",d.access.public,tech);for(const u of [...new Set(d.sourceUrls||[])])if(typeof u==="string"&&!video(u)){try{const row=e("p",null,tech);link(row,new URL(u).hostname,u)}catch{}}if(d.location?.source&&!video(d.location.source))link(tech,"Fuente GPS",d.location.source);e("p","El punto del itinerario y las distancias son referencias de planificación; no garantizan descenso ni acceso.",tech);
 }
-async function render(){
- const gen=++generation;if(loc.hash!=="#cine-accion")return;const root=doc.getElementById("app");root.replaceChildren();
- const page=e("section",null,root,"ci-audit ox-cine");const back=e("a","← Inicio",page,"tripback");back.href="#inicio";
- const hero=e("section",null,page,"ci-panel");e("small","EUROPA 2026 · ALFRED CINE DISCOVERY · V0.7.54w",hero);e("h1","🎬 Cine de Acción",hero);e("p","Locaciones cinematográficas de nuestras películas favoritas.",hero);const status=e("p","Cargando investigaciones…",hero,"ci-note");status.setAttribute("role","status");
- doc.title="Cine de Acción | Europa 2026";const active=()=>gen===generation&&loc.hash==="#cine-accion";
- try{
- const m=await get("data/cine-discovery-publicacion.json");const idx=await get(m.indexPath);if(!active())return;
- const allowed=new Set(m.records);const seen=new Set();
- const selected=idx.records.filter(x=>allowed.has(x.id)&&order.includes(x.disposition)&&x.consolidatedAudit&&!seen.has(x.id)&&seen.add(x.id));
- const results=await Promise.all(selected.map(async x=>{try{if(!isDocPath(x.documentPath,x.id))throw Error("Ruta inválida");const d=await get(x.documentPath);if(d.sceneId!==x.id||d.production!==x.production)throw Error("ID no coincide");return{x,d}}catch{return{x,d:null}}}));
- if(!active())return;
- const good=results.filter(y=>y.d),missing=m.records.length-good.length;
- const counts=order.map(s=>good.filter(y=>y.x.disposition===s).length);
- status.textContent=good.length+" referencias · "+counts[0]+" prioritarias · "+(counts[1]+counts[2])+" reservas · "+counts[3]+" homenaje(s)"+(missing?" · "+missing+" no disponibles":"");
- e("small","Previsualización para revisión familiar. No equivale a certificación técnica ni aprobación individual.",hero);
- const nav=e("div",null,hero,"ox-actions");
- for(const [i,g] of m.groups.entries()){
- const items=good.filter(y=>g.productions.includes(y.x.production));if(!items.length)continue;
- const group=e("details",null,page,"ci-panel ox-day");group.open=i===0;e("summary",g.title+" · "+items.length+" referencias",group);
- const button=e("button",g.title,nav,"ox-btn");button.type="button";button.onclick=()=>{group.open=true;group.scrollIntoView({behavior:"smooth",block:"start"})};
- for(const production of g.productions){const records=items.filter(y=>y.x.production===production);if(!records.length)continue;
- const p=e("details",null,group,"ci-panel");p.open=true;e("summary",production+" · "+records.length,p);
- for(const state of order){const subset=records.filter(y=>y.x.disposition===state).sort((a,b)=>(a.d.distance?.straightLineMeters??Infinity)-(b.d.distance?.straightLineMeters??Infinity));if(!subset.length)continue;
- const section=e("details",null,p,"ci-panel");section.open=state===order[0];e("summary",statusLabels[state]+" ("+subset.length+")",section);
- for(const y of subset)renderCard(section,y.x,y.d,m);
- }}
- }
- if(missing)e("p","No se cargaron todas las referencias autorizadas. Vuelve a abrir el módulo para reintentar.",page,"ci-note");
- }catch(err){if(active())status.textContent="No fue posible cargar las investigaciones. Vuelve a abrir el módulo para reintentar."}
-}
-win.addEventListener("hashchange",render);return render();
-})({doc:document,loc:location,fetcher:fetch.bind(window),win:window});
+async function render(){const gen=++generation;if(loc.hash!=="#cine-accion")return;const root=doc.getElementById("app");root.replaceChildren();const page=e("section",null,root,"disc-x");const top=e("div",null,page,"dx-top");const back=e("a","← EUROPA 2026",top);back.href="#inicio";e("span","V0.7.54x",top);const hero=e("div",null,page,"dx-hero");e("div","SIDE MISSIONS · DISCOVERY",hero,"dx-eye");e("h1","🎬 Cine de Acción",hero);e("p","El cine, más cerca de nuestro viaje.",hero);const body=e("div",null,page,"dx-body");const status=e("p","Cargando investigaciones…",body);status.setAttribute("role","status");doc.title="Cine de Acción | Europa 2026";
+try{const m=await get("data/cine-discovery-publicacion.json");const [idx,inv]=await Promise.all([get(m.indexPath),get("research/inventory.json")]);const allowed=new Set(m.records),seen=new Set();const rows=idx.records.filter(x=>allowed.has(x.id)&&states[x.disposition]&&x.consolidatedAudit&&!seen.has(x.id)&&seen.add(x.id));const all=await Promise.all(rows.map(async x=>{try{if(!isDoc(x.documentPath,x.id))throw Error();const d=await get(x.documentPath);if(d.sceneId!==x.id||d.production!==x.production)throw Error();return{x,d}}catch{return null}}));if(gen!==generation||loc.hash!=="#cine-accion")return;const good=all.filter(Boolean);const films=m.groups.flatMap(g=>g.productions.map(name=>({name,group:g.title,items:good.filter(y=>y.x.production===name)}))).filter(f=>f.items.length);status.remove();e("div","NUESTRA COLECCIÓN",body,"dx-eye");const movies=e("div",null,body,"dx-movies");const sel=e("div",null,body,"dx-selection");const title=e("h2",null,sel);e("span","🇬🇧 Londres",sel,"dx-sub");const filters=e("div",null,body,"dx-filters");const points=e("div",null,body);const buttons=[],fbuttons=[];if(!films.some(f=>f.name===current))current=films[0]?.name;function draw(){const f=films.find(f=>f.name===current);title.textContent=f?.name||"Sin referencias";for(const [b,name] of buttons){b.classList.toggle("active",name===current);b.setAttribute("aria-pressed",String(name===current))}for(const [b,key] of fbuttons){b.classList.toggle("active",key===filter);b.setAttribute("aria-pressed",String(key===filter))}points.replaceChildren();const items=(f?.items||[]).filter(y=>filter==="all"||states[y.x.disposition][0]===filter).sort((a,b)=>order.indexOf(a.x.disposition)-order.indexOf(b.x.disposition)||(a.d.distance?.straightLineMeters??Infinity)-(b.d.distance?.straightLineMeters??Infinity));for(const y of items)card(points,y.x,y.d,m,inv);if(!items.length)e("p","No hay referencias en esta categoría.",points)}
+for(const f of films){const bat=f.group==="Batman",b=e("button",null,movies,"dx-movie"+(bat?" batman":""));b.type="button";e("span",f.items.length+" lugares",b,"dx-count");e("span",bat?"🦇":"🎞️",b,"dx-art");e("strong",f.name,b);e("small",bat?"Acción · Próximo estreno":f.group+" · "+(f.items[0]?.d.year||""),b);b.onclick=()=>{current=f.name;filter="all";draw()};buttons.push([b,f.name])}
+for(const [key,label] of [["all","Todos"],["priority","Prioritarios"],["reserve","Reservas"],["pending","Pendientes"],["homage","Homenajes"]]){const b=e("button",label,filters,"dx-filter");b.type="button";b.onclick=()=>{filter=key;draw()};fbuttons.push([b,key])}draw();if(good.length!==m.records.length)e("p",(m.records.length-good.length)+" referencias no disponibles. Reabre el módulo para reintentar.",body);e("div","ALFRED CINE DISCOVERY · "+good.length+" referencias · revisión familiar",page,"dx-footer");
+}catch(err){if(gen===generation&&loc.hash==="#cine-accion")status.textContent="No fue posible cargar las investigaciones. Vuelve a abrir el módulo."}}
+win.addEventListener("hashchange",render);return render();})({doc:document,loc:location,fetcher:fetch.bind(window),win:window});
