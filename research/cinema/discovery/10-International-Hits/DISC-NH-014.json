@@ -105,5 +105,69 @@
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
     "note": "Montaje estaciones confirmado; fotogramas 16–18, tiempo de película no confirmado. Solapamiento con NH-010 sólo en ubicación, no escena inicial."
+  },
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-02",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth016.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Winter sequence, Portobello at Elgin Crescent",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth016n.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Comparison street corner, different angle and season",
+      "author": "SJ",
+      "license": null
+    },
+    "complementary": [
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth017.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Transition toward spring outside tattoo shop",
+        "author": null,
+        "license": null
+      },
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth17n.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Saints Tattoo comparison; source expresses uncertainty over set",
+        "author": "SJ",
+        "license": null
+      },
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth018.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Summer sequence",
+        "author": null,
+        "license": null
+      },
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth018n.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Summer comparison; van obscures frontage",
+        "author": "SJ",
+        "license": null
+      }
+    ],
+    "matchingNote": "Three visual comparisons, not three independent scenes or certified exact pairs. No timestamp established. Capture 17 belongs here, not opening tattoo.",
+    "exactPairCertified": false,
+    "publication": "pending coordinator audit and visual review; external source URLs only"
   }
 }

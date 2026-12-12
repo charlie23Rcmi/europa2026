@@ -94,5 +94,42 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending."
-  ]
+  ],
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-02",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.extstreet.com/stills/59434371094088260596165899.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Outside friends house, published 00:45:18",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008n.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Matching house frontage, alternate shot comparison",
+      "author": "SJ",
+      "license": null
+    },
+    "complementary": [
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "William and Anna by same balustrade",
+        "author": null,
+        "license": null
+      }
+    ],
+    "matchingNote": "Same frontage visible, exact pose/camera unverified.",
+    "exactPairCertified": false,
+    "publication": "pending coordinator audit and visual review; external source URLs only"
+  }
 }

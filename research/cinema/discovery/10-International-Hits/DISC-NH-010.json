@@ -109,5 +109,32 @@
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
     "note": "201 Portobello, escena inicial del tatuaje; montaje estacional separado, captura 17 no prueba de encuadre exacto."
+  },
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-02",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/61965.jpg/w/600/h/340/crop/true/nos/Schermafbeelding%202021-03-03%20om%2021.10.42.png",
+      "source": "https://www.sceen-it.com/sceen/984/Notting-Hill/Tattoo-shop-Portobello-Road",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Opening tattoo scene; man examines tattoo outside number 201",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://tokyofox.net/wp-content/uploads/2012/12/christmas-trip-2011-2012-130.jpg?h=300&w=225",
+      "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "201 Portobello facade with Saints Tattoo sign",
+      "author": "Tokyo Fox",
+      "license": null
+    },
+    "complementary": [],
+    "matchingNote": "Opening scene is separate from seasonal montage capture 17. Do not reuse latter as primary A.",
+    "exactPairCertified": false,
+    "publication": "pending coordinator audit and visual review; external source URLs only"
   }
 }

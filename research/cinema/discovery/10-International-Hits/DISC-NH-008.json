@@ -94,5 +94,51 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending."
-  ]
+  ],
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-02",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.extstreet.com/stills/59434371094088260596285212.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Savoy sign, published 01:52:42",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://tokyofox.net/wp-content/uploads/2014/08/img_2973.jpg?h=300&w=225",
+      "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Savoy Court exterior, contextual wide angle",
+      "author": "Tokyo Fox",
+      "license": null
+    },
+    "complementary": [
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth028.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "William exiting taxi, separate shot",
+        "author": null,
+        "license": null
+      },
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth028n.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "Savoy Court fountain and theatre frontage, comparison to capture 28",
+        "author": "SJ",
+        "license": null
+      }
+    ],
+    "matchingNote": "Primary A/B share location, not exact viewpoint. Alternate pair captures arrival sequence.",
+    "exactPairCertified": false,
+    "publication": "pending coordinator audit and visual review; external source URLs only"
+  }
 }

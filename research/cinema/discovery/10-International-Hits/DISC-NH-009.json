@@ -94,5 +94,42 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending."
-  ]
+  ],
+  "photographicRecovery": {
+    "date": "2026-12-11",
+    "batch": "NH-PHOTO-02",
+    "status": "candidate_images_retrieved_pending_visual_approval",
+    "primaryA": {
+      "url": "https://www.extstreet.com/stills/1917237777228653567622160.jpg",
+      "source": "https://www.extstreet.com/Notting_Hill.html",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Collision sequence, published 00:11:32",
+      "author": null,
+      "license": null
+    },
+    "primaryB": {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth006n.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Street comparison to capture 6, before collision",
+      "author": "SJ",
+      "license": null
+    },
+    "complementary": [
+      {
+        "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth006.jpg",
+        "source": "https://www.reelstreets.com/films/notting-hill/",
+        "status": "candidate_pending_director_approval",
+        "retrieval": "image pixels returned and inspected 2026-12-11",
+        "note": "William carrying drink before collision",
+        "author": null,
+        "license": null
+      }
+    ],
+    "matchingNote": "B depicts nearby frontage before collision; not certified exact impact viewpoint.",
+    "exactPairCertified": false,
+    "publication": "pending coordinator audit and visual review; external source URLs only"
+  }
 }

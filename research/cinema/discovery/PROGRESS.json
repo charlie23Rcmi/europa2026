@@ -208,5 +208,14 @@
     "approved": 0,
     "exactPairsCertified": 0,
     "next": "NH-008 through NH-014; then audit and integrate candidates for visual review"
+  },
+  "nottingHillPhotoBatch02": {
+    "records": 7,
+    "primaryA": 7,
+    "primaryB": 7,
+    "complementary": 10,
+    "approved": 0,
+    "exactPairsCertified": 0,
+    "next": "Audit both batches, check direct URL duplicates and correspondence, integrate candidates for visual review"
   }
 }

@@ -46,3 +46,5 @@
 - 2026-12-11: lote 023 auditoría consolidada NH/BAT II: 19 regularizados por disposición (4 candidatos, 9 reservas con investigación esencial, 5 reservas con evidencia pendiente, 1 homenaje); tiempos aproximados añadidos Coronet/tatuaje/restaurante, conflicto cine final conservado. Auditoría por título de archivos compartidos, no certificación exhaustiva ni multimedia; sin cambios fuera de Discovery.
 
 - 2026-12-11: NH-PHOTO-01: siete expedientes enriquecidos con 6 A, 7 B, 5 complementarias y un cartel compartido; imágenes abiertas visualmente, candidatas sin aprobación ni certificación exacta. No se alteran GPS, tiempos, disposiciones ni portal. Próximo lote NH-008–014.
+
+- 2026-12-11: NH-PHOTO-02: siete expedientes enriquecidos con 7 A, 7 B y 10 complementarias, abiertas visualmente; tatuaje inicial separado de montaje estacional; discrepancias de dirección y encuadre conservadas. Sin cambios de GPS, tiempos, estados ni portal.
