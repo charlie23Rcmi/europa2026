@@ -52,7 +52,8 @@
       "documentStatus": "confirmado",
       "fareClass": "L",
       "operatingAirline": "Avianca",
-      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo",
+      "googleStatusUrl": "https://www.google.com/search?q=AV35%20GUA%20BOG%202026-12-20"
     },
     {
       "id": 2,
@@ -76,7 +77,8 @@
       "documentStatus": "confirmado",
       "fareClass": "L",
       "operatingAirline": "Avianca",
-      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo",
+      "googleStatusUrl": "https://www.google.com/search?q=AV120%20BOG%20LHR%202026-12-20"
     },
     {
       "id": 3,
@@ -101,7 +103,8 @@
       "fareClass": "L",
       "operatingAirline": "Air France",
       "statusUrl": "https://www.swiss.com/us/en/fly/flight-information/arrival-departure",
-      "operatingStatusUrl": "https://cuba.airfrance.com/flight-status"
+      "operatingStatusUrl": "https://cuba.airfrance.com/flight-status",
+      "googleStatusUrl": "https://www.google.com/search?q=LX4605%20CDG%20GVA%202026-12-31"
     },
     {
       "id": 4,
@@ -126,7 +129,8 @@
       "fareClass": "L",
       "operatingAirline": "SWISS",
       "statusUrl": "https://www.swiss.com/us/en/fly/flight-information/arrival-departure",
-      "connectionStatus": "Conexión entre reservas distintas: verificar equipaje, tránsito y check-in."
+      "connectionStatus": "Conexión entre reservas distintas: verificar equipaje, tránsito y check-in.",
+      "googleStatusUrl": "https://www.google.com/search?q=LX354%20GVA%20LHR%202026-12-31"
     },
     {
       "id": 5,
@@ -150,7 +154,8 @@
       "documentStatus": "confirmado",
       "fareClass": "P",
       "operatingAirline": "Avianca",
-      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo",
+      "googleStatusUrl": "https://www.google.com/search?q=AV121%20LHR%20BOG%202026-12-31"
     },
     {
       "id": 6,
@@ -174,13 +179,48 @@
       "documentStatus": "confirmado",
       "fareClass": "P",
       "operatingAirline": "Avianca",
-      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo"
+      "statusUrl": "https://informacionvuelo.avianca.com/es/estado-de-vuelo",
+      "googleStatusUrl": "https://www.google.com/search?q=AV34%20BOG%20GUA%202027-01-01"
     }
   ],
   "confirmedDate": "2026-12-11",
-  "moduleVersion": "V0.7.54z",
+  "moduleVersion": "V0.7.55",
   "liveStatus": {
     "connected": false,
-    "mode": "official_external_links"
+    "mode": "manual_external_lookup",
+    "automaticIntegration": "deferred_by_director",
+    "requiresAccount": false
+  },
+  "airportLookup": {
+    "GUA": {
+      "departure": "https://guatemala.gob.gt/dgac-pone-a-disposicion-de-la-poblacion-estado-de-los-vuelos-en-el-aeropuerto-internacional-la-aurora/",
+      "arrival": "https://guatemala.gob.gt/dgac-pone-a-disposicion-de-la-poblacion-estado-de-los-vuelos-en-el-aeropuerto-internacional-la-aurora/"
+    },
+    "BOG": {
+      "departure": "https://eldorado.aero/vuelos/salidas",
+      "arrival": "https://eldorado.aero/vuelos/llegadas/"
+    },
+    "LHR": {
+      "departure": "https://www.heathrow.com/departures",
+      "arrival": "https://www.heathrow.com/arrivals",
+      "maps": "https://www.heathrow.com/es/at-the-airport/airport-maps",
+      "terminalMaps": {
+        "2": "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-2-guide"
+      }
+    },
+    "CDG": {
+      "departure": "https://www.parisaeroport.fr/fr/passagers/cdg",
+      "arrival": "https://www.parisaeroport.fr/fr/passagers/cdg",
+      "terminalMaps": {
+        "2F": "https://www.parisaeroport.fr/planpoi/plan.html?level=2&terminal=2F"
+      }
+    },
+    "GVA": {
+      "departure": "https://www.gva.ch/en/passengers/flights-and-destinations",
+      "arrival": "https://www.gva.ch/en/passengers/flights-and-destinations",
+      "terminalMaps": {
+        "1": "https://www.gva.ch/en/passengers/travel-preparation/general-information/infos-t1"
+      }
+    }
   }
 }
