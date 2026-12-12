@@ -1,5 +1,9 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.66-dev2 — 2026-12-12 — Opción 01, menú fotográfico
+- Inicio: portada Nuestro viaje, tarjetas fotográficas y barra inferior fija con cinco accesos funcionales; fuentes en JSON, carga segura y fondo de respaldo.
+- QA: controles de barra fija, calendario, carrusel, navegación y desbordamiento. Pendiente ejecución y revisión de imágenes reales. No publicado.
+
 ## V0.7.66-dev — 2026-12-12 — Rediseño en rama independiente, no publicado
 - Sistema visual v1: tokens de color, contraste, radios, tipografía y foco; estilos acotados al menú para proteger los módulos existentes.
 - Inicio: portada, resumen dinámico, calendario de 13 días, 17 accesos agrupados en cuatro categorías. Catálogo de menú separado; sin modificar los destinos originales.

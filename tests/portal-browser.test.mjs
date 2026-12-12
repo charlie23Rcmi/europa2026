@@ -40,6 +40,11 @@ async function visit(page,hash,selector,initial=false){
   assert.equal(await page.locator('#app .eu-menu-tile').count(),17);
   assert.equal(await page.locator('#app .eu-day-chip').count(),13);
   assert.equal(await page.locator('#app .eu-menu-section').count(),4);
+  assert.equal(await page.locator('#eu-bottom-nav a').count(),5);
+  assert.equal(await page.locator('#eu-bottom-nav a[aria-current="page"]').getAttribute('href'),'#inicio');
+  const dock=page.locator('#eu-bottom-nav');const before=await dock.boundingBox();await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));const after=await dock.boundingBox();assert(Math.abs(before.y-after.y)<2,'Dock moved while scrolling');assert(after.y+after.height<=page.viewportSize().height+1,'Dock outside viewport');await page.evaluate(()=>scrollTo(0,0));
+  await page.locator('.eu-hero-dot').nth(1).click();assert.equal(await page.locator('.eu-hero-dot').nth(1).getAttribute('aria-pressed'),'true');
+  await page.locator('.eu-day-toggle').click();assert.equal(await page.locator('#eu-days').getAttribute('open'),'');
   const links=await page.locator('#app .eu-menu-tile').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
   assert.equal(new Set(links).size,17);
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Home horizontal overflow');
@@ -70,6 +75,7 @@ try{
   const page=await context.newPage(),errors=[];page.on('pageerror',err=>{errors.push(err.message);console.error('PAGE ERROR',err.message)});
   await check(viewport.width+' direct #dia-03',page,()=>visit(page,'#dia-03','#app .leaflet-container',true));
   for(const [hash,selector] of checks)await check(viewport.width+' '+hash,page,()=>visit(page,hash,selector));
+  await check(viewport.width+' dock navigation',page,async()=>{await page.locator('#eu-bottom-nav a[href="#inicio"]').click();await page.locator('.eu-home').waitFor();await page.locator('#eu-bottom-nav a[href="#itinerario"]').click();await page.locator('#app a[href="#dia-01"]').waitFor();assert.equal(await page.locator('#eu-bottom-nav a[aria-current="page"]').getAttribute('href'),'#itinerario');console.log('PASS dock navigation')});
   await check(viewport.width+' hotel cache persistence',page,async()=>{
    // Synthetic selections in the isolated browser only. Firebase requests remain blocked.
    const selection={'london-hotel':'pp-royal','brujas-hotel':'ibis-brugge','amsterdam-hotel':'ibis-schiphol','frankfurt-hotel':'novotel','paris-hotel':'novotel-paris-defense'};

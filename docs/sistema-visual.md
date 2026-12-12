@@ -19,3 +19,6 @@ Photo Spots: imagen protagonista, lugar, instrucciones breves y mapa, detalle de
 
 ## Criterios QA
 Mantener todas las pruebas de regresión existentes. Nuevo control de 17 destinos únicos, cuatro grupos, 13 enlaces de días y ausencia de desbordamiento horizontal del documento en 390/1280px. Validación visual y servicios externos pendientes. La rama de estandarización permanece intacta.
+
+## Revisión 02 — Opción 01 aprobada por Charlie
+Se sustituye el menú administrativo por portada fotográfica, cuatro categorías con tarjetas visuales y navegación inferior fija de cinco accesos. Catálogo menu.json conserva 17 módulos, 13 días desde itinerario, seis vuelos desde vuelos. Portada con cuatro referencias a destinos reales; los recursos Wikipedia se resuelven en ejecución, no son fotos verificadas ni se garantiza su composición al atardecer. Cine utiliza referencias de locaciones reales previamente documentadas. Los recursos no disponibles desaparecen sin mostrar icono roto; el fondo y texto conservan acceso. La barra es el único componente de interfaz transversal; no se rediseñan las demás secciones. Se conserva Firebase intacto. QA debe verificar ausencia de desbordamiento (fallo de auditoría 09), barra fija, navegación, calendario y carrusel. No hay URL QA pública todavía; no se cambia configuración Pages ni servicios de producción.

@@ -65,3 +65,5 @@ test('visual menu catalog covers all existing destinations and calendar',()=>{
  assert.deepEqual(m.groups.flatMap(g=>g.items).sort(),[...expected].sort());
  assert.equal(days.length,13);assert.equal(days[0].date,'2026-12-20');assert.equal(days.at(-1).date,'2027-01-01');
 });
+
+test('photo menu media and fixed navigation contracts',()=>{const m=json('data/menu.json');assert.equal(m.bottomNavigation.length,5);assert.equal(new Set(m.bottomNavigation.map(x=>x.target)).size,5);for(const x of m.modules)assert(['wikipedia','direct','hotel'].includes(x.image.kind),x.id);for(const x of m.hero.slides)assert(x.source.startsWith('https://'));assert(read('css/design-system.css').includes('position:fixed'));});
