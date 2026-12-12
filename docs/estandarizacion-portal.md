@@ -68,3 +68,6 @@ Auditoría anterior: GitHub Actions run 49034925525, 4 pruebas aprobadas, 0 fall
 
 ### Corrección del entorno de auditoría
 Run 49035303127: auditoría estática aprobada; Chromium no llegó a ejecutar las pruebas porque ubuntu-latest resolvió a Ubuntu 26.04, incompatible con Playwright 1.56.1. Se fija ubuntu-24.04 exclusivamente para browser-audit y se mejora el registro de errores. No se relajan los criterios de prueba ni se cambia el código funcional.
+
+## Lote 10 — catálogos residuales de operación visual
+Se externalizan ocho estructuras restantes: referencias visuales de fotografías antiguas/rechazadas y búsquedas de reemplazo, filas visuales del día 01 y metadatos de los días, y referencias operativas de salas VIP. Se preservan el contenido, orden y reglas existentes; los mapas de referencias que se modifican en ejecución se copian antes de su uso, para no alterar el catálogo compartido. No se altera investigación, selección local ni Firebase. No se revalidan horarios o condiciones de las salas VIP en este lote. Auditoría de navegador todavía pendiente.

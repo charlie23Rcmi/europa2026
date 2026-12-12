@@ -142,5 +142,39 @@
       "intitle:Holocaust intitle:Namenmonument Amsterdam",
       "intitle:Holocaust intitle:Names Monument Amsterdam"
     ]
+  },
+  "curatedOldFiles": {
+    "palace of westminster, london, united kingdom": "File:Elizabeth Tower and the north front of the Palace of Westminster, London.jpg",
+    "st paul's cathedral, london, united kingdom": "File:St Paul's Cathedral Dome 2020 Exterior Ground.jpg",
+    "dijver, bruges, belgium": "File:Bosch laatste oordeel drieluik (exterior).jpg",
+    "grand place, belgium": "File:Grand-Place (Brussels) - View of the Brussels Town Hall and adjacent Baroque guildhouses.jpg",
+    "soho, london, uk": "File:View of the Soho Manufactory near Birmingham.jpg"
+  },
+  "secondRejected": {
+    "albert memorial, london, united kingdom": "Albert_Memorial,_London_-_May_2008.jpg",
+    "westminster abbey, london, united kingdom": "Westminster_Abbey,_Westminster.jpg",
+    "big ben, london, united kingdom": "Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+    "university church of st mary oxford, oxford, united kingdom": "St_Mary's_Church,_Radcliffe_Sq,_Oxford,_UK_-_Diliff.jpg",
+    "canals of bruges, belgium": "Brügge_Blick_vom_Belfried_4.jpg",
+    "manneken pis, belgium": "Bruxelles_Manneken_Pis_cropped.jpg",
+    "peace palace, the hague, netherlands": "Friedenspalast_Den_Haag_(100MP).jpg",
+    "catedral de colonia, germany": "Kölner_Dom_-_Westfassade_2022_ohne_Gerüst-0968_b.jpg",
+    "catedral de reims, france": "Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg"
+  },
+  "roundF": {
+    "tower bridge, london, united kingdom": "Tower Bridge",
+    "windsor town centre, united kingdom": "Windsor, Berkshire",
+    "atomium, belgium": "Atomium",
+    "museumplein, amsterdam, netherlands": "Museumplein",
+    "jewish cultural quarter, amsterdam, netherlands": "Jewish Cultural Quarter",
+    "holocaust names monument, amsterdam, netherlands": "National Holocaust Names Monument"
+  },
+  "roundFRejected": {
+    "tower bridge, london, united kingdom": "File:Street lantern against Tower Bridge House in Tower Hamlets.jpg",
+    "windsor town centre, united kingdom": "File:Windsor Bridge and Town.jpg",
+    "atomium, belgium": "File:Atomium Exterior Staircase.jpg",
+    "museumplein, amsterdam, netherlands": "File:Amsterdam, Holland (Ank kumar ) 12.jpg",
+    "jewish cultural quarter, amsterdam, netherlands": "File:The two Synagogues in Amsterdam (SM 259).png",
+    "holocaust names monument, amsterdam, netherlands": "File:2023 Holocaust Namenmonument-Samehtini, Maurits.jpg"
   }
 }

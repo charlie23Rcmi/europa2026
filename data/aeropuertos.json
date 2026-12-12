@@ -31,5 +31,81 @@
       "Geneva Airport, Switzerland",
       "https://www.gva.ch/"
     ]
+  },
+  "vipEntries": [
+    [
+      "GUA",
+      "20 dic · Guatemala",
+      "Lounge BAC",
+      "Beneficio directo BAC; no consume PP. Horario y acceso por confirmar.",
+      null,
+      "https://www.baccredomatic.com/es-gt/personas/landing/viajero-bac",
+      null
+    ],
+    [
+      "BOG",
+      "20 dic · Bogotá",
+      "El Dorado Lounge",
+      "T1 internacional · frente a A8 · 24 h · máximo 6 h · bufé con posible cargo.",
+      0,
+      "https://www.prioritypass.com/es-LA/lounges/colombia/el-dorado-international/bog9-el-dorado-lounge-international-departures",
+      "https://storage.eldoradoaero.com/docs/revista-checkin/BOG-ED-2.pdf#page=25"
+    ],
+    [
+      "CDG",
+      "31 dic · París",
+      "Air France Lounge 2F",
+      "Alternativa sin acceso gratuito confirmado. YotelAir queda fuera de la zona Schengen.",
+      null,
+      "https://wwws.airfrance.fr/en/information/prepare/salons/",
+      null
+    ],
+    [
+      "GVA",
+      "31 dic · Ginebra",
+      "Crystal Lounge",
+      "Puertas C no Schengen; conexión de 1 h 40: priorizar embarque.",
+      null,
+      "https://www.prioritypass.com/en-GB/lounges/switzerland/geneva/gva2-crystal-lounge-by-aspire",
+      null
+    ],
+    [
+      "LHR",
+      "31 dic · Londres",
+      "Plaza Premium Lounge",
+      "T2 nivel 4 · junto a traslados · máximo 2 h · horario festivo pendiente.",
+      1,
+      "https://www.prioritypass.com/es-LA/lounges/united-kingdom/heathrow/lhr11-plaza-premium-lounge",
+      "https://www.plazapremiumlounge.com/PlazaPremiumLounge/media/PPLMedia/Hotel/location_map/Factsheet_PPL_LHR_10143.pdf#page=2"
+    ],
+    [
+      "BOG",
+      "1 ene · Bogotá",
+      "El Dorado Lounge",
+      "T1 internacional · frente a A8 · verificar conexión y saldo.",
+      2,
+      "https://www.prioritypass.com/es-LA/lounges/colombia/el-dorado-international/bog9-el-dorado-lounge-international-departures",
+      "https://storage.eldoradoaero.com/docs/revista-checkin/BOG-ED-2.pdf#page=25"
+    ]
+  ],
+  "vipLocationRefs": {
+    "BOG": [
+      "Terminal 1",
+      "Muelle internacional A",
+      "Frente a puerta A8",
+      "https://eldorado.aero/en/establecimientos/salas-vip"
+    ],
+    "LHR": [
+      "Terminal 2",
+      "Nivel 4 · salidas",
+      "Junto a zona de transferencias",
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-2/plaza-premium"
+    ],
+    "CDG": [
+      "Terminal 2F",
+      "Zona Schengen",
+      "Cerca de tienda Lacoste",
+      "https://wwws.airfrance.fr/en/information/prepare/salons/cdg2f"
+    ]
   }
 }

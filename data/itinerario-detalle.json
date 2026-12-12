@@ -1102,5 +1102,129 @@
       0,
       "boleto"
     ]
+  ],
+  "dayOneDisplayRows": [
+    [
+      "10:00",
+      "🚗",
+      "Salida desde casa",
+      "Estimación preliminar; ajustar según origen y tráfico"
+    ],
+    [
+      "11:00",
+      "🧳",
+      "Llegada al aeropuerto La Aurora",
+      "Hora objetivo: Avianca recomienda 3 h de anticipación para vuelos internacionales"
+    ],
+    [
+      "14:00",
+      "✈",
+      "Salida de Guatemala",
+      "AV35 · Vuelo previsto · 3 h 20 min · distancia aérea referencial 2,102 km"
+    ],
+    [
+      "18:20",
+      "✈",
+      "Llegada a Bogotá",
+      "Aeropuerto Internacional El Dorado"
+    ],
+    [
+      "18:20 – 23:25",
+      "◷",
+      "Conexión en Bogotá",
+      "Tiempo de escala previsto · 5 h 05 min"
+    ],
+    [
+      "23:25",
+      "✈",
+      "Salida hacia Londres",
+      "AV120 · Vuelo nocturno"
+    ],
+    [
+      "23:59",
+      "⌖",
+      "Cierre del día",
+      "Guadalupe como referencia visual estimada"
+    ]
+  ],
+  "dayDisplayMeta": [
+    [
+      "🇬🇹 🇨🇴",
+      "Inicio de la aventura",
+      "Vuelo internacional",
+      "✈"
+    ],
+    [
+      "🇬🇧",
+      "Aeropuerto y traslado al hotel",
+      "Vuelo y traslado",
+      "✈"
+    ],
+    [
+      "🇬🇧",
+      "Visita panorámica de la ciudad",
+      "Tour panorámico",
+      "▣"
+    ],
+    [
+      "🇬🇧",
+      "Excursión desde Londres",
+      "Excursión",
+      "▣"
+    ],
+    [
+      "🇬🇧 🇫🇷 🇧🇪",
+      "Cruce del canal de la Mancha",
+      "Traslado internacional",
+      "▣"
+    ],
+    [
+      "🇧🇪 🇳🇱",
+      "Navidad en Europa",
+      "Tour y traslado",
+      "▣"
+    ],
+    [
+      "🇳🇱",
+      "Recorrido por la ciudad",
+      "Visita panorámica",
+      "▣"
+    ],
+    [
+      "🇳🇱 🇩🇪",
+      "Crucero por el río Rin",
+      "Autobús y crucero",
+      "⚓"
+    ],
+    [
+      "🇩🇪 🇫🇷",
+      "Llegada a la capital francesa",
+      "Traslado internacional",
+      "▣"
+    ],
+    [
+      "🇫🇷",
+      "Recorrido por la ciudad",
+      "Visita panorámica",
+      "▣"
+    ],
+    [
+      "🇫🇷",
+      "Palacio de Versalles",
+      "Excursión",
+      "♜"
+    ],
+    [
+      "🇫🇷 🇨🇭 🇬🇧",
+      "Inicio del regreso a casa",
+      "Vuelos internacionales",
+      "✈"
+    ],
+    [
+      "🇨🇴 🇬🇹",
+      "Fin de la aventura",
+      "Vuelos internacionales",
+      "✈"
+    ]
   ]
 }
