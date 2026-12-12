@@ -138,3 +138,7 @@
 
 ## V0.7.59 — 2026-12-12 — Conciliación itinerario y Novotel París
 - 11 días del circuito cotejados documentalmente; auditoría data/conciliacion-itinerario-2026.json. Se incorpora cuarta alternativa Novotel Paris La Défense con GPS oficial Accor, ficha, servicios, alimentación y grupo compartido; no se cambia selección local ni alternativas. Se ajustan cronograma de encuentro, desayuno temprano, Oxford/Windsor, crucero Boppard–St Goar, entrada Versalles y etiqueta vuelo de regreso. Se preservan horarios estimados y excursiones. Pendientes geográficos, seguro y validación visual detallados en auditoría. No se publica documento ni datos de pasajeros. Discovery intacto. Base 67f636e6515ce5812744c1aeb9eb1700e8b68445.
+
+
+## V0.7.60 — 2026-12-12 — Mi viaje confirmado
+- Nuevo acceso independiente con resumen documental de 13 días, cronogramas estimados, servicios, puntos turísticos, cinco hoteles, seis vuelos, seguro y contactos. Datos en JSON, JS y CSS separados. No sustituye Itinerario ni selección dinámica de hoteles. Diferencia servicios enumerados, excursiones según paquete indicado por director y estimaciones. No publica pasajeros, identificadores, boletos ni fotografías privadas. Base a7c4048e7312b7678b39469a882b03869a729fa5. Validación visual pendiente.

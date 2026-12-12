@@ -1,0 +1,1381 @@
+{
+  "version": "V0.7.60",
+  "source": "Documentos de agencia y Special Tours emitidos 30/11/2026, fotografías compartidas y cronogramas del portal V0.7.59. Síntesis documental, no reemplaza vouchers.",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-20",
+      "flags": "🇬🇹 🇨🇴",
+      "title": "Guatemala – Bogotá – Londres",
+      "hotel": null,
+      "description": "Inicio del viaje. Vuelos AV35 y AV120; noche a bordo.",
+      "services": [
+        "Vuelos según boleto"
+      ],
+      "places": [
+        "14:00 · Salida Guatemala",
+        "18:20 · Llegada Bogotá T1",
+        "23:25 · Salida Bogotá T1"
+      ],
+      "note": "Escala 5 h 05 min.",
+      "plan": [
+        [
+          "14:00",
+          "Salida AV35 Guatemala",
+          0,
+          "boleto"
+        ],
+        [
+          "18:20",
+          "Llegada Bogotá T1",
+          0,
+          "boleto"
+        ],
+        [
+          "23:25",
+          "Salida AV120 Bogotá T1",
+          0,
+          "boleto"
+        ]
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-21",
+      "flags": "🇬🇧",
+      "title": "Llegada a Londres",
+      "hotel": "Park Plaza London Park Royal",
+      "description": "Llegada, traslado incluido y alojamiento. Encuentro frente a WHSmith en Heathrow T2 después de los controles y equipaje.",
+      "services": [
+        "Traslado al hotel",
+        "Alojamiento y desayuno",
+        "Seguro InterMundial 2PR"
+      ],
+      "places": [
+        "Heathrow T2",
+        "WHSmith",
+        "Hotel"
+      ],
+      "note": "Sin visita turística contratada este día; tiempo disponible según llegada.",
+      "plan": [
+        [
+          "14:35",
+          "Llegada prevista a Londres",
+          0,
+          "referencia"
+        ],
+        [
+          "14:35",
+          "Inmigración y equipaje",
+          90
+        ],
+        [
+          "16:05",
+          "Encuentro frente a WHSmith · Heathrow T2",
+          0
+        ],
+        [
+          "16:05",
+          "Traslado al hotel",
+          60
+        ],
+        [
+          "17:05",
+          "Registro en hotel",
+          30
+        ]
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-22",
+      "flags": "🇬🇧",
+      "title": "Londres",
+      "hotel": "Park Plaza London Park Royal",
+      "description": "Panorámica en autobús por la capital, final en Buckingham Palace. Programa de tarde con Museo Británico y recorrido a pie por West End; visita nocturna contratada.",
+      "services": [
+        "London City Sightseeing",
+        "London by Night"
+      ],
+      "places": [
+        "South Kensington",
+        "Knightsbridge",
+        "Royal Albert Hall",
+        "Albert Memorial",
+        "Natural History Museum",
+        "Victoria and Albert Museum",
+        "Harrods",
+        "Hyde Park",
+        "Chelsea",
+        "Belgravia",
+        "Mayfair",
+        "Piccadilly Circus",
+        "Trafalgar Square",
+        "10 Downing Street",
+        "Westminster Abbey",
+        "Parlamento",
+        "Big Ben",
+        "Buckingham Palace",
+        "Museo Británico",
+        "Covent Garden",
+        "Soho",
+        "Leicester Square",
+        "Támesis",
+        "Torre de Londres",
+        "Tower Bridge",
+        "St Paul's Cathedral",
+        "City"
+      ],
+      "note": "Museo Británico y West End descritos como opcionales en el programa; conservar según confirmación general del viajero sobre su paquete. Panorámica no garantiza descenso.",
+      "plan": [
+        [
+          "07:00",
+          "Desayuno",
+          60
+        ],
+        [
+          "08:30",
+          "Panorámica de Londres",
+          0
+        ],
+        [
+          "08:30",
+          "South Kensington",
+          15
+        ],
+        [
+          "08:45",
+          "Royal Albert Hall",
+          10
+        ],
+        [
+          "08:55",
+          "Albert Memorial",
+          10
+        ],
+        [
+          "09:05",
+          "Natural History Museum",
+          10
+        ],
+        [
+          "09:15",
+          "Victoria and Albert Museum",
+          10
+        ],
+        [
+          "09:25",
+          "Knightsbridge y Harrods",
+          15
+        ],
+        [
+          "09:40",
+          "Hyde Park",
+          15
+        ],
+        [
+          "09:55",
+          "Chelsea",
+          15
+        ],
+        [
+          "10:10",
+          "Belgravia",
+          15
+        ],
+        [
+          "10:25",
+          "Mayfair",
+          15
+        ],
+        [
+          "10:40",
+          "Piccadilly Circus",
+          10
+        ],
+        [
+          "10:50",
+          "Trafalgar Square",
+          10
+        ],
+        [
+          "11:00",
+          "Downing Street",
+          10
+        ],
+        [
+          "11:10",
+          "Westminster Abbey",
+          10
+        ],
+        [
+          "11:20",
+          "Parlamento",
+          5
+        ],
+        [
+          "11:25",
+          "Big Ben",
+          10
+        ],
+        [
+          "11:35",
+          "Buckingham Palace",
+          25
+        ],
+        [
+          "12:00",
+          "Tiempo libre en Londres",
+          60
+        ],
+        [
+          "13:00",
+          "Opcional: Museo Británico",
+          90
+        ],
+        [
+          "14:30",
+          "Covent Garden",
+          30
+        ],
+        [
+          "15:00",
+          "Soho",
+          20
+        ],
+        [
+          "15:20",
+          "Leicester Square",
+          20
+        ],
+        [
+          "15:40",
+          "Piccadilly Circus",
+          20
+        ],
+        [
+          "18:00",
+          "Incluida Clásico-Vi: Londres nocturna",
+          0
+        ],
+        [
+          "18:00",
+          "Támesis",
+          20
+        ],
+        [
+          "18:20",
+          "Piccadilly Circus",
+          15
+        ],
+        [
+          "18:35",
+          "Soho",
+          15
+        ],
+        [
+          "18:50",
+          "Torre de Londres",
+          20
+        ],
+        [
+          "19:10",
+          "Tower Bridge",
+          15
+        ],
+        [
+          "19:25",
+          "Catedral de San Pablo",
+          20
+        ],
+        [
+          "19:45",
+          "City",
+          15
+        ]
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-12-23",
+      "flags": "🇬🇧",
+      "title": "Oxford y Windsor",
+      "hotel": "Park Plaza London Park Royal",
+      "description": "Excursión con guía a Oxford, recorrido por su centro universitario y continuación hacia Windsor, con visita exterior del castillo.",
+      "services": [
+        "Oxford y Windsor"
+      ],
+      "places": [
+        "Bridge of Sighs",
+        "Iglesia de Saint Mary",
+        "Cornmarket",
+        "High Street",
+        "Centro histórico de Oxford",
+        "Centro histórico de Windsor",
+        "Plaza central de Windsor",
+        "Exterior del Castillo de Windsor"
+      ],
+      "note": "No consta entrada al castillo.",
+      "plan": [
+        [
+          "07:00",
+          "Desayuno",
+          60
+        ],
+        [
+          "08:00",
+          "Traslado a Oxford",
+          120
+        ],
+        [
+          "10:00",
+          "Incluida: Oxford y Windsor",
+          0
+        ],
+        [
+          "10:00",
+          "Puente de los Suspiros",
+          15
+        ],
+        [
+          "10:15",
+          "Saint Mary",
+          20
+        ],
+        [
+          "10:35",
+          "Cornmarket",
+          25
+        ],
+        [
+          "11:00",
+          "High Street",
+          30
+        ],
+        [
+          "11:30",
+          "Tiempo libre",
+          60
+        ],
+        [
+          "12:30",
+          "Traslado a Windsor",
+          90
+        ],
+        [
+          "14:00",
+          "Centro histórico de Windsor",
+          45
+        ],
+        [
+          "14:45",
+          "Exterior del castillo",
+          45
+        ],
+        [
+          "15:30",
+          "Regreso a Londres",
+          90
+        ]
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-24",
+      "flags": "🇬🇧 🇫🇷 🇧🇪",
+      "title": "Londres – Brujas",
+      "hotel": "Ibis Styles Brugge Centrum",
+      "description": "Desayuno temprano, autobús hasta Folkestone, cruce en shuttle bajo el Canal de la Mancha y continuación por Flandes. Tarde en Brujas; programa contempla panorámica y paseo por canales.",
+      "services": [
+        "Early Breakfast Hotel",
+        "Tren Folkestone–Calais"
+      ],
+      "places": [
+        "Folkestone",
+        "Calais / Coquelles",
+        "Flandes",
+        "Plaza Mayor",
+        "Basílica de la Santa Sangre",
+        "Plaza Burg",
+        "Puente de San Bonifacio",
+        "Lago del Amor",
+        "Canal Dijver"
+      ],
+      "note": "Shuttle 35 min; ferry Dover–Calais como contingencia. Panorámica y barco descritos como opcionales; conservar según paquete indicado por viajero. Cena especial no acreditada.",
+      "plan": [
+        [
+          "06:30",
+          "Desayuno temprano incluido",
+          45
+        ],
+        [
+          "07:15",
+          "Traslado a Folkestone",
+          120
+        ],
+        [
+          "09:15",
+          "Control y espera shuttle",
+          90
+        ],
+        [
+          "10:45",
+          "Travesía shuttle (35 min; alternativa ferry Dover–Calais)",
+          35
+        ],
+        [
+          "12:20",
+          "Llegada a Calais (hora continental)",
+          0
+        ],
+        [
+          "12:20",
+          "Traslado por Flandes a Brujas",
+          120
+        ],
+        [
+          "14:20",
+          "Tiempo libre en Brujas",
+          40
+        ],
+        [
+          "15:00",
+          "Opcional: panorámica de Brujas",
+          0
+        ],
+        [
+          "15:00",
+          "Plaza Mayor",
+          20
+        ],
+        [
+          "15:20",
+          "Basílica Santa Sangre",
+          15
+        ],
+        [
+          "15:35",
+          "Plaza Buró",
+          15
+        ],
+        [
+          "15:50",
+          "Paseo por canales",
+          40
+        ],
+        [
+          "15:50",
+          "Puente de San Bonifacio · vista desde el barco",
+          0
+        ],
+        [
+          "15:50",
+          "Lago del Amor · vista desde el barco",
+          0
+        ],
+        [
+          "15:50",
+          "Canal Dijver · vista desde el barco",
+          0
+        ],
+        [
+          "17:00",
+          "Traslado y alojamiento en Brujas o Bruselas",
+          90
+        ]
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-12-25",
+      "flags": "🇧🇪 🇳🇱",
+      "title": "Brujas – Bruselas – La Haya – Ámsterdam",
+      "hotel": "Ibis Schiphol Amsterdam Airport",
+      "description": "Panorámica de Bruselas, tramo a pie hasta Grand Place, continuación a La Haya con tiempo libre y traslado a Ámsterdam.",
+      "services": [
+        "Bruselas City Sightseeing"
+      ],
+      "places": [
+        "Sablon",
+        "Palacio de Justicia",
+        "Parlamento Europeo",
+        "Atomium",
+        "Arco del Cincuentenario",
+        "Laeken",
+        "Plaza de España",
+        "Manneken Pis",
+        "Grand Place",
+        "Casa del Rey",
+        "Casas de los Gremios",
+        "Ayuntamiento",
+        "Palacio de la Paz / Tribunal Internacional de Justicia",
+        "Parlamento de La Haya",
+        "Palacio Real"
+      ],
+      "note": "Cena incluida solo en categorías Clásico-Co y Clásico-Si según texto; contratación específica no acreditada. Navidad: accesos sujetos a operación.",
+      "plan": [
+        [
+          "07:00",
+          "Desayuno",
+          60
+        ],
+        [
+          "08:00",
+          "Traslado a Bruselas (si alojamiento en Brujas)",
+          90
+        ],
+        [
+          "09:30",
+          "Panorámica de Bruselas",
+          0
+        ],
+        [
+          "09:30",
+          "Sablon",
+          10
+        ],
+        [
+          "09:40",
+          "Palacio de Justicia",
+          15
+        ],
+        [
+          "09:55",
+          "Parlamento Europeo",
+          15
+        ],
+        [
+          "10:10",
+          "Atomium",
+          25
+        ],
+        [
+          "10:35",
+          "Cincuentenario",
+          20
+        ],
+        [
+          "10:55",
+          "Laeken",
+          15
+        ],
+        [
+          "11:10",
+          "Plaza de España",
+          15
+        ],
+        [
+          "11:25",
+          "Manneken Pis",
+          15
+        ],
+        [
+          "11:40",
+          "Recorrido a pie hasta Grand Place",
+          30
+        ],
+        [
+          "11:40",
+          "Casa del Rey · Grand Place",
+          0
+        ],
+        [
+          "11:40",
+          "Casas de los Gremios · Grand Place",
+          0
+        ],
+        [
+          "11:40",
+          "Ayuntamiento · Grand Place",
+          0
+        ],
+        [
+          "12:10",
+          "Tiempo libre",
+          50
+        ],
+        [
+          "13:00",
+          "Traslado a La Haya",
+          150
+        ],
+        [
+          "15:30",
+          "Tiempo libre en La Haya",
+          0
+        ],
+        [
+          "15:30",
+          "Palacio de la Paz",
+          20
+        ],
+        [
+          "15:30",
+          "Tribunal Internacional de Justicia · Palacio de la Paz",
+          0
+        ],
+        [
+          "15:50",
+          "Parlamento",
+          20
+        ],
+        [
+          "16:10",
+          "Palacio Real",
+          20
+        ],
+        [
+          "16:30",
+          "Traslado a Ámsterdam",
+          75
+        ],
+        [
+          "17:45",
+          "Alojamiento",
+          30
+        ]
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-26",
+      "flags": "🇳🇱",
+      "title": "Ámsterdam",
+      "hotel": "Ibis Schiphol Amsterdam Airport",
+      "description": "Panorámica de la ciudad con breve parada en molino de Rembrandt, puerto y exteriores de museos. Programa contempla paseo por canales y excursión a Marken y Volendam.",
+      "services": [
+        "Amsterdam City Sightseeing"
+      ],
+      "places": [
+        "Molino de Rembrandt",
+        "RAI",
+        "Museumplein",
+        "Concertgebouw",
+        "Rijksmuseum",
+        "Stedelijk Museum",
+        "Van Gogh Museum",
+        "Leidseplein",
+        "Antigua fábrica Heineken",
+        "Barrio judío",
+        "Monumento al Holocausto",
+        "Sinagogas",
+        "Mercado de pulgas",
+        "Puerto",
+        "NEMO exterior",
+        "Museo Marítimo exterior",
+        "Galeón Amsterdam",
+        "Canales",
+        "Marken",
+        "Volendam"
+      ],
+      "note": "Canales y pueblos descritos como opcionales; mantener según paquete indicado por viajero. No duplicar la descripción repetida en el papel.",
+      "plan": [
+        [
+          "07:00",
+          "Desayuno",
+          60
+        ],
+        [
+          "08:00",
+          "Traslado desde hotel",
+          30
+        ],
+        [
+          "08:30",
+          "Panorámica de Ámsterdam",
+          0
+        ],
+        [
+          "08:30",
+          "Molino de Rembrandt (breve parada)",
+          15
+        ],
+        [
+          "08:45",
+          "Traslado hacia RAI",
+          15
+        ],
+        [
+          "09:00",
+          "Centro de Convenciones RAI",
+          5
+        ],
+        [
+          "09:05",
+          "Traslado hacia Plaza de los Museos",
+          15
+        ],
+        [
+          "09:20",
+          "Plaza de los Museos",
+          10
+        ],
+        [
+          "09:30",
+          "Concertgebouw",
+          5
+        ],
+        [
+          "09:35",
+          "Rijksmuseum",
+          10
+        ],
+        [
+          "09:45",
+          "Stedelijk Museum",
+          5
+        ],
+        [
+          "09:50",
+          "Van Gogh Museum",
+          10
+        ],
+        [
+          "10:00",
+          "Leidseplein",
+          15
+        ],
+        [
+          "10:15",
+          "Antigua fábrica Heineken",
+          15
+        ],
+        [
+          "10:30",
+          "Barrio judío",
+          15
+        ],
+        [
+          "10:45",
+          "Monumento al Holocausto",
+          10
+        ],
+        [
+          "10:55",
+          "Sinagogas",
+          10
+        ],
+        [
+          "11:05",
+          "Mercado de pulgas",
+          15
+        ],
+        [
+          "11:20",
+          "Puerto y exterior de NEMO",
+          20
+        ],
+        [
+          "11:40",
+          "Exterior del Museo Marítimo",
+          20
+        ],
+        [
+          "11:40",
+          "Réplica del galeón Amsterdam · exterior",
+          0
+        ],
+        [
+          "12:00",
+          "Tiempo libre",
+          60
+        ],
+        [
+          "13:00",
+          "Opcional: canales",
+          60
+        ],
+        [
+          "14:00",
+          "Opcional: traslado a Marken",
+          45
+        ],
+        [
+          "14:45",
+          "Marken",
+          45
+        ],
+        [
+          "15:30",
+          "Traslado a Volendam",
+          30
+        ],
+        [
+          "16:00",
+          "Volendam",
+          60
+        ],
+        [
+          "16:00",
+          "Tiempo libre en Volendam · compras y gastronomía",
+          0
+        ],
+        [
+          "17:00",
+          "Regreso a Ámsterdam",
+          45
+        ]
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-27",
+      "flags": "🇳🇱 🇩🇪",
+      "title": "Ámsterdam – Colonia – Rin – Frankfurt",
+      "hotel": "Novotel Frankfurt City",
+      "description": "Salida a Colonia con tiempo libre, crucero por el Rin y continuación a Frankfurt con tiempo libre.",
+      "services": [
+        "Crucero Rin Boppard–St Goar"
+      ],
+      "places": [
+        "Catedral de Colonia",
+        "Boppard",
+        "Valle de Loreley según programa",
+        "St Goar",
+        "Römerberg"
+      ],
+      "note": "Horario y muelle del crucero pendientes. El alcance exacto de las vistas de Loreley depende del recorrido efectivo. Cena Co/Si no acreditada específicamente.",
+      "plan": [
+        [
+          "06:30",
+          "Desayuno",
+          45
+        ],
+        [
+          "07:15",
+          "Traslado a Colonia",
+          240
+        ],
+        [
+          "11:15",
+          "Catedral de Colonia",
+          45
+        ],
+        [
+          "12:00",
+          "Tiempo libre",
+          45
+        ],
+        [
+          "12:45",
+          "Traslado a Boppard",
+          105
+        ],
+        [
+          "14:30",
+          "Boppard · embarque (hora estimada)",
+          0
+        ],
+        [
+          "14:30",
+          "Crucero incluido Boppard–St Goar (hora estimada)",
+          90
+        ],
+        [
+          "14:30",
+          "Valle de Loreley · vistas desde el barco",
+          0
+        ],
+        [
+          "16:00",
+          "St Goar · desembarque (hora estimada)",
+          0
+        ],
+        [
+          "16:00",
+          "Traslado a Frankfurt",
+          120
+        ],
+        [
+          "18:00",
+          "Tiempo libre: Römerberg",
+          60
+        ]
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-28",
+      "flags": "🇩🇪 🇫🇷",
+      "title": "Frankfurt – Reims – París",
+      "hotel": "Novotel Paris La Défense",
+      "description": "Paso por región de Verdún, tiempo libre en Reims, continuación a París y recorrido nocturno de iluminaciones.",
+      "services": [
+        "Iluminaciones París"
+      ],
+      "places": [
+        "Verdún (paso)",
+        "Centro de Reims",
+        "Catedral Notre-Dame de Reims",
+        "París iluminado"
+      ],
+      "note": "Sin parada confirmada en Verdún; acceso interior a catedral no garantizado. Cena Co/Si no acreditada específicamente.",
+      "plan": [
+        [
+          "06:30",
+          "Desayuno",
+          45
+        ],
+        [
+          "07:15",
+          "Salida hacia Francia",
+          180
+        ],
+        [
+          "10:15",
+          "Región de Verdún (paso)",
+          60
+        ],
+        [
+          "11:15",
+          "Traslado a Reims",
+          90
+        ],
+        [
+          "12:45",
+          "Catedral de Reims",
+          45
+        ],
+        [
+          "13:30",
+          "Tiempo libre",
+          60
+        ],
+        [
+          "14:30",
+          "Traslado a París",
+          150
+        ],
+        [
+          "17:00",
+          "Alojamiento y tiempo libre",
+          90
+        ],
+        [
+          "18:30",
+          "Incluida Clásico-Vi: Iluminaciones de París",
+          120
+        ]
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-12-29",
+      "flags": "🇫🇷",
+      "title": "París",
+      "hotel": "Novotel Paris La Défense",
+      "description": "Panorámica con guía local. Programa contempla paseo por el Sena a bordo de Bateaux Mouches y visita al Barrio Latino.",
+      "services": [
+        "Paris City Sightseeing"
+      ],
+      "places": [
+        "Plaza de la Concordia",
+        "Plaza de la Ópera",
+        "Campos Elíseos",
+        "Arco de Triunfo",
+        "Saint Germain",
+        "Grandes bulevares",
+        "Río Sena",
+        "Barrio Latino"
+      ],
+      "note": "Sena y Barrio Latino descritos como opcionales; conservar según paquete indicado por viajero.",
+      "plan": [
+        [
+          "07:00",
+          "Desayuno",
+          60
+        ],
+        [
+          "08:30",
+          "Panorámica de París",
+          0
+        ],
+        [
+          "08:30",
+          "Plaza de la Concordia",
+          20
+        ],
+        [
+          "08:50",
+          "Ópera",
+          20
+        ],
+        [
+          "09:10",
+          "Campos Elíseos",
+          25
+        ],
+        [
+          "09:35",
+          "Arco de Triunfo",
+          25
+        ],
+        [
+          "10:00",
+          "Saint Germain",
+          30
+        ],
+        [
+          "10:30",
+          "Grandes bulevares",
+          30
+        ],
+        [
+          "11:00",
+          "Tiempo libre",
+          120
+        ],
+        [
+          "13:00",
+          "Opcional: paseo por Sena",
+          60
+        ],
+        [
+          "14:00",
+          "Barrio Latino (opcional)",
+          90
+        ]
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2026-12-30",
+      "flags": "🇫🇷",
+      "title": "Versalles y Montmartre",
+      "hotel": "Novotel Paris La Défense",
+      "description": "Visita al Palacio de Versalles y sus jardines; programa contempla Montmartre por la tarde.",
+      "services": [
+        "Entradas Palacio Versalles",
+        "Visita Palacio de Versalles"
+      ],
+      "places": [
+        "Palacio de Versalles",
+        "Galería de los Espejos",
+        "Capilla real",
+        "Aposentos privados",
+        "Jardines",
+        "Montmartre",
+        "Basílica del Sagrado Corazón"
+      ],
+      "note": "Montmartre descrito como opcional; conservar según paquete indicado por viajero. Orden interior sujeto al guía.",
+      "plan": [
+        [
+          "07:00",
+          "Desayuno",
+          60
+        ],
+        [
+          "08:00",
+          "Traslado a Versalles",
+          60
+        ],
+        [
+          "09:00",
+          "Incluida: Palacio de Versalles y entrada",
+          0
+        ],
+        [
+          "09:00",
+          "Palacio y acceso",
+          30
+        ],
+        [
+          "09:30",
+          "Galería de los Espejos",
+          30
+        ],
+        [
+          "10:00",
+          "Capilla real",
+          20
+        ],
+        [
+          "10:20",
+          "Aposentos reales",
+          40
+        ],
+        [
+          "11:00",
+          "Jardines",
+          60
+        ],
+        [
+          "12:00",
+          "Regreso a París",
+          60
+        ],
+        [
+          "13:00",
+          "Tiempo libre",
+          60
+        ],
+        [
+          "14:00",
+          "Opcional: Montmartre",
+          60
+        ],
+        [
+          "15:00",
+          "Sacré-Cœur (opcional)",
+          60
+        ]
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2026-12-31",
+      "flags": "🇫🇷 🇨🇭 🇬🇧",
+      "title": "París – Ginebra – Londres – Bogotá",
+      "hotel": null,
+      "description": "Traslado al aeropuerto incluido, fin de servicios de Special Tours. Vuelos de regreso LX4605, LX354 y AV121; noche a bordo.",
+      "services": [
+        "Traslado al aeropuerto CDG",
+        "Desayuno previsto; verificar horario temprano",
+        "Vuelos según boleto"
+      ],
+      "places": [
+        "CDG T2F",
+        "GVA T1",
+        "LHR T2"
+      ],
+      "note": "Reservas SWISS y Avianca distintas; verificar equipaje y nueva facturación. Escalas Ginebra 1 h 40 min y Londres 7 h 55 min.",
+      "plan": [
+        [
+          "05:30",
+          "Traslado al aeropuerto CDG; desayuno sujeto a salida",
+          60
+        ],
+        [
+          "06:30",
+          "Registro y seguridad",
+          205
+        ],
+        [
+          "09:55",
+          "Salida París LX4605",
+          0,
+          "referencia"
+        ],
+        [
+          "11:10",
+          "Llegada Ginebra y escala",
+          100,
+          "referencia"
+        ],
+        [
+          "12:50",
+          "Salida Ginebra LX354",
+          0,
+          "referencia"
+        ],
+        [
+          "13:40",
+          "Llegada Londres y escala",
+          475,
+          "referencia"
+        ],
+        [
+          "21:35",
+          "Salida hacia Bogotá AV121",
+          0,
+          "referencia"
+        ]
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2027-01-01",
+      "flags": "🇨🇴 🇬🇹",
+      "title": "Bogotá – Guatemala",
+      "hotel": null,
+      "description": "Llegada a Bogotá, conexión y regreso a Guatemala.",
+      "services": [
+        "Vuelo AV34 según boleto"
+      ],
+      "places": [
+        "03:35 · Llegada Bogotá T1",
+        "10:40 · Salida Bogotá T1",
+        "13:05 · Llegada Guatemala"
+      ],
+      "note": "Escala 7 h 05 min. Fin del viaje.",
+      "plan": [
+        [
+          "03:35",
+          "Llegada programada a Bogotá AV121 · Terminal 1",
+          0,
+          "referencia"
+        ],
+        [
+          "03:35",
+          "Escala programada · 7 h 05 min",
+          425,
+          "referencia"
+        ],
+        [
+          "10:40",
+          "Salida Bogotá AV34",
+          0,
+          "referencia"
+        ],
+        [
+          "13:05",
+          "Llegada Guatemala AV34",
+          0,
+          "referencia"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    [
+      "Londres",
+      "Park Plaza London Park Royal",
+      "21–24 dic",
+      3,
+      "628 Western Avenue",
+      "+44 333 400 6132"
+    ],
+    [
+      "Brujas",
+      "Ibis Styles Brugge Centrum",
+      "24–25 dic",
+      1,
+      "Katelijnestraat 65-A",
+      "+32 50 33 75 75"
+    ],
+    [
+      "Ámsterdam",
+      "Ibis Schiphol Amsterdam Airport",
+      "25–27 dic",
+      2,
+      "Schipholweg 181",
+      "+31 20 502 5123"
+    ],
+    [
+      "Frankfurt",
+      "Novotel Frankfurt City",
+      "27–28 dic",
+      1,
+      "Lise-Meitner-Straße 2",
+      "+49 69 793030"
+    ],
+    [
+      "París",
+      "Novotel Paris La Défense",
+      "28–31 dic",
+      3,
+      "2 Boulevard de Neuilly",
+      "+33 1 41 45 23 23"
+    ]
+  ],
+  "flights": [
+    {
+      "number": "AV35",
+      "airline": "Avianca",
+      "operatingAirline": "Avianca",
+      "from": "GUA",
+      "to": "BOG",
+      "departureDate": "2026-12-20",
+      "departureTime": "14:00",
+      "arrivalDate": "2026-12-20",
+      "arrivalTime": "18:20",
+      "departureTerminal": null,
+      "arrivalTerminal": "1",
+      "durationMinutes": 200,
+      "connectionMinutes": 305
+    },
+    {
+      "number": "AV120",
+      "airline": "Avianca",
+      "operatingAirline": "Avianca",
+      "from": "BOG",
+      "to": "LHR",
+      "departureDate": "2026-12-20",
+      "departureTime": "23:25",
+      "arrivalDate": "2026-12-21",
+      "arrivalTime": "14:35",
+      "departureTerminal": "1",
+      "arrivalTerminal": "2",
+      "durationMinutes": 610,
+      "connectionMinutes": null
+    },
+    {
+      "number": "LX4605",
+      "airline": "SWISS",
+      "operatingAirline": "Air France",
+      "from": "CDG",
+      "to": "GVA",
+      "departureDate": "2026-12-31",
+      "departureTime": "09:55",
+      "arrivalDate": "2026-12-31",
+      "arrivalTime": "11:10",
+      "departureTerminal": "2F",
+      "arrivalTerminal": "1",
+      "durationMinutes": 75,
+      "connectionMinutes": 100
+    },
+    {
+      "number": "LX354",
+      "airline": "SWISS",
+      "operatingAirline": "SWISS",
+      "from": "GVA",
+      "to": "LHR",
+      "departureDate": "2026-12-31",
+      "departureTime": "12:50",
+      "arrivalDate": "2026-12-31",
+      "arrivalTime": "13:40",
+      "departureTerminal": "1",
+      "arrivalTerminal": "2",
+      "durationMinutes": 110,
+      "connectionMinutes": 475
+    },
+    {
+      "number": "AV121",
+      "airline": "Avianca",
+      "operatingAirline": "Avianca",
+      "from": "LHR",
+      "to": "BOG",
+      "departureDate": "2026-12-31",
+      "departureTime": "21:35",
+      "arrivalDate": "2027-01-01",
+      "arrivalTime": "03:35",
+      "departureTerminal": "2",
+      "arrivalTerminal": "1",
+      "durationMinutes": 660,
+      "connectionMinutes": 425
+    },
+    {
+      "number": "AV34",
+      "airline": "Avianca",
+      "operatingAirline": "Avianca",
+      "from": "BOG",
+      "to": "GUA",
+      "departureDate": "2027-01-01",
+      "departureTime": "10:40",
+      "arrivalDate": "2027-01-01",
+      "arrivalTime": "13:05",
+      "departureTerminal": "1",
+      "arrivalTerminal": null,
+      "durationMinutes": 205,
+      "connectionMinutes": null
+    }
+  ],
+  "contacts": [
+    [
+      "Special Tours · urgencias 24 h",
+      "+34649440697",
+      "onboard@specialtours.com"
+    ],
+    [
+      "InterMundial · seguro 2PR",
+      "+34915141304",
+      null
+    ]
+  ],
+  "insurance": "Vigencia indicada 21–31 diciembre 2026. Confirmar cobertura 20 dic y 1 ene por separado. Solicitar llamada a cobro revertido según documento.",
+  "meeting": {
+    "text": "Heathrow T2 llegadas, frente a WHSmith; T3 WHSmith, T4 Costa Coffee, T5 Meeting Point North como contingencias.",
+    "url": "https://www.google.com/maps/dir/?api=1&destination=WHSmith+Heathrow+Terminal+2+Arrivals+London&travelmode=walking"
+  },
+  "packageNote": "El viajero confirma que las excursiones opcionales vienen con su paquete. Se mantienen en el cronograma y se distinguen de los servicios enumerados expresamente en cada página. Horas terrestres son estimadas, no confirmadas por operador. Hoteles asignados según listado informativo; conservar vouchers."
+}
