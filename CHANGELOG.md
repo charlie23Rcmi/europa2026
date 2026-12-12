@@ -154,3 +154,11 @@
 
 ## V0.7.63 — 2026-12-12 — Consulta rápida de hoteles seleccionados
 - Nueva sección Nuestros hoteles encima de Administración de hoteles. Reutiliza fichas renderizadas de la selección local, mantiene alternativas originales, enlaces, servicios y contacto. Actualización mediante hotelRender tras seleccionar/anular y eventos de almacenamiento. Estancias pendientes muestran acceso a selección; no se impone selección por defecto. Sin cambios en rutas, datos hoteleros ni otros módulos. Validación visual pendiente.
+
+## V0.7.64 — 2026-12-12 — Sincronización de hoteles (Firebase)
+- Fase de integración: lectura pública de /hotels, autenticación Google y permisos de escritura aplicados por las reglas de Realtime Database configuradas por el director; los correos autorizados no se incluyen en GitHub.
+- Módulo `js/hotel-cloud.js` (SDK web 13.4.0); cinco grupos de hoteles, transacciones individuales, anulación por valor nulo, estado visible de conexión/sesión y confirmación de escritura. Las demás alternativas de rutas y datos personales permanecen locales.
+- Respaldo de selecciones anteriores y última copia en localStorage. Sin escritura offline automática. Primera carga mediante acción explícita si la base compartida sigue vacía; opción de selecciones del dispositivo o de los cinco hoteles documentados en `data/viaje-confirmado.json`. La nube prevalece tras lectura; no se sobrescriben selecciones remotas mediante importación inicial.
+- Conserva Nuestros hoteles, administración, datos, fichas y colores; actualiza las vistas dependientes mediante el mecanismo de selección existente. Versión global visible V0.7.64.
+- Commits: módulo `056eeb4375e87a32e8c97f2edad2260494a69467`; integración `02dbc29674174604468084052ae05cccdeba0963`.
+- Estado: integración en main; publicación de Pages, autenticación real, pruebas de permisos, sincronización entre dispositivos y validación visual pendientes. Reglas completas no auditadas desde la consola; el director confirmó su publicación mediante captura.
