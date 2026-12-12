@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "baseline": 110,
   "indexed": 110,
   "explicitCandidateApprovals": 36,
@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Find exact Sicilian Avenue dialogue and opening museum timestamps, and Trafalgar ending; continue other productions without blocking on photos.",
+  "next": "Batman Part II iteration; consolidated audit to resolve remaining Notting Hill essentials.",
   "portalChanged": false,
-  "individualDrafts": 36,
+  "individualDrafts": 50,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -165,5 +165,15 @@
     "recordsEnriched": 3,
     "newExactLocationTimestamps": 0,
     "regularizedAdded": 0
+  },
+  "batch021": {
+    "production": "Notting Hill",
+    "draftsAdded": 14,
+    "gpsReferences": 13,
+    "essentialEvidenceCandidates": 8,
+    "homage": 1,
+    "regularizedAdded": 0,
+    "duplicateAudit": "partial",
+    "next": "Complete remaining timestamps and geographical/itinerary exceptions; Batman Part II then consolidated audit."
   }
 }

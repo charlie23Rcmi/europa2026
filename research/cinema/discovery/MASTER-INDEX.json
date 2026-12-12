@@ -1359,11 +1359,11 @@
       "locationLabel": "280 Westbourne Park Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json"
     },
     {
       "id": "DISC-NH-002",
@@ -1372,11 +1372,11 @@
       "locationLabel": "142 Portobello Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json"
     },
     {
       "id": "DISC-NH-003",
@@ -1385,11 +1385,11 @@
       "locationLabel": "13 Blenheim Crescent",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "homage_not_filming",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json"
     },
     {
       "id": "DISC-NH-004",
@@ -1398,11 +1398,11 @@
       "locationLabel": "Portobello Road Market",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json"
     },
     {
       "id": "DISC-NH-005",
@@ -1411,11 +1411,11 @@
       "locationLabel": "Coronet Cinema",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json"
     },
     {
       "id": "DISC-NH-006",
@@ -1424,11 +1424,11 @@
       "locationLabel": "The Ritz",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json"
     },
     {
       "id": "DISC-NH-007",
@@ -1437,11 +1437,11 @@
       "locationLabel": "Empire Cinema",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json"
     },
     {
       "id": "DISC-NH-008",
@@ -1450,11 +1450,11 @@
       "locationLabel": "The Savoy",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json"
     },
     {
       "id": "DISC-NH-009",
@@ -1463,11 +1463,11 @@
       "locationLabel": "Westbourne Park / Portobello Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json"
     },
     {
       "id": "DISC-NH-010",
@@ -1476,11 +1476,11 @@
       "locationLabel": "201 Portobello Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json"
     },
     {
       "id": "DISC-NH-011",
@@ -1489,11 +1489,11 @@
       "locationLabel": "91 Lansdowne Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json"
     },
     {
       "id": "DISC-NH-012",
@@ -1502,11 +1502,11 @@
       "locationLabel": "Rosmead Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json"
     },
     {
       "id": "DISC-NH-013",
@@ -1515,11 +1515,11 @@
       "locationLabel": "105 Golborne Road",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json"
     },
     {
       "id": "DISC-NH-014",
@@ -1528,11 +1528,11 @@
       "locationLabel": "Portobello Road cuatro estaciones",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "essential_evidence_pending",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json"
     }
   ]
 }

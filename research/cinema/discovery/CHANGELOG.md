@@ -38,3 +38,5 @@
 - 2026-12-11: lote 019, tres referencias temporales indexadas Wonder Woman, dos escenas correlacionadas y una candidata de diálogo; sin reproducción ni cierre.
 
 - 2026-12-11: lote 020, clip oficial Warner Bros de Steve y Diana perseguidos; ancla de narración inicial 00:00:49 para secuencia Louvre/British Museum, no segundos exactos de edificios. Sin reproducción ni cierre.
+
+- 2026-12-11: lote 021 Notting Hill: 14 borradores individuales, 13 referencias GPS, ocho candidatas con evidencia esencial, un homenaje identificado; control duplicidad parcial, discrepancia Empire/Odeon y tiempos pendientes; sin cierres ni cambios fuera de Discovery.

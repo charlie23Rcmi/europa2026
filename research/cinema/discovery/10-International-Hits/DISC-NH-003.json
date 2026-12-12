@@ -1,0 +1,87 @@
+{
+  "version": "4.2",
+  "methodology": "V3.0",
+  "day": 3,
+  "pointId": null,
+  "sceneId": "DISC-NH-003",
+  "production": "Notting Hill",
+  "year": 1999,
+  "poster": {
+    "url": null,
+    "status": "source poster listed on Ext.Street; direct URL not inspected"
+  },
+  "sceneDescription": "Librería inspiradora, no fachada de rodaje.",
+  "location": {
+    "address": "13 Blenheim Crescent, London, United Kingdom",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
+    "mapsUrl": null,
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "distance": {
+    "origin": null,
+    "originCoordinates": null,
+    "originSource": "research/inventory.json",
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "historicalLancasterRoadReferenceMeters": null,
+    "historicalReferenceNotConfirmedStop": true
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": {
+    "url": null,
+    "source": "https://www.extstreet.com/Notting_Hill.html",
+    "status": "source page lists captures; direct pixels not inspected",
+    "captureNumbers": null
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "geometry": {
+    "exactMatch": false
+  },
+  "access": {
+    "public": "Exterior from public pavement only; private homes and garden no entry; cinema/hotel interior access not assumed",
+    "hours": null,
+    "cost": null
+  },
+  "photoOpportunity": {
+    "instructions": "Individual or brothers portrait from public pavement using documented frontage or street as reference; exact pose not certified.",
+    "exactMatch": false
+  },
+  "videoEvidence": {
+    "url": null,
+    "status": "pending"
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Notting_Hill.html",
+    "https://www.reelstreets.com/films/notting-hill/",
+    "https://www.latlong.net/location/notting-hill-locations-81",
+    "https://londononlocation.co.uk/films/notting-hill/",
+    "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit"
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/master.json",
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/video/index.json"
+    ],
+    "result": "No text matches for Notting Hill in reviewed records; remaining historical selections and handoffs not reviewed; internal overlap NH-004/014 and NH-010/014 distinguish scene sequences"
+  },
+  "userApproval": {
+    "production": "pending",
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "homage_not_filming",
+  "limitations": [
+    "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
+    "Multimedia URLs not individually recovered; source capture references retained.",
+    "Final duplicate audit pending."
+  ]
+}
