@@ -39,10 +39,9 @@
     "historicalReferenceNotConfirmedStop": true
   },
   "filmTimestamp": {
-    "value": "01:49:24",
-    "source": "https://www.youtube.com/watch?v=3VXpAFbx0Pg",
-    "verification": "published reference; not independent playback",
-    "precision": "video description claim; scene correspondence pending"
+    "value": "~00:03:00",
+    "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+    "precision": "approximate published minute; not playback"
   },
   "primaryFilmStill": {
     "url": null,
@@ -74,27 +73,49 @@
     "https://www.latlong.net/location/notting-hill-locations-81",
     "https://londononlocation.co.uk/films/notting-hill/",
     "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
-    "https://www.youtube.com/watch?v=3VXpAFbx0Pg"
+    "https://www.youtube.com/watch?v=3VXpAFbx0Pg",
+    "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/"
   ],
   "duplicateControl": {
-    "status": "partial",
+    "status": "reviewed_title_level",
     "checked": [
+      "research/cinema/selection-v3.1/D02.json",
+      "research/cinema/selection-v3.1/D03-closure-v3.2.json",
+      "research/cinema/selection-v3.1/D03-lote-01.json",
+      "research/cinema/selection-v3.1/D03-lote-02.json",
+      "research/cinema/selection-v3.1/D03-lote-03.json",
+      "research/cinema/selection-v3.1/D03-lote-04.json",
+      "research/cinema/v4/recovery/day05-approved-productions-scene-screening-v4.2.json",
+      "research/cinema/v4/recovery/day05-director-selection-v4.2.json",
       "research/cinema/master.json",
+      "research/cinema/video/index.json",
       "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
-      "research/cinema/video/index.json"
+      "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order04-audit-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order03-audit-handoff-v4.2.json"
     ],
-    "result": "No text matches for Notting Hill in reviewed records; remaining historical selections and handoffs not reviewed; internal overlap NH-004/014 and NH-010/014 distinguish scene sequences"
+    "result": "title text search in 14 listed files across iterations; no matching titles; individual dossiers not exhaustively scanned; no blanket duplicate certification"
   },
   "userApproval": {
     "production": "pending",
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "essential_evidence_pending",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending.",
     "Published time relates to driving sequence, not confirmed exact restaurant frame."
-  ]
+  ],
+  "consolidatedAudit": {
+    "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+    "note": "Fuente Tokyo Fox sitúa restaurante al minuto 3 pero dice 106; otras fuentes 105; tiempo 01:49:24 es trayecto posterior, no misma escena."
+  },
+  "historicalFilmTimestamp": {
+    "value": "01:49:24",
+    "source": "https://www.youtube.com/watch?v=3VXpAFbx0Pg",
+    "verification": "published reference; not independent playback",
+    "precision": "video description claim; scene correspondence pending"
+  }
 }

@@ -42,3 +42,5 @@
 - 2026-12-11: lote 021 Notting Hill: 14 borradores individuales, 13 referencias GPS, ocho candidatas con evidencia esencial, un homenaje identificado; control duplicidad parcial, discrepancia Empire/Odeon y tiempos pendientes; sin cierres ni cambios fuera de Discovery.
 
 - 2026-12-11: lote 022, The Batman Part II, cinco expedientes y GPS de referencia, tres sectores de rodaje corroborados, dos pendientes de evidencia suficiente; Canary Wharf en reserva por distancia, sin minuto aplicable antes del estreno; control duplicidad parcial, sin cierre formal ni cambios fuera de Discovery.
+
+- 2026-12-11: lote 023 auditoría consolidada NH/BAT II: 19 regularizados por disposición (4 candidatos, 9 reservas con investigación esencial, 5 reservas con evidencia pendiente, 1 homenaje); tiempos aproximados añadidos Coronet/tatuaje/restaurante, conflicto cine final conservado. Auditoría por título de archivos compartidos, no certificación exhaustiva ni multimedia; sin cambios fuera de Discovery.

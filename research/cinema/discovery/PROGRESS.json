@@ -3,7 +3,7 @@
   "baseline": 110,
   "indexed": 110,
   "explicitCandidateApprovals": 36,
-  "regularized": 0,
+  "regularized": 19,
   "completeV42": 0,
   "independentAudits": 0,
   "checkpoints": [
@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Iteration 3: consolidated audit of 19 dossiers; resolve remaining essentials, classify reserves and update closure counters.",
+  "next": "Resume Discovery: reevaluate approved Bond/DC dossiers under V3.0, then Batman and Marvel priorities. Reserved NH/BAT records reopen only on new evidence or itinerary change.",
   "portalChanged": false,
   "individualDrafts": 55,
   "batch002": {
@@ -185,5 +185,18 @@
     "reserve": 1,
     "regularizedAdded": 0,
     "duplicateAudit": "partial"
+  },
+  "batch023": {
+    "records": 19,
+    "practicalCandidates": 4,
+    "verifiedResearchReserve": 9,
+    "unresolvedEvidenceReserve": 5,
+    "homage": 1,
+    "regularized": 19,
+    "completeV42": 0,
+    "auditPath": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+    "scope": "regularized includes justified reserves and homage; not all research complete",
+    "individualDossiersUpdated": 6,
+    "remainingBaseline": 91
   }
 }

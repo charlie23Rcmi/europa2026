@@ -63,11 +63,17 @@
       "locationLabel": "St Paul's Cathedral",
       "userApproval": "pending",
       "autonomousPreselection": "candidate",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "research_complete_pending_consolidated_audit",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-005.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Rodaje St Paul's corroborado; escena final inédita; no minuto aplicable.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-BAT-006",
@@ -76,11 +82,17 @@
       "locationLabel": "Bank Junction",
       "userApproval": "pending",
       "autonomousPreselection": "candidate",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "research_complete_pending_consolidated_audit",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-006.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-006.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Rodaje Bank Junction corroborado; no minuto aplicable.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-BAT-007",
@@ -88,12 +100,18 @@
       "production": "The Batman Part II",
       "locationLabel": "Canary Wharf",
       "userApproval": "pending",
-      "autonomousPreselection": "reserve_no_detour",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "research_complete_reserve_pending_consolidated_audit",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-007.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Rodaje sector Canary Wharf corroborado, edificio exacto no certificado; 3.54 km desde Tower Bridge; no desvío.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-BAT-008",
@@ -166,12 +184,18 @@
       "production": "The Batman Part II",
       "locationLabel": "Freemasons' Hall",
       "userApproval": "pending",
-      "autonomousPreselection": "pending_evidence",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-013.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "MovieWalks afirma rodaje, otra fuente sólo preparación; conservar como reserva, no confirmar escena.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-BAT-014",
@@ -244,12 +268,18 @@
       "production": "The Batman Part II",
       "locationLabel": "Central Hall Westminster",
       "userApproval": "pending",
-      "autonomousPreselection": "pending_evidence",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-019.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Anuncio de rodaje en Central Hall; ejecución no corroborada de forma suficiente en fuente primaria.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-007-001",
@@ -1358,12 +1388,18 @@
       "production": "Notting Hill",
       "locationLabel": "280 Westbourne Park Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Puerta azul; sector occidental no confirmado en itinerario.",
+        "temporalReference": "01:23:28"
+      }
     },
     {
       "id": "DISC-NH-002",
@@ -1371,12 +1407,18 @@
       "production": "Notting Hill",
       "locationLabel": "142 Portobello Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Fachada real de rodaje; sector occidental.",
+        "temporalReference": "00:05:19"
+      }
     },
     {
       "id": "DISC-NH-003",
@@ -1384,12 +1426,18 @@
       "production": "Notting Hill",
       "locationLabel": "13 Blenheim Crescent",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "homage_not_filming",
+      "autonomousPreselection": "context_only",
+      "disposition": "closed_homage_not_filming",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "closed_homage_not_filming",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Librería inspiradora; no contabilizar como rodaje.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-NH-004",
@@ -1397,12 +1445,18 @@
       "production": "Notting Hill",
       "locationLabel": "Portobello Road Market",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Mercado al inicio; distinto del montaje estacional.",
+        "temporalReference": "00:02:35"
+      }
     },
     {
       "id": "DISC-NH-005",
@@ -1410,12 +1464,18 @@
       "production": "Notting Hill",
       "locationLabel": "Coronet Cinema",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Interior Coronet; fuente también sitúa otra visita al minuto 48. Exterior no replica interior.",
+        "temporalReference": "~00:56:00"
+      }
     },
     {
       "id": "DISC-NH-006",
@@ -1423,12 +1483,18 @@
       "production": "Notting Hill",
       "locationLabel": "The Ritz",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Ritz, referencia publicada; acceso interior no asumido.",
+        "temporalReference": "00:23:18"
+      }
     },
     {
       "id": "DISC-NH-007",
@@ -1436,12 +1502,18 @@
       "production": "Notting Hill",
       "locationLabel": "Empire Cinema",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "ReelStreets atribuye escena a Odeon; LatLong y Cinemaholic a Empire/Cineworld. No usar GPS Empire como confirmado para la escena.",
+        "temporalReference": null
+      }
     },
     {
       "id": "DISC-NH-008",
@@ -1449,12 +1521,18 @@
       "production": "Notting Hill",
       "locationLabel": "The Savoy",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Llegada al Savoy; no confundir minuto del exterior con conferencia interior.",
+        "temporalReference": "01:52:42"
+      }
     },
     {
       "id": "DISC-NH-009",
@@ -1462,12 +1540,18 @@
       "production": "Notting Hill",
       "locationLabel": "Westbourne Park / Portobello Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Cruce y choque; GPS de 303 Westbourne Park Road es referencia cercana, no punto de impacto.",
+        "temporalReference": "00:11:32"
+      }
     },
     {
       "id": "DISC-NH-010",
@@ -1475,12 +1559,18 @@
       "production": "Notting Hill",
       "locationLabel": "201 Portobello Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "201 Portobello, escena inicial del tatuaje; montaje estacional separado, captura 17 no prueba de encuadre exacto.",
+        "temporalReference": "~00:02:00"
+      }
     },
     {
       "id": "DISC-NH-011",
@@ -1488,12 +1578,18 @@
       "production": "Notting Hill",
       "locationLabel": "91 Lansdowne Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Casa de amigos; tiempo publicado y dirección corroborados.",
+        "temporalReference": "00:45:18"
+      }
     },
     {
       "id": "DISC-NH-012",
@@ -1501,12 +1597,18 @@
       "production": "Notting Hill",
       "locationLabel": "Rosmead Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_present_pending_final_dedup",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Verja jardín privado; sólo exterior permitido.",
+        "temporalReference": "00:47:43"
+      }
     },
     {
       "id": "DISC-NH-013",
@@ -1514,12 +1616,18 @@
       "production": "Notting Hill",
       "locationLabel": "105 Golborne Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Fuente Tokyo Fox sitúa restaurante al minuto 3 pero dice 106; otras fuentes 105; tiempo 01:49:24 es trayecto posterior, no misma escena.",
+        "temporalReference": "~00:03:00"
+      }
     },
     {
       "id": "DISC-NH-014",
@@ -1527,12 +1635,18 @@
       "production": "Notting Hill",
       "locationLabel": "Portobello Road cuatro estaciones",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "essential_evidence_pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json"
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Montaje estaciones confirmado; fotogramas 16–18, tiempo de película no confirmado. Solapamiento con NH-010 sólo en ubicación, no escena inicial.",
+        "temporalReference": null
+      }
     }
   ]
 }

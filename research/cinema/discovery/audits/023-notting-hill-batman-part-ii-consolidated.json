@@ -1,0 +1,262 @@
+{
+  "version": "3.0",
+  "date": "2026-12-11",
+  "scope": "19 historical records, documentary regularization with explicit reserve dispositions; not independent coordinator certification",
+  "baseCommit": "7585cd880fa496d85aaaef28c5f9a68a080b27f9",
+  "duplicateControl": {
+    "reviewed": [
+      "research/cinema/selection-v3.1/D02.json",
+      "research/cinema/selection-v3.1/D03-closure-v3.2.json",
+      "research/cinema/selection-v3.1/D03-lote-01.json",
+      "research/cinema/selection-v3.1/D03-lote-02.json",
+      "research/cinema/selection-v3.1/D03-lote-03.json",
+      "research/cinema/selection-v3.1/D03-lote-04.json",
+      "research/cinema/v4/recovery/day05-approved-productions-scene-screening-v4.2.json",
+      "research/cinema/v4/recovery/day05-director-selection-v4.2.json",
+      "research/cinema/master.json",
+      "research/cinema/video/index.json",
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order04-audit-handoff-v4.2.json",
+      "research/cinema/v4/recovery/order03-audit-handoff-v4.2.json"
+    ],
+    "method": "title text search in 14 listed files across iterations; no matching titles; individual dossiers not exhaustively scanned; no blanket duplicate certification",
+    "internal": "NH-004 opening vs NH-014 seasons; NH-010 opening tattoo vs NH-014 seasons; NH-003 inspiration vs NH-002 actual facade"
+  },
+  "counts": {
+    "records": 19,
+    "practicalCandidates": 4,
+    "verifiedResearchReserve": 9,
+    "unresolvedEvidenceReserve": 5,
+    "homage": 1,
+    "regularized": 19,
+    "completeV42": 0
+  },
+  "records": [
+    {
+      "id": "DISC-NH-001",
+      "status": "reserve_verified_research",
+      "time": "01:23:28",
+      "note": "Puerta azul; sector occidental no confirmado en itinerario.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-002",
+      "status": "reserve_verified_research",
+      "time": "00:05:19",
+      "note": "Fachada real de rodaje; sector occidental.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-003",
+      "status": "closed_homage_not_filming",
+      "time": null,
+      "note": "Librería inspiradora; no contabilizar como rodaje.",
+      "sources": [
+        "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+        "https://wherefilmed.com/en/notting-hill/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-004",
+      "status": "reserve_verified_research",
+      "time": "00:02:35",
+      "note": "Mercado al inicio; distinto del montaje estacional.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-005",
+      "status": "reserve_verified_research",
+      "time": "~00:56:00",
+      "note": "Interior Coronet; fuente también sitúa otra visita al minuto 48. Exterior no replica interior.",
+      "sources": [
+        "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-006",
+      "status": "research_complete_candidate",
+      "time": "00:23:18",
+      "note": "Ritz, referencia publicada; acceso interior no asumido.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-007",
+      "status": "reserve_unresolved_evidence",
+      "time": null,
+      "note": "ReelStreets atribuye escena a Odeon; LatLong y Cinemaholic a Empire/Cineworld. No usar GPS Empire como confirmado para la escena.",
+      "sources": [
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81",
+        "https://thecinemaholic.com/where-was-notting-hill-filmed/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-008",
+      "status": "research_complete_candidate",
+      "time": "01:52:42",
+      "note": "Llegada al Savoy; no confundir minuto del exterior con conferencia interior.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-009",
+      "status": "reserve_verified_research",
+      "time": "00:11:32",
+      "note": "Cruce y choque; GPS de 303 Westbourne Park Road es referencia cercana, no punto de impacto.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-010",
+      "status": "reserve_verified_research",
+      "time": "~00:02:00",
+      "note": "201 Portobello, escena inicial del tatuaje; montaje estacional separado, captura 17 no prueba de encuadre exacto.",
+      "sources": [
+        "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-011",
+      "status": "reserve_verified_research",
+      "time": "00:45:18",
+      "note": "Casa de amigos; tiempo publicado y dirección corroborados.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-012",
+      "status": "reserve_verified_research",
+      "time": "00:47:43",
+      "note": "Verja jardín privado; sólo exterior permitido.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-013",
+      "status": "reserve_unresolved_evidence",
+      "time": "~00:03:00",
+      "note": "Fuente Tokyo Fox sitúa restaurante al minuto 3 pero dice 106; otras fuentes 105; tiempo 01:49:24 es trayecto posterior, no misma escena.",
+      "sources": [
+        "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.latlong.net/location/notting-hill-locations-81",
+        "https://www.youtube.com/watch?v=3VXpAFbx0Pg"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-NH-014",
+      "status": "reserve_unresolved_evidence",
+      "time": null,
+      "note": "Montaje estaciones confirmado; fotogramas 16–18, tiempo de película no confirmado. Solapamiento con NH-010 sólo en ubicación, no escena inicial.",
+      "sources": [
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://flixchatter.net/2023/09/23/happy-first-day-of-fall-reminiscing-on-the-changing-seasons-scene-in-notting-hill/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-BAT-005",
+      "status": "research_complete_candidate",
+      "time": null,
+      "note": "Rodaje St Paul's corroborado; escena final inédita; no minuto aplicable.",
+      "sources": [
+        "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
+        "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-BAT-006",
+      "status": "research_complete_candidate",
+      "time": null,
+      "note": "Rodaje Bank Junction corroborado; no minuto aplicable.",
+      "sources": [
+        "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-BAT-007",
+      "status": "reserve_verified_research",
+      "time": null,
+      "note": "Rodaje sector Canary Wharf corroborado, edificio exacto no certificado; 3.54 km desde Tower Bridge; no desvío.",
+      "sources": [
+        "https://batmannews.com/2026/11/30/batman-part-2-set-videos-canary-wharf-london-snow-gotham/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-BAT-013",
+      "status": "reserve_unresolved_evidence",
+      "time": null,
+      "note": "MovieWalks afirma rodaje, otra fuente sólo preparación; conservar como reserva, no confirmar escena.",
+      "sources": [
+        "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
+        "https://comicbookmovie.com/batman/the-batman-2/update-the-batman-part-ii-set-photos-reveal-bruce-waynes-new-car---court-of-owls-now-confirmed-a229865/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    },
+    {
+      "id": "DISC-BAT-019",
+      "status": "reserve_unresolved_evidence",
+      "time": null,
+      "note": "Anuncio de rodaje en Central Hall; ejecución no corroborada de forma suficiente en fuente primaria.",
+      "sources": [
+        "https://bleedingcool.com/movies/the-batman-part-ii-to-film-opposite-the-houses-of-parliament/"
+      ],
+      "media": "complementary, no direct playback or portal verification; source references preserved"
+    }
+  ],
+  "limitations": [
+    "Reserve disposition is final for this pass, not completed research when essential evidence unresolved.",
+    "Lancaster Road is historical optional reference, not confirmed stop.",
+    "GPS for Notting Hill is published location reference, not exact camera; distances from reviewed day 3 anchors only.",
+    "Batman release date previously documented not reverified here; no final film timestamps.",
+    "No new images downloaded or direct frame URLs verified in this audit."
+  ]
+}
