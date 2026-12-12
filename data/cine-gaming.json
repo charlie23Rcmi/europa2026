@@ -1,4 +1,2795 @@
 {
   "schemaVersion": 1,
-  "references": []
+  "moduleVersion": "V4.2",
+  "references": [
+    {
+      "id": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "production": "Die Another Day",
+      "year": 2002,
+      "title": "Martini de Bond",
+      "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "A": {
+        "id": "CIN-D02-P01-01-S01-A",
+        "url": null,
+        "source": null
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-01-S01-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "Cabina de avión en hangar; no acceso; solo homenaje durante vuelo.",
+      "pose": "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "review_ready_partial",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar",
+        "Hangar restringido; recreación alternativa durante vuelo, no lugar original.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar",
+      "geographyNote": "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "contextMap": null,
+      "map": null,
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": null,
+      "mapPrecision": null,
+      "noMapReason": "no_pin_restricted",
+      "distance": null,
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "production": "Love Actually",
+      "year": 2003,
+      "title": "Reencuentro inicial",
+      "location": "Terminal 3, llegadas",
+      "A": {
+        "id": "CIN-D02-P01-02-S01-A",
+        "url": "https://images.scenefound.com/348ca466-f318-4881-8b48-038e4e7f0fe1.jpg",
+        "source": "https://www.scenefound.com/locations/movies/love-actually/opening-scene"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-02-S01-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "T3 llegadas; ubicación exacta de sala pendiente; traslado desde T2; zona pública solamente.",
+      "pose": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "review_ready_partial",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "T3 llegadas, sala y B pendientes",
+        "Coordenadas de SceneFound son del aeropuerto, no de cámara; sala exacta pendiente.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Solo si ya se visita T3; no traslado exclusivo; sala exacta no identificada.",
+      "geographyNote": "T3 llegadas, sala y B pendientes",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "map": "https://www.google.com/maps?q=51.470833,-0.46",
+      "locationCoords": [
+        51.470833,
+        -0.46
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_3",
+      "mapPrecision": "terminal_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 550,
+        "origin": "lhr"
+      },
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "production": "Love Actually",
+      "year": 2003,
+      "title": "Reencuentros finales",
+      "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+      "A": {
+        "id": "CIN-D02-P01-02-S02-A",
+        "url": "https://images.scenefound.com/df6d60e8-554c-40f5-bb31-e527ad2d6525.jpg",
+        "source": "https://www.scenefound.com/locations/movies/love-actually/end-scene"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-02-S02-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "Rodaje exacto del fotograma de actores no corroborado; no sugerir traslado.",
+      "pose": "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "not_assigned",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Conflicto Heathrow/Epsom; no desplazamiento específico",
+        "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Conflicto Heathrow/Epsom; no desplazamiento específico",
+      "geographyNote": "Conflicto Heathrow/Epsom; no desplazamiento específico",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Sin expediente audiovisual independiente",
+      "contextMap": null,
+      "map": null,
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": null,
+      "mapPrecision": null,
+      "noMapReason": "location_disputed",
+      "distance": null,
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "production": "Edge of Tomorrow",
+      "year": 2014,
+      "title": "Torre de control",
+      "location": "Heathrow como referencia visual/VFX",
+      "A": {
+        "id": "CIN-D02-P01-03-S01-A",
+        "url": "https://www.slashfilm.com/img/gallery/what-edge-of-tomorrow-looks-like-before-special-effects/airport-overhaul-1707410339.jpg",
+        "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-03-S01-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "Composición VFX; no pin de escena certificable; conservar homenaje.",
+      "pose": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "not_assigned",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Composición VFX; no escena replicable",
+        "Composición digital/estudio; alternativa desde lugar permitido.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Composición VFX; no escena replicable",
+      "geographyNote": "Composición VFX; no escena replicable",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Sin expediente audiovisual independiente",
+      "contextMap": null,
+      "map": null,
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": null,
+      "mapPrecision": null,
+      "noMapReason": "vfx_not_navigable",
+      "distance": null,
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "production": "The Counselor",
+      "year": 2013,
+      "title": "Escalera mecánica",
+      "location": "Terminal 5",
+      "A": {
+        "id": "CIN-D02-P01-04-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+        "source": "https://moviemaps.org/images/1s75"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-04-S01-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "T5; escalera y lado de seguridad no determinados; traslado gratuito entre terminales; no garantizar acceso.",
+      "pose": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "in_progress",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "T5 escalera y acceso exactos desconocidos; B ausente",
+        "Escalera y acceso airside/landside pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Solo si itinerario pasa por T5 y zona permitida; no búsqueda exclusiva.",
+      "geographyNote": "T5 escalera y acceso exactos desconocidos; B ausente",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación pendiente de completar",
+      "map": "https://www.google.com/maps?q=51.47278,-0.48756",
+      "locationCoords": [
+        51.47278,
+        -0.48756
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+      "mapPrecision": "terminal_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 2480,
+        "origin": "lhr"
+      },
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "title": "Mostrador de información",
+      "location": "Terminal 5",
+      "A": {
+        "id": "CIN-D02-P01-05-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+        "source": "https://moviemaps.org/images/1r4l"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-05-S01-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "T5; mostrador exacto pendiente; acceso condicionado; traslado entre terminales.",
+      "pose": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_exception_approved",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "T5 mostrador no identificado; B ausente",
+        "Mostrador actual y acceso pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Solo si ya está en T5; no garantizar mostrador actual.",
+      "geographyNote": "T5 mostrador no identificado; B ausente",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Spooks · investigación audiovisual retirada por el director",
+      "map": "https://www.google.com/maps?q=51.47278,-0.48756",
+      "locationCoords": [
+        51.47278,
+        -0.48756
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+      "mapPrecision": "terminal_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 2480,
+        "origin": "lhr"
+      },
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "title": "Escaleras mecánicas",
+      "location": "Terminal 5 representa Terminal 2",
+      "A": {
+        "id": "CIN-D02-P01-05-S02-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+        "source": "https://moviemaps.org/images/1r53"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-05-S02-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "T5 real representa T2; escalera y acceso pendientes.",
+      "pose": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_exception_approved",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "T5 representa T2; escalera y B pendientes",
+        "No buscar en T2; escalera exacta pendiente.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Solo si ya está en T5; no buscar en T2 por ficción.",
+      "geographyNote": "T5 representa T2; escalera y B pendientes",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Spooks · investigación audiovisual retirada por el director",
+      "map": "https://www.google.com/maps?q=51.47278,-0.48756",
+      "locationCoords": [
+        51.47278,
+        -0.48756
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+      "mapPrecision": "terminal_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 2480,
+        "origin": "lhr"
+      },
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "title": "Panorámica aérea",
+      "location": "Terminal 5 Short Stay Car Park",
+      "A": {
+        "id": "CIN-D02-P01-05-S03-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+        "source": "https://moviemaps.org/images/1r4s"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-05-S03-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "Aparcamiento como referencia, no cámara aérea; no sugerir subir para recrear; parking de pago si se usa con vehículo.",
+      "pose": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_exception_approved",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Toma aérea no replicable a pie",
+        "Perspectiva aérea no certificada; alternativa desde avión.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Toma aérea no replicable a pie",
+      "geographyNote": "Toma aérea no replicable a pie",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Spooks · investigación audiovisual retirada por el director",
+      "contextMap": "https://www.google.com/maps?q=51.47173,-0.49013",
+      "map": null,
+      "locationCoords": [
+        51.47173,
+        -0.49013
+      ],
+      "streetView": null,
+      "mapSource": "https://mapcarta.com/W23479811",
+      "mapPrecision": "building_reference_not_aerial_camera",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "title": "Carretera perimetral",
+      "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+      "A": {
+        "id": "CIN-D02-P01-05-S04-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+        "source": "https://moviemaps.org/images/1r5a"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-05-S04-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "Carretera perimetral; no proponer parada ni recreación en vía; solo observación desde transporte autorizado.",
+      "pose": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_exception_approved",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Vía perimetral; no parada ni réplica",
+        "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Vía perimetral; no parada ni réplica",
+      "geographyNote": "Vía perimetral; no parada ni réplica",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Spooks · investigación audiovisual retirada por el director",
+      "contextMap": null,
+      "map": null,
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": null,
+      "mapPrecision": null,
+      "noMapReason": "no_safe_scene_pin",
+      "distance": null,
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "production": "Ted Lasso",
+      "year": 2020,
+      "title": "Llegada a Londres",
+      "location": "Terminal 2",
+      "A": {
+        "id": "CIN-D02-P01-40-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+        "source": "https://moviemaps.org/images/1sa9"
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P01-40-S01-B",
+          "url": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "access": "T2; confirmar Avianca en fecha; pasillo y acceso exactos pendientes; prioridad alta.",
+      "pose": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "in_progress",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "T2 pasillo exacto y B pendientes; prioridad por llegada",
+        "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+      ],
+      "sourceRevision": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+      "practicalStatus": "priority_on_site",
+      "practicalLabel": "Prioridad durante la visita",
+      "practicalInstruction": "T2 llegadas; usar fotograma aprobado y guía oficial durante tránsito normal; no desvíos a zonas restringidas.",
+      "geographyNote": "T2 pasillo exacto y B pendientes; prioridad por llegada",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación pendiente de completar",
+      "episode": "T1 E1",
+      "map": "https://www.google.com/maps?q=51.47029,-0.45205",
+      "locationCoords": [
+        51.47029,
+        -0.45205
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+      "mapPrecision": "terminal_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 0,
+        "origin": "lhr"
+      },
+      "candidates": [
+        {
+          "url": "https://filming.heathrow.com/assets/uploads/static_content/media_samples/media_samples-14.jpg",
+          "source": "https://filming.heathrow.com/Static_content/view/47",
+          "directImageObserved": true,
+          "match": "T2A atrium walkways, not exact corridor; contextual only",
+          "rights": "personal/noncommercial terms; do not republish without authorization",
+          "role": "B · contexto, no pasillo exacto"
+        }
+      ],
+      "interiorGuide": {
+        "text": "Terminal 2, llegadas; seguir tránsito normal.",
+        "links": [
+          {
+            "label": "Visita virtual oficial T2",
+            "url": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals"
+          }
+        ]
+      },
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "production": "The Gentlemen",
+      "year": 2019,
+      "title": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "A": {
+        "id": "CIN-D02-P02-01-S01-A01",
+        "url": null,
+        "source": null
+      },
+      "B": [
+        {
+          "id": "CIN-D02-P02-01-S01-B01",
+          "url": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+          "source": "https://www.movie-locations.com/movies/g/Gentlemen.php"
+        }
+      ],
+      "context": [
+        {
+          "id": "CIN-D02-P02-01-S01-A02",
+          "url": null,
+          "source": null
+        }
+      ],
+      "access": "Pub, acceso como cliente y permiso para fotografía interior; consumo según carta; confirmar horario 21 diciembre.",
+      "pose": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": "hi-west",
+      "videoStatus": "review_ready_partial",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Pub identificado; A originales sin URL; permiso interior",
+        "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+        "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+        "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+        "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+      ],
+      "sourceRevision": "403be3ebb36ba8e6dbd551c9d059470072d6da2e",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Pub identificado; consultar permiso; conservar adjuntos originales sin sustitución.",
+      "geographyNote": "Pub identificado; A originales sin URL; permiso interior",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "map": "https://www.google.com/maps?q=51.5064,-0.241",
+      "locationCoords": [
+        51.5064,
+        -0.241
+      ],
+      "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5064,-0.241",
+      "mapSource": "https://www.scenefound.com/locations/places/429",
+      "mapPrecision": "venue_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 2160,
+        "origin": "hi-west"
+      },
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "production": "Argylle",
+      "year": 2024,
+      "title": "Elly y Aidan junto al monumento; descripción histórica conservada, ficha externa confirma monumento.",
+      "location": "Albert Memorial, Kensington Gardens, London",
+      "A": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/98889.jpg/w/600/h/340/crop/true/nos/7387_argylle_the%20albert%20memorial_0.jpeg",
+        "source": "https://www.sceen-it.com/movie/1874/Argylle",
+        "verification": "historical_record_not_reopened",
+        "role": "primary_candidate"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.guidelondon.org.uk/wp-content/uploads/2021/06/Albert-Memorial.png",
+          "source": "https://www.sceen-it.com/movie/1874/Argylle",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [],
+      "access": "Albert Memorial, exterior; acceso sujeto a horario de Kensington Gardens.",
+      "pose": null,
+      "orientation": null,
+      "map": "https://www.google.com/maps?q=51.502357,-0.177806",
+      "locationCoords": [
+        51.502357,
+        -0.177806
+      ],
+      "approval": "previously_approved",
+      "limits": [
+        "Exact historical 05/06 URLs recovered from approved historical record; not re-opened this turn. B source attribution and rights unresolved. Time historical estimate.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Park clip indexed separately; IMDb reports 33 seconds for an associated listing, not verified for YouTube version.",
+        "Monumento y referencias A/B históricas; perspectiva no certificada"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 2,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "Clip.Cafe",
+          "duration": 5,
+          "second": null,
+          "accuracy": "pending",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://clip.cafe/argylle-2024/i-showed-up-right-on-time-bakunin-never-called/"
+        },
+        {
+          "id": "V02",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=XBIfLtiElR8"
+        }
+      ],
+      "times": [
+        {
+          "value": "00:38:00",
+          "accuracy": "estimated",
+          "meaning": "Historical estimated start"
+        },
+        {
+          "value": "00:40:00",
+          "accuracy": "estimated",
+          "meaning": "Historical estimated end"
+        },
+        {
+          "value": "00:37:54",
+          "accuracy": "reported",
+          "meaning": "Clip.Cafe dialogue anchor"
+        },
+        {
+          "value": "00:38:56.940",
+          "accuracy": "reported",
+          "meaning": "Remote surveillance mentions Albert Memorial"
+        }
+      ],
+      "relatedContextIds": [],
+      "sourceRevision": "480fe695db70c522c38cfb98147403c6ebc0e4ba",
+      "videoRevision": "2607908db78664ec3ed447600dcb0993eb118014",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Monumento y referencias A/B históricas; perspectiva no certificada",
+      "geographyNote": "Monumento y referencias A/B históricas; perspectiva no certificada",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "streetView": null,
+      "mapSource": "https://www.latlong.net/location/argylle-locations-1972",
+      "mapPrecision": "secondary published monument reference, not exact scene viewpoint; source explicitly disclaims accuracy",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "year": 2002,
+      "title": "Bond se dirige a la entrada ficticia de MI6 para reunirse con M; exterior solamente.",
+      "location": "Westminster Bridge, extremo oriental, London",
+      "A": {
+        "id": "A01",
+        "url": "https://extstreet.com/stills/1549308111702280190828875139877.jpg",
+        "source": "https://extstreet.com/Die_Another_Day.html",
+        "verification": "observed_current_review",
+        "role": "primary_candidate"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2015/03/Lontoo-2010-069-900x641.jpg",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-secret-entrance-to/",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [
+        {
+          "id": "A02",
+          "url": "https://www.007travelers.com/wp-content/uploads/2013/10/Lontoon-blogikuvia-003.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-secret-entrance-to/",
+          "role": "context_only"
+        }
+      ],
+      "access": "Extremo sur/oriental Westminster Bridge; exterior público únicamente; pin del puente no de puerta.",
+      "pose": "Stand on publicly accessible pavement near visible exterior door only; no entry or obstruction",
+      "orientation": null,
+      "map": "https://www.google.com/maps?q=51.500900,-0.119800",
+      "locationCoords": [
+        51.5009,
+        -0.1198
+      ],
+      "approval": "pending",
+      "limits": [
+        "Observed new actor frame with Bond and Big Ben; prior A retained separately, B is partial door match. Ext.Street photo-use scope requires individual validation; autonomous preselection only. BB-01 contextual proposal.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "No sufficiently supported exterior clip candidate; search remains open.",
+        "Fictional Tube Stations video is contextual analysis, not established theatrical exterior; retained as research reference only.",
+        "Director authorized closure without independent clip on 2026-12-09.",
+        "Pedestal South Bank Lion; exterior; referencias históricas"
+      ],
+      "videoStatus": "closed_not_located",
+      "videoApproved": 0,
+      "videoCards": [],
+      "times": [
+        {
+          "value": "01:00:24",
+          "accuracy": "reported",
+          "meaning": "Exterior reported by Ext.Street"
+        }
+      ],
+      "relatedContextIds": [
+        "CIN-D03-V4-BB-01"
+      ],
+      "sourceRevision": "487af3c713b2a98cf46f26d4582379b296db724c",
+      "videoRevision": "2ae44a1b81f4391cf2c7a71736ad2a6b48cf8b49",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Pedestal South Bank Lion; exterior; referencias históricas",
+      "geographyNote": "Pedestal South Bank Lion; exterior; referencias históricas",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Cierre autorizado sin video",
+      "streetView": null,
+      "mapSource": "https://gb.britishlistedbuildings.co.uk/101068742-the-south-bank-lion-at-east-end-of-westminster-bridge-bishops-ward",
+      "mapPrecision": "published monument location rounded to four decimals, not camera or door GPS",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "production": "Skyfall",
+      "year": 2012,
+      "title": "Bond emerges from station and runs towards Whitehall",
+      "location": "Westminster Station, Parliament Street, London",
+      "A": {
+        "id": "A01",
+        "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+        "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+        "verification": "historical_record_not_reopened",
+        "role": "primary_candidate"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [
+        {
+          "id": "A02",
+          "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "role": "context_only"
+        }
+      ],
+      "access": "Westminster Station salida hacia Whitehall/Parliament Street; vía pública; salida exacta pendiente.",
+      "pose": "Walk on pavement beside stair railing; do not block entrance",
+      "orientation": null,
+      "map": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+      "locationCoords": null,
+      "approval": "pending",
+      "limits": [
+        "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Actual station exit corroborated; Mind the gap clip is underground dialogue and direct page failed; no new candidate.",
+        "Enlace exterior aprobado por director; coordenada numérica no extraída"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 1,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "verified_authorized",
+          "url": "https://www.youtube.com/watch?v=QbQkatHdNu0"
+        }
+      ],
+      "times": [],
+      "relatedContextIds": [
+        "CIN-D03-V4-BB-03"
+      ],
+      "sourceRevision": "354d614b0873c85843d1b0f8e1dcc738ef8513f8",
+      "videoRevision": "52fbdbc328cef4c7cc6744a16e88ec85ade977c5",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Enlace exterior aprobado por director; coordenada numérica no extraída",
+      "geographyNote": "Enlace exterior aprobado por director; coordenada numérica no extraída",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "streetView": null,
+      "mapSource": null,
+      "mapPrecision": "Punto elegido por el director",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "year": 2018,
+      "title": "Ethan Hunt turns while escaping pursuers in alley",
+      "location": "Canon Alley, St Paul's Cathedral, London",
+      "A": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+        "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+        "verification": "historical_record_not_reopened",
+        "role": "primary_candidate"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
+          "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [],
+      "access": "Canon Alley, lateral de catedral; pin aproximado del itinerario, no corroborado numéricamente; parada opcional.",
+      "pose": "Body turned slightly, looking toward photographer; cathedral behind",
+      "orientation": null,
+      "map": "https://www.google.com/maps?q=51.514500,-0.098439",
+      "locationCoords": [
+        51.5145,
+        -0.0984388889
+      ],
+      "approval": "pending",
+      "limits": [
+        "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Ext.Street 1:31:53 independently reopened; municipal walking tour contextual, not theatrical clip.",
+        "Canon Alley identificado; A/B históricos; perspectiva no certificada"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 1,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=TN7YX9h6QxI"
+        }
+      ],
+      "times": [
+        {
+          "value": "01:31:53",
+          "accuracy": "reported",
+          "meaning": "Canon Alley chase reported"
+        }
+      ],
+      "relatedContextIds": [],
+      "sourceRevision": "ad3bcf33ece3144be9a80b744f4c2ddc21f0cc78",
+      "videoRevision": "cdef19775a8c551b6ba8951b1414e1199a689ce2",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Canon Alley identificado; A/B históricos; perspectiva no certificada",
+      "geographyNote": "Canon Alley identificado; A/B históricos; perspectiva no certificada",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "streetView": null,
+      "mapSource": "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+      "mapPrecision": "published alley reference, not exact frame",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "production": "Mission: Impossible — Fallout",
+      "year": 2018,
+      "title": "Ethan runs into cathedral via columned entrance",
+      "location": "St Paul's Cathedral, Canon Alley side, London",
+      "A": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89836.jpg/w/600/h/340/crop/true/nos/6762_mission_%20impossible%20fallout_st.%20pauls%20cathedral%20-%20canon%20aly_0.png",
+        "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+        "verification": "historical_record_not_reopened",
+        "role": "primary_candidate"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-St-Pauls-entrance.jpg",
+          "source": "https://www.sceen-it.com/sceen/6762/Mission-Impossible-Fallout/St-Pauls-Cathedral-Canon-Aly",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [],
+      "access": "Entrada por lateral Canon Alley; pin de catedral aproximado, no puerta; exterior público, interior sujeto a entrada.",
+      "pose": "Outside steps only where permitted",
+      "orientation": null,
+      "map": "https://www.google.com/maps?q=51.514,-0.098",
+      "locationCoords": [
+        51.514,
+        -0.098
+      ],
+      "approval": "pending",
+      "limits": [
+        "Historical entrance frame preserved; B oblique, exact door unverified. Distinct pose from SP-01; shared clip possible.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Ext.Street 1:32:13 independently reopened; MovieMaps corroborates cathedral entrance; no new clip.",
+        "Entrada lateral corroborada; puerta exacta pendiente"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 1,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=TN7YX9h6QxI"
+        }
+      ],
+      "times": [
+        {
+          "value": "01:32:13",
+          "accuracy": "reported",
+          "meaning": "Cathedral stairs reported"
+        }
+      ],
+      "relatedContextIds": [],
+      "sourceRevision": "44e69804b6fcb1d8fc0eabeac08b099a7a9dc6bc",
+      "videoRevision": "89febac9dd9dd59d7a7c8ace71c19791f63b1a79",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Canon Alley; reconocer entrada lateral con referencias A/B; no afirmar puerta exacta.",
+      "geographyNote": "Entrada lateral corroborada; puerta exacta pendiente",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.514,-0.098",
+      "mapSource": "research/inventory.json",
+      "mapPrecision": "inventory_reference_only",
+      "noMapReason": null,
+      "distance": {
+        "meters": 0,
+        "origin": "opt-3-6"
+      },
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "production": "The Dark Knight",
+      "year": 2008,
+      "title": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+      "location": "Criterion Restaurant, 224 Piccadilly, London",
+      "A": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+        "source": "https://moviemaps.org/images/3mx",
+        "verification": "observed_current_review",
+        "role": "primary_candidate"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg",
+          "source": "https://movie-locations.com/movies/d/Dark-Knight.php",
+          "match": "exterior_not_equivalent",
+          "cameraCoordinates": null
+        }
+      ],
+      "context": [
+        {
+          "id": "A02",
+          "url": "https://storage.googleapis.com/moviemaps/img/3my.6wvlee.940.jpg",
+          "source": "https://moviemaps.org/images/3my",
+          "role": "context_only"
+        }
+      ],
+      "access": "Criterion Restaurant, 224 Piccadilly; interior sujeto a operador y permiso, no garantía de acceso. · Masala Zone Piccadilly Circus · Tuesday published 12:00–22:00; special visit-day changes unconfirmed · customer access; photography permission and table equivalence unconfirmed",
+      "pose": null,
+      "orientation": null,
+      "map": "https://www.google.com/maps?q=51.51,-0.13417",
+      "locationCoords": [
+        51.51,
+        -0.13417
+      ],
+      "approval": "pending",
+      "limits": [
+        "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Additional restaurant dialogue indexed, not added as redundant later fragment.",
+        "Masala Zone; interior y permiso condicionados"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 4,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=3iYw7uiPtAM"
+        },
+        {
+          "id": "V02",
+          "primary": false,
+          "provider": "Clip.Cafe",
+          "duration": 7,
+          "second": null,
+          "accuracy": "pending",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/"
+        },
+        {
+          "id": "V03",
+          "primary": false,
+          "provider": "Clip.Cafe",
+          "duration": 9,
+          "second": 1,
+          "accuracy": "reported",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/"
+        },
+        {
+          "id": "V04",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=LqALEp2Q46M"
+        }
+      ],
+      "times": [
+        {
+          "value": "00:19:56",
+          "accuracy": "reported",
+          "meaning": "Reported start of restaurant dialogue fragment V03"
+        }
+      ],
+      "relatedContextIds": [],
+      "sourceRevision": "cf3247acda9232a3f787bd311054b0a2da286eeb",
+      "videoRevision": "b3036d40a96997ebc7758d02a8bbb8f9a3c0a2ed",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Masala Zone; solo como cliente y con permiso; mesa exacta desconocida.",
+      "geographyNote": "Masala Zone; interior y permiso condicionados",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+      "mapPrecision": "building_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 10,
+        "origin": "d3-10"
+      },
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "production": "Skyfall",
+      "year": 2012,
+      "title": "Bond meets Q in front of The Fighting Temeraire",
+      "location": "National Gallery, Sackler room, Trafalgar Square, London",
+      "A": {
+        "id": "A01",
+        "url": "https://images.scenefound.com/301f6ce6-53a9-4e3b-a9af-e78006fb0416.jpg",
+        "source": "https://www.scenefound.com/locations/movies/skyfall/gallery",
+        "verification": "observed_current_review",
+        "role": "primary_candidate"
+      },
+      "B": [],
+      "context": [
+        {
+          "id": "A02",
+          "url": "https://www.extstreet.com/stills/2199892766030996136.jpg",
+          "source": "https://www.extstreet.com/Skyfall.html",
+          "role": "context_only"
+        }
+      ],
+      "access": "National Gallery; sala y ubicación actual de pintura por verificar; acceso interior sujeto a horario.",
+      "pose": null,
+      "orientation": null,
+      "map": "https://www.google.com/maps?q=51.5088,-0.1283",
+      "locationCoords": [
+        51.5088,
+        -0.1283
+      ],
+      "approval": "pending",
+      "limits": [
+        "Both frames observed; current National Gallery catalogue lists painting in room 40, filming room 34; exact replica with painting uncertain. Interior B not recovered; building location only.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Dialogue corroboration; Clip.Cafe direct opening failed; existing official clip preferred.",
+        "Pintura y museo identificados; confirmar sala; B ausente"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 1,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "partial",
+          "authorization": "verified_authorized",
+          "url": "https://www.youtube.com/watch?v=LcgG_E9gQJM"
+        }
+      ],
+      "times": [
+        {
+          "value": "00:38:46",
+          "accuracy": "reported",
+          "meaning": "Ext.Street reported frame time"
+        }
+      ],
+      "relatedContextIds": [],
+      "sourceRevision": "1b8cfa37d922eeb9072ea4dd57b15c28415490f8",
+      "videoRevision": "b49783b66a40bc2e84644737b611a4c697dd1c33",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Sala 40 nivel 2 frente al cuadro; sala 34 histórica; no garantizar banco. Mapa oficial enlazado.",
+      "geographyNote": "Pintura y museo identificados; confirmar sala; B ausente",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "streetView": null,
+      "mapSource": "historical master CIN-D03-V4-TR-01.json",
+      "mapPrecision": "historical_venue_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 90,
+        "origin": "d3-11"
+      },
+      "candidates": [],
+      "interiorGuide": {
+        "text": "The Fighting Temeraire · sala 40, nivel 2 (sala histórica 34).",
+        "links": [
+          {
+            "label": "Mapa interior oficial (PDF)",
+            "url": "https://www.nationalgallery.org.uk/media/ryfjurlq/ng_online_map_downloadable_11november26-1.pdf#page=1"
+          },
+          {
+            "label": "Sala 40",
+            "url": "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "year": 2002,
+      "title": "Gustav Graves parachute arrival",
+      "location": "Buckingham Palace, London",
+      "A": {
+        "id": "A01",
+        "url": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+        "source": "https://extstreet.com/Die_Another_Day.html",
+        "verification": "observed_current_review",
+        "role": "primary_candidate"
+      },
+      "B": [],
+      "context": [],
+      "access": "Buckingham Palace; exterior público únicamente; no reproducir salto.",
+      "pose": null,
+      "orientation": null,
+      "map": null,
+      "locationCoords": [
+        51.50094,
+        -0.14289
+      ],
+      "approval": "pending",
+      "limits": [
+        "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "New candidate covers arrival by description; ground frame must be checked separately.",
+        "Llegada en paracaídas no replicable; homenaje exterior"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoApproved": 3,
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "Clip.Cafe",
+          "duration": 9,
+          "second": null,
+          "accuracy": "pending",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/"
+        },
+        {
+          "id": "V02",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "alternative",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=Z3O3KKQGmnI"
+        },
+        {
+          "id": "V03",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=ufSlBNGJkek"
+        }
+      ],
+      "times": [
+        {
+          "value": "00:51:26",
+          "accuracy": "reported",
+          "meaning": "Ext.Street ground frame reported"
+        },
+        {
+          "value": "00:51:34",
+          "accuracy": "reported",
+          "meaning": "Interview clip reported start"
+        }
+      ],
+      "relatedContextIds": [],
+      "sourceRevision": "0f2bb7cf15c177bd26c0fa8fd5efdaa3dac359db",
+      "videoRevision": "baae4cf3dd64480882fc4f6ce0455a46e436a553",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Llegada en paracaídas no replicable; homenaje exterior",
+      "geographyNote": "Llegada en paracaídas no replicable; homenaje exterior",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "contextMap": "https://www.google.com/maps?q=51.50094,-0.14289",
+      "streetView": null,
+      "mapSource": "https://www.geonames.org/2654409",
+      "mapPrecision": "palace_reference",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "production": "Kingsman: The Secret Service",
+      "year": 2014,
+      "title": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+      "location": "11 Stanhope Mews South, London SW7",
+      "A": {
+        "id": "A01",
+        "url": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/42495-Harry-s-home@thumb.webp",
+        "source": "https://movieloci.com/3287-Kingsman-The-Secret-Service",
+        "verification": "observed_current_review",
+        "role": "context_only"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/1500155677-3624@thumb.webp",
+          "source": "https://movieloci.com/3287-Kingsman-The-Secret-Service",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "observed_current_review"
+        }
+      ],
+      "context": [],
+      "access": "11 Stanhope Mews South; exterior desde vía pública, respetar residentes; no entrar.",
+      "pose": "Exterior public pavement only, respect residents; use street axis as background, no exact camera location.",
+      "map": "https://www.google.com/maps/search/?api=1&query=11+Stanhope+Mews+South+London",
+      "approval": "pending",
+      "limits": [
+        "Both new images observed; architecture-only establishing shot, not actor frame. MovieLoci address 3 conflicts with historical 11; do not replace approved historical images or assert exact door. Hold independent clip assignment pending actor frame or director exception.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "Dirección específica; A/B históricos; B directo no reabierto",
+        "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted."
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoCards": [],
+      "videoApproved": 0,
+      "times": [],
+      "contextOnly": false,
+      "unassigned": false,
+      "sourceRevision": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Dirección específica; A/B históricos; B directo no reabierto",
+      "geographyNote": "Dirección específica; A/B históricos; B directo no reabierto",
+      "historical": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+      "mapPrecision": "specific address corroborated; previous postcode GPS not certified as house; new numeric GPS not extracted",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": [
+        {
+          "id": "B01",
+          "url": "https://live.staticflickr.com/7653/16778040071_4a703bd87a.jpg",
+          "source": "https://www.flickr.com/photos/27086504@N06/16778040071",
+          "verification": "direct_access_failed_not_proven_broken",
+          "match": "pending",
+          "role": "B · candidata / orientación"
+        },
+        {
+          "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+          "directImageObserved": true,
+          "role": "A · referencia adicional"
+        },
+        {
+          "url": "https://www.movie-locations.com/movies/k/Kingsman-Stanhope-Mews.jpg",
+          "source": "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+          "directImageObserved": true,
+          "approval": "candidate_pending",
+          "match": "same end-of-mews facade, gable, circular window, balcony, central street axis; daytime versus night, framing differs; no character in A",
+          "role": "B · candidata"
+        }
+      ]
+    },
+    {
+      "id": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "production": "You",
+      "year": 2023,
+      "title": "Joe caminando por Cornwall Gardens",
+      "location": "Frente al 21 Cornwall Gardens, London SW7 4AW, United Kingdom",
+      "A": null,
+      "B": [],
+      "context": [],
+      "access": "Cornwall Gardens SW7 4AW; número 21 candidato histórico, no exacto; exterior público.",
+      "pose": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "in_progress",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Conflicto Kynance Mews/Cornwall Gardens; no afirmar número exacto",
+        "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending."
+      ],
+      "sourceRevision": "34b4bdb01ae329a19e70e733dc720f3f4b4eef8e",
+      "practicalStatus": "hold_exact_location",
+      "practicalLabel": "Ubicación de escena en conflicto o pendiente",
+      "practicalInstruction": "No dirigir al número 21 como confirmado; conservar escena y conflicto documental.",
+      "geographyNote": "Conflicto Kynance Mews/Cornwall Gardens; no afirmar número exacto",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación pendiente de completar",
+      "episode": "T4 E1 · referencia reportada",
+      "contextMap": "https://www.google.com/maps?q=51.497257,-0.185681",
+      "map": null,
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": "https://www.getthedata.com/postcode/SW7-4AW",
+      "mapPrecision": "Ubicación de escena pendiente; referencia de zona solamente",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": [
+        {
+          "id": "A01",
+          "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+          "source": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+          "verification": "direct_image_reopened_2026-12-09",
+          "role": "A · referencia con ubicación en conflicto"
+        }
+      ],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "production": "Skyfall",
+      "year": 2012,
+      "title": "Pose individual durante estreno mundial",
+      "location": "Royal Albert Hall, South Steps, Prince Consort Road, London, United Kingdom",
+      "A": {
+        "id": "CIN-D03-P02-02-E02-A",
+        "url": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+        "source": null
+      },
+      "B": [],
+      "context": [],
+      "access": "Exterior Royal Albert Hall; alfombra roja histórica no disponible; interior sujeto a entrada/evento.",
+      "pose": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "not_assigned",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Estreno histórico, no alfombra roja actual; B rechazadas",
+        "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown."
+      ],
+      "sourceRevision": "68dcb515e4cd8d1b79ddee9c447d3bb9da4f7ec2",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Estreno histórico, no alfombra roja actual; B rechazadas",
+      "geographyNote": "Estreno histórico, no alfombra roja actual; B rechazadas",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Evento cinematográfico histórico; no es un fotograma de película",
+      "contextMap": "https://www.google.com/maps?q=51.501032,-0.17743413",
+      "map": null,
+      "locationCoords": [
+        51.501032,
+        -0.17743413
+      ],
+      "streetView": null,
+      "mapSource": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+      "mapPrecision": "venue_reference",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": [],
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "title": "Recepción en la embajada",
+      "location": "Hintze Hall",
+      "A": {
+        "id": "CIN-D03-P04-01-S01-A",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/medium/108165.jpg/nos/.jpg",
+        "source": "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum"
+      },
+      "B": [],
+      "context": [],
+      "access": "Hintze Hall; entrada general gratuita, reservar si procede; posición interior pendiente. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones.",
+      "pose": "Suggested: stand in public Hintze Hall with hall arches in background; exact frame geometry pending.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_not_located",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Hintze Hall; A protegido; B orientativa",
+        "Sceen It scene page independently retrieved; confirms embassy party and museum. Original protected URL preserved; direct image not independently reopened this round.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Hintze Hall; comparar A protegido; B solo orientación.",
+      "geographyNote": "Hintze Hall; A protegido; B orientativa",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Búsqueda cerrada sin clip localizado",
+      "map": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "locationCoords": [
+        51.49611,
+        -0.17639
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+      "mapPrecision": "building_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 30,
+        "origin": "d3-3"
+      },
+      "candidates": [
+        {
+          "id": "CIN-D03-P04-01-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round",
+          "role": "B · candidata / orientación"
+        }
+      ],
+      "interiorGuide": {
+        "text": "Hintze Hall · ground floor reference · main hall and staircase · hall corroborated; ground floor orientation reference not exact frame position",
+        "links": [
+          {
+            "label": "Guía oficial del museo",
+            "url": "https://www.nhm.ac.uk/visit/visual-guide.html"
+          }
+        ]
+      },
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "title": "Reencuentro con Grace",
+      "location": "Hintze Hall",
+      "A": null,
+      "B": [],
+      "context": [],
+      "access": "Hintze Hall; reunión Grace; posición interior pendiente. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones.",
+      "pose": "Suggested two-person conversation in permitted area; exact composition pending.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "review_ready_partial",
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "verified_authorized",
+          "url": "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+        }
+      ],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "A exacta ausente; B compartida suprimida",
+        "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Agrupar con recepción; no presentar B repetida ni afirmar lugar exacto.",
+      "geographyNote": "A exacta ausente; B compartida suprimida",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "map": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "locationCoords": [
+        51.49611,
+        -0.17639
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+      "mapPrecision": "building_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 30,
+        "origin": "d3-3"
+      },
+      "candidates": [
+        {
+          "id": "CIN-D03-P04-01-S02-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round",
+          "role": "B · candidata / orientación"
+        }
+      ],
+      "interiorGuide": {
+        "text": "Hintze Hall candidate inherited · exact reunion position not independently determined; no new video work",
+        "links": [
+          {
+            "label": "Guía oficial del museo",
+            "url": "https://www.nhm.ac.uk/visit/visual-guide.html"
+          }
+        ]
+      },
+      "videoApproved": 1
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "production": "Eternals",
+      "year": 2021,
+      "title": "Sersi y la estatua de Darwin",
+      "location": "Hintze Hall, Charles Darwin statue",
+      "A": null,
+      "B": [],
+      "context": [],
+      "access": "Hintze Hall, estatua de Darwin; entrada gratuita; ubicación interior por señalización. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones.",
+      "pose": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_not_located",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Estatua Darwin identificada; A ausente",
+        "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Estatua Darwin, Hintze Hall; homenaje reconocible; A exacta ausente, no réplica certificada.",
+      "geographyNote": "Estatua Darwin identificada; A ausente",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Búsqueda cerrada sin clip localizado",
+      "map": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "locationCoords": [
+        51.49611,
+        -0.17639
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+      "mapPrecision": "building_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 30,
+        "origin": "d3-3"
+      },
+      "candidates": [
+        {
+          "id": "CIN-D03-P04-02-S01-B",
+          "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+          "url": "https://londondrum.com/i/att/hintze-hall.webp",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round",
+          "role": "B · candidata / orientación"
+        }
+      ],
+      "interiorGuide": {
+        "text": "Hintze Hall · staircase toward floor 1 middle balcony · Charles Darwin statue · official location and landmark confirmed; theatrical A missing",
+        "links": [
+          {
+            "label": "Guía oficial del museo",
+            "url": "https://www.nhm.ac.uk/visit/visual-guide.html"
+          }
+        ]
+      },
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "production": "The Mummy",
+      "year": 2017,
+      "title": "Galería de minerales",
+      "location": "Minerals Gallery",
+      "A": null,
+      "B": [],
+      "context": [],
+      "access": "Galería de minerales; primera planta; entrada general gratuita; A de rodaje no teatral. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones.",
+      "pose": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "closed_not_located",
+      "videoCards": [],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Galería minerales identificada; A solo detrás de cámaras",
+        "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Minerals Gallery planta 1; vitrinas históricas; A detrás de cámaras, no fotograma teatral.",
+      "geographyNote": "Galería minerales identificada; A solo detrás de cámaras",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Búsqueda cerrada sin clip localizado",
+      "map": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "locationCoords": [
+        51.49611,
+        -0.17639
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+      "mapPrecision": "building_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 30,
+        "origin": "d3-3"
+      },
+      "candidates": [
+        {
+          "id": "CIN-D03-P04-03-S01-A",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "status": "visually_inspected_behind_the_scenes",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "verification": "historical_preserved_not_reopened_this_round",
+          "role": "A · preselección, no sustitución"
+        },
+        {
+          "id": "CIN-D03-P04-03-S01-B",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round",
+          "role": "B · candidata / orientación"
+        }
+      ],
+      "interiorGuide": {
+        "text": "Minerals Gallery · 1 · historic display cabinets · gallery and access orientation confirmed; existing A behind the scenes not theatrical",
+        "links": [
+          {
+            "label": "Guía oficial del museo",
+            "url": "https://www.nhm.ac.uk/visit/visual-guide.html"
+          }
+        ]
+      },
+      "videoApproved": 0
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "production": "Paddington",
+      "year": 2014,
+      "title": "Bajo los arcos de Hintze Hall",
+      "location": "Hintze Hall",
+      "A": null,
+      "B": [],
+      "context": [],
+      "access": "Hintze Hall, arcos; exposiciones han cambiado; entrada gratuita. · Entrada general gratuita, 10:00–17:50; fotografía personal sujeta a restricciones.",
+      "pose": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+      "approval": "previously_approved",
+      "historical": false,
+      "hotelId": null,
+      "videoStatus": "review_ready_partial",
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=1pBbFU20kK0"
+        }
+      ],
+      "times": [],
+      "limits": [
+        "Registro histórico; conservar las decisiones originales. No constituye certificación V4.2.",
+        "No se han añadido ni sustituido fotografías ni asignado videos.",
+        "Arcos Hintze Hall; A histórica; B compartida suprimida",
+        "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+      ],
+      "sourceRevision": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+      "practicalStatus": "optional_on_site",
+      "practicalLabel": "Opcional si estamos en el lugar",
+      "practicalInstruction": "Hintze Hall arcos; A histórica; usar orientación común sin duplicar B.",
+      "geographyNote": "Arcos Hintze Hall; A histórica; B compartida suprimida",
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "map": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "locationCoords": [
+        51.49611,
+        -0.17639
+      ],
+      "streetView": null,
+      "mapSource": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+      "mapPrecision": "building_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 30,
+        "origin": "d3-3"
+      },
+      "candidates": [
+        {
+          "id": "CIN-D03-P04-05-S01-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "status": "visually_inspected_film_still",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "verification": "historical_preserved_not_reopened_this_round",
+          "role": "A · preselección, no sustitución"
+        },
+        {
+          "id": "CIN-D03-P04-05-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round",
+          "role": "B · candidata / orientación"
+        }
+      ],
+      "interiorGuide": {
+        "text": "Hintze Hall · ground floor orientation reference · hall arches · museum and historical Hintze Hall film imagery corroborated; exact arch not confirmed; Dippy historical exhibit changed to Hope whale",
+        "links": [
+          {
+            "label": "Guía oficial del museo",
+            "url": "https://www.nhm.ac.uk/visit/visual-guide.html"
+          }
+        ]
+      },
+      "videoApproved": 1
+    },
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "production": "X-Men: First Class",
+      "year": 2011,
+      "title": "Conversación exterior junto al Bridge of Sighs",
+      "location": "New College Lane and Catte Street, Oxford",
+      "A": {
+        "id": "A02",
+        "url": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg",
+        "source": "https://moviemaps.org/images/1rv8",
+        "opened": true,
+        "description": "Night medium two-shot of Charles Xavier and Raven, with railings and lit windows behind them."
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+          "author": "Peter Trimming",
+          "license": "CC BY 2.0",
+          "cameraCoordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "opened": true,
+          "match": "similar architecture, different framing, temporary pub absent"
+        },
+        {
+          "id": "B02",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bridge_of_Sighs_Oxford_2018.jpg/960px-Bridge_of_Sighs_Oxford_2018.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs_Oxford_2018.jpg",
+          "author": "Julian Herzog",
+          "license": "CC BY 4.0",
+          "cameraCoordinates": [
+            51.754423,
+            -1.254173
+          ],
+          "opened": true,
+          "match": "centered alternative"
+        }
+      ],
+      "context": [
+        {
+          "url": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg",
+          "source": "https://moviemaps.org/images/1rv9",
+          "opened": true,
+          "role": "context_only",
+          "id": "A01"
+        }
+      ],
+      "access": "Bridge of Sighs; vía pública, referencia fotográfica no cámara original.",
+      "orientation": "roughly east from Catte Street toward New College Lane",
+      "pose": null,
+      "note": "A02 is a close two-person shot; B01/B02 are wider architectural references, not certified equivalent to A02. Do not infer subject or original camera GPS from B. User approved these as practical references.",
+      "limits": [
+        "Temporary pub frontage absent",
+        "A02 is a two-person shot; B photos are wider architectural references",
+        "Published B camera GPS is not film camera GPS",
+        "Exact subject position, original film camera, distance and video pending",
+        "No exact pair certification",
+        "Puente y A/B históricos; pub temporal desaparecido"
+      ],
+      "videoApproved": 3,
+      "videoStatus": "review_ready_partial",
+      "times": [
+        {
+          "value": "00:11:43",
+          "accuracy": "reported",
+          "meaning": "Reported film timestamp of V01"
+        },
+        {
+          "value": "00:11:54",
+          "accuracy": "estimated",
+          "meaning": "Historical arithmetic estimate of exterior conversation; not independent film timestamp"
+        },
+        {
+          "value": "00:11:25",
+          "accuracy": "reported",
+          "meaning": "Previously reported Movieloci exterior reference; discrepancy unresolved, not independently reverified in this turn"
+        }
+      ],
+      "clipTimes": [
+        {
+          "id": "V01",
+          "seconds": 11,
+          "accuracy": "reported"
+        }
+      ],
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "Clip.Cafe",
+          "duration": 42,
+          "second": 11,
+          "accuracy": "reported",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/"
+        },
+        {
+          "id": "V02",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "alternative",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=oTMpl8_9684"
+        },
+        {
+          "id": "V03",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=ffM3A4dF3_U"
+        }
+      ],
+      "posterSource": "https://en.wikipedia.org/wiki/X-Men:_First_Class",
+      "day": 4,
+      "approval": "approved",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Puente y A/B históricos; pub temporal desaparecido",
+      "geographyNote": "Puente y A/B históricos; pub temporal desaparecido",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "map": "https://www.google.com/maps?q=51.754450,-1.254090",
+      "locationCoords": [
+        51.75445,
+        -1.25409
+      ],
+      "streetView": null,
+      "mapSource": "https://movieloci.com/1845-X-Men-First-Class",
+      "mapPrecision": "supplementary community reported scene pin; not certified camera position",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "production": "The Saint",
+      "year": 1997,
+      "title": "Persecución hacia las verjas de Clarendon",
+      "location": "Clarendon precinct facing Catte Street, Oxford",
+      "A": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+        "source": "https://moviemaps.org/images/1rn0",
+        "opened": true
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg/960px-Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+          "author": "Ozeye",
+          "license": "CC BY-SA 3.0",
+          "cameraCoordinates": [
+            51.754444,
+            -1.254444
+          ],
+          "opened": true,
+          "match": "partial_non_equivalent"
+        }
+      ],
+      "context": [],
+      "access": "Verjas Clarendon; exterior público, no entrar.",
+      "orientation": "Toward Catte Street and bridge, approximately east",
+      "pose": "Walk away from camera toward gate on gravel path if public access permitted",
+      "note": "Gate, pillars and bridge match; B wider and temporary construction in 2009; Exact film camera and subject coordinates pending",
+      "limits": [
+        "Gate, pillars and bridge match; B wider and temporary construction in 2009",
+        "Exact film camera and subject coordinates pending",
+        "Verjas identificadas y A/B históricos"
+      ],
+      "videoApproved": 2,
+      "videoStatus": "review_ready_partial",
+      "times": [
+        {
+          "value": "01:50:18.813",
+          "accuracy": "reported",
+          "meaning": "Panting in finale subtitles; search anchor, not frame time"
+        },
+        {
+          "value": "01:50:39.333",
+          "accuracy": "reported",
+          "meaning": "End of relevant chase dialogue region; not frame time"
+        }
+      ],
+      "clipTimes": [],
+      "videoCards": [
+        {
+          "id": "V01",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=55WdHX8WokI"
+        },
+        {
+          "id": "V02",
+          "primary": false,
+          "provider": "YouTube",
+          "duration": null,
+          "second": null,
+          "accuracy": "pending",
+          "match": "pending",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=cK36DV3HrrI"
+        }
+      ],
+      "posterSource": "https://en.wikipedia.org/wiki/The_Saint_(1997_film)",
+      "day": 4,
+      "approval": "approved",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Verjas identificadas y A/B históricos",
+      "geographyNote": "Verjas identificadas y A/B históricos",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "map": "https://www.google.com/maps?q=51.754500,-1.254200",
+      "locationCoords": [
+        51.7545,
+        -1.2542
+      ],
+      "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754500,-1.254200",
+      "mapSource": "https://britishlistedbuildings.co.uk/101047148-the-screen-between-the-clarendon-building-and-the-bodleian-library-fronting-catte-street-oxford-holywell-ward",
+      "mapPrecision": "approximate listed iron gate and screen location",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D04-V4-BS-03",
+      "production": "X-Men: First Class",
+      "year": 2011,
+      "title": "Secuencia del Sheldonian Theatre",
+      "location": "Sheldonian Theatre, Broad Street, Oxford",
+      "A": {
+        "id": "A02",
+        "url": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+        "source": "https://moviemaps.org/locations/tb",
+        "opened": null,
+        "role": "primary_replication",
+        "selectionEvidence": "Director supplied and selected exact URL"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Sheldonian_from_across_Broad_Street.jpg/960px-The_Sheldonian_from_across_Broad_Street.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+          "author": "Ozeye",
+          "license": "CC BY-SA 3.0",
+          "cameraCoordinates": [
+            51.754444,
+            -1.254722
+          ],
+          "opened": true,
+          "match": "partial_non_equivalent"
+        }
+      ],
+      "context": [
+        {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
+          "source": "https://moviemaps.org/images/1rva",
+          "opened": true,
+          "role": "context_only"
+        }
+      ],
+      "access": "Sheldonian Theatre; exterior público; interior sujeto a horario/entrada.",
+      "orientation": "Toward theatre facade from Broad Street",
+      "pose": null,
+      "note": "A01 aerial establishing view is context only; A02 visual match and original film camera/subject coordinates pending independent certification; B01 approved but exact A02/B01 equivalence not certified",
+      "limits": [
+        "A01 aerial establishing view is context only",
+        "A02 visual match and original film camera/subject coordinates pending independent certification",
+        "B01 approved but exact A02/B01 equivalence not certified",
+        "Exterior accesible; interior cerrado; A/B históricos"
+      ],
+      "videoApproved": 0,
+      "videoStatus": "closed_not_located",
+      "times": [
+        {
+          "value": "00:21:45.721",
+          "accuracy": "reported",
+          "meaning": "Academic announcement anchor; not verified A02 time"
+        },
+        {
+          "value": "00:21:52.728",
+          "accuracy": "reported",
+          "meaning": "Conversation about professorship; not verified A02 time"
+        },
+        {
+          "value": "00:22:03.738",
+          "accuracy": "reported",
+          "meaning": "End of dialogue before cut; not verified A02 time"
+        },
+        {
+          "value": "00:20:59",
+          "accuracy": "reported",
+          "meaning": "Movieloci Graduation scene reference at Broad Street; exact A02 frame not established"
+        }
+      ],
+      "clipTimes": [],
+      "videoCards": [],
+      "posterSource": "https://en.wikipedia.org/wiki/X-Men:_First_Class",
+      "day": 4,
+      "approval": "approved",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Exterior accesible; interior cerrado; A/B históricos",
+      "geographyNote": "Exterior accesible; interior cerrado; A/B históricos",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Cierre autorizado sin video",
+      "map": "https://www.google.com/maps?q=51.754444,-1.254722",
+      "locationCoords": [
+        51.754444,
+        -1.254722
+      ],
+      "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254722",
+      "mapSource": "historical master CIN-D04-V4-BS-03.json",
+      "mapPrecision": "historical_photo_B_reference",
+      "noMapReason": null,
+      "distance": {
+        "meters": 70,
+        "origin": "d4-1"
+      },
+      "candidates": []
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "production": "Tomorrow Never Dies",
+      "year": 1997,
+      "title": "Aston Martin DB5 en New College",
+      "location": "New College, Holywell Street, Oxford",
+      "A": {
+        "id": "A01",
+        "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+        "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+        "opened": true
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1623.jpg",
+          "match": "access toward courtyard, non-equivalent",
+          "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+          "author": "Piotr Zając",
+          "license": "not verified",
+          "cameraCoordinates": null,
+          "opened": true
+        },
+        {
+          "id": "B02",
+          "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1625.jpg",
+          "match": "Holywell Street entrance, non-equivalent",
+          "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+          "author": "Piotr Zając",
+          "license": "not verified",
+          "cameraCoordinates": null,
+          "opened": true
+        }
+      ],
+      "context": [
+        {
+          "id": "OX-02 / A01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+          "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "opened": true
+        }
+      ],
+      "access": "New College cerrado del 23 dic al 4 ene; visita prevista 23 dic, no acceso al patio; solo exterior alternativo, no réplica exacta.",
+      "orientation": null,
+      "pose": null,
+      "note": "007 Travelers article contains comparison material; direct B file not recovered; Front Quad photos inspected but not accepted as equivalent facade; No exact GPS; no interior replication during visit",
+      "limits": [
+        "007 Travelers article contains comparison material; direct B file not recovered",
+        "Front Quad photos inspected but not accepted as equivalent facade",
+        "No exact GPS; no interior replication during visit",
+        "New B01/B02 show access/entrance, not matching film frame; license unverified; director approved reference.",
+        "Patio cerrado durante visita; exterior no equivalente"
+      ],
+      "videoApproved": 1,
+      "videoStatus": "review_ready_partial",
+      "times": [
+        {
+          "value": "00:23:52",
+          "accuracy": "reported",
+          "meaning": "IMCDb captured-frame position for DB5; exact A01 equivalence and edition unverified"
+        }
+      ],
+      "clipTimes": [
+        {
+          "id": "V03",
+          "seconds": 1266,
+          "accuracy": "reported"
+        }
+      ],
+      "videoCards": [
+        {
+          "id": "V03",
+          "primary": true,
+          "provider": "YouTube",
+          "duration": null,
+          "second": 1266,
+          "accuracy": "reported",
+          "match": "partial",
+          "authorization": "unknown",
+          "url": "https://www.youtube.com/watch?v=qpmC45nsJ_8"
+        }
+      ],
+      "posterSource": "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies",
+      "day": 4,
+      "approval": "approved",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Patio cerrado durante visita; exterior no equivalente",
+      "geographyNote": "Patio cerrado durante visita; exterior no equivalente",
+      "historical": false,
+      "unassigned": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "contextMap": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+      "map": null,
+      "locationCoords": [
+        51.7549086,
+        -1.2516265
+      ],
+      "streetView": null,
+      "mapSource": "https://www.parksandgardens.org/places/new-college-oxford",
+      "mapPrecision": "college_reference_not_courtyard",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "production": "The Riot Club",
+      "year": 2014,
+      "title": "Nighttime Aston Martin DB9 Volante abandonment on Broad Street",
+      "location": "Broad Street, Oxford",
+      "A": {
+        "id": "A01",
+        "url": "https://www.imcdb.org/i777793.jpg",
+        "source": "https://www.imcdb.org/v777793.html",
+        "opened": true
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sheldonian_Theatre_%285649724219%29.jpg/960px-Sheldonian_Theatre_%285649724219%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_(5649724219).jpg",
+          "author": "Tony Hisgett",
+          "license": "CC BY 2.0",
+          "cameraCoordinates": [
+            51.754326,
+            -1.255166
+          ],
+          "opened": true,
+          "match": "context of departure only; not exact abandonment frame"
+        }
+      ],
+      "context": [
+        {
+          "id": "A02",
+          "url": "https://rest.filmstriben.dk/web/files/150027/3840x0/76c1e0cea450faa3c0f3bbe5e63cd86bc5976575.webp",
+          "source": "https://fjernleje.filmstriben.dk/film/9000003030/the-riot-club",
+          "status": "previously presented promotional reference; not reverified"
+        }
+      ],
+      "access": "Broad Street; pin Sheldonian de contexto, no punto de abandono confirmado.",
+      "pose": "Safe pedestrian area only; no vehicle or road reenactment",
+      "map": null,
+      "approval": "approved",
+      "limits": [
+        "B equivalent and camera coordinates unresolved; no exact A/B pair",
+        "Original A01 could not be reopened in current review; prior approval preserved. Oxfam 17 Broad Street possible narrative anchor, not certified as filmed shop.",
+        "Official trailer linked by IFC; contemporary The Tab reports convertible driving under Bridge of Sighs in a trailer, but identity of trailer version and exact Broad Street abandonment shot unverified. No independent target clip located.",
+        "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration.",
+        "Broad Street contexto; abandono exacto pendiente"
+      ],
+      "videoStatus": "review_ready_partial",
+      "videoCards": [],
+      "videoApproved": 0,
+      "times": [
+        {
+          "value": "00:20:09.458",
+          "accuracy": "reported",
+          "meaning": "Night drive dialogue begins in subtitle sequence; exact frame not observed"
+        },
+        {
+          "value": "00:20:37.319",
+          "accuracy": "reported",
+          "meaning": "Braking dialogue and tyre sound; exact frame not observed"
+        },
+        {
+          "value": "00:20:55.963",
+          "accuracy": "reported",
+          "meaning": "Abandonment context dialogue; exact frame not observed"
+        },
+        {
+          "value": "00:21:06.682",
+          "accuracy": "reported",
+          "meaning": "Charity-related dialogue after abandonment; exact frame not observed"
+        }
+      ],
+      "contextOnly": false,
+      "unassigned": false,
+      "sourceRevision": "8d738d7e30d7d7075b2835031ca6d4eb3149a3db",
+      "practicalStatus": "hold_exact_location",
+      "practicalLabel": "Ubicación de escena en conflicto o pendiente",
+      "practicalInstruction": "Broad Street contexto; no dirigir a punto de abandono como confirmado.",
+      "geographyNote": "Broad Street contexto; abandono exacto pendiente",
+      "historical": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación parcial",
+      "contextMap": "https://www.google.com/maps?q=51.754326,-1.255166",
+      "locationCoords": null,
+      "streetView": null,
+      "mapSource": "historical master CIN-D04-V4-RC-02.json",
+      "mapPrecision": "Ubicación de escena pendiente; referencia de zona solamente",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "production": "The Riot Club",
+      "year": 2014,
+      "title": "Daylight handshake beside convertible with Bridge of Sighs behind",
+      "location": "Bridge of Sighs, Oxford",
+      "A": {
+        "id": "A01",
+        "url": "https://i0.wp.com/moviefail.com/wp-content/uploads/2014/09/theriotclub2-e1411966048492.jpg",
+        "source": "https://moviefail.com/the-riot-club/",
+        "opened": true,
+        "type": "film-related image; final-cut inclusion pending"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+          "cameraCoordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "match": "partial",
+          "license": "CC BY 2.0 per prior record"
+        }
+      ],
+      "context": [],
+      "access": "Bridge of Sighs; foto editorial, inclusión en película pendiente; comparte pin con X-Men.",
+      "pose": "Handshake on safe pedestrian area with bridge behind",
+      "map": null,
+      "approval": "approved",
+      "limits": [
+        "Exact camera geometry and final-cut inclusion pending",
+        "Search must distinguish promotional still from theatrical frame; no claim that daylight handshake appears in final cut.",
+        "Original image published in Movie Fail review 2014-09-29. Publication as editorial illustration does not prove production still or final-cut inclusion. Contemporary trailer report mentions moving convertible, not daylight handshake. Official trailer retained as screened research reference only, not a proposed match.",
+        "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration.",
+        "Foto editorial; inclusión en montaje final no confirmada; B duplicada"
+      ],
+      "videoStatus": "in_progress",
+      "videoCards": [],
+      "videoApproved": 0,
+      "times": [],
+      "contextOnly": false,
+      "unassigned": false,
+      "sourceRevision": "342db508781dc70322d435c6e5ab9ca716ab58fc",
+      "practicalStatus": "historical_exception",
+      "practicalLabel": "Referencia histórica / homenaje",
+      "practicalInstruction": "Foto editorial; inclusión en montaje final no confirmada; B duplicada",
+      "geographyNote": "Foto editorial; inclusión en montaje final no confirmada; B duplicada",
+      "historical": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación pendiente de completar",
+      "contextMap": "https://www.google.com/maps?q=51.754397,-1.254148",
+      "locationCoords": [
+        51.754397,
+        -1.254148
+      ],
+      "streetView": null,
+      "mapSource": "historical master CIN-D04-V4-RC-03.json",
+      "mapPrecision": "historical_photo_B_reference",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": []
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "production": "King Ralph",
+      "year": 1991,
+      "title": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "location": "Windsor Castle, Windsor",
+      "A": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "source": "https://moviemaps.org/images/1sp9",
+        "opened": true
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "cameraCoordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "bearing": 135,
+          "match": "partial",
+          "opened": false
+        },
+        {
+          "id": "B04",
+          "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+          "source": "https://www.geograph.org.uk/photo/4725388",
+          "opened": true,
+          "match": "reverse perspective, contextual only",
+          "cameraGrid": "SU 9674 7703",
+          "bearing": 180,
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "context": [
+        {
+          "id": "A02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "source": "https://www.reelstreets.com/films/king-ralph/",
+          "opened": true,
+          "role": "additional motorcade shot, Castle Hill"
+        }
+      ],
+      "access": "Windsor Castle exterior; pin de B, no confundir con A02 Castle Hill; no recrear caravana.",
+      "pose": "Safe pedestrian area only; no vehicle or road reenactment",
+      "map": "https://www.google.com/maps?q=51.482586,-0.607517",
+      "approval": "approved_by_scope_authorization",
+      "limits": [
+        "MovieMaps location address inconsistent; exact A/B not certified",
+        "B01 direct URL could not be reopened today",
+        "B04 reverse viewpoint",
+        "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position.",
+        "ReelStreets confirms Castle Hill motorcade; AFI confirms Windsor visit. Suggested inspection 51:45–51:54 based on dialogue gap, not observed frame time. No independent clip verified. Tower Bridge convoy is a different location.",
+        "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration.",
+        "Castle Hill y estatua identificados; B candidata no equivalente"
+      ],
+      "videoStatus": "in_progress",
+      "videoCards": [],
+      "videoApproved": 0,
+      "times": [
+        {
+          "value": "00:51:43.615",
+          "accuracy": "reported",
+          "meaning": "Last preceding dialogue begins; exact frame not observed"
+        },
+        {
+          "value": "00:51:45.550",
+          "accuracy": "reported",
+          "meaning": "Last preceding dialogue ends; exact frame not observed"
+        },
+        {
+          "value": "00:51:54.293",
+          "accuracy": "reported",
+          "meaning": "Welcome to Windsor dialogue begins; exact frame not observed"
+        }
+      ],
+      "contextOnly": false,
+      "unassigned": false,
+      "sourceRevision": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+      "practicalStatus": "usable_landmark",
+      "practicalLabel": "Lugar identificado",
+      "practicalInstruction": "Castle Hill estatua Victoria; foto exterior segura; B no equivalente; no recrear caravana.",
+      "geographyNote": "Castle Hill y estatua identificados; B candidata no equivalente",
+      "historical": false,
+      "documentaryStatus": "V4.2 · documentada con limitaciones",
+      "videoLabel": "Investigación pendiente de completar",
+      "locationCoords": [
+        51.482586,
+        -0.607517
+      ],
+      "streetView": null,
+      "mapSource": "https://commons.wikimedia.org/wiki/Category:Statue_of_Queen_Victoria,_Windsor",
+      "mapPrecision": "statue location converted from 51°28′57.31″N 0°36′27.06″W",
+      "noMapReason": null,
+      "distance": null,
+      "candidates": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Castle_Hill_and_Queen_Victoria_Statue%2C_Windsor_-_geograph.org.uk_-_25684.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Castle_Hill_and_Queen_Victoria_Statue,_Windsor_-_geograph.org.uk_-_25684.jpg",
+          "author": "Darren Smith",
+          "license": "CC BY-SA 2.0",
+          "date": "2005-07-10",
+          "directImageObserved": true,
+          "match": "same statue and street but different viewing angle; not equivalent A02; contextual candidate only",
+          "approval": "pending",
+          "role": "B · candidata de contexto"
+        }
+      ]
+    }
+  ],
+  "contextRecords": [
+    {
+      "id": "CIN-D03-V4-BB-01",
+      "day": 3,
+      "production": "Die Another Day",
+      "year": 2002,
+      "title": "Plano de Big Ben durante el trayecto de Bond hacia la entrada secreta.",
+      "location": "Big Ben, Westminster, London SW1A 0AA",
+      "A": null,
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2014/06/9COPY-900x641.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-big-ben-die/",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [],
+      "access": "pending current access verification; exterior only if publicly accessible",
+      "pose": null,
+      "map": null,
+      "approval": "pending",
+      "limits": [
+        "Clock tower establishing view only; no direct cinematic A recovered. Treat as proposed context of WB-01, not standalone video assignment, pending coordinator denominator decision.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+      ],
+      "videoStatus": "unassigned",
+      "videoCards": [],
+      "videoApproved": 0,
+      "times": [],
+      "contextOnly": true,
+      "unassigned": false,
+      "sourceRevision": "f06227752b2d3a4ba7bdfcda77ea3d15e27b3033"
+    },
+    {
+      "id": "CIN-D03-V4-BB-03",
+      "day": 3,
+      "production": "Skyfall",
+      "year": 2012,
+      "title": "Wide view of Bond running through traffic toward Whitehall",
+      "location": "Parliament Street looking north toward Whitehall, London",
+      "A": {
+        "id": "A01",
+        "url": "https://www.007travelers.com/wp-content/uploads/2019/01/DSC05561-1024x514.jpg",
+        "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+        "verification": "historical_record_not_reopened",
+        "role": "context_only"
+      },
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2019/01/COPY2DSC05384-1024x768.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "context": [],
+      "access": "current access not checked; public pavement only where applicable",
+      "pose": null,
+      "map": null,
+      "approval": "pending",
+      "limits": [
+        "Wide traffic shot, unsafe/non-replicable original framing. Proposed context of BB-02; retain historical ID, no separate video assignment pending coordinator decision.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+      ],
+      "videoStatus": "unassigned",
+      "videoCards": [],
+      "videoApproved": 0,
+      "times": [],
+      "contextOnly": true,
+      "unassigned": false,
+      "sourceRevision": "dd385024143835fe63682d66e0550e3a4a4f381d"
+    }
+  ]
 }

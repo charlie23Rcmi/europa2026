@@ -1,0 +1,37 @@
+# Estandarización técnica — Europa 2026
+Fecha: 2026-12-12. Base estable: V0.7.64, commit 4d971e717a40557676d3beed18706b29541ca8fb.
+Rama de desarrollo: refactor/estandarizacion-portal. No fusionar ni publicar antes de pruebas de regresión.
+
+## Arquitectura objetivo
+- index.html: estructura y entradas; sin catálogos de negocio incrustados.
+- data/: JSON públicos, versionados mediante schemaVersion; identificadores estables, fuentes y precisión. No incluir datos privados.
+- js/: módulos de presentación, lógica y adaptadores; mantener dependencias explícitas y orden de carga durante la transición.
+- css/: estilos separados; posteriormente consolidar componentes visuales.
+- research/: expedientes originales e historial; no reemplazarlos por vistas ni alterar aprobaciones.
+- Firebase: estado compartido; únicamente hoteles públicos según configuración actual. Estados fotográficos, cinematográficos, finanzas y checklist privados cuando se autorice; no cambiar reglas en esta fase.
+- localStorage: preferencias, caché y respaldo; no renombrar claves existentes sin migración.
+- APIs externas: clima y otras consultas dinámicas; no convertir respuestas en datos estáticos ficticios.
+
+## Inventario
+| Módulo | Fuente actual | Pendiente |
+|---|---|---|
+| Mi viaje confirmado | data/viaje-confirmado.json + JS/CSS; tabla excursiones incrustada | extraer tabla, reconciliar con fuente |
+| Vuelos | data/vuelos.json + renderer incrustado | separar renderer/CSS |
+| Itinerario | data/itinerario.json + detailedPlans incrustado | catálogo de cronograma y conciliación |
+| Rutas y mapas | data/rutas.json + renderer incrustado | separar código, preservar IDs |
+| Hoteles | rutas + fichas y fotos incrustadas; data/hoteles.json vacío; Firebase | catálogo único; conservar selección y permisos |
+| Actividades | experienceData incrustado; data/actividades.json vacío | extraer datos conservando índices de estado |
+| Alimentación | foodDays/foodHotels/foodCandidates incrustados | extraer datos; preservar enlaces a presupuesto |
+| Panorámica | rutas + detailedPlans + catálogos y adaptadores internos | separación inicial JS/CSS; falta catálogo y fuente canónica |
+| Photo Spots | research/photo-spots/master.json + expedientes por punto | separación inicial JS/CSS; evaluar índice de publicación sin alterar aprobaciones |
+| Cine V4.2 | 34 registros y 2 contextos antes incrustados | primera extracción a data/cine-gaming.json; pruebas pendientes |
+| Cine histórico | research + renderer incrustado | separar código |
+| Discovery | JSON + JS/CSS separados | conservar y auditar formato |
+| Clima | API + datos locales | separar configuración y código |
+| Documentación/Emergencias | catálogos internos | separar datos y lógica |
+| Presupuesto/Alertas/Pendientes | lógica/estado local | separar catálogos y adaptadores; estado no publicar |
+
+## Lote 1
+Separación literal de los scripts de Panorámica (modelo y vista) y Photo Spots, y de sus estilos en posiciones originales. Cine V4.2: migración de las 34 referencias y 2 contextos al JSON existente, renderer separado con carga asíncrona, validación básica, reintento y guardia de navegación. No cambia el contenido de los expedientes, las reglas Firebase ni la versión estable. Verificación estática: conteos, IDs y preservación de cadenas; no equivale a prueba de navegador.
+## Criterios para cerrar
+Comparar datos antes/después; probar cada ruta de navegación, móvil/escritorio, carga lenta/fallida, hoteles y vistas dependientes, selección/anulación, estados locales, links, fotos y video. No fusionar sin aprobación. Rediseño visual solo después de consolidar datos y superar regresión.
