@@ -1,5 +1,683 @@
 {
   "schemaVersion": 1,
-  "hotels": [],
-  "alternativeGroups": []
+  "stays": [
+    [
+      "london-hotel",
+      "🇬🇧 Londres",
+      "21–24 dic",
+      3
+    ],
+    [
+      "brujas-hotel",
+      "🇧🇪 Brujas o Bruselas",
+      "24–25 dic",
+      1
+    ],
+    [
+      "amsterdam-hotel",
+      "🇳🇱 Ámsterdam",
+      "25–27 dic",
+      2
+    ],
+    [
+      "frankfurt-hotel",
+      "🇩🇪 Frankfurt",
+      "27–28 dic",
+      1
+    ],
+    [
+      "paris-hotel",
+      "🇫🇷 París",
+      "28–31 dic",
+      3
+    ]
+  ],
+  "photoCredits": {
+    "corendon": [
+      "AAA Club Alliance",
+      "On the Beach"
+    ],
+    "ibis-schiphol": [
+      "On the Beach",
+      "Booking.com"
+    ],
+    "novotel": [
+      "Accor"
+    ],
+    "messe": [
+      "Meliá",
+      "Meliá"
+    ],
+    "mercure": [
+      "Accor"
+    ],
+    "ibis-nanterre": [
+      "Accor"
+    ],
+    "ibis-defense": [
+      "Booking.com"
+    ],
+    "bb-nanterre": [
+      "Luxury Escapes",
+      "B&B Hotels"
+    ]
+  },
+  "days": {
+    "london-hotel": "22, 23 y 24 dic",
+    "brujas-hotel": "25 dic",
+    "amsterdam-hotel": "26 y 27 dic",
+    "frankfurt-hotel": "28 dic",
+    "paris-hotel": "29, 30 y 31 dic"
+  },
+  "photosByPointId": {
+    "corendon": [
+      "https://edge.sitecorecloud.io/aaacluballi1493-aaacluballi9b10-production-179a/media/Images/Global/AAA-Content-Hub/Prepare/Travel/These-Airport-Hotels-Are-Your-Ultimate-Layover-Solution/body-Corendon-hotel-Amsterdam_768.jpg",
+      "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/m/32144a30265d9355/original/Corendon-Plaza-Amsterdam-Schiphol-Airport-Hotel-Room-21.jpg"
+    ],
+    "ibis-schiphol": [
+      "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/m/46cbbc7768d1173e/original/ibis-Schiphol-Amsterdam-Airport-Netherlands-BADHOEVEDORP-General-view-1.jpg",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/144301882.jpg?hp=1&k=a5b200a3f8286a2e502f74b59fdf55874c7f9b8ed202476d02892d2cae2897ac&o="
+    ],
+    "novotel": [
+      "https://www.ahstatic.com/photos/1049_rodfc_00_p_1024x768.jpg"
+    ],
+    "messe": [
+      "https://dam.melia.com/melia/accounts/f8/4000018/projects/127/assets/bc/63030/154c52507c94010b2e08dec643e0e80c-1631266189.jpg?im=RegionOfInterestCrop%3D%281280",
+      "https://dam.melia.com/melia/accounts/f8/4000018/projects/127/assets/69/63134/fbe96da1b75569f4968a61c1ff48c5fb-1631534116.jpg?im=RegionOfInterestCrop%3D%281020"
+    ],
+    "mercure": [
+      "https://www.ahstatic.com/photos/b4g0_rodbe_00_p_3000x2250.jpg"
+    ],
+    "ibis-nanterre": [
+      "https://www.ahstatic.com/photos/1554_rosae_00_p_3000x2250.jpg"
+    ],
+    "ibis-defense": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/251886902.jpg?hp=1&k=e247832cd99d52aee944d736de968bc55480b5dd409dbded9bd2a356f3e2879b&o="
+    ],
+    "bb-nanterre": [
+      "https://images.luxuryescapes.com/q_auto%3Abest/mbnrdxmweapdk4up717n",
+      "https://res.cloudinary.com/hzekpb1cg/image/upload/c_fill%2Ch_1000%2Cw_1600%2Cf_auto/s3/public/prod/s3fs-public/hotel-nanterre-rueil-malmaison_4600_double-room-31194_0.jpg"
+    ],
+    "ibis-brugge": [
+      "https://www.ahstatic.com/photos/1047_ho_00_p_1024x768.jpg",
+      "https://www.ahstatic.com/photos/1047_rodbb_00_p_1024x768.jpg"
+    ],
+    "green-brugge": [
+      "https://www.visitbruges.be/sites/default/files/styles/map/public/media/tdms/3326/card/GreenParkHotelBrugge_Lobby_werkende_vrouw_wachtende_gasten_LD.jpg.webp?h=56d0ca2e&itok=uqKsIpoN"
+    ],
+    "hi-west": [
+      "https://digital.ihg.com/is/image/ihg/holiday-inn-london-10340813832-4x3",
+      "https://digital.ihg.com/is/image/ihg/holiday-inn-london-3052434429-4x3",
+      "https://digital.ihg.com/is/image/ihg/holiday-inn-london-4678022039-4x3"
+    ],
+    "pp-royal": [
+      "https://media.radissonhotels.net/image/park-plaza-london-park-royal/exterior/16256-114927-f84409470_3XL.jpg?impolicy=HomeHero",
+      "https://media.radissonhotels.net/image/park-plaza-london-park-royal/guest-room/16256-114927-f63604178_3XL.jpg?impolicy=HomeHero",
+      "https://media.radissonhotels.net/image/park-plaza-london-park-royal/barlounge/16256-114927-f63604184_3XL.jpg?impolicy=HomeHero"
+    ]
+  },
+  "hotels": [
+    {
+      "pointId": "novotel-paris-defense",
+      "address": "2 Boulevard de Neuilly, 92081 Paris La Défense, Francia",
+      "hours": [
+        "14:00",
+        "12:00",
+        "06:30–10:00 lun–vie; desayuno temprano consultar",
+        "Greem · 12:00–14:00 y 19:00–22:00",
+        "11:00–00:00",
+        null,
+        "Disponible"
+      ],
+      "meal": "Bufé; opción Early Bird anunciada (consultar inclusión y hora)",
+      "services": "Wi-Fi, climatización, gimnasio, restaurante, bar, custodia de equipaje; parking cercano de pago.",
+      "metro": "Esplanade de La Défense · línea 1 · 100 m según Accor; Grande Arche 12 min y Les Quatre Temps 15 min a pie según hotel.",
+      "phone": "+33 1 41 45 23 23",
+      "email": "H0747@accor.com",
+      "sources": [
+        [
+          "Ficha oficial, fotografías y horarios",
+          "https://all.accor.com/hotel/0747/index.en.shtml"
+        ],
+        [
+          "Mapa del hotel",
+          "https://www.google.com/maps/search/?api=1&query=48.88805%2C2.253039"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "gym",
+          "Gimnasio"
+        ],
+        [
+          "food",
+          "Restaurante"
+        ],
+        [
+          "cup",
+          "Bar"
+        ]
+      ],
+      "room": "Disponible; horario y tarifa por confirmar",
+      "reception": "Consultar hotel"
+    },
+    {
+      "pointId": "ibis-nanterre",
+      "address": "36/38 avenue Champs Pierreux, Nanterre",
+      "hours": [
+        "14:00",
+        "12:00",
+        "06:30–10:00",
+        "Charlie's Corner · lun–vie 12:00–14:30 y 19:00–22:00",
+        "Lun–jue hasta 22:30"
+      ],
+      "meal": "Bufé",
+      "services": "Wi-Fi, climatización, coworking, parking interior de pago.",
+      "metro": "Bus Champs Pierreux a 100 m; RER A Nanterre Préfecture a 20 min a pie.",
+      "phone": "",
+      "email": "",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://all.accor.com/hotel/1554/index.en.shtml"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "car",
+          "Parking"
+        ],
+        [
+          "food",
+          "Restaurante"
+        ],
+        [
+          "hotel",
+          "Coworking"
+        ]
+      ],
+      "room": "Por confirmar",
+      "reception": "24 horas según Booking"
+    },
+    {
+      "pointId": "ibis-defense",
+      "address": "Courbevoie, Francia · dirección exacta por validar",
+      "hours": [
+        "14:00",
+        "12:00",
+        "06:30–10:00",
+        "Aperitivos calientes y fríos en bar",
+        "24 horas"
+      ],
+      "meal": "Bufé continental",
+      "services": "Wi-Fi, climatización, parking de pago, coworking.",
+      "metro": "Metro Esplanade de La Défense a unos 20 min a pie según Booking.",
+      "phone": "",
+      "email": "",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://all.accor.com/hotel/3296/index.en.shtml"
+        ],
+        [
+          "Información complementaria",
+          "https://www.booking.com/hotel/fr/ibis-paris-la-defense-courbevoie.html"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "car",
+          "Parking"
+        ],
+        [
+          "cup",
+          "Bar"
+        ],
+        [
+          "hotel",
+          "Coworking"
+        ]
+      ],
+      "room": "Por confirmar",
+      "reception": "24 horas según Booking"
+    },
+    {
+      "pointId": "bb-nanterre",
+      "address": "6 Rue des Sablières, Nanterre",
+      "hours": [
+        "14:00",
+        "12:00",
+        "05:00–10:00 martes a jueves; confirmar 31 dic",
+        "Por confirmar",
+        "Por confirmar"
+      ],
+      "meal": "Bufé dulce y salado; tarifa pública €13,90 (incluido en tour)",
+      "services": "Servicios individuales y tarifas por confirmar en ficha oficial.",
+      "metro": "RER A Rueil-Malmaison; ruta a pie por confirmar.",
+      "phone": "",
+      "email": "",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://www.hotel-bb.com/es/hotel/nanterre-rueil-malmaison"
+        ]
+      ],
+      "tiles": [],
+      "room": "Por confirmar"
+    },
+    {
+      "pointId": "novotel",
+      "address": "Lise-Meitner-Strasse 2, Frankfurt",
+      "hours": [
+        "15:00",
+        "12:00",
+        "06:30–10:00 lunes",
+        "Novo² · cocina internacional desde mediodía",
+        "Novo² Bar · horario pendiente"
+      ],
+      "meal": "Bufé",
+      "services": "Wi-Fi, gimnasio, sauna, aire acondicionado, lavandería, parking de pago.",
+      "metro": "Recinto ferial y Festhalle a pocos minutos a pie.",
+      "phone": "",
+      "email": "",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://all.accor.com/hotel/1049/index.en.shtml"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "gym",
+          "Gimnasio"
+        ],
+        [
+          "hotel",
+          "Sauna"
+        ],
+        [
+          "car",
+          "Parking"
+        ]
+      ],
+      "room": "Disponible; horario pendiente"
+    },
+    {
+      "pointId": "messe",
+      "address": "Katharinenkreisel, 60486 Frankfurt",
+      "hours": [
+        "15:00",
+        "11:00",
+        "06:30–10:30 lunes según TUI; Expedia indica hasta 10:00",
+        "Restaurante Frankfurt Messe · horario pendiente",
+        "Lobby bar · horario pendiente",
+        "",
+        "Disponible"
+      ],
+      "meal": "Bufé continental según TUI",
+      "services": "Parking, aire acondicionado, gimnasio y sauna según TUI.",
+      "metro": "Tranvía 17; centro a 4 km según hotel.",
+      "phone": "+49 69 707300",
+      "email": "hotel.frankfurt.messe@melia.com",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://www.melia.com/en/hotels/germany/frankfurt/hotel-frankfurt-messe-by-melia"
+        ],
+        [
+          "Información complementaria",
+          "https://www.tui.at/hotels/hotel-frankfurt-messe-affiliated-by-melia-48384/hotelinformation/"
+        ]
+      ],
+      "tiles": [
+        [
+          "car",
+          "Parking"
+        ],
+        [
+          "gym",
+          "Gimnasio"
+        ],
+        [
+          "hotel",
+          "Sauna"
+        ],
+        [
+          "food",
+          "Restaurante"
+        ]
+      ],
+      "room": "Por confirmar",
+      "reception": "24 horas"
+    },
+    {
+      "pointId": "mercure",
+      "address": "Robert Bosch Strasse 26, Langen",
+      "hours": [
+        "15:00",
+        "12:00",
+        "06:30–10:00",
+        "Fly · almuerzo y cena; horario pendiente",
+        "Bar del vestíbulo · horario pendiente"
+      ],
+      "meal": "Bufé",
+      "services": "Wi-Fi, climatización, sauna, parking de pago. Gimnasio marcado como no disponible en ficha oficial.",
+      "metro": "DFS a 300 m; estación Langen a 800 m; shuttle €5 por trayecto con reserva 48 h antes.",
+      "phone": "+49 6103 9720",
+      "email": "HB4G0@accor.com",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://all.accor.com/hotel/B4G0/index.en.shtml"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "hotel",
+          "Sauna"
+        ],
+        [
+          "car",
+          "Parking"
+        ],
+        [
+          "train",
+          "Shuttle"
+        ]
+      ],
+      "room": "Disponible; horario pendiente"
+    },
+    {
+      "pointId": "corendon",
+      "address": "Schipholweg 275, Badhoevedorp",
+      "hours": [
+        "15:00",
+        "12:00",
+        "07:00–11:00 fin de semana; confirmar Navidad",
+        "All You Can Eat · 17:00–22:00",
+        "Bar & Bistro · 08:00–23:00"
+      ],
+      "meal": "Bufé continental",
+      "services": "Wi-Fi; restaurante, bistro, terraza y SkyBar; confirmar servicios y tarifas.",
+      "metro": "Shuttle aeropuerto→hotel gratis; regreso €5 por persona; centro a unos 15 min en coche según hotel.",
+      "phone": "+31 20 308 49 84",
+      "email": "",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://www.corendonhotels.com/corendon-amsterdam-schiphol-airport/contact-corendon-plaza-amsterdam-schiphol-airport/"
+        ],
+        [
+          "Información complementaria",
+          "https://www.marriott.com/en-us/hotels/amsvt-corendon-amsterdam-schiphol-airport-a-tribute-portfolio-hotel/dining/"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "food",
+          "Restaurante"
+        ],
+        [
+          "cup",
+          "Bar"
+        ],
+        [
+          "train",
+          "Shuttle"
+        ]
+      ],
+      "room": "Confirmar; fuentes Marriott discrepan"
+    },
+    {
+      "pointId": "ibis-schiphol",
+      "address": "Schipholweg 181, Badhoevedorp",
+      "hours": [
+        "15:00",
+        "12:00",
+        "04:00–12:00 según respuesta oficial del hotel",
+        "ibis Kitchen · 12:00–16:00 y 18:00–22:00",
+        "Bar · 17:30–01:00"
+      ],
+      "meal": "Bufé continental caliente y frío",
+      "services": "Wi-Fi, gimnasio, parking de pago, terraza, tienda 24 h y shuttle gratuito.",
+      "metro": "Schiphol Noord a 5 min a pie; bus al centro aprox. 20 min según hotel.",
+      "phone": "+31 20 721 9171",
+      "email": "h0649-re3@accor.com",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://all.accor.com/hotel/0649/index.en.shtml"
+        ]
+      ],
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "gym",
+          "Gimnasio"
+        ],
+        [
+          "car",
+          "Parking"
+        ],
+        [
+          "train",
+          "Shuttle"
+        ]
+      ],
+      "room": "Por confirmar",
+      "reception": "24 horas"
+    },
+    {
+      "pointId": "ibis-brugge",
+      "address": "Katelijnestraat 65 A, Brugge, Bélgica",
+      "hours": [
+        "15:00",
+        "12:00",
+        "06:30–10:30 · habitual, confirmar Navidad",
+        "Novo-me · horario pendiente",
+        "Disponible · horario pendiente",
+        "",
+        "Disponible según fuente secundaria"
+      ],
+      "reception": "24 horas",
+      "meal": "Bufé continental e inglés · en Novotel contiguo, confirmar grupo",
+      "room": "Por confirmar",
+      "services": "Wi-Fi, climatización, café y té, parking público, lavandería y caja fuerte. Confirmar tarifas.",
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "hotel",
+          "Climatización"
+        ],
+        [
+          "cup",
+          "Café y té"
+        ],
+        [
+          "car",
+          "Parking público"
+        ],
+        [
+          "hotel",
+          "Lavandería"
+        ],
+        [
+          "hotel",
+          "Caja fuerte"
+        ]
+      ],
+      "metro": "Begijnhof · parada a unos 100 m; centro histórico a pie",
+      "phone": "+32 50 33 75 75",
+      "email": "hotel@ibisstyles-brugge.com",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://all.accor.com/hotel/1047/index.es.shtml"
+        ],
+        [
+          "Novotel · restaurante y desayuno",
+          "https://all.accor.com/hotel/1033/index.es.shtml"
+        ]
+      ]
+    },
+    {
+      "pointId": "green-brugge",
+      "address": "Chartreuseweg 20, Brugge, Bélgica",
+      "hours": [
+        "16:00",
+        "11:00",
+        "07:30–10:30 · habitual, confirmar Navidad",
+        "Be Twisted · 12:00–21:00",
+        "Hasta 23:00",
+        "",
+        "Disponible"
+      ],
+      "reception": "24 horas",
+      "meal": "Bufé americano habitual · confirmar grupo",
+      "room": "06:30–23:00 · recargo €5, confirmar",
+      "services": "Wi-Fi, bicicletas, restaurante, parking, lavandería y jardines. Piscina exterior estacional (junio–septiembre); no disponible en diciembre. Sin gimnasio.",
+      "tiles": [
+        [
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "hotel",
+          "Bicicletas"
+        ],
+        [
+          "food",
+          "Restaurante"
+        ],
+        [
+          "car",
+          "Parking"
+        ],
+        [
+          "hotel",
+          "Lavandería"
+        ],
+        [
+          "hotel",
+          "Jardines"
+        ]
+      ],
+      "metro": "Autobuses 20 y 21 · confirmar servicio festivo; centro a unos 5–6 km",
+      "phone": "+32 50 40 21 40",
+      "email": "info@greenparkhotelbrugge.com",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://www.greenparkhotelbrugge.com/en/"
+        ],
+        [
+          "Restaurante y alimentación",
+          "https://www.greenparkhotelbrugge.com/en/food-and-drink"
+        ],
+        [
+          "Instalaciones y servicios",
+          "https://www.greenparkhotelbrugge.com/en/facilities"
+        ]
+      ]
+    },
+    {
+      "pointId": "hi-west",
+      "address": "4 Portal Way, London W3 6RT",
+      "hours": [
+        "14:00",
+        "12:00 (IHG; otros portales indican 11:00)",
+        "06:30–10:00 lunes a viernes (Expedia; confirmar)",
+        "The Kitchen · horario pendiente",
+        "Disponible · horario pendiente",
+        "Confirmar horario; servicio a habitación 24 h",
+        "Disponible; confirmar condiciones"
+      ],
+      "services": "Wi-Fi, gimnasio 24 h, café, restaurante, aparcamiento £18/día.",
+      "metro": "North Acton · Central Line",
+      "phone": "+44 20 8753 0800",
+      "email": "reservations@hilondonwest.co.uk",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://www.ihg.com/holidayinn/hotels/gb/en/london/lonpw/hoteldetail"
+        ],
+        [
+          "Horarios de entrada y salida",
+          "https://www.ihg.com/holidayinn/hotels/gb/en/london/lonpw/hoteldetail/directions"
+        ],
+        [
+          "Servicios oficiales",
+          "https://www.ihg.com/holidayinn/hotels/gb/en/london/lonpw/hoteldetail/amenities"
+        ],
+        [
+          "Desayuno · fuente secundaria",
+          "https://www.expedia.com/London-Hotels-Holiday-Inn-London-West.h1060091.Hotel-Information"
+        ]
+      ]
+    },
+    {
+      "pointId": "pp-royal",
+      "address": "628 Western Avenue, London W3 0TA",
+      "hours": [
+        "15:00",
+        "12:00",
+        "06:30–10:30 lunes a viernes",
+        "Westway · 12:00–22:30 según ficha de servicios",
+        "Disponible · horario pendiente",
+        "Confirmar horario; servicio a habitación 24 h",
+        "Disponible; confirmar condiciones"
+      ],
+      "services": "Wi-Fi, gimnasio, caja fuerte, lavandería, aparcamiento £18/día.",
+      "metro": "Park Royal · Piccadilly Line",
+      "phone": "+44 333 400 6132",
+      "email": "ppprinfo@pphe.com",
+      "sources": [
+        [
+          "Ficha oficial y fotografías",
+          "https://www.radissonhotels.com/en-us/hotels/park-plaza-london-park-royal"
+        ],
+        [
+          "Horarios y servicios oficiales",
+          "https://www.radissonhotels.com/en-us/hotels/park-plaza-london-park-royal/services"
+        ]
+      ]
+    }
+  ],
+  "alternativeGroups": [
+    "london-hotel",
+    "brujas-hotel",
+    "amsterdam-hotel",
+    "frankfurt-hotel",
+    "paris-hotel"
+  ]
 }

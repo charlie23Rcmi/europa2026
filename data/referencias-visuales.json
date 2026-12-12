@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "curatedPhotoPages": {
+    "royal albert hall": "Royal Albert Hall",
+    "albert memorial": "Albert Memorial",
+    "piccadilly circus": "Piccadilly Circus",
+    "trafalgar square": "Trafalgar Square",
+    "westminster abbey": "Westminster Abbey",
+    "palace of westminster,": "Palace of Westminster",
+    "big ben": "Big Ben",
+    "river thames": "River Thames",
+    "st paul's cathedral": "St Paul's Cathedral",
+    "bridge of sighs oxford": "Bridge of Sighs (Oxford)",
+    "university church": "University Church of St Mary the Virgin",
+    "cornmarket street": "Cornmarket Street",
+    "windsor town centre": "Windsor, Berkshire",
+    "brujas markt": "Markt (Bruges)",
+    "basílica de la santa sangre": "Basilica of the Holy Blood",
+    "burg brujas": "Burg Square",
+    "canals of bruges": "Bruges",
+    "bonifacius bridge": "Bonifacius Bridge",
+    "minnewater": "Minnewater",
+    "dijver": "Dijver",
+    "sablon bruselas": "Sablon (Brussels)",
+    "palacio de justicia bruselas": "Palace of Justice, Brussels",
+    "parlamento europeo bruselas": "Espace Léopold",
+    "parque del cincuentenario": "Cinquantenaire",
+    "laeken bruselas": "Laeken",
+    "plaza de españa bruselas": "Place d'Espagne",
+    "manneken pis": "Manneken Pis",
+    "grand place, belgium": "Grand-Place",
+    "maison du roi": "Brussels City Museum",
+    "palacio de la paz": "Peace Palace",
+    "peace palace": "Peace Palace",
+    "binnenhof": "Binnenhof",
+    "palacio noordeinde": "Noordeinde Palace",
+    "riekermolen": "Riekermolen",
+    "rai amsterdam": "RAI Amsterdam Convention Centre",
+    "museumplein": "Museumplein",
+    "royal concertgebouw": "Concertgebouw",
+    "stedelijk museum": "Stedelijk Museum Amsterdam",
+    "leidseplein": "Leidseplein",
+    "heineken experience": "Heineken Experience",
+    "jewish cultural quarter": "Jewish Cultural Quarter",
+    "holocaust names monument": "National Holocaust Names Monument",
+    "sinagoga portuguesa": "Portuguese Synagogue (Amsterdam)",
+    "waterlooplein": "Waterlooplein",
+    "museo marítimo": "National Maritime Museum, Amsterdam",
+    "voc ship amsterdam": "Amsterdam (1748)",
+    "marken países": "Marken",
+    "volendam países": "Volendam",
+    "catedral de colonia": "Cologne Cathedral",
+    "boppard": "Boppard",
+    "middle rhine valley": "Rhine Gorge",
+    "loreley": "Lorelei",
+    "sankt goar": "Sankt Goar",
+    "römerberg": "Römerberg (Frankfurt)",
+    "verdún región": "Verdun",
+    "catedral de reims": "Reims Cathedral",
+    "place de la concorde": "Place de la Concorde",
+    "arc de triomphe": "Arc de Triomphe",
+    "grands boulevards": "Boulevards of Paris",
+    "bateaux mouches": "Bateaux Mouches",
+    "barrio latino": "Latin Quarter, Paris",
+    "soho, london, uk": "Soho"
+  },
+  "secondPhotoSearch": {
+    "albert memorial": [
+      "Albert Memorial",
+      "Albert Memorial London"
+    ],
+    "westminster abbey": [
+      "Westminster Abbey",
+      "Westminster Abbey west front"
+    ],
+    "big ben": [
+      "Big Ben",
+      "Elizabeth Tower clock"
+    ],
+    "university church": [
+      "University Church of St Mary the Virgin Oxford",
+      "St Mary Oxford church"
+    ],
+    "canals of bruges": [
+      "Rozenhoedkaai",
+      "Bruges canal"
+    ],
+    "manneken pis": [
+      "Manneken Pis Brussels fountain"
+    ],
+    "peace palace": [
+      "Peace Palace Hague"
+    ],
+    "catedral de colonia": [
+      "Cologne Cathedral Rhine"
+    ],
+    "catedral de reims": [
+      "Reims Cathedral nave exterior"
+    ],
+    "bonifacius bridge": [
+      "Bonifaciusbrug Brugge"
+    ],
+    "minnewater": [
+      "Minnewater Brugge"
+    ],
+    "dijver": [
+      "Dijver Brugge canal"
+    ],
+    "plaza de españa": [
+      "Place d'Espagne Brussels Don Quixote"
+    ],
+    "riekermolen": [
+      "Riekermolen Amsterdam windmill"
+    ],
+    "royal concertgebouw": [
+      "Concertgebouw Amsterdam"
+    ],
+    "jewish cultural quarter": [
+      "Jewish Historical Museum Amsterdam exterior"
+    ],
+    "holocaust names monument": [
+      "Nationaal Holocaust Namenmonument Amsterdam"
+    ],
+    "museo marítimo": [
+      "Scheepvaartmuseum Amsterdam"
+    ]
+  },
+  "roundGTerms": {
+    "atomium, belgium": [
+      "intitle:Atomium Brussels daylight",
+      "intitle:Atomium Brussels"
+    ],
+    "windsor town centre, united kingdom": [
+      "intitle:Windsor intitle:Peascod",
+      "intitle:Windsor intitle:High Street"
+    ],
+    "jewish cultural quarter, amsterdam, netherlands": [
+      "intitle:Amsterdam intitle:Jewish Historical Museum",
+      "intitle:Amsterdam intitle:Joods Historisch Museum"
+    ],
+    "holocaust names monument, amsterdam, netherlands": [
+      "intitle:Holocaust intitle:Namenmonument Amsterdam",
+      "intitle:Holocaust intitle:Names Monument Amsterdam"
+    ]
+  }
+}

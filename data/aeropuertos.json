@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "airportDirectory": {
+    "GUA": [
+      "La Aurora",
+      "Guatemala",
+      "Aeropuerto Internacional La Aurora, Guatemala",
+      "https://www.dgac.gob.gt/"
+    ],
+    "BOG": [
+      "El Dorado",
+      "Colombia",
+      "Aeropuerto Internacional El Dorado, Bogotá, Colombia",
+      "https://eldorado.aero/"
+    ],
+    "LHR": [
+      "Heathrow",
+      "Reino Unido",
+      "Heathrow Airport, London, United Kingdom",
+      "https://www.heathrow.com/"
+    ],
+    "CDG": [
+      "Charles de Gaulle",
+      "Francia",
+      "Paris Charles de Gaulle Airport, France",
+      "https://www.parisaeroport.fr/"
+    ],
+    "GVA": [
+      "Genève Aéroport",
+      "Suiza",
+      "Geneva Airport, Switzerland",
+      "https://www.gva.ch/"
+    ]
+  }
+}

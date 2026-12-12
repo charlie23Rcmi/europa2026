@@ -1,4 +1,306 @@
 {
   "schemaVersion": 1,
-  "activities": []
+  "experienceCountries": [
+    "🇬🇧 Reino Unido",
+    "🇧🇪 Bélgica",
+    "🇳🇱 Países Bajos",
+    "🇩🇪 Alemania",
+    "🇫🇷 Francia"
+  ],
+  "activities": [
+    [
+      0,
+      3,
+      "Panorámica de Londres",
+      "I",
+      "Westminster, Big Ben, Buckingham y barrios históricos",
+      "https://www.visitlondon.com/",
+      "London Westminster Big Ben"
+    ],
+    [
+      0,
+      3,
+      "Museo Británico",
+      "O",
+      "Colecciones históricas; confirmar entrada y horario del grupo",
+      "https://www.britishmuseum.org/visit",
+      "British Museum London"
+    ],
+    [
+      0,
+      3,
+      "Covent Garden, Soho y West End",
+      "O",
+      "Recorrido a pie asociado a la visita opcional",
+      "https://www.visitlondon.com/",
+      "Covent Garden London"
+    ],
+    [
+      0,
+      3,
+      "Londres nocturna",
+      "P",
+      "Támesis, Tower Bridge y centro iluminado",
+      "https://www.visitlondon.com/",
+      "Tower Bridge London night"
+    ],
+    [
+      0,
+      4,
+      "Oxford",
+      "P",
+      "Centro universitario y calles históricas",
+      "https://www.experienceoxfordshire.org/",
+      "Oxford Radcliffe Camera"
+    ],
+    [
+      0,
+      4,
+      "Windsor",
+      "P",
+      "Centro histórico y exterior del castillo; entrada no incluida",
+      "https://www.rct.uk/visit/windsor-castle",
+      "Windsor Castle"
+    ],
+    [
+      0,
+      2,
+      "Luces navideñas de Londres",
+      "S",
+      "Paseo independiente; evitar duplicar tour nocturno",
+      "https://www.visitlondon.com/",
+      "Regent Street Christmas lights",
+      0,
+      "GBP"
+    ],
+    [
+      1,
+      5,
+      "Tiempo libre en Brujas",
+      "I",
+      "Centro medieval; llegada prevista por la tarde",
+      "https://www.visitbruges.be/en",
+      "Bruges Belgium"
+    ],
+    [
+      1,
+      5,
+      "Panorámica de Brujas",
+      "O",
+      "Plazas y monumentos del centro histórico",
+      "https://www.visitbruges.be/en",
+      "Burg Square Bruges"
+    ],
+    [
+      1,
+      5,
+      "Paseo por los canales",
+      "O",
+      "Excursión del operador; precio pendiente",
+      "https://www.visitbruges.be/en/things-to-do/sightseeing/bruges-boat",
+      "Bruges canal boat"
+    ],
+    [
+      1,
+      5,
+      "Canales por cuenta propia",
+      "S",
+      "Alternativa excluyente al paseo del operador; confirmar operación invernal",
+      "https://www.visitbruges.be/en/things-to-do/sightseeing/bruges-boat",
+      "Bruges canals"
+    ],
+    [
+      1,
+      6,
+      "Panorámica de Bruselas",
+      "I",
+      "Atomium y arquitectura urbana; descenso no garantizado",
+      "https://www.visit.brussels/en/visitors",
+      "Atomium Brussels"
+    ],
+    [
+      1,
+      6,
+      "Grand Place a pie",
+      "I",
+      "Recorrido por el centro histórico",
+      "https://www.visit.brussels/en/visitors",
+      "Grand Place Brussels"
+    ],
+    [
+      1,
+      6,
+      "Navidad en Bruselas",
+      "S",
+      "Explorar decoraciones durante tiempo libre; programación pendiente",
+      "https://www.visit.brussels/en/visitors",
+      "Brussels Christmas Grand Place",
+      0,
+      "EUR"
+    ],
+    [
+      2,
+      6,
+      "Tiempo libre en La Haya",
+      "I",
+      "Centro histórico y referencias exteriores",
+      "https://denhaag.com/en",
+      "The Hague Binnenhof"
+    ],
+    [
+      2,
+      7,
+      "Panorámica de Ámsterdam",
+      "I",
+      "Museos exteriores, barrio judío y puerto",
+      "https://www.iamsterdam.com/en",
+      "Amsterdam canals"
+    ],
+    [
+      2,
+      7,
+      "Molino de Rembrandt",
+      "I",
+      "Breve parada prevista",
+      "https://www.iamsterdam.com/en",
+      "Rembrandt windmill Amsterdam"
+    ],
+    [
+      2,
+      7,
+      "Crucero por los canales",
+      "O",
+      "Confirmar tarifa y horario con operador",
+      "https://www.iamsterdam.com/en",
+      "Amsterdam canal cruise"
+    ],
+    [
+      2,
+      7,
+      "Marken y Volendam",
+      "O",
+      "Pueblos pesqueros; compatibilidad con crucero pendiente",
+      "https://www.iamsterdam.com/en",
+      "Volendam Marken harbor"
+    ],
+    [
+      2,
+      7,
+      "Amsterdam Light Festival",
+      "S",
+      "Posible paseo nocturno; confirmar horario, entradas y regreso al hotel",
+      "https://amsterdamlightfestival.com/en",
+      "Amsterdam Light Festival"
+    ],
+    [
+      3,
+      8,
+      "Tiempo libre en Colonia",
+      "I",
+      "Catedral y alrededores; interior sujeto a acceso",
+      "https://www.cologne-tourism.com/",
+      "Cologne Cathedral"
+    ],
+    [
+      3,
+      8,
+      "Crucero por el Rin",
+      "I",
+      "Boppard a St Goar; embarque y operación pendientes",
+      "https://loreley-linie.de/",
+      "Rhine river Boppard cruise"
+    ],
+    [
+      3,
+      8,
+      "Valle de Loreley",
+      "I",
+      "Paisaje del crucero, no actividad separada",
+      "https://www.romantischer-rhein.de/en",
+      "Loreley Rhine valley"
+    ],
+    [
+      3,
+      8,
+      "Tiempo libre en Römerberg",
+      "I",
+      "Plaza histórica de Frankfurt",
+      "https://www.visitfrankfurt.travel/en",
+      "Frankfurt Romerberg"
+    ],
+    [
+      4,
+      9,
+      "Tiempo libre en Reims",
+      "I",
+      "Catedral y centro; acceso interior no garantizado",
+      "https://www.reims-tourisme.com/en/",
+      "Reims Cathedral"
+    ],
+    [
+      4,
+      9,
+      "Iluminaciones de París",
+      "P",
+      "Recorrido nocturno del paquete previsto",
+      "https://parisjetaime.com/eng/",
+      "Paris night Eiffel Tower"
+    ],
+    [
+      4,
+      10,
+      "Panorámica de París",
+      "I",
+      "Concorde, Ópera, Campos Elíseos y Arco del Triunfo",
+      "https://parisjetaime.com/eng/",
+      "Arc de Triomphe Paris"
+    ],
+    [
+      4,
+      10,
+      "Crucero por el Sena",
+      "O",
+      "Tarifa directa Bateaux Mouches €17 adulto; 1 h; sin franja reservada. Precio del operador pendiente.",
+      "https://www.bateaux-mouches.fr/en/reservation/tickets",
+      "Bateaux Mouches Seine cruise",
+      17,
+      "EUR"
+    ],
+    [
+      4,
+      10,
+      "Barrio Latino",
+      "O",
+      "Paseo asociado a excursión opcional",
+      "https://parisjetaime.com/eng/",
+      "Latin Quarter Paris"
+    ],
+    [
+      4,
+      11,
+      "Palacio de Versalles",
+      "P",
+      "Entrada y guía según paquete previsto",
+      "https://en.chateauversailles.fr/",
+      "Versailles Hall of Mirrors"
+    ],
+    [
+      4,
+      11,
+      "Montmartre y Sacré-Cœur",
+      "O",
+      "Paseo opcional; confirmar tarifa y transporte",
+      "https://parisjetaime.com/eng/",
+      "Montmartre Sacre Coeur"
+    ],
+    [
+      4,
+      10,
+      "Subir a la Torre Eiffel",
+      "S",
+      "Sujeto a tiempo libre y entradas; no comprar antes de confirmar itinerario",
+      "https://www.toureiffel.paris/en",
+      "Eiffel Tower summit"
+    ]
+  ]
 }
