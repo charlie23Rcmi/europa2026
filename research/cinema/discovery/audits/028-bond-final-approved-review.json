@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-13",
+  "scope": "Lot 028 persistence and source-text recheck; no new certification",
+  "records": [
+    {
+      "id": "DISC-007-020",
+      "day": 10,
+      "meters": 346,
+      "time": "00:20:38",
+      "source": "https://www.extstreet.com/A_View_to_a_Kill.html"
+    },
+    {
+      "id": "DISC-007-025",
+      "day": 3,
+      "meters": 352,
+      "time": "01:13:13",
+      "source": "https://extstreet.com/No_Time_To_Die.html"
+    },
+    {
+      "id": "DISC-007-026",
+      "day": 10,
+      "meters": 328,
+      "time": "00:08:02",
+      "source": "https://extstreet.com/Thunderball.html",
+      "locationCorroboration": "https://www.movie-locations.com/movies/t/Thunderball.php",
+      "origin": "Trocadéro metro station, approximate optional anchor"
+    },
+    {
+      "id": "DISC-007-027",
+      "day": 7,
+      "meters": 205,
+      "time": "00:16:54",
+      "additionalPublishedAnchor": "00:16:25",
+      "source": "https://extstreet.com/Diamonds_Are_Forever.html",
+      "locationCorroboration": "https://www.reelstreets.com/films/diamonds-are-forever/",
+      "note": "Additional anchor refers to tourist boat at bridge, not necessarily Wint/Kidd close-up"
+    },
+    {
+      "id": "DISC-007-028",
+      "day": 7,
+      "meters": 582,
+      "time": "00:17:21",
+      "additionalPublishedAnchor": "00:17:13",
+      "source": "https://extstreet.com/Diamonds_Are_Forever.html"
+    }
+  ],
+  "limitations": [
+    "Historical main anchors for Amsterdam not newly re-read; additional anchors re-read.",
+    "Distances other than 026 inherited, straight-line, not walking.",
+    "No new visual test, individual duplicate closure or certification."
+  ],
+  "counts": {
+    "reviewed": 5,
+    "publishedSourceRechecks": 5,
+    "newDistance": 1,
+    "regularizedAdded": 0
+  }
+}

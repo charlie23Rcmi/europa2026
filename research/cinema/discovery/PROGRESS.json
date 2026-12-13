@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue remaining approved Bond dossiers, then individual duplicate control and dispositions",
+  "next": "Individual duplicate control and justified disposition of approved Bond records; then DC",
   "portalChanged": true,
   "individualDrafts": 55,
   "batch002": {
@@ -253,5 +253,12 @@
     "reconfirmed": 4,
     "regularizedAdded": 0,
     "auditPath": "research/cinema/discovery/audits/027-bond-gps-temporal-review.json"
+  },
+  "batch028": {
+    "reviewed": 5,
+    "approvedBondReviewedCumulative": 20,
+    "newDistance": 1,
+    "regularizedAdded": 0,
+    "auditPath": "research/cinema/discovery/audits/028-bond-final-approved-review.json"
   }
 }

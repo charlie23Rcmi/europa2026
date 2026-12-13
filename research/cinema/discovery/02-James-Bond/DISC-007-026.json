@@ -45,13 +45,17 @@
     "exactMatch": false
   },
   "distance": {
-    "origin": "Trocadéro",
-    "originCoordinates": null,
-    "originSource": "research/inventory.json#extra-d10-proposal-2",
+    "origin": "Trocadéro — referencia estación",
+    "originCoordinates": [
+      48.863301,
+      2.287061
+    ],
+    "originSource": "https://en.wikipedia.org/wiki/Trocad%C3%A9ro_station",
     "originStatus": "proposed_extra",
-    "straightLineMeters": null,
-    "method": "inventory origin coordinates absent",
-    "walkingMeters": null
+    "straightLineMeters": 328,
+    "method": "haversine; station reference, not confirmed coach stop or walking distance",
+    "walkingMeters": null,
+    "originInventoryId": "extra-d10-proposal-2"
   },
   "access": {
     "public": "Retrato masculino desde acera mirando hacia torre; edificio privado.",
@@ -66,7 +70,7 @@
   "filmTimestamp": {
     "value": "00:08:02",
     "source": "https://extstreet.com/Thunderball.html",
-    "verification": "published source, not independent playback"
+    "verification": "published frame anchor source re-read 2026-12-13; edition and playback not verified"
   },
   "videoSearchHints": {
     "sceneDescription": "Largo llega a sede de SPECTRE, con torre al fondo.",
@@ -92,9 +96,15 @@
   "status": "incomplete_do_not_close",
   "limitations": [
     "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
-    "Proposed itinerary point without coordinate; no distance fabricated."
+    "Proposed itinerary point without coordinate; no distance fabricated.",
+    "Lot 028: origin estimated using metro station reference; historical note about absent inventory coordinates remains valid."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "strategicReview": {
+    "classification": "opcional",
+    "conditional": true,
+    "note": "Requires confirmed free time at Trocadéro; no guaranteed stop."
   }
 }
