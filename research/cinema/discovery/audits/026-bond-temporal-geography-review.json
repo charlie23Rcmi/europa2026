@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "methodology": "V3.0 / V4.2",
+  "scope": "Five approved existing Bond dossiers; new source checks, no change to historical approvals",
+  "records": [
+    {
+      "id": "DISC-007-006",
+      "day": 3,
+      "pointId": "opt-3-1",
+      "publishedAnchor": "01:30:47",
+      "source": "https://www.extstreet.com/Spectre.html",
+      "strategic": "tiempo libre condicionado",
+      "meters": 147,
+      "notes": "Exterior window reference; no interior access assumed"
+    },
+    {
+      "id": "DISC-007-007",
+      "day": 3,
+      "pointId": "d3-11",
+      "publishedAnchor": "01:59:41",
+      "source": "https://www.extstreet.com/Spectre.html",
+      "strategic": "tiempo libre condicionado",
+      "meters": 167,
+      "notes": "Separate from DISC-007-014: source lists Admiralty Place at 02:00:55; distinct shot, same sequence"
+    },
+    {
+      "id": "DISC-007-008",
+      "day": 3,
+      "pointId": "d3-12",
+      "publishedAnchor": "01:05:06",
+      "source": "https://extstreet.com/No_Time_To_Die.html",
+      "additionalSource": "https://findthatlocation.com/film-title/no-time-to-die/location/893",
+      "strategic": "tiempo libre condicionado",
+      "meters": 329,
+      "notes": "Independent location description confirms Bond crosses toward Ministry of Defence"
+    },
+    {
+      "id": "DISC-007-009",
+      "day": 3,
+      "pointId": "d3-14",
+      "publishedAnchor": "02:17:11",
+      "source": "https://www.extstreet.com/Spectre.html",
+      "strategic": "tiempo libre condicionado",
+      "meters": 156,
+      "notes": "Actual bridge versus studio replica distinction remains unresolved for exact frame"
+    },
+    {
+      "id": "DISC-007-010",
+      "day": 10,
+      "pointId": "extra-d10-proposal-1",
+      "publishedAnchor": null,
+      "strategic": "reserva propuesta",
+      "notes": "Do not conflate pedestrian pursuit on steps described by Licence to Locate and taxi stairs between Quai Branly and Port de la Bourdonnais described by Bondlocations. Neither confirms same shot. Ext.Street nearby scene at 00:20:38 is Pont des Invalides, not these stairs.",
+      "sources": [
+        "https://licencetolocate.com/locations/avtak-pont-iena",
+        "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+        "https://www.extstreet.com/A_View_to_a_Kill.html"
+      ]
+    }
+  ],
+  "duplicateControl": {
+    "checked": [
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/selection-v3.1/D03-lote-01.json",
+      "research/cinema/selection-v3.1/D03-lote-02.json",
+      "research/cinema/selection-v3.1/D03-lote-03.json",
+      "research/cinema/selection-v3.1/D03-lote-04.json",
+      "research/cinema/discovery/MASTER-INDEX.json",
+      "laboratorio/panoramica/discovery-gallery-index.json"
+    ],
+    "result": "No identical scene in reviewed handoff; title matches in D03 selection not scene matches; gallery rows are references to same dossiers, not new discoveries. Individual historical comparison remains open."
+  },
+  "counts": {
+    "reviewed": 5,
+    "publishedAnchorsRechecked": 4,
+    "newIndependentLocationCorroborations": 1,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Distances inherited from existing dossiers and gallery, not walking distances or newly verified GPS.",
+    "No independent film playback or edition, no confirmed stop or window.",
+    "No new visual assets tested."
+  ],
+  "next": "Continue with remaining approved Bond dossiers; consolidate disposition only after individual duplicate review."
+}
