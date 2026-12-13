@@ -1,0 +1,46 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-001",
+  "production": "Spider-Man: Far From Home",
+  "year": 2019,
+  "day": 3,
+  "pointId": "opt-3-5",
+  "sceneDescription": "MJ and Ned on tour bus",
+  "location": {
+    "address": "Tower Bridge, London, UK",
+    "coordinates": null,
+    "source": "https://moviemaps.org/images/1p6n",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tower%20Bridge%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1p6n.13iikt.940.jpg",
+    "source": "https://moviemaps.org/images/1p6n",
+    "status": "direct pixels inspected 2026-12-13; new Discovery reference, prior portal duplication not excluded",
+    "role": "scene reference"
+  },
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://moviemaps.org/images/1p6n"
+  ],
+  "access": {
+    "public": "visit access and safe photo position not verified; no roadway posing"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending",
+    "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+  },
+  "limitations": [
+    "GPS, distance, exact film time and historical deduplication pending."
+  ]
+}

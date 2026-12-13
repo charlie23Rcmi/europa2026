@@ -1,0 +1,42 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-002",
+  "production": "Spider-Man: Far From Home",
+  "year": 2019,
+  "day": 3,
+  "pointId": "opt-3-5",
+  "sceneDescription": "Exterior battle production; exact shot unresolved",
+  "location": {
+    "address": "Tower Bridge Wharf, London, UK",
+    "coordinates": null,
+    "source": "https://mapsofmovies.com/es/f/spider-man-far-from-home/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tower%20Bridge%20Wharf%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://mapsofmovies.com/es/f/spider-man-far-from-home/"
+  ],
+  "access": {
+    "public": "visit access and safe photo position not verified; no roadway posing"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending",
+    "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+  },
+  "limitations": [
+    "GPS, distance, exact film time and historical deduplication pending.",
+    "Studio backlot and CGI used for battle; do not assume shot filmed at real bridge."
+  ]
+}

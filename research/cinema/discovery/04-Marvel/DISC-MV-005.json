@@ -1,0 +1,41 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-005",
+  "production": "Captain America: The First Avenger",
+  "year": 2011,
+  "day": 3,
+  "pointId": "d3-12",
+  "sceneDescription": "Newspapers sold above Allied bunker",
+  "location": {
+    "address": "King Charles Street, London, UK",
+    "coordinates": null,
+    "source": "https://www.moviemaps.org/locations/5nu",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=King%20Charles%20Street%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.moviemaps.org/locations/5nu"
+  ],
+  "access": {
+    "public": "visit access and safe photo position not verified; no roadway posing"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending",
+    "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+  },
+  "limitations": [
+    "GPS, distance, exact film time and historical deduplication pending."
+  ]
+}

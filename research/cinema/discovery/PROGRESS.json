@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Marvel GPS and exact timing; remaining Marvel records",
+  "next": "Remaining Marvel records, exact timing and deduplication",
   "portalChanged": true,
-  "individualDrafts": 77,
+  "individualDrafts": 82,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -339,6 +339,14 @@
     "newExactTimes": 0,
     "newA": 0,
     "newB": 0,
+    "regularizedAdded": 0
+  },
+  "batch044": {
+    "newDossiers": 5,
+    "newAReferences": 2,
+    "actorFrames": 1,
+    "contextFrames": 1,
+    "newExactTimes": 0,
     "regularizedAdded": 0
   }
 }

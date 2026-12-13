@@ -1309,11 +1309,11 @@
       "locationLabel": "Tower Bridge",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-001.json"
     },
     {
       "id": "DISC-MV-002",
@@ -1322,11 +1322,11 @@
       "locationLabel": "Tower Bridge Wharf",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-002.json"
     },
     {
       "id": "DISC-MV-003",
@@ -1348,11 +1348,11 @@
       "locationLabel": "Trafalgar Square",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-004.json"
     },
     {
       "id": "DISC-MV-005",
@@ -1361,11 +1361,11 @@
       "locationLabel": "King Charles Street",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-005.json"
     },
     {
       "id": "DISC-MV-006",
@@ -1413,11 +1413,11 @@
       "locationLabel": "Ironmonger Lane",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-009.json"
     },
     {
       "id": "DISC-MV-010",

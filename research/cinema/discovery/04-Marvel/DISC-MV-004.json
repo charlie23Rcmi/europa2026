@@ -1,0 +1,46 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-004",
+  "production": "Captain America: The First Avenger",
+  "year": 2011,
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneDescription": "VE Day celebration",
+  "location": {
+    "address": "Trafalgar Square, London, UK",
+    "coordinates": null,
+    "source": "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trafalgar%20Square%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/32504.jpg/w/600/h/340/crop/true/nos/p2h.8r7y3a.940-1.jpg",
+    "source": "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square",
+    "status": "direct pixels inspected 2026-12-13; new Discovery reference, prior portal duplication not excluded",
+    "role": "contextual establishing shot"
+  },
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square"
+  ],
+  "access": {
+    "public": "visit access and safe photo position not verified; no roadway posing"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending",
+    "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+  },
+  "limitations": [
+    "GPS, distance, exact film time and historical deduplication pending."
+  ]
+}

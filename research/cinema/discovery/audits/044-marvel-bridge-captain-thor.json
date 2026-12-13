@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    [
+      "001",
+      "Spider-Man: Far From Home",
+      2019,
+      "Tower Bridge",
+      "MJ and Ned on tour bus",
+      "opt-3-5",
+      "https://moviemaps.org/images/1p6n",
+      "https://storage.googleapis.com/moviemaps/img/1p6n.13iikt.940.jpg"
+    ],
+    [
+      "002",
+      "Spider-Man: Far From Home",
+      2019,
+      "Tower Bridge Wharf",
+      "Exterior battle production; exact shot unresolved",
+      "opt-3-5",
+      "https://mapsofmovies.com/es/f/spider-man-far-from-home/",
+      null
+    ],
+    [
+      "004",
+      "Captain America: The First Avenger",
+      2011,
+      "Trafalgar Square",
+      "VE Day celebration",
+      "d3-11",
+      "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square",
+      "https://www.sceen-it.com/Service/sceenit/sceen/thumb/32504.jpg/w/600/h/340/crop/true/nos/p2h.8r7y3a.940-1.jpg"
+    ],
+    [
+      "005",
+      "Captain America: The First Avenger",
+      2011,
+      "King Charles Street",
+      "Newspapers sold above Allied bunker",
+      "d3-12",
+      "https://www.moviemaps.org/locations/5nu",
+      null
+    ],
+    [
+      "009",
+      "Thor: The Dark World",
+      2013,
+      "Ironmonger Lane",
+      "Darcy drives Jane toward warehouse",
+      "opt-3-6",
+      "https://www.moviemaps.org/locations/3aw",
+      null
+    ]
+  ],
+  "counts": {
+    "newDossiers": 5,
+    "newAReferences": 2,
+    "actorFrames": 1,
+    "contextFrames": 1,
+    "newExactTimes": 0,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Two direct image URLs inspected; no video or exact timestamp recovered. Full historical dedup pending."
+  ]
+}
