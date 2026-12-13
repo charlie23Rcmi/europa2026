@@ -1,0 +1,42 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-020",
+  "production": "X-Men: First Class",
+  "year": 2011,
+  "seasonEpisode": null,
+  "day": 3,
+  "pointId": "d3-9",
+  "sceneDescription": "Hellfire Club interior; original club closed in 2020",
+  "location": {
+    "address": "Former Café de Paris, Coventry Street, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Former%20Caf%C3%A9%20de%20Paris%2C%20Coventry%20Street%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+  ],
+  "access": {
+    "public": "former club closed in 2020; current interior access not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+  ]
+}

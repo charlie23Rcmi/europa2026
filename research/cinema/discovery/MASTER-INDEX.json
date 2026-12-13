@@ -1478,11 +1478,11 @@
       "locationLabel": "Somerset House",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-014.json"
     },
     {
       "id": "DISC-MV-015",
@@ -1491,11 +1491,11 @@
       "locationLabel": "Piccadilly Circus",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-015.json"
     },
     {
       "id": "DISC-MV-016",
@@ -1504,11 +1504,11 @@
       "locationLabel": "Senate House",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-016.json"
     },
     {
       "id": "DISC-MV-017",
@@ -1517,11 +1517,11 @@
       "locationLabel": "Trinity House",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-017.json"
     },
     {
       "id": "DISC-MV-018",
@@ -1543,11 +1543,11 @@
       "locationLabel": "Australia House",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-019.json"
     },
     {
       "id": "DISC-MV-020",
@@ -1556,11 +1556,11 @@
       "locationLabel": "Café de Paris",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-020.json"
     },
     {
       "id": "DISC-MV-021",

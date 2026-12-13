@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Remaining Marvel records, exact timing and deduplication",
+  "next": "Remaining Marvel: Agents of SHIELD Paris and Quantumania; then targeted temporal and proximity review",
   "portalChanged": true,
-  "individualDrafts": 82,
+  "individualDrafts": 88,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -346,6 +346,14 @@
     "newAReferences": 2,
     "actorFrames": 1,
     "contextFrames": 1,
+    "newExactTimes": 0,
+    "regularizedAdded": 0
+  },
+  "batch045": {
+    "newDossiers": 6,
+    "newA": 2,
+    "newVideoLeads": 1,
+    "newGPSReferences": 1,
     "newExactTimes": 0,
     "regularizedAdded": 0
   }

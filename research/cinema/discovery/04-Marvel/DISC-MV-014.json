@@ -1,0 +1,46 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-014",
+  "production": "X-Men: First Class",
+  "year": 2011,
+  "seasonEpisode": null,
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Swiss bank exterior",
+  "location": {
+    "address": "Somerset House, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Somerset%20House%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=D7Z7XLqz0U8",
+    "status": "indexed bank sequence; playback and exterior inclusion unverified"
+  },
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+    "https://www.youtube.com/watch?v=D7Z7XLqz0U8"
+  ],
+  "access": {
+    "public": "visit access not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+  ]
+}

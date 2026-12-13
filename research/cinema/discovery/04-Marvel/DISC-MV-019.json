@@ -1,0 +1,42 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-019",
+  "production": "X-Men: First Class",
+  "year": 2011,
+  "seasonEpisode": null,
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Kremlin war room, Exhibition Hall; not Swiss bank",
+  "location": {
+    "address": "Australia House, Strand, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Australia%20House%2C%20Strand%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+  ],
+  "access": {
+    "public": "Exhibition Hall not open to general public according to source"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+  ]
+}

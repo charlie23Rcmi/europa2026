@@ -1,0 +1,47 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-015",
+  "production": "Eternals",
+  "year": 2021,
+  "seasonEpisode": null,
+  "day": 3,
+  "pointId": "d3-9",
+  "sceneDescription": "Sersi photographs museum advertisement and heads toward Underground",
+  "location": {
+    "address": "Piccadilly Circus, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://mculocationscout.com/2021/11/07/piccadilly-circus-london-mcu-location-scout/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccadilly%20Circus%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/74108.jpg/w/600/h/340/crop/true/nos/5664_eternals_piccadilly%20circus_0.jpg",
+    "source": "https://www.sceen-it.com/sceen/5664/Eternals/Piccadilly-Circus",
+    "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+  },
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://mculocationscout.com/2021/11/07/piccadilly-circus-london-mcu-location-scout/",
+    "https://www.sceen-it.com/sceen/5664/Eternals/Piccadilly-Circus"
+  ],
+  "access": {
+    "public": "visit access not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+  ]
+}

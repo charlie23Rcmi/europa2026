@@ -1,0 +1,49 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-017",
+  "production": "Secret Invasion",
+  "year": 2023,
+  "seasonEpisode": "S01E03",
+  "day": 3,
+  "pointId": "opt-3-4",
+  "sceneDescription": "Gravik approaches portrait gallery exterior; interior filmed at Pinewood",
+  "location": {
+    "address": "Trinity House, Trinity Square, London, UK",
+    "coordinates": [
+      51.51022228523853,
+      -0.07754306595829191
+    ],
+    "precision": "source embedded map center, not camera",
+    "source": "https://mculocationscout.com/2023/07/09/london-portrait-gallery-mcu-location-scout/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trinity%20House%2C%20Trinity%20Square%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": {
+    "url": "https://mculocationscout.com/wp-content/uploads/2023/07/secretinvasion-s01e03-19-londonportraitgallery.jpg",
+    "source": "https://mculocationscout.com/2023/07/09/london-portrait-gallery-mcu-location-scout/",
+    "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+  },
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://mculocationscout.com/2023/07/09/london-portrait-gallery-mcu-location-scout/"
+  ],
+  "access": {
+    "public": "visit access not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+  ]
+}
