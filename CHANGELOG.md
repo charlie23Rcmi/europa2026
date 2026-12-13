@@ -1,10 +1,39 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.66 — 2026-12-12 — Candidato de publicación autorizado
+- Inicio: opción 01 aprobada por Charlie; menú visual y cinco accesos fijos. Se conserva el Laboratorio como enlace separado.
+- Integración de la estandarización V0.7.65 y el diseño V0.7.66-dev2 (auditoría 10 aprobada). Se evita hidratar dos veces el mismo menú.
+- 366 archivos de investigación idénticos; Firebase idéntico, mismas claves locales. Respaldo backup/v0.7.64a (2727146753a54ace382bcc4b8051153384f1cf39).
+- No se rediseñan los demás módulos; barra inferior transversal con accesos directos existentes.
+- Verificación de servicios externos reales y sincronización con cuentas autorizadas pendiente de prueba de humo posterior al despliegue. Sin datos reales modificados por QA.
+
 ## V0.7.64a — 2026-12-12 — Acceso a laboratorio visual
 - Producción: se añade únicamente el acceso Laboratorio de desarrollo al inicio y se actualiza la etiqueta visible.
 - Laboratorio: vista independiente del menú V0.7.66-dev2, proveniente del commit 0120571db0d33d849550e3b2017f744ce4823b32. Recursos JS/CSS/JSON en carpeta propia, sin cargar Firebase, sin leer ni escribir almacenamiento local. Enlaces de módulos y días llevan a producción; no se presentan módulos experimentales adicionales.
 - No se fusiona la rama de estandarización ni la rama de diseño. No se cambian datos, rutas, investigaciones ni lógica de producción.
 - Auditoría del candidato original: run 49041323804 aprobado. Publicación y verificación del nuevo acceso pendientes.
+
+
+
+## V0.7.66-dev2 — 2026-12-12 — Opción 01, menú fotográfico
+- Inicio: portada Nuestro viaje, tarjetas fotográficas y barra inferior fija con cinco accesos funcionales; fuentes en JSON, carga segura y fondo de respaldo.
+- QA: controles de barra fija, calendario, carrusel, navegación y desbordamiento. Pendiente ejecución y revisión de imágenes reales. No publicado.
+
+## V0.7.66-dev — 2026-12-12 — Rediseño en rama independiente, no publicado
+- Sistema visual v1: tokens de color, contraste, radios, tipografía y foco; estilos acotados al menú para proteger los módulos existentes.
+- Inicio: portada, resumen dinámico, calendario de 13 días, 17 accesos agrupados en cuatro categorías. Catálogo de menú separado; sin modificar los destinos originales.
+- QA: se conserva la batería de V0.7.65 y se añaden controles de navegación, cobertura y desbordamiento horizontal del menú. Pendiente ejecución y revisión visual.
+- V0.7.65 se conserva como base independiente. Producción y Firebase no modificados.
+
+## V0.7.65-dev — 2026-12-12 — Rama de desarrollo, no publicada
+- Arquitectura: extracción de 22 bloques JS y 62 bloques CSS del HTML, catálogos JSON y arranque coordinado.
+- Hoteles, Alimentación, Panorámica, Rutas: referencias comunes y eliminación de galerías duplicadas; Firebase sin modificaciones.
+- Itinerario, Vuelos, Mi viaje confirmado: cronogramas y seis vuelos compartidos; 10 excursiones externalizadas.
+- Actividades: 32 IDs estables con compatibilidad de índices anteriores; 14 vinculadas a excursiones.
+- Photo Spots y Cine: adaptadores visuales e integridad de fuentes, 34 escenas V4.2 conservadas; expedientes originales intactos.
+- Aeropuertos, Alertas y Presupuesto: catálogos operativos externalizados sin cambiar claves de estado.
+- QA: auditorías 06 y 07 aprobadas. Candidato técnico certificado en entorno aislado: `288bd6e418fcec4f9b2de8940514556c1f1be82d` (run 49037823726). 5 pruebas de integridad, 38 comprobaciones de navegación, 2 entradas directas, 2 persistencias locales y recuperación/reintento de catálogo; cero fallos. Validación de servicios externos y aprobación de publicación pendientes.
+- Detalle de lotes: `docs/estandarizacion-portal.md`.
 
 ## V0.7.54i — 2026-12-04
 - Módulo: Cine y gaming. Fotografías 04 (Royal Albert Hall) y 06 (Albert Memorial) sustituidas y aprobadas por el usuario.

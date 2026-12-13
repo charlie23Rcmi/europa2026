@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "climateDays": [
+    [
+      "2026-12-20",
+      "🇬🇹 Guatemala",
+      "🇨🇴 Bogotá"
+    ],
+    [
+      "2026-12-21",
+      "🇬🇧 Londres"
+    ],
+    [
+      "2026-12-22",
+      "🇬🇧 Londres"
+    ],
+    [
+      "2026-12-23",
+      "🇬🇧 Londres",
+      "🇬🇧 Oxford",
+      "🇬🇧 Windsor"
+    ],
+    [
+      "2026-12-24",
+      "🇬🇧 Londres",
+      "🇬🇧 Folkestone",
+      "🇫🇷 Calais",
+      "🇧🇪 Brujas"
+    ],
+    [
+      "2026-12-25",
+      "🇧🇪 Brujas",
+      "🇧🇪 Bruselas",
+      "🇳🇱 La Haya",
+      "🇳🇱 Ámsterdam"
+    ],
+    [
+      "2026-12-26",
+      "🇳🇱 Ámsterdam",
+      "🇳🇱 Marken (opcional)",
+      "🇳🇱 Volendam (opcional)"
+    ],
+    [
+      "2026-12-27",
+      "🇳🇱 Ámsterdam",
+      "🇩🇪 Colonia",
+      "🇩🇪 Boppard",
+      "🇩🇪 St. Goar",
+      "🇩🇪 Frankfurt"
+    ],
+    [
+      "2026-12-28",
+      "🇩🇪 Frankfurt",
+      "🇫🇷 Reims",
+      "🇫🇷 París"
+    ],
+    [
+      "2026-12-29",
+      "🇫🇷 París"
+    ],
+    [
+      "2026-12-30",
+      "🇫🇷 París",
+      "🇫🇷 Versalles"
+    ],
+    [
+      "2026-12-31",
+      "🇫🇷 París",
+      "🇨🇭 Ginebra",
+      "🇬🇧 Londres"
+    ],
+    [
+      "2027-01-01",
+      "🇨🇴 Bogotá",
+      "🇬🇹 Guatemala"
+    ]
+  ],
+  "climateCoords": {
+    "Guatemala": [
+      14.583,
+      -90.528
+    ],
+    "Bogotá": [
+      4.702,
+      -74.147
+    ],
+    "Londres": [
+      51.507,
+      -0.128
+    ],
+    "Oxford": [
+      51.752,
+      -1.258
+    ],
+    "Windsor": [
+      51.483,
+      -0.604
+    ],
+    "Folkestone": [
+      51.079,
+      1.179
+    ],
+    "Calais": [
+      50.951,
+      1.858
+    ],
+    "Brujas": [
+      51.209,
+      3.224
+    ],
+    "Bruselas": [
+      50.847,
+      4.352
+    ],
+    "La Haya": [
+      52.08,
+      4.31
+    ],
+    "Ámsterdam": [
+      52.37,
+      4.9
+    ],
+    "Marken": [
+      52.46,
+      5.106
+    ],
+    "Volendam": [
+      52.495,
+      5.075
+    ],
+    "Colonia": [
+      50.94,
+      6.96
+    ],
+    "Boppard": [
+      50.23,
+      7.59
+    ],
+    "St. Goar": [
+      50.15,
+      7.71
+    ],
+    "Frankfurt": [
+      50.11,
+      8.68
+    ],
+    "Reims": [
+      49.258,
+      4.03
+    ],
+    "París": [
+      48.856,
+      2.352
+    ],
+    "Versalles": [
+      48.804,
+      2.12
+    ],
+    "Ginebra": [
+      46.238,
+      6.109
+    ]
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "emDays": [
+    [
+      "2026-12-20",
+      "Guatemala · Bogotá",
+      [
+        [
+          0,
+          "Ciudad de Guatemala"
+        ],
+        [
+          1,
+          "Bogotá"
+        ]
+      ]
+    ],
+    [
+      "2026-12-21",
+      "Londres",
+      [
+        [
+          2,
+          "Heathrow Londres"
+        ]
+      ]
+    ],
+    [
+      "2026-12-22",
+      "Londres",
+      [
+        [
+          2,
+          "Londres"
+        ]
+      ]
+    ],
+    [
+      "2026-12-23",
+      "Oxford · Windsor",
+      [
+        [
+          2,
+          "Oxford"
+        ],
+        [
+          2,
+          "Windsor"
+        ]
+      ]
+    ],
+    [
+      "2026-12-24",
+      "Londres · Calais · Brujas",
+      [
+        [
+          2,
+          "Folkestone"
+        ],
+        [
+          3,
+          "Calais"
+        ],
+        [
+          4,
+          "Brujas"
+        ]
+      ]
+    ],
+    [
+      "2026-12-25",
+      "Brujas · Bruselas · La Haya · Ámsterdam",
+      [
+        [
+          4,
+          "Brujas"
+        ],
+        [
+          4,
+          "Bruselas"
+        ],
+        [
+          5,
+          "La Haya"
+        ],
+        [
+          5,
+          "Ámsterdam"
+        ]
+      ]
+    ],
+    [
+      "2026-12-26",
+      "Ámsterdam",
+      [
+        [
+          5,
+          "Ámsterdam"
+        ],
+        [
+          5,
+          "Marken"
+        ],
+        [
+          5,
+          "Volendam"
+        ]
+      ]
+    ],
+    [
+      "2026-12-27",
+      "Colonia · Rin · Frankfurt",
+      [
+        [
+          5,
+          "Ámsterdam"
+        ],
+        [
+          6,
+          "Colonia"
+        ],
+        [
+          6,
+          "Boppard"
+        ],
+        [
+          6,
+          "St Goar"
+        ],
+        [
+          6,
+          "Frankfurt"
+        ]
+      ]
+    ],
+    [
+      "2026-12-28",
+      "Frankfurt · Reims · París",
+      [
+        [
+          6,
+          "Frankfurt"
+        ],
+        [
+          3,
+          "Reims"
+        ],
+        [
+          3,
+          "París"
+        ]
+      ]
+    ],
+    [
+      "2026-12-29",
+      "París",
+      [
+        [
+          3,
+          "París"
+        ]
+      ]
+    ],
+    [
+      "2026-12-30",
+      "París · Versalles",
+      [
+        [
+          3,
+          "París"
+        ],
+        [
+          3,
+          "Versalles"
+        ]
+      ]
+    ],
+    [
+      "2026-12-31",
+      "París · Ginebra · Londres",
+      [
+        [
+          3,
+          "París CDG"
+        ],
+        [
+          7,
+          "Ginebra aeropuerto"
+        ],
+        [
+          2,
+          "Heathrow Londres"
+        ]
+      ]
+    ],
+    [
+      "2027-01-01",
+      "Bogotá · Guatemala",
+      [
+        [
+          1,
+          "Bogotá"
+        ],
+        [
+          0,
+          "Ciudad de Guatemala"
+        ]
+      ]
+    ]
+  ],
+  "emCountries": [
+    [
+      "🇬🇹 Guatemala",
+      [
+        [
+          "Policía",
+          "110"
+        ],
+        [
+          "Bomberos voluntarios",
+          "122"
+        ],
+        [
+          "Bomberos municipales",
+          "123"
+        ]
+      ],
+      "MINEX Guatemala",
+      "+50224100000",
+      "Necesito ayuda. Llame a una ambulancia."
+    ],
+    [
+      "🇨🇴 Colombia",
+      [
+        [
+          "Emergencias Bogotá",
+          "123"
+        ]
+      ],
+      "Embajada de Guatemala en Bogotá",
+      "+576012576133",
+      "Necesito ayuda. Llame a una ambulancia."
+    ],
+    [
+      "🇬🇧 Reino Unido",
+      [
+        [
+          "Emergencias",
+          "999"
+        ],
+        [
+          "Alternativa",
+          "112"
+        ],
+        [
+          "NHS no urgente",
+          "111"
+        ]
+      ],
+      "Embajada de Guatemala en Londres",
+      "",
+      "I need help. Please call an ambulance."
+    ],
+    [
+      "🇫🇷 Francia",
+      [
+        [
+          "Emergencias",
+          "112"
+        ],
+        [
+          "SAMU",
+          "15"
+        ],
+        [
+          "Policía",
+          "17"
+        ]
+      ],
+      "Embajada de Guatemala en París",
+      "+33142277863",
+      "J’ai besoin d’aide. Appelez une ambulance, s’il vous plaît."
+    ],
+    [
+      "🇧🇪 Bélgica",
+      [
+        [
+          "Emergencias",
+          "112"
+        ],
+        [
+          "Policía",
+          "101"
+        ]
+      ],
+      "Embajada de Guatemala en Bruselas",
+      "",
+      "J’ai besoin d’aide. Appelez une ambulance. / Ik heb hulp nodig. Bel een ambulance."
+    ],
+    [
+      "🇳🇱 Países Bajos",
+      [
+        [
+          "Emergencias",
+          "112"
+        ]
+      ],
+      "Embajada de Guatemala en La Haya",
+      "",
+      "Ik heb hulp nodig. Bel een ambulance."
+    ],
+    [
+      "🇩🇪 Alemania",
+      [
+        [
+          "Emergencias médicas y bomberos",
+          "112"
+        ],
+        [
+          "Policía",
+          "110"
+        ]
+      ],
+      "Embajada de Guatemala en Berlín",
+      "+49302064363",
+      "Ich brauche Hilfe. Bitte rufen Sie einen Krankenwagen."
+    ],
+    [
+      "🇨🇭 Suiza",
+      [
+        [
+          "Emergencias",
+          "112"
+        ],
+        [
+          "Ambulancia",
+          "144"
+        ],
+        [
+          "Policía",
+          "117"
+        ]
+      ],
+      "Consultar representación consular competente con MINEX",
+      "",
+      "J’ai besoin d’aide. Appelez une ambulance."
+    ]
+  ],
+  "emProtocols": [
+    [
+      "🛡 Seguro de viaje",
+      "En peligro inmediato llama a emergencias. Contacta al número de asistencia de tu póliza privada; conserva informes y recibos. Número de póliza y teléfono pendientes de confirmar."
+    ],
+    [
+      "🏛 Asistencia consular",
+      "Contacta la representación guatemalteca mediante el directorio MINEX. Confirma horarios y atención fuera de oficina."
+    ],
+    [
+      "📘 Perdí mi pasaporte",
+      "Denuncia la pérdida o robo, contacta al consulado y a la aerolínea; solicita instrucciones sobre documento de viaje de emergencia."
+    ],
+    [
+      "🧳 Perdí mi equipaje",
+      "Antes de salir del aeropuerto acude al mostrador de equipaje, solicita el informe PIR y conserva etiquetas y recibos."
+    ],
+    [
+      "📱 Perdí mi teléfono",
+      "Desde un dispositivo seguro usa el servicio de localización y bloqueo; suspende SIM, protege cuentas y denuncia el robo. No confrontes a nadie."
+    ],
+    [
+      "💳 Bloquear tarjetas",
+      "Usa la app bancaria o el teléfono oficial del reverso de la tarjeta; bloquea tarjetas y revisa movimientos. No compartas claves."
+    ]
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "detailedPlans": {
+    "2": [
+      [
+        "14:35",
+        "Llegada prevista a Londres",
+        0,
+        "referencia"
+      ],
+      [
+        "14:35",
+        "Inmigración y equipaje",
+        90
+      ],
+      [
+        "16:05",
+        "Encuentro frente a WHSmith · Heathrow T2",
+        0
+      ],
+      [
+        "16:05",
+        "Traslado al hotel",
+        60
+      ],
+      [
+        "17:05",
+        "Registro en hotel",
+        30
+      ]
+    ],
+    "3": [
+      [
+        "07:00",
+        "Desayuno",
+        60
+      ],
+      [
+        "08:30",
+        "Panorámica de Londres",
+        0
+      ],
+      [
+        "08:30",
+        "South Kensington",
+        15
+      ],
+      [
+        "08:45",
+        "Royal Albert Hall",
+        10
+      ],
+      [
+        "08:55",
+        "Albert Memorial",
+        10
+      ],
+      [
+        "09:05",
+        "Natural History Museum",
+        10
+      ],
+      [
+        "09:15",
+        "Victoria and Albert Museum",
+        10
+      ],
+      [
+        "09:25",
+        "Knightsbridge y Harrods",
+        15
+      ],
+      [
+        "09:40",
+        "Hyde Park",
+        15
+      ],
+      [
+        "09:55",
+        "Chelsea",
+        15
+      ],
+      [
+        "10:10",
+        "Belgravia",
+        15
+      ],
+      [
+        "10:25",
+        "Mayfair",
+        15
+      ],
+      [
+        "10:40",
+        "Piccadilly Circus",
+        10
+      ],
+      [
+        "10:50",
+        "Trafalgar Square",
+        10
+      ],
+      [
+        "11:00",
+        "Downing Street",
+        10
+      ],
+      [
+        "11:10",
+        "Westminster Abbey",
+        10
+      ],
+      [
+        "11:20",
+        "Parlamento",
+        5
+      ],
+      [
+        "11:25",
+        "Big Ben",
+        10
+      ],
+      [
+        "11:35",
+        "Buckingham Palace",
+        25
+      ],
+      [
+        "12:00",
+        "Tiempo libre en Londres",
+        60
+      ],
+      [
+        "13:00",
+        "Opcional: Museo Británico",
+        90
+      ],
+      [
+        "14:30",
+        "Covent Garden",
+        30
+      ],
+      [
+        "15:00",
+        "Soho",
+        20
+      ],
+      [
+        "15:20",
+        "Leicester Square",
+        20
+      ],
+      [
+        "15:40",
+        "Piccadilly Circus",
+        20
+      ],
+      [
+        "18:00",
+        "Incluida Clásico-Vi: Londres nocturna",
+        0
+      ],
+      [
+        "18:00",
+        "Támesis",
+        20
+      ],
+      [
+        "18:20",
+        "Piccadilly Circus",
+        15
+      ],
+      [
+        "18:35",
+        "Soho",
+        15
+      ],
+      [
+        "18:50",
+        "Torre de Londres",
+        20
+      ],
+      [
+        "19:10",
+        "Tower Bridge",
+        15
+      ],
+      [
+        "19:25",
+        "Catedral de San Pablo",
+        20
+      ],
+      [
+        "19:45",
+        "City",
+        15
+      ]
+    ],
+    "4": [
+      [
+        "07:00",
+        "Desayuno",
+        60
+      ],
+      [
+        "08:00",
+        "Traslado a Oxford",
+        120
+      ],
+      [
+        "10:00",
+        "Incluida: Oxford y Windsor",
+        0
+      ],
+      [
+        "10:00",
+        "Puente de los Suspiros",
+        15
+      ],
+      [
+        "10:15",
+        "Saint Mary",
+        20
+      ],
+      [
+        "10:35",
+        "Cornmarket",
+        25
+      ],
+      [
+        "11:00",
+        "High Street",
+        30
+      ],
+      [
+        "11:30",
+        "Tiempo libre",
+        60
+      ],
+      [
+        "12:30",
+        "Traslado a Windsor",
+        90
+      ],
+      [
+        "14:00",
+        "Centro histórico de Windsor",
+        45
+      ],
+      [
+        "14:45",
+        "Exterior del castillo",
+        45
+      ],
+      [
+        "15:30",
+        "Regreso a Londres",
+        90
+      ]
+    ],
+    "5": [
+      [
+        "06:30",
+        "Desayuno temprano incluido",
+        45
+      ],
+      [
+        "07:15",
+        "Traslado a Folkestone",
+        120
+      ],
+      [
+        "09:15",
+        "Control y espera shuttle",
+        90
+      ],
+      [
+        "10:45",
+        "Travesía shuttle (35 min; alternativa ferry Dover–Calais)",
+        35
+      ],
+      [
+        "12:20",
+        "Llegada a Calais (hora continental)",
+        0
+      ],
+      [
+        "12:20",
+        "Traslado por Flandes a Brujas",
+        120
+      ],
+      [
+        "14:20",
+        "Tiempo libre en Brujas",
+        40
+      ],
+      [
+        "15:00",
+        "Opcional: panorámica de Brujas",
+        0
+      ],
+      [
+        "15:00",
+        "Plaza Mayor",
+        20
+      ],
+      [
+        "15:20",
+        "Basílica Santa Sangre",
+        15
+      ],
+      [
+        "15:35",
+        "Plaza Buró",
+        15
+      ],
+      [
+        "15:50",
+        "Paseo por canales",
+        40
+      ],
+      [
+        "15:50",
+        "Puente de San Bonifacio · vista desde el barco",
+        0
+      ],
+      [
+        "15:50",
+        "Lago del Amor · vista desde el barco",
+        0
+      ],
+      [
+        "15:50",
+        "Canal Dijver · vista desde el barco",
+        0
+      ],
+      [
+        "17:00",
+        "Traslado y alojamiento en Brujas o Bruselas",
+        90
+      ]
+    ],
+    "6": [
+      [
+        "07:00",
+        "Desayuno",
+        60
+      ],
+      [
+        "08:00",
+        "Traslado a Bruselas (si alojamiento en Brujas)",
+        90
+      ],
+      [
+        "09:30",
+        "Panorámica de Bruselas",
+        0
+      ],
+      [
+        "09:30",
+        "Sablon",
+        10
+      ],
+      [
+        "09:40",
+        "Palacio de Justicia",
+        15
+      ],
+      [
+        "09:55",
+        "Parlamento Europeo",
+        15
+      ],
+      [
+        "10:10",
+        "Atomium",
+        25
+      ],
+      [
+        "10:35",
+        "Cincuentenario",
+        20
+      ],
+      [
+        "10:55",
+        "Laeken",
+        15
+      ],
+      [
+        "11:10",
+        "Plaza de España",
+        15
+      ],
+      [
+        "11:25",
+        "Manneken Pis",
+        15
+      ],
+      [
+        "11:40",
+        "Recorrido a pie hasta Grand Place",
+        30
+      ],
+      [
+        "11:40",
+        "Casa del Rey · Grand Place",
+        0
+      ],
+      [
+        "11:40",
+        "Casas de los Gremios · Grand Place",
+        0
+      ],
+      [
+        "11:40",
+        "Ayuntamiento · Grand Place",
+        0
+      ],
+      [
+        "12:10",
+        "Tiempo libre",
+        50
+      ],
+      [
+        "13:00",
+        "Traslado a La Haya",
+        150
+      ],
+      [
+        "15:30",
+        "Tiempo libre en La Haya",
+        0
+      ],
+      [
+        "15:30",
+        "Palacio de la Paz",
+        20
+      ],
+      [
+        "15:30",
+        "Tribunal Internacional de Justicia · Palacio de la Paz",
+        0
+      ],
+      [
+        "15:50",
+        "Parlamento",
+        20
+      ],
+      [
+        "16:10",
+        "Palacio Real",
+        20
+      ],
+      [
+        "16:30",
+        "Traslado a Ámsterdam",
+        75
+      ],
+      [
+        "17:45",
+        "Alojamiento",
+        30
+      ]
+    ],
+    "7": [
+      [
+        "07:00",
+        "Desayuno",
+        60
+      ],
+      [
+        "08:00",
+        "Traslado desde hotel",
+        30
+      ],
+      [
+        "08:30",
+        "Panorámica de Ámsterdam",
+        0
+      ],
+      [
+        "08:30",
+        "Molino de Rembrandt (breve parada)",
+        15
+      ],
+      [
+        "08:45",
+        "Traslado hacia RAI",
+        15
+      ],
+      [
+        "09:00",
+        "Centro de Convenciones RAI",
+        5
+      ],
+      [
+        "09:05",
+        "Traslado hacia Plaza de los Museos",
+        15
+      ],
+      [
+        "09:20",
+        "Plaza de los Museos",
+        10
+      ],
+      [
+        "09:30",
+        "Concertgebouw",
+        5
+      ],
+      [
+        "09:35",
+        "Rijksmuseum",
+        10
+      ],
+      [
+        "09:45",
+        "Stedelijk Museum",
+        5
+      ],
+      [
+        "09:50",
+        "Van Gogh Museum",
+        10
+      ],
+      [
+        "10:00",
+        "Leidseplein",
+        15
+      ],
+      [
+        "10:15",
+        "Antigua fábrica Heineken",
+        15
+      ],
+      [
+        "10:30",
+        "Barrio judío",
+        15
+      ],
+      [
+        "10:45",
+        "Monumento al Holocausto",
+        10
+      ],
+      [
+        "10:55",
+        "Sinagogas",
+        10
+      ],
+      [
+        "11:05",
+        "Mercado de pulgas",
+        15
+      ],
+      [
+        "11:20",
+        "Puerto y exterior de NEMO",
+        20
+      ],
+      [
+        "11:40",
+        "Exterior del Museo Marítimo",
+        20
+      ],
+      [
+        "11:40",
+        "Réplica del galeón Amsterdam · exterior",
+        0
+      ],
+      [
+        "12:00",
+        "Tiempo libre",
+        60
+      ],
+      [
+        "13:00",
+        "Opcional: canales",
+        60
+      ],
+      [
+        "14:00",
+        "Opcional: traslado a Marken",
+        45
+      ],
+      [
+        "14:45",
+        "Marken",
+        45
+      ],
+      [
+        "15:30",
+        "Traslado a Volendam",
+        30
+      ],
+      [
+        "16:00",
+        "Volendam",
+        60
+      ],
+      [
+        "16:00",
+        "Tiempo libre en Volendam · compras y gastronomía",
+        0
+      ],
+      [
+        "17:00",
+        "Regreso a Ámsterdam",
+        45
+      ]
+    ],
+    "8": [
+      [
+        "06:30",
+        "Desayuno",
+        45
+      ],
+      [
+        "07:15",
+        "Traslado a Colonia",
+        240
+      ],
+      [
+        "11:15",
+        "Catedral de Colonia",
+        45
+      ],
+      [
+        "12:00",
+        "Tiempo libre",
+        45
+      ],
+      [
+        "12:45",
+        "Traslado a Boppard",
+        105
+      ],
+      [
+        "14:30",
+        "Boppard · embarque (hora estimada)",
+        0
+      ],
+      [
+        "14:30",
+        "Crucero incluido Boppard–St Goar (hora estimada)",
+        90
+      ],
+      [
+        "14:30",
+        "Valle de Loreley · vistas desde el barco",
+        0
+      ],
+      [
+        "16:00",
+        "St Goar · desembarque (hora estimada)",
+        0
+      ],
+      [
+        "16:00",
+        "Traslado a Frankfurt",
+        120
+      ],
+      [
+        "18:00",
+        "Tiempo libre: Römerberg",
+        60
+      ]
+    ],
+    "9": [
+      [
+        "06:30",
+        "Desayuno",
+        45
+      ],
+      [
+        "07:15",
+        "Salida hacia Francia",
+        180
+      ],
+      [
+        "10:15",
+        "Región de Verdún (paso)",
+        60
+      ],
+      [
+        "11:15",
+        "Traslado a Reims",
+        90
+      ],
+      [
+        "12:45",
+        "Catedral de Reims",
+        45
+      ],
+      [
+        "13:30",
+        "Tiempo libre",
+        60
+      ],
+      [
+        "14:30",
+        "Traslado a París",
+        150
+      ],
+      [
+        "17:00",
+        "Alojamiento y tiempo libre",
+        90
+      ],
+      [
+        "18:30",
+        "Incluida Clásico-Vi: Iluminaciones de París",
+        120
+      ]
+    ],
+    "10": [
+      [
+        "07:00",
+        "Desayuno",
+        60
+      ],
+      [
+        "08:30",
+        "Panorámica de París",
+        0
+      ],
+      [
+        "08:30",
+        "Plaza de la Concordia",
+        20
+      ],
+      [
+        "08:50",
+        "Ópera",
+        20
+      ],
+      [
+        "09:10",
+        "Campos Elíseos",
+        25
+      ],
+      [
+        "09:35",
+        "Arco de Triunfo",
+        25
+      ],
+      [
+        "10:00",
+        "Saint Germain",
+        30
+      ],
+      [
+        "10:30",
+        "Grandes bulevares",
+        30
+      ],
+      [
+        "11:00",
+        "Tiempo libre",
+        120
+      ],
+      [
+        "13:00",
+        "Opcional: paseo por Sena",
+        60
+      ],
+      [
+        "14:00",
+        "Barrio Latino (opcional)",
+        90
+      ]
+    ],
+    "11": [
+      [
+        "07:00",
+        "Desayuno",
+        60
+      ],
+      [
+        "08:00",
+        "Traslado a Versalles",
+        60
+      ],
+      [
+        "09:00",
+        "Incluida: Palacio de Versalles y entrada",
+        0
+      ],
+      [
+        "09:00",
+        "Palacio y acceso",
+        30
+      ],
+      [
+        "09:30",
+        "Galería de los Espejos",
+        30
+      ],
+      [
+        "10:00",
+        "Capilla real",
+        20
+      ],
+      [
+        "10:20",
+        "Aposentos reales",
+        40
+      ],
+      [
+        "11:00",
+        "Jardines",
+        60
+      ],
+      [
+        "12:00",
+        "Regreso a París",
+        60
+      ],
+      [
+        "13:00",
+        "Tiempo libre",
+        60
+      ],
+      [
+        "14:00",
+        "Opcional: Montmartre",
+        60
+      ],
+      [
+        "15:00",
+        "Sacré-Cœur (opcional)",
+        60
+      ]
+    ],
+    "12": [
+      [
+        "05:30",
+        "Traslado al aeropuerto CDG; desayuno sujeto a salida",
+        60
+      ],
+      [
+        "06:30",
+        "Registro y seguridad",
+        205
+      ],
+      [
+        "09:55",
+        "Salida París LX4605",
+        0,
+        "referencia"
+      ],
+      [
+        "11:10",
+        "Llegada Ginebra y escala",
+        100,
+        "referencia"
+      ],
+      [
+        "12:50",
+        "Salida Ginebra LX354",
+        0,
+        "referencia"
+      ],
+      [
+        "13:40",
+        "Llegada Londres y escala",
+        475,
+        "referencia"
+      ],
+      [
+        "21:35",
+        "Salida hacia Bogotá AV121",
+        0,
+        "referencia"
+      ]
+    ],
+    "13": [
+      [
+        "03:35",
+        "Llegada programada a Bogotá AV121 · Terminal 1",
+        0,
+        "referencia"
+      ],
+      [
+        "03:35",
+        "Escala programada · 7 h 05 min",
+        425,
+        "referencia"
+      ],
+      [
+        "10:40",
+        "Salida Bogotá AV34",
+        0,
+        "referencia"
+      ],
+      [
+        "13:05",
+        "Llegada Guatemala AV34",
+        0,
+        "referencia"
+      ]
+    ]
+  },
+  "routeSubsections": {
+    "3": [
+      [
+        "Panorámica de Londres",
+        [
+          "d3-0",
+          "d3-1",
+          "d3-2",
+          "d3-3",
+          "d3-4",
+          "d3-5",
+          "d3-6",
+          "d3-7",
+          "d3-8",
+          "d3-9",
+          "d3-10",
+          "d3-11",
+          "d3-12",
+          "d3-13",
+          "d3-14",
+          "d3-15"
+        ],
+        "driving"
+      ],
+      [
+        "Museo Británico y West End (opcional)",
+        [
+          "opt-3-0",
+          "opt-3-1",
+          "opt-3-2",
+          "opt-3-3",
+          "d3-10"
+        ],
+        "walking"
+      ],
+      [
+        "Londres nocturna",
+        [
+          "d3-10",
+          "opt-3-2",
+          "opt-3-4",
+          "opt-3-5",
+          "opt-3-6"
+        ],
+        "driving"
+      ]
+    ],
+    "4": [
+      [
+        "Oxford",
+        [
+          "d4-1",
+          "d4-2",
+          "d4-3",
+          "d4-4"
+        ],
+        "walking"
+      ]
+    ],
+    "5": [
+      [
+        "Brujas (opcional, tramo a pie)",
+        [
+          "d5-3",
+          "opt-5-0",
+          "opt-5-1",
+          "opt-5-2"
+        ],
+        "walking"
+      ]
+    ],
+    "6": [
+      [
+        "Panorámica de Bruselas",
+        [
+          "d6-1",
+          "d6-2",
+          "d6-3",
+          "d6-4",
+          "d6-5",
+          "d6-6",
+          "d6-7",
+          "d6-8",
+          "d6-9"
+        ],
+        "driving"
+      ],
+      [
+        "La Haya",
+        [
+          "d6-10",
+          "d6-11",
+          "d6-12"
+        ],
+        "walking"
+      ]
+    ],
+    "7": [
+      [
+        "Panorámica de Ámsterdam",
+        [
+          "d7-0",
+          "d7-1",
+          "d7-2",
+          "d7-3",
+          "d7-4",
+          "d7-5",
+          "d7-6",
+          "d7-7",
+          "d7-8",
+          "d7-9",
+          "d7-10",
+          "d7-11",
+          "d7-12"
+        ],
+        "driving"
+      ],
+      [
+        "Marken y Volendam (opcional)",
+        [
+          "opt-7-0",
+          "opt-7-1"
+        ],
+        "driving"
+      ]
+    ],
+    "10": [
+      [
+        "Panorámica de París",
+        [
+          "d10-0",
+          "d10-1",
+          "d10-2",
+          "d10-3",
+          "d10-4",
+          "d10-5"
+        ],
+        "driving"
+      ]
+    ],
+    "11": [
+      [
+        "Versalles (exteriores)",
+        [
+          "d11-1",
+          "d11-2"
+        ],
+        "walking"
+      ],
+      [
+        "Montmartre (opcional)",
+        [
+          "opt-11-0",
+          "opt-11-1"
+        ],
+        "walking"
+      ]
+    ]
+  },
+  "auditNotes": {
+    "5": "Reino Unido UTC+0; Francia y Bélgica UTC+1. Shuttle: 35 min documentados; ferry alternativo, horario diferente pendiente. La visita de canales es opcional y su operación en Nochebuena debe confirmarse.",
+    "6": "La panorámica no garantiza descenso; el tramo hacia Grand Place sí es a pie según el operador. La Haya es tiempo libre. Si se duerme en Bruselas, el traslado inicial cambia. Navidad: accesos interiores no confirmados.",
+    "7": "Solo el molino tiene breve parada explícita. RAI, museos y puerto son referencias panorámicas, NEMO y Museo Marítimo son exteriores. Canales y Marken/Volendam son opcionales; no se garantiza poder realizar ambos.",
+    "8": "Crucero incluido según contrato. Loreley-Linie publica Boppard–St Goar en 90 min en invierno, sujeto a reserva y participantes; no confirma nuestra salida. El horario regular KD invernal no coincide con este tramo. Solicitar embarcadero y hora al operador.",
+    "9": "Verdún es zona de paso, no visita confirmada. Reims es tiempo libre; acceso interior a la catedral no garantizado. Iluminaciones incluido en Clásico-Vi.",
+    "10": "Panorámica por la mañana; no garantiza descenso. Bateaux Mouches publica aproximadamente 1 h de crucero, con salidas invernales cada 45 min antes de las 16:00; la hora del grupo no está confirmada.",
+    "11": "Versalles incluye entrada con Clásico-Vi. Orden y tiempos de salas estimados; Montmartre es opcional por la tarde.",
+    "12": "Horarios locales: París/Ginebra UTC+1, Londres UTC+0. Duraciones aéreas previstas: 1 h 15 min, 1 h 50 min y 11 h 50 min hasta Bogotá según horario original. Terminales y condiciones de conexión pendientes de boleto.",
+    "13": "Bogotá UTC−5, Guatemala UTC−6. AV34: 3 h 25 min de vuelo según horario previsto; escala programada de 7 h 05 min según boleto."
+  },
+  "auditSources": {
+    "5": [
+      "https://chunnel.co.uk/timetable/"
+    ],
+    "8": [
+      "https://loreley-linie.de/fahrplan-2/",
+      "https://www.k-d.com/en/product/winterfahrplan-mittelrhein/"
+    ],
+    "10": [
+      "https://www.bateaux-mouches.fr/en/cruise/information"
+    ]
+  },
+  "dayOnePlan": [
+    [
+      "14:00",
+      "Salida AV35 Guatemala",
+      0,
+      "boleto"
+    ],
+    [
+      "18:20",
+      "Llegada Bogotá T1",
+      0,
+      "boleto"
+    ],
+    [
+      "23:25",
+      "Salida AV120 Bogotá T1",
+      0,
+      "boleto"
+    ]
+  ],
+  "dayOneDisplayRows": [
+    [
+      "10:00",
+      "🚗",
+      "Salida desde casa",
+      "Estimación preliminar; ajustar según origen y tráfico"
+    ],
+    [
+      "11:00",
+      "🧳",
+      "Llegada al aeropuerto La Aurora",
+      "Hora objetivo: Avianca recomienda 3 h de anticipación para vuelos internacionales"
+    ],
+    [
+      "14:00",
+      "✈",
+      "Salida de Guatemala",
+      "AV35 · Vuelo previsto · 3 h 20 min · distancia aérea referencial 2,102 km"
+    ],
+    [
+      "18:20",
+      "✈",
+      "Llegada a Bogotá",
+      "Aeropuerto Internacional El Dorado"
+    ],
+    [
+      "18:20 – 23:25",
+      "◷",
+      "Conexión en Bogotá",
+      "Tiempo de escala previsto · 5 h 05 min"
+    ],
+    [
+      "23:25",
+      "✈",
+      "Salida hacia Londres",
+      "AV120 · Vuelo nocturno"
+    ],
+    [
+      "23:59",
+      "⌖",
+      "Cierre del día",
+      "Guadalupe como referencia visual estimada"
+    ]
+  ],
+  "dayDisplayMeta": [
+    [
+      "🇬🇹 🇨🇴",
+      "Inicio de la aventura",
+      "Vuelo internacional",
+      "✈"
+    ],
+    [
+      "🇬🇧",
+      "Aeropuerto y traslado al hotel",
+      "Vuelo y traslado",
+      "✈"
+    ],
+    [
+      "🇬🇧",
+      "Visita panorámica de la ciudad",
+      "Tour panorámico",
+      "▣"
+    ],
+    [
+      "🇬🇧",
+      "Excursión desde Londres",
+      "Excursión",
+      "▣"
+    ],
+    [
+      "🇬🇧 🇫🇷 🇧🇪",
+      "Cruce del canal de la Mancha",
+      "Traslado internacional",
+      "▣"
+    ],
+    [
+      "🇧🇪 🇳🇱",
+      "Navidad en Europa",
+      "Tour y traslado",
+      "▣"
+    ],
+    [
+      "🇳🇱",
+      "Recorrido por la ciudad",
+      "Visita panorámica",
+      "▣"
+    ],
+    [
+      "🇳🇱 🇩🇪",
+      "Crucero por el río Rin",
+      "Autobús y crucero",
+      "⚓"
+    ],
+    [
+      "🇩🇪 🇫🇷",
+      "Llegada a la capital francesa",
+      "Traslado internacional",
+      "▣"
+    ],
+    [
+      "🇫🇷",
+      "Recorrido por la ciudad",
+      "Visita panorámica",
+      "▣"
+    ],
+    [
+      "🇫🇷",
+      "Palacio de Versalles",
+      "Excursión",
+      "♜"
+    ],
+    [
+      "🇫🇷 🇨🇭 🇬🇧",
+      "Inicio del regreso a casa",
+      "Vuelos internacionales",
+      "✈"
+    ],
+    [
+      "🇨🇴 🇬🇹",
+      "Fin de la aventura",
+      "Vuelos internacionales",
+      "✈"
+    ]
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "panoramaHotelDays": {
+    "2": [
+      null,
+      "london-hotel"
+    ],
+    "3": [
+      "london-hotel",
+      "london-hotel"
+    ],
+    "4": [
+      "london-hotel",
+      "london-hotel"
+    ],
+    "5": [
+      "london-hotel",
+      "brujas-hotel"
+    ],
+    "6": [
+      "brujas-hotel",
+      "amsterdam-hotel"
+    ],
+    "7": [
+      "amsterdam-hotel",
+      "amsterdam-hotel"
+    ],
+    "8": [
+      "amsterdam-hotel",
+      "frankfurt-hotel"
+    ],
+    "9": [
+      "frankfurt-hotel",
+      "paris-hotel"
+    ],
+    "10": [
+      "paris-hotel",
+      "paris-hotel"
+    ],
+    "11": [
+      "paris-hotel",
+      "paris-hotel"
+    ],
+    "12": [
+      "paris-hotel",
+      null
+    ]
+  },
+  "panoramaCities": {
+    "2": "London, UK",
+    "3": "London, UK",
+    "4": "Oxford / Windsor, UK",
+    "5": "Folkestone / Calais / Bruges",
+    "6": "Brussels / The Hague / Amsterdam",
+    "7": "Amsterdam, Netherlands",
+    "8": "Cologne / Rhine / Frankfurt",
+    "9": "Reims / Paris",
+    "10": "Paris, France",
+    "11": "Versailles / Paris",
+    "12": "Paris / Geneva / London"
+  },
+  "panoramaAliases": {
+    "2": {
+      "Llegada prevista a Londres": "Aeropuerto Heathrow"
+    },
+    "3": {
+      "Knightsbridge y Harrods": "Harrods",
+      "Parlamento": "Houses of Parliament"
+    },
+    "4": {
+      "Puente de los Suspiros": "Bridge of Sighs Oxford",
+      "Saint Mary": "University Church of St Mary Oxford",
+      "Cornmarket": "Cornmarket Street Oxford",
+      "High Street": "High Street Oxford",
+      "Exterior del castillo": "Windsor Castle"
+    },
+    "5": {
+      "Plaza Mayor": "Brujas Markt",
+      "Basílica Santa Sangre": "Basílica de la Santa Sangre Brujas",
+      "Plaza Buró": "Burg Brujas"
+    },
+    "6": {
+      "Sablon": "Sablon Bruselas",
+      "Palacio de Justicia": "Palacio de Justicia Bruselas",
+      "Parlamento Europeo": "Parlamento Europeo Bruselas",
+      "Cincuentenario": "Parque del Cincuentenario",
+      "Laeken": "Laeken Bruselas",
+      "Plaza de España": "Plaza de España Bruselas",
+      "Recorrido a pie hasta Grand Place": "Grand Place",
+      "Palacio de la Paz": "Palacio de la Paz La Haya",
+      "Parlamento": "Binnenhof La Haya",
+      "Palacio Real": "Palacio Noordeinde"
+    },
+    "7": {
+      "Molino de Rembrandt (breve parada)": "Riekermolen Ámsterdam",
+      "Centro de Convenciones RAI": "RAI Amsterdam",
+      "Plaza de los Museos": "Museumplein",
+      "Antigua fábrica Heineken": "Heineken Experience",
+      "Monumento al Holocausto": "Holocaust Names Monument",
+      "Sinagogas": "Sinagoga Portuguesa Ámsterdam",
+      "Mercado de pulgas": "Waterlooplein",
+      "Puerto y exterior de NEMO": "NEMO Science Museum",
+      "Exterior del Museo Marítimo": "Museo Marítimo Ámsterdam",
+      "Marken": "Marken Países Bajos",
+      "Volendam": "Volendam Países Bajos"
+    },
+    "8": {
+      "Tiempo libre: Römerberg": "Römerberg Frankfurt"
+    },
+    "9": {
+      "Región de Verdún (paso)": "Verdún región"
+    },
+    "10": {
+      "Plaza de la Concordia": "Place de la Concorde",
+      "Ópera": "Opéra Garnier",
+      "Campos Elíseos": "Champs Élysées",
+      "Arco de Triunfo": "Arc de Triomphe",
+      "Saint Germain": "Saint Germain des Prés",
+      "Grandes bulevares": "Grands Boulevards París",
+      "Opcional: paseo por Sena": "Bateaux Mouches París",
+      "Barrio Latino (opcional)": "Barrio Latino París"
+    },
+    "11": {
+      "Palacio y acceso": "Palacio de Versalles",
+      "Jardines": "Jardines de Versalles",
+      "Opcional: Montmartre": "Montmartre París",
+      "Sacré-Cœur (opcional)": "Sacré-Cœur París"
+    }
+  },
+  "panoramaAuditLocations": {
+    "3": {
+      "Tiempo libre en Londres": null,
+      "Parlamento": "Palace of Westminster, London, United Kingdom",
+      "Opcional: Museo Británico": "British Museum, London, United Kingdom",
+      "Soho": "Soho, London, United Kingdom",
+      "Támesis": "River Thames, central London, United Kingdom",
+      "Torre de Londres": "Tower of London, United Kingdom",
+      "Catedral de San Pablo": "St Paul's Cathedral, London, United Kingdom",
+      "City": "City of London, United Kingdom"
+    },
+    "4": {
+      "Centro histórico de Windsor": "Windsor town centre, United Kingdom"
+    },
+    "5": {
+      "Puente de San Bonifacio · vista desde el barco": "Bonifacius Bridge, Bruges, Belgium",
+      "Lago del Amor · vista desde el barco": "Minnewater, Bruges, Belgium",
+      "Canal Dijver · vista desde el barco": "Dijver, Bruges, Belgium",
+      "Llegada a Calais (hora continental)": "Calais, France",
+      "Paseo por canales": "Canals of Bruges, Belgium"
+    },
+    "6": {
+      "Casa del Rey · Grand Place": "Maison du Roi, Grand Place, Brussels, Belgium",
+      "Casas de los Gremios · Grand Place": "Grand Place, Brussels, Belgium",
+      "Ayuntamiento · Grand Place": "Brussels Town Hall, Belgium",
+      "Tribunal Internacional de Justicia · Palacio de la Paz": "Peace Palace, The Hague, Netherlands"
+    },
+    "7": {
+      "Réplica del galeón Amsterdam · exterior": "VOC ship Amsterdam, National Maritime Museum, Amsterdam, Netherlands",
+      "Concertgebouw": "Royal Concertgebouw, Amsterdam, Netherlands",
+      "Barrio judío": "Jewish Cultural Quarter, Amsterdam, Netherlands",
+      "Opcional: canales": "Amsterdam canals, Netherlands"
+    },
+    "8": {
+      "Boppard · embarque previsto": "Boppard, Germany",
+      "Valle de Loreley · vistas desde el barco": "Loreley, Rhine, Germany",
+      "St Goar · desembarque previsto": "Sankt Goar, Germany",
+      "Crucero por el Rin (hora provisional; embarque por confirmar)": "Middle Rhine Valley, Germany"
+    },
+    "11": {
+      "Galería de los Espejos": "Palace of Versailles, France",
+      "Capilla real": "Palace of Versailles, France",
+      "Aposentos reales": "Palace of Versailles, France"
+    }
+  },
+  "dayNames": [
+    "",
+    "",
+    "🇬🇧 Llegada a Londres",
+    "🇬🇧 Londres panorámico",
+    "🇬🇧 Oxford y Windsor",
+    "🇬🇧 🇫🇷 🇧🇪 Londres – Brujas",
+    "🇧🇪 🇳🇱 Bruselas – Ámsterdam",
+    "🇳🇱 Ámsterdam",
+    "🇳🇱 🇩🇪 Colonia – Rin – Frankfurt",
+    "🇩🇪 🇫🇷 Frankfurt – Reims – París",
+    "🇫🇷 París panorámico",
+    "🇫🇷 Versalles y París"
+  ]
+}

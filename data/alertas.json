@@ -36,5 +36,191 @@
       "day": 13,
       "text": "AV121: llegada original 03:25; referencia provisional 03:35 (+10 min), no verificada en tiempo real. Llegada final 13:05 interpretada de 1305 AM."
     }
+  ],
+  "legacyNote": "Avisos históricos de planificación; se conservan como evidencia y no se presentan como alertas operativas.",
+  "countries": [
+    "Guatemala",
+    "Reino Unido",
+    "Bélgica",
+    "Países Bajos",
+    "Alemania",
+    "Francia",
+    "Suiza",
+    "Colombia"
+  ],
+  "types": [
+    "Vuelos",
+    "Clima",
+    "Itinerario",
+    "Presupuesto",
+    "Documentación",
+    "Fechas especiales",
+    "Hoteles",
+    "Personal"
+  ],
+  "icons": [
+    "✈️",
+    "🌨️",
+    "🚌",
+    "💳",
+    "📄",
+    "🎄",
+    "🏨",
+    "🔔"
+  ],
+  "dayCountry": [
+    "Guatemala",
+    "Reino Unido",
+    "Reino Unido",
+    "Reino Unido",
+    "Bélgica",
+    "Países Bajos",
+    "Países Bajos",
+    "Alemania",
+    "Francia",
+    "Francia",
+    "Francia",
+    "Suiza",
+    "Colombia"
+  ],
+  "operationalAlerts": [
+    {
+      "id": "eta",
+      "date": "2026-12-03",
+      "time": "",
+      "c": "Reino Unido",
+      "t": "Documentación",
+      "p": 1,
+      "title": "Revisar ETA de ambos viajeros",
+      "desc": "Confirmar autorización vigente y pasaporte asociado.",
+      "href": "#documentos"
+    },
+    {
+      "id": "docs",
+      "date": "2026-12-17",
+      "time": "",
+      "c": "Guatemala",
+      "t": "Documentación",
+      "p": 1,
+      "title": "Preparar documentos de salida",
+      "desc": "Revisar declaración regional y requisitos de tránsito.",
+      "href": "#documentos"
+    },
+    {
+      "id": "checkin",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "c": "Guatemala",
+      "t": "Vuelos",
+      "p": 1,
+      "title": "Revisar apertura de check-in",
+      "desc": "Recordatorio 24 horas antes de la salida prevista; confirmar ventana con Avianca.",
+      "href": "#vuelos"
+    },
+    {
+      "id": "gua",
+      "c": "Guatemala",
+      "t": "Vuelos",
+      "p": 1,
+      "title": "Salida hacia Bogotá",
+      "desc": "Hora de vuelo prevista; verificar puerta y cambios con aerolínea.",
+      "href": "#vuelos",
+      "flightRef": {
+        "number": "AV35",
+        "event": "departure"
+      }
+    },
+    {
+      "id": "bog",
+      "c": "Colombia",
+      "t": "Vuelos",
+      "p": 1,
+      "title": "Conexión hacia Londres",
+      "desc": "Hora local de Bogotá. Confirmar puerta y equipaje.",
+      "href": "#vuelos",
+      "flightRef": {
+        "number": "AV120",
+        "event": "departure"
+      }
+    },
+    {
+      "id": "lhr",
+      "c": "Reino Unido",
+      "t": "Vuelos",
+      "p": 1,
+      "title": "Llegada prevista a Londres",
+      "desc": "Verificar traslado y documentación.",
+      "href": "#vuelos",
+      "flightRef": {
+        "number": "AV120",
+        "event": "arrival"
+      }
+    },
+    {
+      "id": "eve",
+      "dayIndex": 4,
+      "time": "",
+      "c": "Bélgica",
+      "t": "Fechas especiales",
+      "p": 1,
+      "title": "Nochebuena",
+      "desc": "Confirmar restaurantes, horarios especiales y hotel asignado.",
+      "href": "#alimentacion"
+    },
+    {
+      "id": "xmas",
+      "dayIndex": 5,
+      "time": "",
+      "c": "Bélgica",
+      "t": "Fechas especiales",
+      "p": 1,
+      "title": "Navidad: Bruselas y Países Bajos",
+      "desc": "Posibles cierres y servicios reducidos; preparar comida alternativa.",
+      "href": "#alimentacion"
+    },
+    {
+      "id": "boxing",
+      "dayIndex": 6,
+      "time": "",
+      "c": "Países Bajos",
+      "t": "Fechas especiales",
+      "p": 2,
+      "title": "Segundo día de Navidad",
+      "desc": "Confirmar horarios de comercios y actividades.",
+      "href": "#actividades"
+    },
+    {
+      "id": "sun",
+      "dayIndex": 7,
+      "time": "",
+      "c": "Alemania",
+      "t": "Fechas especiales",
+      "p": 2,
+      "title": "Domingo en Alemania",
+      "desc": "Verificar apertura de comercios y opciones de comida.",
+      "href": "#alimentacion"
+    },
+    {
+      "id": "nye",
+      "dayIndex": 11,
+      "time": "",
+      "c": "Francia",
+      "t": "Fechas especiales",
+      "p": 1,
+      "title": "Fin de año y conexiones",
+      "desc": "Verificar servicios de aeropuerto y horarios festivos.",
+      "href": "#vuelos"
+    },
+    {
+      "id": "ny",
+      "dayIndex": 12,
+      "time": "",
+      "c": "Colombia",
+      "t": "Fechas especiales",
+      "p": 2,
+      "title": "Año Nuevo",
+      "desc": "Confirmar servicios durante conexión y llegada.",
+      "href": "#alimentacion"
+    }
   ]
 }

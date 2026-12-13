@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "version": "V0.7.66",
+  "groups": [
+    {
+      "id": "explorar",
+      "title": "Descubrir",
+      "subtitle": "Explora e inspírate",
+      "items": [
+        "panoramica",
+        "photo-spots",
+        "cine-gaming",
+        "cine-accion"
+      ]
+    },
+    {
+      "id": "ruta",
+      "title": "Moverse",
+      "subtitle": "Planifica tus traslados",
+      "items": [
+        "itinerario",
+        "mapas",
+        "hoteles",
+        "vuelos",
+        "clima"
+      ]
+    },
+    {
+      "id": "organizar",
+      "title": "Organizar",
+      "subtitle": "Prepara cada detalle",
+      "items": [
+        "viaje-confirmado",
+        "actividades",
+        "alimentacion",
+        "presupuesto",
+        "pendientes"
+      ]
+    },
+    {
+      "id": "ayuda",
+      "title": "Apoyo",
+      "subtitle": "Viaja con tranquilidad",
+      "items": [
+        "alertas",
+        "documentos",
+        "emergencias"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "viaje-confirmado",
+      "label": "Mi viaje confirmado",
+      "description": "Documentación del programa",
+      "icon": "M5 3h14v18H5z M8 7h8 M8 11h8 M8 15h5",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Paris",
+        "source": "https://en.wikipedia.org/wiki/Paris",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "itinerario",
+      "label": "Itinerario",
+      "description": "Tu programa día a día",
+      "icon": "M3 5h18v16H3z M3 10h18 M7 3v4 M17 3v4",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Bruges",
+        "source": "https://en.wikipedia.org/wiki/Bruges",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "mapas",
+      "label": "Rutas y mapas",
+      "description": "Ubicaciones y recorridos",
+      "icon": "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Canals of Amsterdam",
+        "source": "https://en.wikipedia.org/wiki/Canals_of_Amsterdam",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "vuelos",
+      "label": "Vuelos",
+      "description": "Trayectos y aeropuertos",
+      "icon": "M2 12l20-9-7 19-3-8z M12 14l10-11",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Airbus A320 family",
+        "source": "https://en.wikipedia.org/wiki/Airbus_A320_family",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "hoteles",
+      "label": "Hoteles",
+      "description": "Alojamientos y alternativas",
+      "icon": "M3 21V4h18v17 M7 8h2 M15 8h2 M7 12h2 M15 12h2 M10 21v-5h4v5",
+      "image": {
+        "kind": "hotel",
+        "pointId": "pp-royal",
+        "index": 0,
+        "status": "existing_reverification_pending"
+      }
+    },
+    {
+      "id": "clima",
+      "label": "Clima",
+      "description": "Pronóstico y ropa",
+      "icon": "M7 17h11a4 4 0 0 0 0-8 6 6 0 0 0-11-1 5 5 0 0 0 0 9 M4 3v2 M1 7h2",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Winter",
+        "source": "https://en.wikipedia.org/wiki/Winter",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "actividades",
+      "label": "Actividades",
+      "description": "Excursiones y visitas",
+      "icon": "M3 5h18v14H3z M8 5v14 M16 5v14",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Palace of Versailles",
+        "source": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "cine-gaming",
+      "label": "Cine y gaming",
+      "description": "Escenas y locaciones",
+      "icon": "M3 7h4l2-3h6l2 3h4v14H3z M16 14a4 4 0 1 1-8 0 4 4 0 0 1 8 0",
+      "image": {
+        "kind": "direct",
+        "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
+        "source": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout.php",
+        "status": "existing_reverification_pending"
+      }
+    },
+    {
+      "id": "cine-accion",
+      "label": "Cine de Acción",
+      "description": "Misiones cinematográficas",
+      "icon": "M3 7h18v14H3z M3 7l3-4h18l-3 4 M9 3l-3 4 M15 3l-3 4 M10 11l6 3-6 3z",
+      "image": {
+        "kind": "direct",
+        "url": "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg",
+        "source": "https://movie-locations.com/movies/d/Dark-Knight.php",
+        "status": "existing_reverification_pending"
+      }
+    },
+    {
+      "id": "alimentacion",
+      "label": "Alimentación",
+      "description": "Dónde comer",
+      "icon": "M4 3v7a3 3 0 0 0 6 0V3 M7 3v18 M19 3v18 M19 3c-5 3-5 9 0 10",
+      "image": {
+        "kind": "direct",
+        "url": "https://weur-cdn.menukaart.menu/storage/media/company_gallery/137918894/conversions/contribution_gallery.jpg",
+        "source": "https://www.fritlandbrussels.be/",
+        "status": "existing_reverification_pending"
+      }
+    },
+    {
+      "id": "presupuesto",
+      "label": "Presupuesto",
+      "description": "Control de gastos",
+      "icon": "M3 5h18v15H3z M21 10h-6v5h6",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Euro coins",
+        "source": "https://en.wikipedia.org/wiki/Euro_coins",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "alertas",
+      "label": "Alertas",
+      "description": "Avisos del viaje",
+      "icon": "M5 17h14l-2-4V8a5 5 0 0 0-10 0v5z M10 21h4",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Elizabeth Tower",
+        "source": "https://en.wikipedia.org/wiki/Elizabeth_Tower",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "documentos",
+      "label": "Documentación",
+      "description": "Preparación y requisitos",
+      "icon": "M3 5h7l2 3h9v12H3z",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Passport",
+        "source": "https://en.wikipedia.org/wiki/Passport",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "emergencias",
+      "label": "Emergencias",
+      "description": "Asistencia y seguridad",
+      "icon": "M3 12h4l3-6 4 12 3-6h4 M12 22C-6 11 4-3 12 6 20-3 30 11 12 22",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Red telephone box",
+        "source": "https://en.wikipedia.org/wiki/Red_telephone_box",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "pendientes",
+      "label": "Pendientes",
+      "description": "Tareas por revisar",
+      "icon": "M5 4h14v18H5z M9 4V2h6v2 M8 10h8 M8 15h8",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Checklist",
+        "source": "https://en.wikipedia.org/wiki/Checklist",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "panoramica",
+      "label": "Panorámica",
+      "description": "Descubrí cada destino",
+      "icon": "M4 4v16 M4 6h16 M4 12h12 M4 18h16",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Palace of Westminster",
+        "source": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "photo-spots",
+      "label": "Photo Spots",
+      "description": "Inspiración para tus fotos",
+      "icon": "M3 7h4l2-3h6l2 3h4v14H3z M16 14a4 4 0 1 1-8 0 4 4 0 0 1 8 0",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Tower Bridge",
+        "source": "https://en.wikipedia.org/wiki/Tower_Bridge",
+        "status": "resolve_at_runtime"
+      }
+    }
+  ],
+  "hero": {
+    "title": "Nuestro viaje",
+    "subtitle": "13 días por Europa: ciudades icónicas, rincones únicos y experiencias inolvidables.",
+    "slides": [
+      {
+        "kind": "wikipedia",
+        "title": "Palace of Westminster",
+        "source": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+        "status": "resolve_at_runtime",
+        "label": "Londres"
+      },
+      {
+        "kind": "wikipedia",
+        "title": "Bruges",
+        "source": "https://en.wikipedia.org/wiki/Bruges",
+        "status": "resolve_at_runtime",
+        "label": "Brujas"
+      },
+      {
+        "kind": "wikipedia",
+        "title": "Canals of Amsterdam",
+        "source": "https://en.wikipedia.org/wiki/Canals_of_Amsterdam",
+        "status": "resolve_at_runtime",
+        "label": "Ámsterdam"
+      },
+      {
+        "kind": "wikipedia",
+        "title": "Paris",
+        "source": "https://en.wikipedia.org/wiki/Paris",
+        "status": "resolve_at_runtime",
+        "label": "París"
+      }
+    ]
+  },
+  "bottomNavigation": [
+    {
+      "id": "inicio",
+      "label": "Inicio",
+      "target": "#inicio",
+      "icon": "M3 10l9-7 9 7v11h-6v-7H9v7H3z"
+    },
+    {
+      "id": "descubrir",
+      "label": "Descubrir",
+      "target": "#panoramica",
+      "icon": "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M8 16l2-6 6-2-2 6z"
+    },
+    {
+      "id": "itinerario",
+      "label": "Itinerario",
+      "target": "#itinerario",
+      "icon": "M3 5h18v16H3z M3 10h18 M7 2v6 M17 2v6"
+    },
+    {
+      "id": "fotos",
+      "label": "Fotos",
+      "target": "#photo-spots",
+      "icon": "M3 7h4l2-3h6l2 3h4v14H3z M16 14a4 4 0 1 1-8 0 4 4 0 0 1 8 0"
+    },
+    {
+      "id": "viaje",
+      "label": "Viaje",
+      "target": "#viaje-confirmado",
+      "icon": "M2 12l20-9-7 19-3-8z M12 14l10-11"
+    }
+  ]
+}

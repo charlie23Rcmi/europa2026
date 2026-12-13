@@ -1,0 +1,120 @@
+import { chromium } from 'playwright';
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+const root=process.cwd(), types={'.html':'text/html','.js':'text/javascript','.json':'application/json','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.webp':'image/webp'};
+const server=http.createServer(async(req,res)=>{
+ try{
+  const url=new URL(req.url,'http://localhost'),name=decodeURIComponent(url.pathname).replace(/^\/+/, '')||'index.html',file=path.resolve(root,name.endsWith('/')?name+'index.html':name);
+  if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end()}
+  const data=await fs.readFile(file);res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream','Cache-Control':'no-store'});res.end(data)
+ }catch{res.writeHead(404);res.end()}
+});
+await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+const origin='http://127.0.0.1:'+server.address().port;
+const browser=await chromium.launch({headless:true});
+const pixel=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aO1sAAAAASUVORK5CYII=','base64');
+let context;
+async function createContext(viewport){
+ const ctx=await browser.newContext({viewport,serviceWorkers:'block'});
+ await ctx.route('**/*',async route=>{
+  const u=new URL(route.request().url());
+  if(u.origin===origin)return route.continue();
+  if(u.hostname==='unpkg.com'&&u.pathname.endsWith('/leaflet.js'))return route.fulfill({path:path.join(root,'node_modules/leaflet/dist/leaflet.js'),contentType:'text/javascript'});
+  if(u.hostname==='unpkg.com'&&u.pathname.endsWith('/leaflet.css'))return route.fulfill({path:path.join(root,'node_modules/leaflet/dist/leaflet.css'),contentType:'text/css'});
+  if(route.request().resourceType()==='image')return route.fulfill({body:pixel,contentType:'image/png'});
+  return route.abort('blockedbyclient');
+ });
+ return ctx
+}
+async function visit(page,hash,selector,initial=false){
+ if(initial)await page.goto(origin+'/'+hash,{waitUntil:'domcontentloaded'});else await page.evaluate(h=>{location.hash=h},hash);
+ await page.locator('html[data-portal-ready="true"]').waitFor({timeout:30000});
+ await page.locator(selector).first().waitFor({state:'attached',timeout:15000});
+ await page.waitForFunction(()=>!document.querySelector('#app')?.textContent.includes('Pendiente de implementación. Se incorporará información validada.'),{},{timeout:12000});
+ const text=await page.locator('#app').innerText();
+ assert(text.length>30,hash+' empty app');
+ assert(!/No se pudo completar la carga de los datos del viaje/.test(text),hash+' bootstrap failed');
+ if(hash==='#inicio'){
+  assert.equal(await page.locator('#app .eu-menu-tile').count(),17);
+  assert.equal(await page.locator('#app .eu-day-chip').count(),13);
+  assert.equal(await page.locator('#app .eu-menu-section').count(),4);
+  assert.equal(await page.locator('#app .eu-lab-link').getAttribute('href'),'laboratorio/');
+  assert.equal(await page.locator('#eu-bottom-nav a').count(),5);
+  assert.equal(await page.locator('#eu-bottom-nav a[aria-current="page"]').getAttribute('href'),'#inicio');
+  const dock=page.locator('#eu-bottom-nav');const before=await dock.boundingBox();await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));const after=await dock.boundingBox();assert(Math.abs(before.y-after.y)<2,'Dock moved while scrolling');assert(after.y+after.height<=page.viewportSize().height+1,'Dock outside viewport');await page.evaluate(()=>scrollTo(0,0));
+  await page.locator('.eu-hero-dot').nth(1).click();assert.equal(await page.locator('.eu-hero-dot').nth(1).getAttribute('aria-pressed'),'true');
+  await page.locator('.eu-day-toggle').click();assert.equal(await page.locator('#eu-days').getAttribute('open'),'');
+  const links=await page.locator('#app .eu-menu-tile').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+  assert.equal(new Set(links).size,17);
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Home horizontal overflow');
+ }
+ if(hash==='#viaje-confirmado'){
+  assert.equal(await page.locator('#excursiones-paquete tbody tr').count(),10);
+  assert.equal(await page.locator('#app .vc-time').count(),176);
+  assert.equal(await page.locator('#app .vc-flight').count(),6)
+ }
+ if(hash==='#hoteles'){
+  await page.waitForFunction(()=>document.querySelectorAll('#app .hotel-quick-pending').length===5);
+  assert.equal(await page.locator('#app .hotel-country').count(),5);
+  assert.equal(await page.locator('#app .hoteloption').count(),13);
+ }
+ if(hash==='#cine-gaming')await page.waitForFunction(()=>document.querySelectorAll('#app .ox-scene').length===34);
+ if(hash==='#panoramica')await page.waitForFunction(()=>document.querySelectorAll('#app .pan-day').length===10);
+ if(hash==='#photo-spots')await page.getByText(/Comprobación finalizada/).waitFor({timeout:30000});
+ console.log('PASS',hash,selector);
+}
+const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .ox-scene'],['#cine-accion','#app .dx-footer'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview']];
+const failures=[];
+async function check(label,page,fn){
+ try{await fn()}catch(e){failures.push(label+': '+e.message);console.error('FAIL',label,e.message);console.error('APP',await page.locator('#app').innerText().catch(()=>'(not available)'))}
+}
+try{
+ for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
+  context=await createContext(viewport);
+  const page=await context.newPage(),errors=[];page.on('pageerror',err=>{errors.push(err.message);console.error('PAGE ERROR',err.message)});
+  await check(viewport.width+' direct #dia-03',page,()=>visit(page,'#dia-03','#app .leaflet-container',true));
+  for(const [hash,selector] of checks)await check(viewport.width+' '+hash,page,()=>visit(page,hash,selector));
+  await check(viewport.width+' dock navigation',page,async()=>{await page.locator('#eu-bottom-nav a[href="#inicio"]').click();await page.locator('.eu-home').waitFor();await page.locator('#eu-bottom-nav a[href="#itinerario"]').click();await page.locator('#app a[href="#dia-01"]').waitFor();assert.equal(await page.locator('#eu-bottom-nav a[aria-current="page"]').getAttribute('href'),'#itinerario');console.log('PASS dock navigation')});
+  await check(viewport.width+' laboratory isolation',page,async()=>{
+   await page.goto(origin+'/#inicio');await page.locator('html[data-portal-ready="true"]').waitFor();
+   const before=await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage)));
+   await page.locator('.eu-lab-link').click();await page.locator('html[data-preview-ready="true"]').waitFor();
+   assert.equal(await page.locator('.eu-menu-tile').count(),17);assert.equal(await page.locator('#hotel-cloud').count(),0);
+   assert.deepEqual(await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage))),before);
+   await page.locator('header a').click();await page.locator('html[data-portal-ready="true"]').waitFor();
+   console.log('PASS laboratory isolation');
+  });
+  await check(viewport.width+' hotel cache persistence',page,async()=>{
+   // Synthetic selections in the isolated browser only. Firebase requests remain blocked.
+   const selection={'london-hotel':'pp-royal','brujas-hotel':'ibis-brugge','amsterdam-hotel':'ibis-schiphol','frankfurt-hotel':'novotel','paris-hotel':'novotel-paris-defense'};
+   await page.evaluate(value=>localStorage.setItem('europa2026.routes.selection.v1',JSON.stringify(value)),selection);
+   await page.goto(origin+'/#hoteles',{waitUntil:'domcontentloaded'});
+   await page.reload({waitUntil:'domcontentloaded'});
+   await page.locator('html[data-portal-ready="true"]').waitFor({timeout:30000});
+   await page.waitForFunction(()=>document.querySelectorAll('#app .hotel-quick-card').length===5);
+   assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.routes.selection.v1'))),selection);
+   assert.equal(await page.locator('#app > details.hotel-country > .hotel-country-content > .hoteloption[data-selection="selected"]').count(),5);
+   assert.equal(await page.locator('#app .hotel-quick-card .hoteloption[data-selection="selected"]').count(),5);
+   assert.equal(await page.locator('#app > details.hotel-country > .hotel-country-content > .hoteloption').count(),13);
+   const actualNames=await page.locator('#app > details.hotel-country > .hotel-country-content > .hoteloption[data-selection="selected"] h3').allTextContents();
+   const quickNames=await page.locator('#app .hotel-quick-card .hoteloption h3').allTextContents();
+   assert.deepEqual(quickNames,actualNames);
+   console.log('PASS',viewport.width,'hotel cache persistence')
+  });
+  await page.waitForTimeout(500);
+  if(errors.length)failures.push(viewport.width+' runtime: '+errors.join('; '));
+  await context.close();context=null;
+ }
+ context=await createContext({width:390,height:844});const page=await context.newPage();
+ await page.route('**/data/actividades.json?*',route=>route.fulfill({status:503,body:'Unavailable'}));
+ await page.goto(origin+'/#actividades');await page.getByText('No se pudo completar la carga de los datos del viaje.').waitFor();
+ assert.equal(await page.getByRole('button',{name:'Reintentar'}).count(),1);
+ await page.unroute('**/data/actividades.json?*');
+ await page.getByRole('button',{name:'Reintentar'}).click();
+ await page.locator('html[data-portal-ready="true"]').waitFor({timeout:30000});
+ await page.locator('#app .experience-page').waitFor({state:'attached'});
+ console.log('PASS catalog failure recovery and retry');
+ assert.deepEqual(failures,[],'Regression failures');
+}finally{if(context)await context.close();await browser.close();await new Promise(resolve=>server.close(resolve))}

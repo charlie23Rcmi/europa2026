@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "foodDays": [
+    [
+      "2026-12-20",
+      "🇬🇹 Guatemala / 🇨🇴 Bogotá",
+      "Aeropuerto La Aurora, Guatemala",
+      "12:00",
+      "Aeropuerto El Dorado, Bogotá",
+      "19:30",
+      "GTQ",
+      "COP",
+      "",
+      "Vuelo 14:00; conexión 18:20–23:25."
+    ],
+    [
+      "2026-12-21",
+      "🇬🇧 Londres",
+      "A bordo del vuelo Bogotá–Londres",
+      "12:30",
+      "Hotel seleccionado",
+      "18:30",
+      "GBP",
+      "GBP",
+      "london-hotel",
+      "Llegada 14:35; hotel previsto 17:05. Comida de avión por confirmar."
+    ],
+    [
+      "2026-12-22",
+      "🇬🇧 Londres",
+      "Victoria Memorial, Buckingham Palace, London",
+      "13:00",
+      "Piccadilly Circus, London",
+      "19:00",
+      "GBP",
+      "GBP",
+      "london-hotel",
+      "Panorámica y posible excursión nocturna; regreso no confirmado."
+    ],
+    [
+      "2026-12-23",
+      "🇬🇧 Oxford / Windsor",
+      "Cornmarket Street, Oxford",
+      "12:00",
+      "Hotel seleccionado",
+      "18:30",
+      "GBP",
+      "GBP",
+      "london-hotel",
+      "Salida estimada Oxford 12:30; regreso Londres 17:00."
+    ],
+    [
+      "2026-12-24",
+      "🇫🇷 Calais / 🇧🇪 Brujas",
+      "Terminal LeShuttle Calais, Coquelles, France",
+      "12:30",
+      "Markt, Brugge, Belgium",
+      "19:00",
+      "EUR",
+      "EUR",
+      "brujas-hotel",
+      "Nochebuena: comprar comida antes del traslado; llegada Brujas 14:20 estimada. Hotel también podría estar en Bruselas."
+    ],
+    [
+      "2026-12-25",
+      "🇧🇪 Bruselas / 🇳🇱 Ámsterdam",
+      "Grand Place, Brussels, Belgium",
+      "12:00",
+      "Hotel seleccionado",
+      "18:30",
+      "EUR",
+      "EUR",
+      "amsterdam-hotel",
+      "Navidad: cierres y menús especiales. Salida Bruselas 13:00; hotel 17:45 estimado."
+    ],
+    [
+      "2026-12-26",
+      "🇳🇱 Ámsterdam",
+      "NEMO Science Museum, Amsterdam",
+      "13:00",
+      "Volendam harbour, Netherlands",
+      "17:00",
+      "EUR",
+      "EUR",
+      "amsterdam-hotel",
+      "Segundo día de Navidad. Volendam solo si se realiza excursión; regreso estimado 17:45."
+    ],
+    [
+      "2026-12-27",
+      "🇩🇪 Colonia / Frankfurt",
+      "Kölner Dom, Cologne, Germany",
+      "12:00",
+      "Römerberg, Frankfurt, Germany",
+      "19:00",
+      "EUR",
+      "EUR",
+      "frankfurt-hotel",
+      "Domingo: supermercados ordinarios cerrados; estación como alternativa. Salida Colonia 12:45; Frankfurt 18:00."
+    ],
+    [
+      "2026-12-28",
+      "🇫🇷 Reims / París",
+      "Cathédrale Notre-Dame de Reims, France",
+      "13:00",
+      "Hotel seleccionado",
+      "19:00",
+      "EUR",
+      "EUR",
+      "paris-hotel",
+      "Salida Reims 14:30; París 17:00 estimado; iluminaciones pueden retrasar cena."
+    ],
+    [
+      "2026-12-29",
+      "🇫🇷 París",
+      "Place de la Concorde, Paris",
+      "13:00",
+      "Quartier Latin, Paris",
+      "19:00",
+      "EUR",
+      "EUR",
+      "paris-hotel",
+      "Barrio Latino depende de excursión opcional; regreso no confirmado."
+    ],
+    [
+      "2026-12-30",
+      "🇫🇷 Versalles / París",
+      "Gare Versailles Château Rive Gauche, Versailles",
+      "12:00",
+      "Place du Tertre, Montmartre, Paris",
+      "19:00",
+      "EUR",
+      "EUR",
+      "paris-hotel",
+      "Salida Versalles 12:00 estimada; almuerzo alternativo en París. Montmartre opcional."
+    ],
+    [
+      "2026-12-31",
+      "🇨🇭 Ginebra / 🇬🇧 Londres",
+      "Geneva Airport, Switzerland",
+      "12:00",
+      "Heathrow Airport, London",
+      "18:30",
+      "CHF",
+      "GBP",
+      "",
+      "Conexión Ginebra 11:10–12:50; Heathrow 13:40–21:35. Fin de año: horarios especiales y terminal por confirmar."
+    ],
+    [
+      "2027-01-01",
+      "🇨🇴 Bogotá / 🇬🇹 Guatemala",
+      "A bordo o aeropuerto La Aurora, Guatemala",
+      "13:15",
+      "Guatemala, fin del viaje",
+      "19:00",
+      "GTQ",
+      "GTQ",
+      "",
+      "Año Nuevo; llegada 13:05. Desayuno en conexión Bogotá por cuenta propia."
+    ]
+  ],
+  "foodFixedPics": {
+    "Victoria Memorial, Buckingham Palace, London": "London - Victoria Memorial - Buckingham Palace II.jpg",
+    "Grand Place, Brussels, Belgium": "Grand-Place de Brussels.jpg"
+  },
+  "foodCandidates": [
+    [
+      1,
+      "Cena",
+      "hi-west",
+      "Tesco Express North Acton",
+      "Ebbett Court, North Acton, London",
+      4.25,
+      "Combo sándwich, bebida y snack",
+      "Referencia cadena; distancia pendiente",
+      "https://www.tesco.com/",
+      "https://www.instagram.com/tescofood/"
+    ],
+    [
+      3,
+      "Cena",
+      "hi-west",
+      "Tesco Express North Acton",
+      "Ebbett Court, North Acton, London",
+      4.25,
+      "Combo sándwich, bebida y snack",
+      "Referencia cadena; distancia pendiente",
+      "https://www.tesco.com/",
+      "https://www.instagram.com/tescofood/"
+    ],
+    [
+      2,
+      "Almuerzo",
+      "",
+      "Greggs Victoria Street",
+      "165 Victoria Street, London",
+      4.35,
+      "Empanada y bebida",
+      "Precio de referencia; distancia pendiente",
+      "https://www.greggs.com/",
+      "https://www.instagram.com/greggs_official/"
+    ],
+    [
+      2,
+      "Cena",
+      "",
+      "Greggs Strand",
+      "Strand, London",
+      null,
+      "Panadería para llevar",
+      "Sucursal y distancia pendientes",
+      "https://www.greggs.com/",
+      "https://www.instagram.com/greggs_official/"
+    ],
+    [
+      3,
+      "Almuerzo",
+      "",
+      "Tesco Express Magdalen Street",
+      "9 Magdalen Street, Oxford",
+      4.25,
+      "Combo sándwich, bebida y snack",
+      "Referencia cadena; distancia pendiente",
+      "https://www.tesco.com/",
+      "https://www.instagram.com/tescofood/"
+    ],
+    [
+      4,
+      "Cena",
+      "",
+      "Mercado navideño Markt",
+      "Markt, Brugge",
+      null,
+      "Puestos de comida",
+      "En la plaza; apertura Nochebuena pendiente",
+      "https://www.visitbruges.be/"
+    ],
+    [
+      5,
+      "Almuerzo",
+      "",
+      "Fritland",
+      "Rue Henri Maus 49, Brussels",
+      6,
+      "Hamburguesa",
+      "Menú de referencia; Navidad y distancia pendientes",
+      "https://fritlandbrussels.be/menu.html"
+    ],
+    [
+      5,
+      "Cena",
+      "corendon",
+      "Quiosco del Corendon",
+      "Corendon Amsterdam Schiphol Airport",
+      null,
+      "Comida para llevar",
+      "Dentro del hotel; precio pendiente"
+    ],
+    [
+      5,
+      "Cena",
+      "ibis-schiphol",
+      "Take Away ibis",
+      "ibis Schiphol Amsterdam Airport",
+      null,
+      "Comida para llevar",
+      "Dentro del hotel; precio pendiente"
+    ],
+    [
+      6,
+      "Almuerzo",
+      "",
+      "Albert Heijn Oosterdok",
+      "Oosterdokskade 65, Amsterdam",
+      null,
+      "Bocadillos y ensaladas",
+      "Distancia y festivo pendientes",
+      "https://www.ah.nl/"
+    ],
+    [
+      6,
+      "Cena",
+      "",
+      "Puestos de pescado del puerto",
+      "Haven, Volendam",
+      null,
+      "Kibbeling o arenque",
+      "Solo excursión opcional; sucursal y precio pendientes"
+    ],
+    [
+      7,
+      "Almuerzo",
+      "",
+      "YORMA'S Köln Hauptbahnhof",
+      "Köln Hauptbahnhof, Cologne",
+      4.7,
+      "Baguette salami + bratwurst",
+      "Tarifa cadena; sucursal y distancia pendientes",
+      "https://www.yormas.de/produktuebersicht/"
+    ],
+    [
+      7,
+      "Cena",
+      "",
+      "Einstein Kaffee Römerberg",
+      "Römerberg, Frankfurt",
+      5.4,
+      "Baguette",
+      "Precio de terceros; horario y distancia pendientes"
+    ],
+    [
+      7,
+      "Cena",
+      "novotel",
+      "Novotel Shop",
+      "Novotel Frankfurt City",
+      null,
+      "Bocadillos y bebidas",
+      "Dentro del hotel; precio pendiente"
+    ],
+    [
+      4,
+      "Almuerzo",
+      "",
+      "Comida comprada antes del traslado",
+      "LeShuttle terminal Coquelles",
+      null,
+      "Bocadillo para llevar",
+      "Parada no garantizada"
+    ],
+    [
+      8,
+      "Almuerzo",
+      "",
+      "PAUL Reims",
+      "PAUL Reims centre",
+      5.7,
+      "Bocadillo",
+      "Precio de reparto; sucursal y distancia pendientes",
+      "https://www.paul.fr/"
+    ],
+    [
+      9,
+      "Cena",
+      "",
+      "Creperías Saint-Michel",
+      "Place Saint-Michel, Paris",
+      null,
+      "Crepa o panini",
+      "Candidato de zona; sucursal y precio pendientes"
+    ],
+    [
+      10,
+      "Almuerzo",
+      "",
+      "Panaderías junto a la estación",
+      "Versailles Château Rive Gauche",
+      null,
+      "Bocadillos",
+      "Candidato de zona; precio pendiente"
+    ],
+    [
+      10,
+      "Cena",
+      "",
+      "Panaderías Place du Tertre",
+      "Place du Tertre, Paris",
+      null,
+      "Comida para llevar",
+      "Candidato de zona; precio pendiente"
+    ],
+    [
+      11,
+      "Almuerzo",
+      "",
+      "Bocadillo comprado antes del vuelo",
+      "Geneva Airport",
+      null,
+      "Comida para llevar",
+      "No salir de tránsito"
+    ],
+    [
+      11,
+      "Cena",
+      "",
+      "WHSmith Heathrow T2",
+      "Heathrow Terminal 2 departures",
+      null,
+      "Combo sándwich",
+      "Puerta y precio pendientes",
+      "https://www.heathrow.com/at-the-airport"
+    ],
+    [
+      12,
+      "Desayuno",
+      "",
+      "Maison du Pain",
+      "El Dorado aeropuerto muelle A",
+      null,
+      "Panadería",
+      "Precio y apertura festiva pendientes",
+      "https://eldorado.aero/en/establecimientos/restaurantes"
+    ]
+  ],
+  "foodVisualPics": {
+    "Greggs": [
+      "https://a.storyblok.com/f/94904/2000x2000/e295fc33c6/breakfast_range_bn_thumbnail.png"
+    ],
+    "Fritland": [
+      "https://weur-cdn.menukaart.menu/storage/media/company_gallery/137918894/conversions/contribution_gallery.jpg"
+    ]
+  }
+}

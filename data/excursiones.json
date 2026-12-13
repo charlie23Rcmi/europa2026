@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "category": "Clásico-Vi",
+  "title": "Excursiones opcionales — PDF vs. Clásico-Vi",
+  "note": "✅ Incluida expresamente en Clásico-Vi. ❌ Sin inclusión expresa en esa categoría; no descarta contratación adicional. Confirmar las seis con la agencia. No se modifica el cronograma.",
+  "source": "EUROPA 2026 1.pdf, pp. 3–6; Valores añadidos (+Excursiones), p. 6.",
+  "excursions": [
+    {
+      "id": "british-museum-west-end",
+      "dateLabel": "22 dic.",
+      "name": "Museo Británico y West End",
+      "pdfOptional": true,
+      "explicitlyIncluded": false
+    },
+    {
+      "id": "london-night",
+      "dateLabel": "22 dic.",
+      "name": "Londres nocturna",
+      "pdfOptional": true,
+      "explicitlyIncluded": true
+    },
+    {
+      "id": "oxford-windsor",
+      "dateLabel": "23 dic.",
+      "name": "Oxford y Windsor",
+      "pdfOptional": true,
+      "explicitlyIncluded": true
+    },
+    {
+      "id": "bruges-panorama-canals",
+      "dateLabel": "24 dic.",
+      "name": "Panorámica y canales de Brujas",
+      "pdfOptional": true,
+      "explicitlyIncluded": false
+    },
+    {
+      "id": "amsterdam-canals",
+      "dateLabel": "26 dic.",
+      "name": "Canales de Ámsterdam",
+      "pdfOptional": true,
+      "explicitlyIncluded": false
+    },
+    {
+      "id": "marken-volendam",
+      "dateLabel": "26 dic.",
+      "name": "Marken y Volendam",
+      "pdfOptional": true,
+      "explicitlyIncluded": false
+    },
+    {
+      "id": "paris-illuminations",
+      "dateLabel": "28 dic.",
+      "name": "Iluminaciones de París",
+      "pdfOptional": true,
+      "explicitlyIncluded": true
+    },
+    {
+      "id": "seine-latin-quarter",
+      "dateLabel": "29 dic.",
+      "name": "Sena y Barrio Latino",
+      "pdfOptional": true,
+      "explicitlyIncluded": false
+    },
+    {
+      "id": "versailles",
+      "dateLabel": "30 dic.",
+      "name": "Palacio de Versalles (entrada incluida)",
+      "pdfOptional": true,
+      "explicitlyIncluded": true
+    },
+    {
+      "id": "montmartre",
+      "dateLabel": "30 dic.",
+      "name": "Montmartre",
+      "pdfOptional": true,
+      "explicitlyIncluded": false
+    }
+  ]
+}
