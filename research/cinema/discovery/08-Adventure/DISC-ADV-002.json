@@ -1,0 +1,40 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ADV-002",
+  "production": "Indiana Jones and the Last Crusade",
+  "year": 1989,
+  "day": 3,
+  "pointId": null,
+  "sceneDescription": "Berlin airport interior",
+  "location": {
+    "address": "Lawrence Hall, Westminster, London, UK",
+    "coordinates": null,
+    "source": "https://moviemaps.org/movies/3",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lawrence%20Hall%2C%20Westminster%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/movies/3"
+  ],
+  "strategicReview": {
+    "classification": "reserve_interior"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
+  ]
+}

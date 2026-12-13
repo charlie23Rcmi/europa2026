@@ -1,0 +1,40 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ADV-001",
+  "production": "Transformers: The Last Knight",
+  "year": 2017,
+  "day": 3,
+  "pointId": "d3-15",
+  "sceneDescription": "Street sequence; exact frame unresolved",
+  "location": {
+    "address": "The Mall, London, UK",
+    "coordinates": null,
+    "source": "https://www.sceen-it.com/sceen/3092/Transformers-The-Last-Knight/The-Mall",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Mall%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/3092/Transformers-The-Last-Knight/The-Mall"
+  ],
+  "strategicReview": {
+    "classification": "conditional_priority"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ADV-004",
+  "production": "Andor",
+  "year": 2022,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Coruscant; specific episode and scene unresolved",
+  "location": {
+    "address": "Barbican Centre, London, UK",
+    "coordinates": null,
+    "source": "https://www.barbican.org.uk/hire/venue-hire/filming-and-photography-at-the-barbican-centre",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barbican%20Centre%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.barbican.org.uk/hire/venue-hire/filming-and-photography-at-the-barbican-centre"
+  ],
+  "strategicReview": {
+    "classification": "conditional_scene_pending"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
+  ]
+}

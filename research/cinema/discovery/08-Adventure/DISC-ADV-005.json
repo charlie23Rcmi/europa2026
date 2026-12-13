@@ -1,0 +1,40 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ADV-005",
+  "production": "Jurassic World: Rebirth",
+  "year": 2025,
+  "day": 3,
+  "pointId": null,
+  "sceneDescription": "Museum interior",
+  "location": {
+    "address": "Painted Hall, Old Royal Naval College, Greenwich, UK",
+    "coordinates": null,
+    "source": "https://www.cntraveler.com/story/jurassic-world-rebirth-filming-locations-thailand",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Painted%20Hall%2C%20Old%20Royal%20Naval%20College%2C%20Greenwich%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.cntraveler.com/story/jurassic-world-rebirth-filming-locations-thailand"
+  ],
+  "strategicReview": {
+    "classification": "reserve_no_detour"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
+  ]
+}

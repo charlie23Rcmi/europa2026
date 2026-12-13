@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-ADV-001",
+      "production": "Transformers: The Last Knight",
+      "day": 3,
+      "locationLabel": "The Mall, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-001.json",
+      "disposition": "in_documentation",
+      "classification": "conditional_priority"
+    },
+    {
+      "id": "DISC-ADV-002",
+      "production": "Indiana Jones and the Last Crusade",
+      "day": 3,
+      "locationLabel": "Lawrence Hall, Westminster, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-002.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_interior"
+    },
+    {
+      "id": "DISC-ADV-003",
+      "production": "Jurassic World: Dominion",
+      "day": 4,
+      "locationLabel": "Blavatnik School of Government, Oxford, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-003.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_interior"
+    },
+    {
+      "id": "DISC-ADV-004",
+      "production": "Andor",
+      "day": 3,
+      "locationLabel": "Barbican Centre, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-004.json",
+      "disposition": "in_documentation",
+      "classification": "conditional_scene_pending"
+    },
+    {
+      "id": "DISC-ADV-005",
+      "production": "Jurassic World: Rebirth",
+      "day": 3,
+      "locationLabel": "Painted Hall, Old Royal Naval College, Greenwich, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-005.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 5,
+    "publishedTimes": 0,
+    "verifiedMedia": 0,
+    "geographicExclusions": 1
+  },
+  "excluded": [
+    {
+      "production": "Transformers: The Last Knight",
+      "claimedLocation": "Oxford Trinity Library",
+      "actualLocation": "Trinity College Dublin Old Library",
+      "source": "https://en.wikipedia.org/wiki/Transformers%3A_The_Last_Knight"
+    }
+  ],
+  "limitations": [
+    "Search excerpts only; no verified timings, visual inspection, GPS, access or duplicate closure."
+  ]
+}

@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Adventure franchises and historical deduplication; strategic handoff",
+  "next": "Adventure exact scene timestamps and Netflix Christmas locations; strategic handoff",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -447,6 +447,10 @@
     "action": {
       "count": 13,
       "indexPath": "research/cinema/discovery/07-Action/INDEX.json"
+    },
+    "adventure": {
+      "count": 5,
+      "indexPath": "research/cinema/discovery/08-Adventure/INDEX.json"
     }
   },
   "batch057": {
@@ -503,5 +507,11 @@
     "referenceGPS": 3,
     "distances": 3,
     "verifiedMedia": 0
+  },
+  "batch066": {
+    "additionalDossiers": 5,
+    "publishedTimes": 0,
+    "verifiedMedia": 0,
+    "geographicExclusions": 1
   }
 }

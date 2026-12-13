@@ -1,0 +1,40 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ADV-003",
+  "production": "Jurassic World: Dominion",
+  "year": 2022,
+  "day": 4,
+  "pointId": null,
+  "sceneDescription": "Biosyn headquarters interior",
+  "location": {
+    "address": "Blavatnik School of Government, Oxford, UK",
+    "coordinates": null,
+    "source": "https://www.movie-locations.com/movies/j/Jurassic-World-Dominion.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blavatnik%20School%20of%20Government%2C%20Oxford%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/j/Jurassic-World-Dominion.php"
+  ],
+  "strategicReview": {
+    "classification": "reserve_interior"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
+  ]
+}
