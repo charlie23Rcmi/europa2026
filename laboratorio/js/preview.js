@@ -11,7 +11,7 @@
   function mount(){
    app.innerHTML=opsHome();euBottomNav();euMenuHydrate();
    for(const a of document.querySelectorAll('#app a[href^="#"],#eu-bottom-nav a[href^="#"]')){
-    const h=a.getAttribute('href');if(h==='#inicio')a.href='./';else if(h==='#photo-spots')a.href='photo-spots/';else if(allowed.has(h))a.href='../'+h;else a.removeAttribute('href');
+    const h=a.getAttribute('href');if(h==='#inicio')a.href='./';else if(h==='#panoramica')a.href='panoramica/';else if(h==='#photo-spots')a.href='photo-spots/';else if(allowed.has(h))a.href='../'+h;else a.removeAttribute('href');
    }
    document.title='Laboratorio | Europa 2026';
   }

@@ -1,0 +1,2 @@
+# V0.7.68 QA
+Portada y renderer original adaptados a una jornada, selector fijo, puntos compactos con expansión individual, imágenes de locaciones bajo demanda, fuentes/controles existentes. Lee catálogos originales sin modificar. QA usa hoteles de ejemplo y almacenamiento en memoria; no carga datos personales ni Firebase. Accesos a módulos generales, no filtros cruzados todavía. Días 02–11 como producción actual. Pendiente auditoría de equivalencia y pruebas de navegador.
