@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "version": "V0.7.68a",
-  "status": "approved_scope_pending_interface",
+  "status": "implemented_in_lab_pending_audit",
   "optionalOutings": [
     {
       "id": "london-notting-hill-after-hotel",
-      "title": "Notting Hill — Ruta cinematográfica",
+      "title": "Notting Hill y The Gentlemen — salida cinematográfica",
       "days": [
         2,
         3,
@@ -43,6 +43,12 @@
         {
           "name": "Puerta azul",
           "address": "280 Westbourne Park Road, London, UK"
+        },
+        {
+          "name": "The Princess Victoria — The Gentlemen",
+          "address": "217 Uxbridge Road, London W12 9DH, UK",
+          "sceneId": "CIN-D02-P02-01-S01",
+          "condition": "Cena opcional; confirmar horario y permiso de fotografía interior."
         }
       ],
       "conditions": "Optional personal outing, no change to contracted tour; check return time, energy, transport and light; do not assume shop opening. Original Discovery dispositions remain unchanged.",
@@ -51,6 +57,9 @@
         "DISC-NH-007",
         "DISC-NH-013",
         "DISC-NH-014"
+      ],
+      "cinemaIds": [
+        "CIN-D02-P02-01-S01"
       ]
     }
   ],
@@ -59,7 +68,11 @@
     "existingHotelId": "hi-west",
     "alternateHotelId": "pp-royal",
     "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH",
-    "status": "alternate_link_pending_route_verification_and_user_decision",
-    "source": "research/cinema/points/D02/hi-west.json"
+    "status": "approved_both_hotels_optional_outing",
+    "source": "research/cinema/points/D02/hi-west.json",
+    "hotelIds": [
+      "hi-west",
+      "pp-royal"
+    ]
   }
 }
