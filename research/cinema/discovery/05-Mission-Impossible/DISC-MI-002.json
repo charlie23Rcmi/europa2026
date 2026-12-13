@@ -4,13 +4,19 @@
   "production": "Mission: Impossible – Fallout",
   "year": 2018,
   "day": 10,
-  "pointId": null,
+  "pointId": "d10-0",
   "sceneDescription": "Ethan motorcycle pursuit",
   "location": {
-    "address": "Rue des Pyramides, Paris, France",
-    "coordinates": null,
+    "address": "Place des Pyramides / Rue des Pyramides, Paris, France",
+    "coordinates": [
+      48.86388,
+      2.33218
+    ],
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rue%20des%20Pyramides%2C%20Paris%2C%20France"
+    "mapsUrl": "https://www.google.com/maps?q=48.86388,2.33218",
+    "coordinateSource": "https://mapcarta.com/fr/26952170",
+    "sceneSource": "https://www.moviemaps.org/locations/7wz",
+    "precision": "Joan of Arc statue reference, not motorcycle frame"
   },
   "filmTimestamp": {
     "value": "00:57:44",
@@ -21,13 +27,22 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Place de la Concorde",
+    "originPointId": "d10-0",
+    "originCoordinates": [
+      48.866,
+      2.321
+    ],
+    "straightLineMeters": 851,
+    "walkingMeters": null,
+    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
-    "https://moviemaps.org/movies/3m3"
+    "https://moviemaps.org/movies/3m3",
+    "https://www.moviemaps.org/locations/7wz",
+    "https://mapcarta.com/fr/26952170"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -46,5 +61,10 @@
   },
   "limitations": [
     "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
-  ]
+  ],
+  "strategicReview": {
+    "relatedPointId": null,
+    "classification": "conditional",
+    "note": "Joan of Arc statue reference, not motorcycle frame"
+  }
 }

@@ -7,10 +7,13 @@
   "pointId": null,
   "sceneDescription": "Ethan meets White Widow by river",
   "location": {
-    "address": "Quai Saint-Michel, Paris, France",
+    "address": "Quai Saint-Michel near Pont Saint-Michel, Paris, France",
     "coordinates": null,
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Quai%20Saint-Michel%2C%20Paris%2C%20France"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Quai+Saint-Michel+Paris",
+    "coordinateSource": null,
+    "sceneSource": "https://mapsofmovies.com/es/f/mission-impossible-fallout/",
+    "precision": "Exact bank pin not established; MovieMaps lists opposite bank address, no GPS asserted"
   },
   "filmTimestamp": {
     "value": "01:10:27",
@@ -27,13 +30,18 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
+    "origin": null,
+    "originPointId": null,
+    "originCoordinates": null,
     "straightLineMeters": null,
-    "walkingMeters": null
+    "walkingMeters": null,
+    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
-    "https://moviemaps.org/movies/3m3"
+    "https://moviemaps.org/movies/3m3",
+    "https://mapsofmovies.com/es/f/mission-impossible-fallout/"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -52,5 +60,10 @@
   },
   "limitations": [
     "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
-  ]
+  ],
+  "strategicReview": {
+    "relatedPointId": null,
+    "classification": "pending exact pin",
+    "note": "Exact bank pin not established; MovieMaps lists opposite bank address, no GPS asserted"
+  }
 }

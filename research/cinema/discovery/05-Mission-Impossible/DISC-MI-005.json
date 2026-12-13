@@ -4,13 +4,19 @@
   "production": "Mission: Impossible – Fallout",
   "year": 2018,
   "day": 10,
-  "pointId": null,
+  "pointId": "d10-1",
   "sceneDescription": "Ilsa and Ethan meet in garden",
   "location": {
     "address": "Jardin du Palais-Royal, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.864983,
+      2.337749
+    ],
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jardin%20du%20Palais-Royal%2C%20Paris%2C%20France"
+    "mapsUrl": "https://www.google.com/maps?q=48.864983,2.337749",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Palais-Royal_Garden",
+    "sceneSource": "https://www.moviemaps.org/locations/a3y",
+    "precision": "Garden reference, not exact tree alley"
   },
   "filmTimestamp": {
     "value": "01:13:42",
@@ -27,13 +33,22 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Opéra Garnier",
+    "originPointId": "d10-1",
+    "originCoordinates": [
+      48.872,
+      2.331
+    ],
+    "straightLineMeters": 923,
+    "walkingMeters": null,
+    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
-    "https://moviemaps.org/movies/3m3"
+    "https://moviemaps.org/movies/3m3",
+    "https://www.moviemaps.org/locations/a3y",
+    "https://en.wikipedia.org/wiki/Palais-Royal_Garden"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -52,5 +67,10 @@
   },
   "limitations": [
     "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
-  ]
+  ],
+  "strategicReview": {
+    "relatedPointId": null,
+    "classification": "conditional",
+    "note": "Garden reference, not exact tree alley"
+  }
 }

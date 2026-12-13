@@ -7,10 +7,16 @@
   "pointId": "extra-d10-proposal-6",
   "sceneDescription": "Ethan discovered by policewoman",
   "location": {
-    "address": "Pont de Bir-Hakeim, Paris, France",
-    "coordinates": null,
+    "address": "Square Alboni near Passy station, Paris, France",
+    "coordinates": [
+      48.858079,
+      2.285907
+    ],
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pont%20de%20Bir-Hakeim%2C%20Paris%2C%20France"
+    "mapsUrl": "https://www.google.com/maps?q=48.858079,2.285907",
+    "coordinateSource": "https://www.gauloise.com/region-ile-de-france/paris/paris-16e-arrondissement/square-alboni.html",
+    "sceneSource": "https://cinevoyageuses.fr/les-lieux-de-tournage-de-mission-impossible-fallout-a-paris/",
+    "precision": "Street reference, not garage door; verify public access"
   },
   "filmTimestamp": {
     "value": "01:01:29",
@@ -21,13 +27,22 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Bateaux Mouches París",
+    "originPointId": "opt-10-0",
+    "originCoordinates": [
+      48.864,
+      2.306
+    ],
+    "straightLineMeters": 1611,
+    "walkingMeters": null,
+    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
-    "https://moviemaps.org/movies/3m3"
+    "https://moviemaps.org/movies/3m3",
+    "https://cinevoyageuses.fr/les-lieux-de-tournage-de-mission-impossible-fallout-a-paris/",
+    "https://www.gauloise.com/region-ile-de-france/paris/paris-16e-arrondissement/square-alboni.html"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -46,5 +61,10 @@
   },
   "limitations": [
     "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
-  ]
+  ],
+  "strategicReview": {
+    "relatedPointId": "extra-d10-proposal-6",
+    "classification": "conditional related landmark",
+    "note": "Street reference, not garage door; verify public access"
+  }
 }

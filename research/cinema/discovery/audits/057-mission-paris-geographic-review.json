@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-MI-001",
+      "name": "Esplanade du Trocadéro",
+      "coords": [
+        48.862,
+        2.28873
+      ],
+      "geo": "https://mapcarta.com/N1697202142",
+      "scene": "https://www.filmfrance.net/films/mission-impossible-fallout/",
+      "related": "extra-d10-proposal-2",
+      "nearest": {
+        "id": "opt-10-0",
+        "name": "Bateaux Mouches París",
+        "coordinates": [
+          48.864,
+          2.306
+        ],
+        "status": "alternativo",
+        "meters": 1283
+      },
+      "precision": "Esplanade general viewpoint; not camera"
+    },
+    {
+      "id": "DISC-MI-002",
+      "name": "Place des Pyramides / Rue des Pyramides",
+      "coords": [
+        48.86388,
+        2.33218
+      ],
+      "geo": "https://mapcarta.com/fr/26952170",
+      "scene": "https://www.moviemaps.org/locations/7wz",
+      "related": null,
+      "nearest": {
+        "id": "d10-0",
+        "name": "Place de la Concorde",
+        "coordinates": [
+          48.866,
+          2.321
+        ],
+        "status": "propuesto",
+        "meters": 851
+      },
+      "precision": "Joan of Arc statue reference, not motorcycle frame"
+    },
+    {
+      "id": "DISC-MI-003",
+      "name": "Square Alboni near Passy station",
+      "coords": [
+        48.858079,
+        2.285907
+      ],
+      "geo": "https://www.gauloise.com/region-ile-de-france/paris/paris-16e-arrondissement/square-alboni.html",
+      "scene": "https://cinevoyageuses.fr/les-lieux-de-tournage-de-mission-impossible-fallout-a-paris/",
+      "related": "extra-d10-proposal-6",
+      "nearest": {
+        "id": "opt-10-0",
+        "name": "Bateaux Mouches París",
+        "coordinates": [
+          48.864,
+          2.306
+        ],
+        "status": "alternativo",
+        "meters": 1611
+      },
+      "precision": "Street reference, not garage door; verify public access"
+    },
+    {
+      "id": "DISC-MI-004",
+      "name": "Quai Saint-Michel near Pont Saint-Michel",
+      "coords": null,
+      "geo": null,
+      "scene": "https://mapsofmovies.com/es/f/mission-impossible-fallout/",
+      "related": null,
+      "nearest": null,
+      "precision": "Exact bank pin not established; MovieMaps lists opposite bank address, no GPS asserted"
+    },
+    {
+      "id": "DISC-MI-005",
+      "name": "Jardin du Palais-Royal",
+      "coords": [
+        48.864983,
+        2.337749
+      ],
+      "geo": "https://en.wikipedia.org/wiki/Palais-Royal_Garden",
+      "scene": "https://www.moviemaps.org/locations/a3y",
+      "related": null,
+      "nearest": {
+        "id": "d10-1",
+        "name": "Opéra Garnier",
+        "coordinates": [
+          48.872,
+          2.331
+        ],
+        "status": "propuesto",
+        "meters": 923
+      },
+      "precision": "Garden reference, not exact tree alley"
+    }
+  ],
+  "counts": {
+    "newReferenceGPS": 4,
+    "newDistances": 4,
+    "correctedLocation": 1,
+    "exactCameraGPS": 0,
+    "baselineReconciledUnchanged": 110
+  },
+  "limitations": [
+    "Four general location references, not camera coordinates. Quai Saint-Michel not pinned due to conflicting bank reference. No walking route, confirmed stops, access or new visual inspection."
+  ]
+}

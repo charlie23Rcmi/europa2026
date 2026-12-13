@@ -7,10 +7,16 @@
   "pointId": "extra-d10-proposal-2",
   "sceneDescription": "Walker and Sloane in Paris",
   "location": {
-    "address": "Esplanade Joseph Wresinski, Trocadéro, Paris, France",
-    "coordinates": null,
+    "address": "Esplanade du Trocadéro, Paris, France",
+    "coordinates": [
+      48.862,
+      2.28873
+    ],
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Esplanade%20Joseph%20Wresinski%2C%20Trocad%C3%A9ro%2C%20Paris%2C%20France"
+    "mapsUrl": "https://www.google.com/maps?q=48.862,2.28873",
+    "coordinateSource": "https://mapcarta.com/N1697202142",
+    "sceneSource": "https://www.filmfrance.net/films/mission-impossible-fallout/",
+    "precision": "Esplanade general viewpoint; not camera"
   },
   "filmTimestamp": {
     "value": "00:47:00",
@@ -27,13 +33,22 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Bateaux Mouches París",
+    "originPointId": "opt-10-0",
+    "originCoordinates": [
+      48.864,
+      2.306
+    ],
+    "straightLineMeters": 1283,
+    "walkingMeters": null,
+    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
-    "https://moviemaps.org/movies/3m3"
+    "https://moviemaps.org/movies/3m3",
+    "https://www.filmfrance.net/films/mission-impossible-fallout/",
+    "https://mapcarta.com/N1697202142"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -52,5 +67,10 @@
   },
   "limitations": [
     "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
-  ]
+  ],
+  "strategicReview": {
+    "relatedPointId": "extra-d10-proposal-2",
+    "classification": "conditional related landmark",
+    "note": "Esplanade general viewpoint; not camera"
+  }
 }
