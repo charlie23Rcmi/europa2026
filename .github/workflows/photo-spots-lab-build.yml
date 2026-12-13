@@ -1,0 +1,22 @@
+name: Photo Spots laboratory build
+on:
+  push:
+    branches: ['redesign/photo-spots-v0767']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-photo-spots-gallery.mjs
+      - run: node --check laboratorio/photo-spots/gallery.js
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add laboratorio/photo-spots/data
+          git diff --cached --quiet || git commit -m "Build Photo Spots day catalogs from source"
+          git push origin HEAD:refs/heads/redesign/photo-spots-v0767
