@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ACT-006",
+  "production": "John Wick: Chapter 4",
+  "year": 2023,
+  "day": 10,
+  "pointId": "extra-d10-proposal-2",
+  "sceneDescription": "Wick and Marquis negotiate",
+  "location": {
+    "address": "Parvis du Trocadéro, Paris, France",
+    "coordinates": null,
+    "source": "https://www.whereitwas.com/worlds/john-wick-chapter-4",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parvis%20du%20Trocad%C3%A9ro%2C%20Paris"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://clip.cafe/john-wick-chapter-4-2023/under-the-old-laws/",
+    "status": "reported in preceding interrupted research; not rechecked or played in recovery"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.whereitwas.com/worlds/john-wick-chapter-4",
+    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed"
+  ],
+  "strategicReview": {
+    "classification": "candidate_conditional",
+    "conditional": true
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification."
+  ]
+}

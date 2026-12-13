@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-ACT-006",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Parvis du Trocadéro",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-006.json",
+      "disposition": "in_documentation",
+      "classification": "candidate_conditional"
+    },
+    {
+      "id": "DISC-ACT-007",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Arc de Triomphe",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-007.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_context_only"
+    },
+    {
+      "id": "DISC-ACT-008",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Rue Foyatier, Montmartre",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-008.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour"
+    },
+    {
+      "id": "DISC-ACT-009",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Sacré-Cœur",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-009.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 4,
+    "publishedTimes": 0,
+    "verifiedMedia": 0,
+    "reportedClipLeads": 2
+  },
+  "limitations": [
+    "Recovered interrupted research; no fresh external checks, timestamps, image inspection or playback. Distances and full dedup pending."
+  ]
+}

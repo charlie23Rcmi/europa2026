@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "John Wick 4 Paris, Kingsman and Fast & Furious; historical dedup and proximity",
+  "next": "John Wick temporal recovery; Kingsman and Fast & Furious",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -445,7 +445,7 @@
       "indexPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/INDEX.json"
     },
     "action": {
-      "count": 5,
+      "count": 9,
       "indexPath": "research/cinema/discovery/07-Action/INDEX.json"
     }
   },
@@ -490,5 +490,11 @@
     "additionalDossiers": 5,
     "publishedTimes": 5,
     "verifiedMedia": 0
+  },
+  "batch064": {
+    "additionalDossiers": 4,
+    "publishedTimes": 0,
+    "verifiedMedia": 0,
+    "reportedClipLeads": 2
   }
 }
