@@ -142,7 +142,9 @@ try{
    const before=await page.evaluate(k=>localStorage.getItem(k),decKey);
    for(const hotel of ['hi-west','pp-royal',null]){
     await page.evaluate(({key,hotel})=>{const value=JSON.parse(localStorage.getItem(key)||'{}');if(hotel)value['london-hotel']=hotel;else delete value['london-hotel'];localStorage.setItem(key,JSON.stringify(value))},{key,hotel});
-    await page.goto(origin+'/#panoramica');await page.locator('html[data-explorer-ready=true]').waitFor();
+    // Navigate away first: navigating to the same hash does not trigger hashchange.
+    await page.evaluate(()=>{location.hash='#inicio'});await page.locator('.eu-home').waitFor();
+    await page.evaluate(()=>{location.hash='#panoramica'});await page.locator('html[data-explorer-ready=true]').waitFor();await page.locator('.explorer-line').waitFor();
     const cards=page.locator('.explorer-line .explorer-detail.hotel');
     if(hotel){assert.equal(await cards.first().getAttribute('data-hotel-id'),hotel);assert.equal(await page.locator('.hotel-outing').count(),1)}else{assert.equal(await cards.first().getAttribute('data-hotel-id'),null);assert.equal(await page.locator('.hotel-outing').count(),0)}
     assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k))['london-hotel']||null,key),hotel);
