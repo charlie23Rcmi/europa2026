@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-MV-014",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-014.json",
+      "disposition": "research_complete_candidate",
+      "note": "Published scene time 00:13:23 and sourced GPS; 512 m from Covent Garden; exact exterior frame and dedup pending."
+    },
+    {
+      "id": "DISC-MV-001",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-001.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Actor frame recovered; exact GPS/time and overlap with existing portal scene unresolved."
+    },
+    {
+      "id": "DISC-MV-004",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-004.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Contextual frame without protagonist; exact time and historical duplication unresolved."
+    },
+    {
+      "id": "DISC-MV-005",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-005.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Location corroborated; no exact time, GPS or visual reference."
+    },
+    {
+      "id": "DISC-MV-007",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-007.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Opening escape interior; access and precise timing unresolved."
+    },
+    {
+      "id": "DISC-MV-008",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-008.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Ancient One fall location corroborated; exact time and GPS absent; no replicable actor frame."
+    },
+    {
+      "id": "DISC-MV-009",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-009.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Driving sequence; GPS/time missing, no safe matching pedestrian framing established."
+    },
+    {
+      "id": "DISC-MV-015",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-015.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Actor frame recovered; exact time, GPS and portal dedup pending."
+    },
+    {
+      "id": "DISC-MV-016",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-016.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Interior meeting; public access and exact episode time unconfirmed."
+    },
+    {
+      "id": "DISC-MV-018",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-018.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Opening confrontation sequence anchor 00:02:26; no precise exterior frame, GPS or distance."
+    }
+  ],
+  "counts": {
+    "regularizedAdded": 10,
+    "candidates": 1,
+    "reserves": 9,
+    "baselineRegularized": 93,
+    "baseline": 110,
+    "completeV42Added": 0
+  },
+  "limitations": [
+    "Documentary dispositions based on existing dossiers and lots 049–050, not new research in this batch.",
+    "No independent playback, exhaustive duplicate certification, or publication authorization. Candidate remains conditional.",
+    "Retired geographic error remains excluded until separately reconciled."
+  ]
+}

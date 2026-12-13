@@ -1308,12 +1308,17 @@
       "production": "Spider-Man: Far From Home",
       "locationLabel": "Tower Bridge",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-001.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Actor frame recovered; exact GPS/time and overlap with existing portal scene unresolved."
+      }
     },
     {
       "id": "DISC-MV-002",
@@ -1357,12 +1362,17 @@
       "production": "Captain America: The First Avenger",
       "locationLabel": "Trafalgar Square",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-004.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Contextual frame without protagonist; exact time and historical duplication unresolved."
+      }
     },
     {
       "id": "DISC-MV-005",
@@ -1370,12 +1380,17 @@
       "production": "Captain America: The First Avenger",
       "locationLabel": "King Charles Street",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-005.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Location corroborated; no exact time, GPS or visual reference."
+      }
     },
     {
       "id": "DISC-MV-006",
@@ -1401,12 +1416,17 @@
       "production": "Doctor Strange",
       "locationLabel": "National Liberal Club",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-007.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Opening escape interior; access and precise timing unresolved."
+      }
     },
     {
       "id": "DISC-MV-008",
@@ -1414,12 +1434,17 @@
       "production": "Doctor Strange",
       "locationLabel": "CityPoint",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-008.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Ancient One fall location corroborated; exact time and GPS absent; no replicable actor frame."
+      }
     },
     {
       "id": "DISC-MV-009",
@@ -1427,12 +1452,17 @@
       "production": "Thor: The Dark World",
       "locationLabel": "Ironmonger Lane",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-009.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Driving sequence; GPS/time missing, no safe matching pedestrian framing established."
+      }
     },
     {
       "id": "DISC-MV-010",
@@ -1512,12 +1542,17 @@
       "production": "X-Men: First Class",
       "locationLabel": "Somerset House",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-014.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Published scene time 00:13:23 and sourced GPS; 512 m from Covent Garden; exact exterior frame and dedup pending."
+      }
     },
     {
       "id": "DISC-MV-015",
@@ -1525,12 +1560,17 @@
       "production": "Eternals",
       "locationLabel": "Piccadilly Circus",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-015.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Actor frame recovered; exact time, GPS and portal dedup pending."
+      }
     },
     {
       "id": "DISC-MV-016",
@@ -1538,12 +1578,17 @@
       "production": "Secret Invasion S01E02",
       "locationLabel": "Senate House",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-016.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-016.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Interior meeting; public access and exact episode time unconfirmed."
+      }
     },
     {
       "id": "DISC-MV-017",
@@ -1569,12 +1614,17 @@
       "production": "Doctor Strange",
       "locationLabel": "Great Scotland Yard",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-018.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-018.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Opening confrontation sequence anchor 00:02:26; no precise exterior frame, GPS or distance."
+      }
     },
     {
       "id": "DISC-MV-019",

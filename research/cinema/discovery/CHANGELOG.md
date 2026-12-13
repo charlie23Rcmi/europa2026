@@ -72,3 +72,5 @@
 - 2026-12-13: lote 042, cuatro expedientes Loki S02E02, cuatro referencias GPS y un clip oficial indexado; sin segundos exactos ni regularizaciones.
 
 - 2026-12-13: lote 048, quince disposiciones Marvel consolidadas (ocho candidatas condicionales y siete reservas); corte documental 83/110. Sin certificación ni cambios de portal.
+
+- 2026-12-13: lote 051, diez disposiciones Marvel restantes (una candidata condicional, nueve reservas); 93/110 regularizados documentalmente. Sin nuevas evidencias audiovisuales ni certificación.
