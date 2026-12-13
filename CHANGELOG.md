@@ -1,5 +1,11 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.66a — 2026-12-12 — Menú hamburguesa de cuenta
+- Cabecera: se sustituye la franja de sincronización por un menú desplegable con indicador de estado, controles de sesión originales y opciones de publicación inicial conservadas.
+- Accesibilidad: área táctil 44px, aria-expanded, cierre exterior/Escape/navegación, foco al cerrar por Escape y panel adaptado a pantalla móvil.
+- Firebase: sin cambios en SDK, rutas, reglas, transacciones, autenticación, claves locales ni selección de hoteles. Funciones desde markSeen hasta final del archivo idénticas al candidato V0.7.66.
+- QA: prueba de apertura/cierre, visibilidad, límites de pantalla y navegación; autenticación real no se ejecuta en pruebas aisladas. Pendiente resultado antes de trasladar a main.
+
 ## V0.7.66 — 2026-12-12 — Candidato de publicación autorizado
 - Inicio: opción 01 aprobada por Charlie; menú visual y cinco accesos fijos. Se conserva el Laboratorio como enlace separado.
 - Integración de la estandarización V0.7.65 y el diseño V0.7.66-dev2 (auditoría 10 aprobada). Se evita hidratar dos veces el mismo menú.

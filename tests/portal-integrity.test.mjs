@@ -67,3 +67,5 @@ test('visual menu catalog covers all existing destinations and calendar',()=>{
 });
 
 test('photo menu media and fixed navigation contracts',()=>{const m=json('data/menu.json');assert.equal(m.bottomNavigation.length,5);assert.equal(new Set(m.bottomNavigation.map(x=>x.target)).size,5);for(const x of m.modules)assert(['wikipedia','direct','hotel'].includes(x.image.kind),x.id);for(const x of m.hero.slides)assert(x.source.startsWith('https://'));assert(read('css/design-system.css').includes('position:fixed'));});
+
+test('account disclosure preserves existing control and sync contracts',()=>{const s=read('js/hotel-cloud.js');for(const part of ['Iniciar sesión con Google','Cerrar sesión','Publicar hoteles de este dispositivo','Cargar hoteles del viaje confirmado','signInWithPopup(auth,provider)','signOut(auth)','runTransaction(target,update','europa2026.hotels.pre-cloud.v1','europa2026.hotels.cloud-seen.v1'])assert(s.includes(part),part);assert(s.includes("toggle.setAttribute('aria-controls',bar.id)"));assert(s.includes('bar.hidden=true'));});

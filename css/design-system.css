@@ -61,3 +61,21 @@ body.eu-dock-enabled{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))
 @media(max-width:360px){.eu-hero-summary svg{display:none}.eu-bottom-nav a{font-size:.62rem}}
 
 .eu-home .eu-lab-link{display:block;padding:15px;border:1px dashed var(--eu-line);border-radius:var(--eu-radius-control);text-decoration:none;color:var(--eu-accent);min-height:44px}.eu-lab-link small{display:block;margin-top:3px;color:var(--eu-muted)}
+
+/* Account menu: header-only, nonmodal disclosure. */
+body > header.eu-account-header{position:relative;align-items:center;gap:8px}
+body > header.eu-account-header > small{margin-left:auto;text-align:right;font-size:.72rem}
+.eu-account-toggle{position:relative;display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:9px;border:1px solid var(--eu-line);border-radius:var(--eu-radius-control);color:var(--eu-text);background:var(--eu-surface);cursor:pointer}
+.eu-account-glyph{display:grid;gap:5px;width:20px}
+.eu-account-glyph i{height:2px;border-radius:2px;background:currentColor}
+.eu-account-indicator{position:absolute;right:4px;top:4px;width:9px;height:9px;background:var(--eu-muted);border:1px solid var(--eu-bg);border-radius:50%}
+.eu-account-toggle[data-state=connected] .eu-account-indicator{background:var(--eu-success)}
+.eu-account-toggle[data-state=pending] .eu-account-indicator{background:var(--eu-warning)}
+.eu-account-panel{position:absolute;right:5%;top:calc(100% + 5px);z-index:10001;width:min(330px,90vw);display:grid;gap:12px;padding:16px;border:1px solid var(--eu-line);border-radius:var(--eu-radius-card);background:var(--eu-surface);color:var(--eu-text);box-shadow:0 10px 32px #0007;font-size:.9rem;text-align:left}
+.eu-account-panel[hidden],.eu-account-action[hidden]{display:none!important}
+.eu-account-heading{color:var(--eu-accent);font-size:1.05rem}
+.eu-account-status{line-height:1.5;color:var(--eu-muted);overflow-wrap:anywhere}
+.eu-account-action{min-height:var(--eu-touch);padding:10px 12px;border:1px solid var(--eu-line);border-radius:var(--eu-radius-control);background:var(--eu-surface-raised);color:var(--eu-text);font:inherit;text-align:left;cursor:pointer}
+.eu-account-action:disabled{opacity:.6;cursor:not-allowed}
+.eu-account-toggle:focus-visible,.eu-account-action:focus-visible{outline:var(--eu-focus);outline-offset:2px}
+@media(max-width:360px){body > header.eu-account-header{padding:10px 3%;gap:5px}body > header.eu-account-header > a{font-size:.8rem}body > header.eu-account-header > small{font-size:.65rem}}

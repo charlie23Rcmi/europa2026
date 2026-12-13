@@ -77,6 +77,20 @@ try{
   await check(viewport.width+' direct #dia-03',page,()=>visit(page,'#dia-03','#app .leaflet-container',true));
   for(const [hash,selector] of checks)await check(viewport.width+' '+hash,page,()=>visit(page,hash,selector));
   await check(viewport.width+' dock navigation',page,async()=>{await page.locator('#eu-bottom-nav a[href="#inicio"]').click();await page.locator('.eu-home').waitFor();await page.locator('#eu-bottom-nav a[href="#itinerario"]').click();await page.locator('#app a[href="#dia-01"]').waitFor();assert.equal(await page.locator('#eu-bottom-nav a[aria-current="page"]').getAttribute('href'),'#itinerario');console.log('PASS dock navigation')});
+  await check(viewport.width+' account disclosure',page,async()=>{
+   await page.goto(origin+'/#inicio');await page.locator('html[data-portal-ready="true"]').waitFor();
+   const toggle=page.locator('#eu-account-toggle'),panel=page.locator('#hotel-cloud');
+   assert.equal(await panel.isVisible(),false);
+   assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+   await toggle.click();assert.equal(await panel.isVisible(),true);assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+   assert.equal(await panel.getByRole('button',{name:'Iniciar sesión con Google'}).isVisible(),true);
+   assert.equal(await panel.getByRole('status').isVisible(),true);
+   const bounds=await panel.boundingBox();assert(bounds.x>=0&&bounds.x+bounds.width<=viewport.width+1);
+   await page.keyboard.press('Escape');assert.equal(await panel.isVisible(),false);assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+   await toggle.click();await page.locator('.eu-home h1').click();assert.equal(await panel.isVisible(),false);
+   await toggle.click();await page.evaluate(()=>{location.hash='#itinerario'});await page.locator('#app a[href="#dia-01"]').waitFor();assert.equal(await panel.isVisible(),false);
+   console.log('PASS account disclosure');
+  });
   await check(viewport.width+' laboratory isolation',page,async()=>{
    await page.goto(origin+'/#inicio');await page.locator('html[data-portal-ready="true"]').waitFor();
    const before=await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage)));

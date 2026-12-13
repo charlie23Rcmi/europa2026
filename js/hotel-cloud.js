@@ -18,16 +18,28 @@ try{
   migrated=localStorage.getItem(migratedKey)==='1';
 }catch{}
 let ready=false,connected=false,user=null,cloud={},busy=false,failed=false,notice='';
+// Account disclosure: UI only. Existing authentication and database handlers are unchanged.
 const bar=document.createElement('section');
-bar.id='hotel-cloud';bar.setAttribute('aria-label','Sincronización de hoteles');
-bar.style.cssText='display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 5%;border-bottom:1px solid #34445b;background:#17263a;font-size:14px';
-const status=document.createElement('span');status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.style.flex='1 1 230px';bar.append(status);
-function button(label){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;padding:8px 12px;border:1px solid #849bb5;border-radius:8px;background:#203149;color:#f4f7fb;cursor:pointer';bar.append(b);return b}
+bar.id='hotel-cloud';bar.className='eu-account-panel';bar.setAttribute('aria-label','Cuenta y sincronización de hoteles');bar.hidden=true;
+const toggle=document.createElement('button');toggle.type='button';toggle.id='eu-account-toggle';toggle.className='eu-account-toggle';toggle.setAttribute('aria-label','Abrir menú de cuenta');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',bar.id);
+const glyph=document.createElement('span');glyph.className='eu-account-glyph';glyph.setAttribute('aria-hidden','true');for(let i=0;i<3;i++)glyph.append(document.createElement('i'));
+const indicator=document.createElement('span');indicator.className='eu-account-indicator';indicator.setAttribute('aria-hidden','true');toggle.append(glyph,indicator);
+const heading=document.createElement('strong');heading.className='eu-account-heading';heading.textContent='Mi cuenta';bar.append(heading);
+const status=document.createElement('span');status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.className='eu-account-status';bar.append(status);
+function button(label){const b=document.createElement('button');b.type='button';b.textContent=label;b.className='eu-account-action';bar.append(b);return b}
 const login=button('Iniciar sesión con Google'),logout=button('Cerrar sesión'),publish=button('Publicar hoteles de este dispositivo'),publishConfirmed=button('Cargar hoteles del viaje confirmado');
-document.querySelector('header').after(bar);
+const header=document.querySelector('body > header');header.classList.add('eu-account-header');header.append(toggle,bar);
+function setAccountOpen(open,restore=false){bar.hidden=!open;toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Cerrar menú de cuenta':'Abrir menú de cuenta');if(restore)toggle.focus()}
+toggle.addEventListener('click',()=>setAccountOpen(bar.hidden));
+document.addEventListener('pointerdown',e=>{if(!bar.hidden&&!bar.contains(e.target)&&!toggle.contains(e.target))setAccountOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!bar.hidden)setAccountOpen(false,true)});
+window.addEventListener('hashchange',()=>setAccountOpen(false));
 function refresh(){
   const online=ready&&connected&&!failed;
   status.textContent=(failed?'Hoteles: conexión no disponible · copia local':!ready?'Hoteles: conectando · copia local':!connected?'Hoteles: sin conexión · última copia local':'Hoteles: sincronización activa')+' · '+(user?'Sesión Google activa':'Solo consulta')+(busy?' · Guardando…':'')+(notice?' · '+notice:'');
+  const state=online?(user?'connected':'guest'):'pending';
+  toggle.dataset.state=state;
+  toggle.title=state==='connected'?'Sesión activa · hoteles sincronizados':state==='guest'?'Sin iniciar sesión · solo consulta':'Conexión pendiente o no disponible';
   login.hidden=!!user;logout.hidden=!user;login.disabled=busy||failed;logout.disabled=busy;
   const initial=online&&!!user&&!busy&&!migrated&&!Object.keys(cloud).length;
   publish.hidden=!initial||!Object.keys(backup).length;
