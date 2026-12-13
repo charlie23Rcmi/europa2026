@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-ACT-001",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "104 Avenue Kléber, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-001.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-ACT-002",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Rue de Rivoli, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-002.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-ACT-003",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Pont Neuf, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-003.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-ACT-004",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Gare du Nord, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-004.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-ACT-005",
+      "production": "The Bourne Ultimatum",
+      "day": 3,
+      "locationLabel": "Waterloo Station, London, UK",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-005.json",
+      "disposition": "in_documentation"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 5,
+    "publishedTimes": 5,
+    "verifiedMedia": 0
+  },
+  "sources": [
+    "https://extstreet.com/The_Bourne_Identity.html",
+    "https://www.extstreet.com/The_Bourne_Ultimatum.html"
+  ],
+  "limitations": [
+    "Indexed source text only, no image inspection or playback."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ACT-002",
+  "production": "The Bourne Identity",
+  "year": 2002,
+  "day": 10,
+  "pointId": null,
+  "sceneDescription": "Bourne in phone booth",
+  "location": {
+    "address": "Rue de Rivoli, Paris, France",
+    "coordinates": null,
+    "source": "https://extstreet.com/The_Bourne_Identity.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rue%20de%20Rivoli%2C%20Paris%2C%20France"
+  },
+  "filmTimestamp": {
+    "value": "01:05:34",
+    "source": "https://extstreet.com/The_Bourne_Identity.html",
+    "verification": "published indexed source text retrieved 2026-12-13; no playback, edition unknown"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://extstreet.com/The_Bourne_Identity.html"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "No verified GPS, proximity, image pixels, access or historical duplicate check."
+  ]
+}
