@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-13",
+  "status": "ready_for_independent_review_not_publication",
+  "scope": {
+    "baseline": 110,
+    "regularized": 109,
+    "retired": 1,
+    "additional": 47,
+    "total": 157
+  },
+  "baselineDispositions": {
+    "reserve_unresolved_evidence": 62,
+    "research_complete_candidate": 36,
+    "reserve_verified_research": 9,
+    "retired_geographic_error": 1,
+    "closed_homage_not_filming": 2
+  },
+  "additionalDispositions": {
+    "priorityReview": 9,
+    "conditionalReview": 23,
+    "reserve": 15
+  },
+  "sources": {
+    "master": "research/cinema/discovery/MASTER-INDEX.json",
+    "strategic": "research/cinema/discovery/strategic/INTEGRAL-INDEX.json",
+    "progress": "research/cinema/discovery/PROGRESS.json",
+    "audits": [
+      "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+      "research/cinema/discovery/audits/071-additional-day-index.json",
+      "research/cinema/discovery/audits/072-integral-day-index.json",
+      "research/cinema/discovery/audits/073-priority-dossier-review.json",
+      "research/cinema/discovery/audits/074-priority-corrections.json"
+    ]
+  },
+  "priorityReview": [
+    {
+      "id": "DISC-MI-001",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-001.json",
+      "day": 10,
+      "pointId": "extra-d10-proposal-2",
+      "pointDay": 10,
+      "coordinates": [
+        48.862,
+        2.28873
+      ],
+      "time": "00:47:00",
+      "publishedMinute": null,
+      "frame": "https://extstreet.com/stills/42601807959754427362303047950333714561126877922842.jpg",
+      "distance": 1283,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false,
+      "straightLineMeters": null,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-MI-007",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-007.json",
+      "day": 3,
+      "pointId": "d3-10",
+      "pointDay": 3,
+      "coordinates": null,
+      "time": "00:19:11",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-MI-010",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-010.json",
+      "day": 3,
+      "pointId": "extra-d3-proposal-1",
+      "pointDay": 3,
+      "coordinates": null,
+      "time": "00:32:45",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-MI-011",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
+      "day": 3,
+      "pointId": "d3-12",
+      "pointDay": 3,
+      "coordinates": null,
+      "time": "00:39:02",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-HP-007",
+      "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "day": 3,
+      "pointId": "d3-11",
+      "pointDay": 3,
+      "coordinates": [
+        51.506,
+        -0.1263
+      ],
+      "time": null,
+      "publishedMinute": null,
+      "frame": null,
+      "distance": 252,
+      "duplicateStatus": "pending",
+      "publicationAuthorized": false,
+      "straightLineMeters": 252,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-ACT-012",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-012.json",
+      "day": 3,
+      "pointId": "d3-12",
+      "pointDay": 3,
+      "coordinates": [
+        51.5022,
+        -0.12771
+      ],
+      "time": "01:07:46",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": 102,
+      "duplicateStatus": "pending historical check",
+      "publicationAuthorized": false,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-INT-003",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "day": 7,
+      "pointId": "d7-10",
+      "pointDay": null,
+      "coordinates": null,
+      "time": null,
+      "publishedMinute": 32,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false,
+      "straightLineMeters": 323,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-INT-004",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-004.json",
+      "day": 5,
+      "pointId": "d5-3",
+      "pointDay": 5,
+      "coordinates": null,
+      "time": "00:05:02",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "pending full historical review",
+      "publicationAuthorized": false,
+      "reviewStatus": "pending_coordinator"
+    },
+    {
+      "id": "DISC-SER-001",
+      "path": "research/cinema/discovery/11-Series/DISC-SER-001.json",
+      "day": 7,
+      "pointId": "d7-8",
+      "pointDay": null,
+      "coordinates": null,
+      "time": null,
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "pending full historical check",
+      "publicationAuthorized": false,
+      "straightLineMeters": 205,
+      "reviewStatus": "pending_coordinator"
+    }
+  ],
+  "mandatoryChecks": [
+    "Validate original dossier day and point against current itinerary; provisional baseline day assignments are not authoritative.",
+    "Compare production, scene, characters and location against historical cinema corpus; identical landmarks across different films are not automatically duplicates.",
+    "Independently verify GPS, source URLs, timestamps and precision, actor frames, playback where applicable and image availability before publication.",
+    "Do not treat alternate-origin distances as distances from the linked itinerary point; no walking distances certified.",
+    "Respect historical user approvals; no new approval assumed. Keep retired geographic error excluded and homages labeled.",
+    "Reconcile remaining evidence gaps and geographic coverage; no claim that absence of additional records means no locations exist."
+  ],
+  "knownLimitations": [
+    "No comprehensive technical V4.2 certification; 62 baseline reserves with insufficient evidence.",
+    "47 additional dossiers preliminary; nine priority dossiers reviewed for metadata only.",
+    "Earlier external and visual verification claims are inherited reports and must be independently checked.",
+    "Daily indices are provisional; corrected dossiers in audit 074 supersede older index metadata.",
+    "No production portal changes authorized."
+  ],
+  "publicationAuthorized": false
+}

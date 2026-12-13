@@ -50,3 +50,7 @@ Los detalles históricos adicionales permanecen en los archivos originales; este
 
 ## Reanudación y corte del 13 de diciembre de 2026
 Lotes 025–055: inventario histórico conciliado 110/110 (109 disposiciones de investigación/homenaje y 1 error retirado). No equivale a escenas completas. Pendientes: índice estratégico por día, verificación independiente de tiempos, GPS, duplicidades y accesibilidad, prioridades adicionales fuera del inventario base. No publicar sin coordinador. Respetar aprobaciones históricas.
+
+
+## Entrega 075
+Consultar HANDOFF-COORDINADOR.md y HANDOFF-COORDINADOR.json. Inventario conciliado, investigación no certificada; no publicar automáticamente. Las correcciones 074 prevalecen sobre índices preliminares.

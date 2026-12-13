@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "status": "ready_for_independent_review_not_publication",
+  "scope": {
+    "baseline": 110,
+    "regularized": 109,
+    "retired": 1,
+    "additional": 47,
+    "total": 157
+  },
+  "counts": {
+    "reserve_unresolved_evidence": 62,
+    "research_complete_candidate": 36,
+    "reserve_verified_research": 9,
+    "retired_geographic_error": 1,
+    "closed_homage_not_filming": 2
+  },
+  "priorityReview": 9,
+  "publicationAuthorized": false,
+  "limitations": [
+    "No comprehensive technical V4.2 certification; 62 baseline reserves with insufficient evidence.",
+    "47 additional dossiers preliminary; nine priority dossiers reviewed for metadata only.",
+    "Earlier external and visual verification claims are inherited reports and must be independently checked.",
+    "Daily indices are provisional; corrected dossiers in audit 074 supersede older index metadata.",
+    "No production portal changes authorized."
+  ]
+}
