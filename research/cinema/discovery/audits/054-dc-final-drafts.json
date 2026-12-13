@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    [
+      "015",
+      "Superman IV",
+      1987,
+      "Aldwych Underground Station",
+      "Metropolis South subway",
+      "https://extstreet.com/Superman_IV.html",
+      "00:13:42",
+      "https://extstreet.com/stills/65774080433408940893575.jpg"
+    ],
+    [
+      "016",
+      "Aquaman and the Lost Kingdom",
+      2023,
+      "Piccadilly",
+      "Production confirmed; final scene unidentified",
+      "https://www.wbsl.com/studios/2023/12/21/aquaman-the-lost-kingdom-made-at-wbsl/"
+    ],
+    [
+      "019",
+      "Superman",
+      2025,
+      "Cineworld Leicester Square",
+      "UK premiere 2025-07-02, not a movie scene",
+      "https://royist.com/global-calendar/superman-fan-premiere-2025/"
+    ],
+    [
+      "020",
+      "The Flash",
+      2023,
+      "Flight Club, 2A Worship Street",
+      "Two Barrys watch television",
+      "https://movie-locations.com/movies/f/Flash-2023.php"
+    ],
+    [
+      "021",
+      "The Flash",
+      2023,
+      "City Road at Worship Street",
+      "Two Barrys approach bar",
+      "https://movie-locations.com/movies/f/Flash-2023.php"
+    ],
+    [
+      "022",
+      "The Flash",
+      2023,
+      "Goodenough College, Great Hall",
+      "Interior appeal hearing",
+      "https://movie-locations.com/movies/f/Flash-2023.php"
+    ]
+  ],
+  "counts": {
+    "newDossiers": 6,
+    "newPublishedTimes": 1,
+    "newAContext": 1,
+    "newVideos": 0,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "No playback, walking distance or exhaustive deduplication."
+  ]
+}

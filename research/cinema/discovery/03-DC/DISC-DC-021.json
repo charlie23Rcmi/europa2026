@@ -1,0 +1,40 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-DC-021",
+  "production": "The Flash",
+  "year": 2023,
+  "day": 3,
+  "pointId": null,
+  "sceneDescription": "Two Barrys approach bar",
+  "location": {
+    "address": "City Road at Worship Street, London, UK",
+    "coordinates": null,
+    "source": "https://movie-locations.com/movies/f/Flash-2023.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=City%20Road%20at%20Worship%20Street%2C%20London"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://movie-locations.com/movies/f/Flash-2023.php"
+  ],
+  "access": {
+    "public": "visit conditions not verified; no restricted access"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene."
+  ]
+}

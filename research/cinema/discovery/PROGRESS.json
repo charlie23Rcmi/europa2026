@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Six DC remaining; consolidate ten Bond dossiers",
+  "next": "Consolidate remaining Bond and DC dispositions, reconcile retired Batman record, continuity and strategic index",
   "portalChanged": true,
-  "individualDrafts": 103,
+  "individualDrafts": 109,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -404,6 +404,13 @@
     "newAContext": 2,
     "newB": 1,
     "newGPSReferences": 1,
+    "regularizedAdded": 0
+  },
+  "batch054": {
+    "newDossiers": 6,
+    "newPublishedTimes": 1,
+    "newAContext": 1,
+    "newVideos": 0,
     "regularizedAdded": 0
   }
 }
