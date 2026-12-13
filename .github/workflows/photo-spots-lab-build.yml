@@ -1,22 +1,17 @@
-name: Photo Spots laboratory build
+name: Photo Spots laboratory audit
 on:
   push:
     branches: ['redesign/photo-spots-v0767']
 permissions:
-  contents: write
+  contents: read
 jobs:
-  build:
-    runs-on: ubuntu-latest
+  gallery-audit:
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/build-photo-spots-gallery.mjs
-      - run: node --check laboratorio/photo-spots/gallery.js
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add laboratorio/photo-spots/data
-          git diff --cached --quiet || git commit -m "Build Photo Spots day catalogs from source"
-          git push origin HEAD:refs/heads/redesign/photo-spots-v0767
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/photo-spots-lab.test.mjs
