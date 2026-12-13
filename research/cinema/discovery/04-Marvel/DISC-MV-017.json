@@ -18,8 +18,17 @@
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trinity%20House%2C%20Trinity%20Square%2C%20London"
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "pointId": "opt-3-4",
+    "origin": "Tower of London",
+    "originCoordinates": [
+      51.508,
+      -0.076
+    ],
+    "originStatus": "alternativo",
+    "straightLineMeters": 269,
+    "walkingMeters": null,
+    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+    "classification": "high proximity"
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
@@ -45,5 +54,19 @@
   },
   "limitations": [
     "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
-  ]
+  ],
+  "strategicReview": {
+    "pointId": "opt-3-4",
+    "origin": "Tower of London",
+    "originCoordinates": [
+      51.508,
+      -0.076
+    ],
+    "originStatus": "alternativo",
+    "straightLineMeters": 269,
+    "walkingMeters": null,
+    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+    "classification": "high proximity",
+    "conditional": true
+  }
 }

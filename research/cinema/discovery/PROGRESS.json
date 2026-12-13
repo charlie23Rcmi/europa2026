@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Marvel strategic distance and duplicate control, consolidate dispositions; remaining baseline records",
+  "next": "Marvel remaining geographic and scene-level duplicate review; consolidate candidates and reserves",
   "portalChanged": true,
   "individualDrafts": 93,
   "batch002": {
@@ -365,5 +365,10 @@
     "newExactTimes": 0,
     "newVideos": 0,
     "regularizedAdded": 0
+  },
+  "batch047": {
+    "newDistanceCalculations": 6,
+    "regularizedAdded": 0,
+    "auditPath": "research/cinema/discovery/audits/047-marvel-proximity.json"
   }
 }

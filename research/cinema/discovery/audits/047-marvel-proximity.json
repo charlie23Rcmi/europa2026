@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-13",
+  "scope": "Six Marvel dossiers with coordinates: nearest existing coordinate-bearing itinerary point; four Loki dossiers already calculated in lot 042.",
+  "records": [
+    {
+      "id": "DISC-MV-017",
+      "location": "Trinity House, Trinity Square, London, UK",
+      "pointId": "opt-3-4",
+      "origin": "Tower of London",
+      "originCoordinates": [
+        51.508,
+        -0.076
+      ],
+      "originStatus": "alternativo",
+      "straightLineMeters": 269,
+      "walkingMeters": null,
+      "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+      "classification": "high proximity",
+      "coordinates": [
+        51.51022228523853,
+        -0.07754306595829191
+      ]
+    },
+    {
+      "id": "DISC-MV-021",
+      "location": "Seine bank opposite Notre-Dame, Paris",
+      "pointId": "opt-10-1",
+      "origin": "Barrio Latino París",
+      "originCoordinates": [
+        48.849,
+        2.346
+      ],
+      "originStatus": "alternativo",
+      "straightLineMeters": 518,
+      "walkingMeters": null,
+      "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+      "classification": "reasonable",
+      "coordinates": [
+        48.851,
+        2.3523889
+      ]
+    },
+    {
+      "id": "DISC-MV-022",
+      "location": "Avenue de l'Opéra / Rue de l'Échelle, Paris",
+      "pointId": "d10-1",
+      "origin": "Opéra Garnier",
+      "originCoordinates": [
+        48.872,
+        2.331
+      ],
+      "originStatus": "propuesto",
+      "straightLineMeters": 597,
+      "walkingMeters": null,
+      "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+      "classification": "reasonable",
+      "coordinates": [
+        48.8672778,
+        2.3348889
+      ]
+    },
+    {
+      "id": "DISC-MV-023",
+      "location": "Cour du Commerce Saint-André, Le Relais Odéon, Paris",
+      "pointId": "d10-4",
+      "origin": "Saint Germain des Prés",
+      "originCoordinates": [
+        48.854,
+        2.334
+      ],
+      "originStatus": "propuesto",
+      "straightLineMeters": 299,
+      "walkingMeters": null,
+      "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+      "classification": "high proximity",
+      "coordinates": [
+        48.853180219808095,
+        2.3378976622364065
+      ]
+    },
+    {
+      "id": "DISC-MV-024",
+      "location": "82 Avenue Kléber, Paris",
+      "pointId": "d10-3",
+      "origin": "Arc de Triomphe",
+      "originCoordinates": [
+        48.874,
+        2.295
+      ],
+      "originStatus": "propuesto",
+      "straightLineMeters": 992,
+      "walkingMeters": null,
+      "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+      "classification": "conditional",
+      "coordinates": [
+        48.86678347121374,
+        2.287036112468149
+      ]
+    },
+    {
+      "id": "DISC-MV-025",
+      "location": "Design Museum, London",
+      "pointId": "d3-1",
+      "origin": "Royal Albert Hall",
+      "originCoordinates": [
+        51.501,
+        -0.178
+      ],
+      "originStatus": "propuesto",
+      "straightLineMeters": 1553,
+      "walkingMeters": null,
+      "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+      "classification": "reserve - no detour",
+      "coordinates": [
+        51.500306163592235,
+        -0.20040869373141482
+      ]
+    }
+  ],
+  "counts": {
+    "newDistanceCalculations": 6,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Existing source coordinates reused; no new geographic source verification. Proposed or optional itinerary points are not confirmed stops. Notre-Dame and Trocadéro inventory points lack coordinates, so nearest coordinate-bearing point is a fallback, not necessarily nearest physical itinerary site. No walking route or exhaustive duplicate audit."
+  ]
+}

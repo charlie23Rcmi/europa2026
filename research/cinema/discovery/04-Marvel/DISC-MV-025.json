@@ -5,7 +5,7 @@
   "year": 2023,
   "seasonEpisode": null,
   "day": 3,
-  "pointId": null,
+  "pointId": "d3-1",
   "sceneDescription": "Humanitarian awards red carpet; also foundation offices",
   "location": {
     "address": "Design Museum, London",
@@ -22,8 +22,17 @@
     }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "pointId": "d3-1",
+    "origin": "Royal Albert Hall",
+    "originCoordinates": [
+      51.501,
+      -0.178
+    ],
+    "originStatus": "propuesto",
+    "straightLineMeters": 1553,
+    "walkingMeters": null,
+    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+    "classification": "reserve - no detour"
   },
   "filmTimestamp": null,
   "temporalLead": null,
@@ -48,5 +57,19 @@
   "limitations": [
     "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
     "Red carpet image inspected but excluded from proposed photo references because it depicts a romantic pair and temporary event staging."
-  ]
+  ],
+  "strategicReview": {
+    "pointId": "d3-1",
+    "origin": "Royal Albert Hall",
+    "originCoordinates": [
+      51.501,
+      -0.178
+    ],
+    "originStatus": "propuesto",
+    "straightLineMeters": 1553,
+    "walkingMeters": null,
+    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+    "classification": "reserve - no detour",
+    "conditional": true
+  }
 }

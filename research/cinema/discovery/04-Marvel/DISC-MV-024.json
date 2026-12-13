@@ -5,7 +5,7 @@
   "year": 2013,
   "seasonEpisode": "S01E01",
   "day": 10,
-  "pointId": null,
+  "pointId": "d10-3",
   "sceneDescription": "Rooftop sequence; public exterior contextual only",
   "location": {
     "address": "82 Avenue Kléber, Paris",
@@ -22,8 +22,17 @@
     }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "pointId": "d10-3",
+    "origin": "Arc de Triomphe",
+    "originCoordinates": [
+      48.874,
+      2.295
+    ],
+    "originStatus": "propuesto",
+    "straightLineMeters": 992,
+    "walkingMeters": null,
+    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+    "classification": "conditional"
   },
   "filmTimestamp": null,
   "temporalLead": {
@@ -53,5 +62,19 @@
   },
   "limitations": [
     "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending."
-  ]
+  ],
+  "strategicReview": {
+    "pointId": "d10-3",
+    "origin": "Arc de Triomphe",
+    "originCoordinates": [
+      48.874,
+      2.295
+    ],
+    "originStatus": "propuesto",
+    "straightLineMeters": 992,
+    "walkingMeters": null,
+    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+    "classification": "conditional",
+    "conditional": true
+  }
 }
