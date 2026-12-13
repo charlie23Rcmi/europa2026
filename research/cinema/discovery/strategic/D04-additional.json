@@ -1,0 +1,70 @@
+{
+  "day": 4,
+  "scope": "additional research only; baseline not yet day-indexed",
+  "records": [
+    {
+      "id": "DISC-HP-003",
+      "production": "Harry Potter and the Goblet of Fire",
+      "day": 4,
+      "locationLabel": "New College cloisters, Oxford",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-003.json",
+      "disposition": "reserve_closed_on_trip_date",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-004",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 4,
+      "locationLabel": "Divinity School, Oxford",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-004.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-005",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 4,
+      "locationLabel": "Duke Humfrey's Library, Oxford",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-005.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-003",
+      "production": "Jurassic World: Dominion",
+      "day": 4,
+      "locationLabel": "Blavatnik School of Government, Oxford, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-003.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_interior",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ]
+}

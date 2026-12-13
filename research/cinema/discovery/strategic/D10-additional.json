@@ -1,0 +1,215 @@
+{
+  "day": 10,
+  "scope": "additional research only; baseline not yet day-indexed",
+  "records": [
+    {
+      "id": "DISC-MI-001",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-001.json",
+      "locationLabel": "Esplanade Joseph Wresinski, Trocadéro",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-002",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-002.json",
+      "locationLabel": "Rue des Pyramides",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-003",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-003.json",
+      "locationLabel": "Pont de Bir-Hakeim",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-004",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-004.json",
+      "locationLabel": "Quai Saint-Michel",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-005",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-005.json",
+      "locationLabel": "Jardin du Palais-Royal",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-001",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "104 Avenue Kléber, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-001.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-002",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Rue de Rivoli, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-002.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-003",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Pont Neuf, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-003.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-004",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Gare du Nord, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-004.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-006",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Parvis du Trocadéro",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-006.json",
+      "disposition": "in_documentation",
+      "classification": "candidate_conditional",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-007",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Arc de Triomphe",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-007.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_context_only",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-008",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Rue Foyatier, Montmartre",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-008.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-009",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Sacré-Cœur",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-009.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ]
+}

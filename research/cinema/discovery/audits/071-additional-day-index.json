@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "scope": "47 additional dossiers from franchise indexes, not independently reread in this batch",
+  "days": [
+    {
+      "day": 2,
+      "count": 0,
+      "priority": 0,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D02-additional.json"
+    },
+    {
+      "day": 3,
+      "count": 21,
+      "priority": 5,
+      "reserve": 6,
+      "path": "research/cinema/discovery/strategic/D03-additional.json"
+    },
+    {
+      "day": 4,
+      "count": 4,
+      "priority": 0,
+      "reserve": 4,
+      "path": "research/cinema/discovery/strategic/D04-additional.json"
+    },
+    {
+      "day": 5,
+      "count": 3,
+      "priority": 1,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D05-additional.json"
+    },
+    {
+      "day": 6,
+      "count": 1,
+      "priority": 0,
+      "reserve": 1,
+      "path": "research/cinema/discovery/strategic/D06-additional.json"
+    },
+    {
+      "day": 7,
+      "count": 5,
+      "priority": 2,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D07-additional.json"
+    },
+    {
+      "day": 8,
+      "count": 0,
+      "priority": 0,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D08-additional.json"
+    },
+    {
+      "day": 9,
+      "count": 0,
+      "priority": 0,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D09-additional.json"
+    },
+    {
+      "day": 10,
+      "count": 13,
+      "priority": 1,
+      "reserve": 4,
+      "path": "research/cinema/discovery/strategic/D10-additional.json"
+    },
+    {
+      "day": 11,
+      "count": 0,
+      "priority": 0,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D11-additional.json"
+    },
+    {
+      "day": 12,
+      "count": 0,
+      "priority": 0,
+      "reserve": 0,
+      "path": "research/cinema/discovery/strategic/D12-additional.json"
+    }
+  ],
+  "total": 47,
+  "uniqueIds": 47,
+  "priority": 9,
+  "reserve": 15,
+  "conditional": 23,
+  "limitations": [
+    "Provisional editorial triage, not certification. Empty days mean no additional dossier, not absence of historical opportunities. Baseline day-level indexing and full duplicate audit remain pending."
+  ]
+}

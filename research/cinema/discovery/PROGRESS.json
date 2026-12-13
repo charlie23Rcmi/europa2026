@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Strategic day-level handoff and priority evidence gaps",
+  "next": "Baseline day index, full historical duplicate control and coordinator handoff",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -548,5 +548,11 @@
     "confirmedSceneDescriptions": 2,
     "publishedTimes": 0,
     "verifiedMedia": 0
+  },
+  "batch071": {
+    "additionalIndexed": 47,
+    "priority": 9,
+    "reserve": 15,
+    "conditional": 23
   }
 }

@@ -1,0 +1,84 @@
+{
+  "day": 7,
+  "scope": "additional research only; baseline not yet day-indexed",
+  "records": [
+    {
+      "id": "DISC-INT-001",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Heiligeweg 45",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-001.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 24,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-INT-002",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Handboogstraat",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-002.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 26,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-INT-003",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Aluminiumbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 32,
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-SER-001",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Magere Brug",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-001.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-SER-002",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Oude Turfmarkt 139",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-002.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ]
+}

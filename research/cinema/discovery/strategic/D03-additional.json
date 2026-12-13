@@ -1,0 +1,353 @@
+{
+  "day": 3,
+  "scope": "additional research only; baseline not yet day-indexed",
+  "records": [
+    {
+      "id": "DISC-MI-006",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-006.json",
+      "locationLabel": "Air Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-007",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-007.json",
+      "locationLabel": "Great Windmill Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-008",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-008.json",
+      "locationLabel": "Austin Friars",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-009",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-009.json",
+      "locationLabel": "Trafalgar Square",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-010",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-010.json",
+      "locationLabel": "Westminster Bridge",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-011",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
+      "locationLabel": "King Charles Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-001",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 3,
+      "locationLabel": "Leadenhall Market / Bull's Head Passage",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-001.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-002",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 3,
+      "locationLabel": "King's Cross Station",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-002.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-006",
+      "production": "Fantastic Beasts: The Crimes of Grindelwald",
+      "day": 3,
+      "locationLabel": "Lothbury, London",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-006.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-007",
+      "production": "Harry Potter and the Order of the Phoenix",
+      "day": 3,
+      "locationLabel": "Great Scotland Yard / Scotland Place",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 252,
+      "origin": "Trafalgar Square",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-008",
+      "production": "Harry Potter and the Deathly Hallows: Part 1",
+      "day": 3,
+      "locationLabel": "Piccadilly Circus",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-008.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 11,
+      "origin": "Piccadilly Circus",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-009",
+      "production": "Harry Potter and the Half-Blood Prince",
+      "day": 3,
+      "locationLabel": "Millennium Bridge",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-009.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 502,
+      "origin": "St Paul's Cathedral",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-005",
+      "production": "The Bourne Ultimatum",
+      "day": 3,
+      "locationLabel": "Waterloo Station, London, UK",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-005.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-010",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "Lambeth Palace Road",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-010.json",
+      "disposition": "in_documentation",
+      "meters": 723,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-011",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "Grant's Quay Wharf",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-011.json",
+      "disposition": "in_documentation",
+      "meters": 562,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-012",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "King Charles Street",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-012.json",
+      "disposition": "in_documentation",
+      "meters": 102,
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-013",
+      "production": "Kingsman: The Secret Service",
+      "day": 3,
+      "locationLabel": "Savile Row",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
+      "disposition": "in_documentation",
+      "meters": null,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-001",
+      "production": "Transformers: The Last Knight",
+      "day": 3,
+      "locationLabel": "The Mall, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-001.json",
+      "disposition": "in_documentation",
+      "classification": "conditional_priority",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-002",
+      "production": "Indiana Jones and the Last Crusade",
+      "day": 3,
+      "locationLabel": "Lawrence Hall, Westminster, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-002.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_interior",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-004",
+      "production": "Andor",
+      "day": 3,
+      "locationLabel": "Barbican Centre, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-004.json",
+      "disposition": "in_documentation",
+      "classification": "conditional_scene_pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-005",
+      "production": "Jurassic World: Rebirth",
+      "day": 3,
+      "locationLabel": "Painted Hall, Old Royal Naval College, Greenwich, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-005.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ]
+}
