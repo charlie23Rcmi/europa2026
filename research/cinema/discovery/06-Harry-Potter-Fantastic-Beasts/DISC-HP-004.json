@@ -1,0 +1,41 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-HP-004",
+  "production": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "day": 4,
+  "pointId": "d4-1",
+  "sceneDescription": "Hogwarts infirmary",
+  "location": {
+    "address": "Divinity School, Oxford, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://visit.bodleian.ox.ac.uk/node/616486",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Divinity%20School%2C%20Oxford%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://visit.bodleian.ox.ac.uk/node/616486",
+    "https://www.experienceoxfordshire.org/oxford-harry-potter/"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
+  },
+  "limitations": [
+    "Interior, visitor access conditional",
+    "No verified image or walking distance; no full duplicate audit."
+  ]
+}

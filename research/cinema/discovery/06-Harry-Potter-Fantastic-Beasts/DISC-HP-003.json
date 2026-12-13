@@ -1,0 +1,44 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-HP-003",
+  "production": "Harry Potter and the Goblet of Fire",
+  "year": 2005,
+  "day": 4,
+  "pointId": "d4-1",
+  "sceneDescription": "Moody transforms Draco into ferret",
+  "location": {
+    "address": "New College cloisters, Oxford, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://scenelocations.com/harry-potter-and-the-goblet-of-fire-hogwarts-courtyard-tree",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New%20College%20cloisters%2C%20Oxford%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://clip.cafe/harry-potter-the-goblet-of-fire-2005/you-stinking-cowardly-scummy/",
+    "status": "indexed result, direct opening failed; not recovered"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://scenelocations.com/harry-potter-and-the-goblet-of-fire-hogwarts-courtyard-tree",
+    "https://www.experienceoxfordshire.org/oxford-harry-potter/"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
+  },
+  "limitations": [
+    "Clip indexed but opening failed; college access unverified",
+    "No verified image or walking distance; no full duplicate audit."
+  ]
+}

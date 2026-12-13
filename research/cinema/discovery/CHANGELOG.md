@@ -80,3 +80,5 @@
 - 2026-12-13: lote 056, cinco expedientes nuevos Mission Impossible fuera de inventario base; cinco tiempos publicados, tres fotogramas contextuales inspeccionados. Sin certificación ni modificación de portal.
 
 - 2026-12-13: lote 058, seis expedientes nuevos Mission Impossible Londres con tiempos publicados en Ext.Street. GPS, imágenes y duplicidades pendientes.
+
+- 2026-12-13: lote 060, seis expedientes preliminares Harry Potter/Fantastic Beasts; dos tiempos publicados comprobados, una referencia GPS; sin certificación.

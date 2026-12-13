@@ -1,0 +1,59 @@
+{
+  "baselineExcluded": true,
+  "records": [
+    {
+      "id": "DISC-HP-001",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 3,
+      "locationLabel": "Leadenhall Market / Bull's Head Passage",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-001.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending"
+    },
+    {
+      "id": "DISC-HP-002",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 3,
+      "locationLabel": "King's Cross Station",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-002.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending"
+    },
+    {
+      "id": "DISC-HP-003",
+      "production": "Harry Potter and the Goblet of Fire",
+      "day": 4,
+      "locationLabel": "New College cloisters, Oxford",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-003.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending"
+    },
+    {
+      "id": "DISC-HP-004",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 4,
+      "locationLabel": "Divinity School, Oxford",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-004.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending"
+    },
+    {
+      "id": "DISC-HP-005",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 4,
+      "locationLabel": "Duke Humfrey's Library, Oxford",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-005.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending"
+    },
+    {
+      "id": "DISC-HP-006",
+      "production": "Fantastic Beasts: The Crimes of Grindelwald",
+      "day": 3,
+      "locationLabel": "Lothbury, London",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-006.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending"
+    }
+  ]
+}

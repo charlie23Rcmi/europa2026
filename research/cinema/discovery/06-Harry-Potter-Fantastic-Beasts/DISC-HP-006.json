@@ -1,0 +1,41 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-HP-006",
+  "production": "Fantastic Beasts: The Crimes of Grindelwald",
+  "year": 2018,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Street filming; final specific shot unresolved",
+  "location": {
+    "address": "Lothbury, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://mapsofmovies.com/f/fantastic-beasts-the-crimes-of-grindelwald/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lothbury%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://mapsofmovies.com/f/fantastic-beasts-the-crimes-of-grindelwald/",
+    "https://londonist.com/london/film/fantastic-beasts-crimes-of-grindelwald-london-filming-locations"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
+  },
+  "limitations": [
+    "Reserve; roof scene green screen, Paris street sets in UK",
+    "No verified image or walking distance; no full duplicate audit."
+  ]
+}
