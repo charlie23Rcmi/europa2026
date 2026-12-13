@@ -1,0 +1,2191 @@
+{
+  "version": "V0.7.68a",
+  "sourceCommit": "21384b5f34dc236d81005deab6b23616a24738ff",
+  "scope": "Documentary cross-reference, not visual or geographic certification",
+  "inventory": 157,
+  "photoSpots": [
+    {
+      "pointId": "lhr",
+      "day": 2,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 8
+    },
+    {
+      "pointId": "hi-west",
+      "day": 2,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 8
+    },
+    {
+      "pointId": "pp-royal",
+      "day": 2,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "d3-0",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "d3-1",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "d3-2",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "d3-3",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "d3-4",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d3-5",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d3-6",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d3-7",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d3-8",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "d3-9",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d3-10",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "d3-11",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d3-12",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "d3-13",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 6
+    },
+    {
+      "pointId": "d3-14",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 6
+    },
+    {
+      "pointId": "d3-15",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "opt-3-0",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "opt-3-1",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "opt-3-2",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "opt-3-3",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "opt-3-4",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "opt-3-5",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 9
+    },
+    {
+      "pointId": "opt-3-6",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 8
+    },
+    {
+      "pointId": "extra-d3-pdf-1",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 6
+    },
+    {
+      "pointId": "extra-d3-pdf-2",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 5
+    },
+    {
+      "pointId": "extra-d3-pdf-3",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 8
+    },
+    {
+      "pointId": "extra-d3-proposal-1",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 2
+    },
+    {
+      "pointId": "extra-d3-proposal-2",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d4-0",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d4-1",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 7
+    },
+    {
+      "pointId": "d4-2",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 4
+    },
+    {
+      "pointId": "d4-3",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "d4-4",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d4-5",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "d4-6",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d4-pdf-1",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 7
+    },
+    {
+      "pointId": "extra-d4-pdf-2",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 6
+    },
+    {
+      "pointId": "extra-d4-pdf-3",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 6
+    },
+    {
+      "pointId": "d5-0",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d5-1",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d5-2",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "dover",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "calais",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "ibis-brugge",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "green-brugge",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 2
+    },
+    {
+      "pointId": "brussels-hotel",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d5-3",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "opt-5-0",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "opt-5-1",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "opt-5-2",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d5-pdf-1",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d5-pdf-2",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 3
+    },
+    {
+      "pointId": "extra-d5-pdf-3",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d5-pdf-4",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d6-0",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d6-1",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d6-2",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d6-3",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d6-4",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d6-5",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "d6-6",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d6-7",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d6-8",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d6-9",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d6-pdf-1",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d6-pdf-2",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d6-pdf-3",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d6-pdf-4",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 2
+    },
+    {
+      "pointId": "d6-10",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "d6-11",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d6-12",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d6-13",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "corendon",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "ibis-schiphol",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d7-0",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-1",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d7-2",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-3",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-4",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d7-5",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-6",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d7-7",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-8",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d7-9",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d7-10",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-11",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d7-12",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "opt-7-0",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "opt-7-1",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "extra-d7-pdf-1",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d7-pdf-2",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d7-pdf-3",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d7-pdf-4",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d7-pdf-5",
+      "day": 7,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "d8-0",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d8-1",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d8-2",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d8-3",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d8-proposal-1",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d8-4",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "novotel",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "messe",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "mercure",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d8-pdf-1",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d8-pdf-2",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d8-proposal-2",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d9-0",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d9-1",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d9-2",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d9-3",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d9-pdf-3",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 2
+    },
+    {
+      "pointId": "extra-d9-pdf-1",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d9-pdf-2",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "ibis-nanterre",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "ibis-defense",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "bb-nanterre",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d10-0",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d10-1",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d10-2",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d10-3",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d10-4",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d10-5",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d10-proposal-1",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-2",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-3",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-4",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-5",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-6",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "opt-10-0",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "opt-10-1",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-pdf-1",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-7",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d10-proposal-8",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d11-0",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d11-1",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d11-2",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d11-3",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "opt-11-0",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "opt-11-1",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d11-pdf-1",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 1
+    },
+    {
+      "pointId": "extra-d11-pdf-2",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d11-pdf-3",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": true,
+      "opportunities": 0
+    },
+    {
+      "pointId": "extra-d11-pdf-4",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1
+    },
+    {
+      "pointId": "d12-0",
+      "day": 12,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d12-1",
+      "day": 12,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d12-2",
+      "day": 12,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    },
+    {
+      "pointId": "d12-3",
+      "day": 12,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 0
+    }
+  ],
+  "historicalCinema": [
+    {
+      "pointId": "lhr",
+      "day": 2,
+      "valid": true
+    },
+    {
+      "pointId": "hi-west",
+      "day": 2,
+      "valid": true
+    },
+    {
+      "pointId": "pp-royal",
+      "day": 2,
+      "valid": true
+    },
+    {
+      "pointId": "d3-1",
+      "day": 3,
+      "valid": true
+    },
+    {
+      "pointId": "d3-0",
+      "day": 3,
+      "valid": true
+    },
+    {
+      "pointId": "d3-2",
+      "day": 3,
+      "valid": true
+    },
+    {
+      "pointId": "d3-3",
+      "day": 3,
+      "valid": true
+    }
+  ],
+  "cinemaV42": [
+    {
+      "id": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "pointId": "lhr",
+      "relation": "context",
+      "note": "Hangar restringido, homenaje; no ubicación de visita",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": false,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "location": "Terminal 3, llegadas",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "location": "Heathrow como referencia visual/VFX",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "location": "Terminal 5",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "location": "Terminal 5",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "location": "Terminal 5 representa Terminal 2",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "location": "Terminal 5 Short Stay Car Park",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "location": "Terminal 2",
+      "pointId": "lhr",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "pointId": "hi-west",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "location": "Albert Memorial, Kensington Gardens, London",
+      "pointId": "d3-2",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "location": "Westminster Bridge, extremo oriental, London",
+      "pointId": "extra-d3-proposal-1",
+      "relation": "direct",
+      "note": "Puente Westminster; sin tarjeta propia en Panorámica",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "location": "Westminster Station, Parliament Street, London",
+      "pointId": "d3-14",
+      "relation": "nearby",
+      "note": "Westminster Station, no torre",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "location": "Canon Alley, St Paul's Cathedral, London",
+      "pointId": "opt-3-6",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "location": "St Paul's Cathedral, Canon Alley side, London",
+      "pointId": "opt-3-6",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "location": "Criterion Restaurant, 224 Piccadilly, London",
+      "pointId": "d3-10",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "location": "National Gallery, Sackler room, Trafalgar Square, London",
+      "pointId": "d3-11",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "location": "Buckingham Palace, London",
+      "pointId": "d3-15",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "location": "11 Stanhope Mews South, London SW7",
+      "pointId": "d3-0",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "location": "Frente al 21 Cornwall Gardens, London SW7 4AW, United Kingdom",
+      "pointId": "d3-0",
+      "relation": "district",
+      "note": "21 Cornwall Gardens",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": false,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "location": "Royal Albert Hall, South Steps, Prince Consort Road, London, United Kingdom",
+      "pointId": "d3-1",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "location": "Hintze Hall",
+      "pointId": "d3-3",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "location": "Hintze Hall",
+      "pointId": "d3-3",
+      "relation": "direct",
+      "note": "Hintze Hall",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": false,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "location": "Hintze Hall, Charles Darwin statue",
+      "pointId": "d3-3",
+      "relation": "direct",
+      "note": "Hintze Hall",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": false,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "location": "Minerals Gallery",
+      "pointId": "d3-3",
+      "relation": "direct",
+      "note": "Minerals Gallery",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": false,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "location": "Hintze Hall",
+      "pointId": "d3-3",
+      "relation": "direct",
+      "note": "Hintze Hall",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": false,
+      "approval": "previously_approved"
+    },
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "day": 4,
+      "location": "New College Lane and Catte Street, Oxford",
+      "pointId": "d4-1",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "approved"
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "day": 4,
+      "location": "Clarendon precinct facing Catte Street, Oxford",
+      "pointId": "d4-1",
+      "relation": "nearby",
+      "note": "Clarendon precinct, frente a Catte Street",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "approved"
+    },
+    {
+      "id": "CIN-D04-V4-BS-03",
+      "day": 4,
+      "location": "Sheldonian Theatre, Broad Street, Oxford",
+      "pointId": "extra-d4-pdf-1",
+      "relation": "district",
+      "note": "Sheldonian Theatre",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "approved"
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "day": 4,
+      "location": "New College, Holywell Street, Oxford",
+      "pointId": "extra-d4-pdf-1",
+      "relation": "district",
+      "note": "New College",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "approved"
+    },
+    {
+      "id": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "location": "Broad Street, Oxford",
+      "pointId": "extra-d4-pdf-1",
+      "relation": "district",
+      "note": "Broad Street",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "approved"
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "location": "Bridge of Sighs, Oxford",
+      "pointId": "d4-1",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "approved"
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "location": "Windsor Castle, Windsor",
+      "pointId": "d4-5",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "approved_by_scope_authorization"
+    },
+    {
+      "id": "CIN-D03-V4-BB-01",
+      "day": 3,
+      "location": "Big Ben, Westminster, London SW1A 0AA",
+      "pointId": "d3-14",
+      "relation": "existing_explicit_link",
+      "note": "Relación del catálogo inicial; no certificación de cámara",
+      "valid": true,
+      "visibleInInitialCatalog": true,
+      "hasImage": true,
+      "approval": "pending"
+    },
+    {
+      "id": "CIN-D03-V4-BB-03",
+      "day": 3,
+      "location": "Parliament Street looking north toward Whitehall, London",
+      "pointId": "d3-14",
+      "relation": "nearby",
+      "note": "Parliament Street, no torre",
+      "valid": true,
+      "visibleInInitialCatalog": false,
+      "hasImage": true,
+      "approval": "pending"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "DISC-BAT-001",
+      "location": "Senate House tribunal",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-002",
+      "location": "Senate House baile",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-003",
+      "location": "Senate House rescate",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-004",
+      "location": "Lethaby Building",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-005",
+      "location": "St Paul's Cathedral",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-BAT-006",
+      "location": "Bank Junction",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-006.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-BAT-007",
+      "location": "Canary Wharf",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-007.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-BAT-008",
+      "location": "CityPoint",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-009",
+      "location": "Farmiloe Building",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-010",
+      "location": "Palace Theatre atribución errónea",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-011",
+      "location": "Garrick Theatre",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-012",
+      "location": "Somerset House",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-013",
+      "location": "Freemasons' Hall",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-013.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-BAT-014",
+      "location": "Two Temple Place residencia",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-015",
+      "location": "Kingsway Tram Tunnel",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-016",
+      "location": "Antigua fábrica Guinness",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-017",
+      "location": "University of Westminster",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-018",
+      "location": "Two Temple Place conferencia",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-019",
+      "location": "Central Hall Westminster",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-001",
+      "location": "Torre Eiffel",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-002",
+      "location": "Pont Alexandre III",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-003",
+      "location": "Somerset House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-004",
+      "location": "Somerset House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-005",
+      "location": "Bank Junction",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-006",
+      "location": "Rules Restaurant",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-007",
+      "location": "Hildebrand Safe House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-008",
+      "location": "Horse Guards Avenue",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-009",
+      "location": "Westminster Bridge",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-010",
+      "location": "Pont d'Iéna",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-011",
+      "location": "Cadogan Square",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-012",
+      "location": "Whitehall Place",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-013",
+      "location": "Trinity Square",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-014",
+      "location": "Admiralty Place",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-015",
+      "location": "The Langham",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-016",
+      "location": "Malaysia House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-017",
+      "location": "Old War Office",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-018",
+      "location": "Sotheby's",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-019",
+      "location": "College of Arms",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-020",
+      "location": "Pont des Invalides",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-021",
+      "location": "Barbican",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-022",
+      "location": "The Water Gardens",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-023",
+      "location": "St Saviour's Dock",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-024",
+      "location": "1 Stanley Gardens",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-025",
+      "location": "The Mall",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-026",
+      "location": "Avenue d'Eylau",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-027",
+      "location": "Magere Brug",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-028",
+      "location": "Reguliersgracht 36",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-007-029",
+      "location": "City Hall",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-030",
+      "location": "Buttersteep Forest",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-001",
+      "location": "Old Bailey",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-001.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-002",
+      "location": "Old Bailey",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-002.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-003",
+      "location": "British Museum Diana",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-003.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-004",
+      "location": "St Paul's tribunal",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-004.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-005",
+      "location": "Trafalgar Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-005.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-006",
+      "location": "Louvre",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-006.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-007",
+      "location": "Torre Eiffel",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-007.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-008",
+      "location": "Senate House",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-008.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-009",
+      "location": "Smithfield Street",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-009.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-010",
+      "location": "St Paul's George Clooney",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-010.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-011",
+      "location": "Sicilian Avenue",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-011.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-012",
+      "location": "Bloomsbury Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-012.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-013",
+      "location": "Torrington Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-013.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-014",
+      "location": "British Museum galería asiria",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-014.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-015",
+      "location": "Aldwych",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-016",
+      "location": "Piccadilly",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-017",
+      "location": "Stone Buildings",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-017.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-018",
+      "location": "Old Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-018.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-DC-019",
+      "location": "Estreno Empire",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-020",
+      "location": "Flight Club",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-021",
+      "location": "City Road",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-022",
+      "location": "Goodenough College",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-001",
+      "location": "Tower Bridge",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-002",
+      "location": "Tower Bridge Wharf",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-003",
+      "location": "St Bartholomew-the-Great",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-004",
+      "location": "Trafalgar Square",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-005",
+      "location": "King Charles Street",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-006",
+      "location": "Exeter College",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-007",
+      "location": "National Liberal Club",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-008",
+      "location": "CityPoint",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-009",
+      "location": "Ironmonger Lane",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-010",
+      "location": "Noël Coward Theatre",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-011",
+      "location": "Brydges Place",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-012",
+      "location": "Surrey Steps",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-013",
+      "location": "Somerset House",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-014",
+      "location": "Somerset House",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-015",
+      "location": "Piccadilly Circus",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-016",
+      "location": "Senate House",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-017",
+      "location": "Trinity House",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-018",
+      "location": "Great Scotland Yard",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-019",
+      "location": "Australia House",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-020",
+      "location": "Café de Paris",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-021",
+      "location": "Notre-Dame",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-022",
+      "location": "Avenue de l'Opéra",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-023",
+      "location": "Le Relais Odéon",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-024",
+      "location": "Avenue Kléber",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-025",
+      "location": "Design Museum",
+      "path": null,
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-NH-001",
+      "location": "280 Westbourne Park Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-002",
+      "location": "142 Portobello Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-003",
+      "location": "13 Blenheim Crescent",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-004",
+      "location": "Portobello Road Market",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-005",
+      "location": "Coronet Cinema",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-006",
+      "location": "The Ritz",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-007",
+      "location": "Empire Cinema",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-008",
+      "location": "The Savoy",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-009",
+      "location": "Westbourne Park / Portobello Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-010",
+      "location": "201 Portobello Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-011",
+      "location": "91 Lansdowne Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-012",
+      "location": "Rosmead Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-013",
+      "location": "105 Golborne Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json",
+      "status": "individual_review_pending"
+    },
+    {
+      "id": "DISC-NH-014",
+      "location": "Portobello Road cuatro estaciones",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json",
+      "status": "individual_review_pending"
+    }
+  ]
+}
