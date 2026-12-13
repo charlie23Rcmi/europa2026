@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-13",
+  "scope": "New external audiovisual search, not historical validation",
+  "records": [
+    {
+      "id": "DISC-DC-008",
+      "newVideoLeads": [
+        {
+          "url": "https://clip.cafe/the-flash-2023/evidence-our-lab/",
+          "status": "indexed matching dialogue candidate; direct opening failed; scene and playback unverified"
+        },
+        {
+          "url": "https://clip.cafe/the-flash-2023/nice-ride-s11/",
+          "status": "indexed dialogue candidate; direct opening failed; scene and playback unverified"
+        }
+      ],
+      "rejectedImage": {
+        "url": "https://images.thedirect.com/media/photos/flash-iris-awkward-1.jpg",
+        "source": "https://thedirect.com/article/the-flash-movie-barry-crush-clip",
+        "status": "pixels inspected; close-up Iris, no identifiable Senate House architecture, different or unconfirmed sequence; not A"
+      }
+    },
+    {
+      "id": "DISC-DC-010",
+      "url": "https://www.youtube.com/watch?v=sq2UzSVOisw",
+      "status": "already documented; not new; playback untested",
+      "corroboration": "https://www.thewrap.com/the-flash-2023-movie-ending-explained/"
+    },
+    {
+      "id": "DISC-DC-004",
+      "status": "existing clip retained; no new validated asset"
+    }
+  ],
+  "counts": {
+    "dossiersReviewed": 3,
+    "newVideoLeads": 2,
+    "newUsableA": 0,
+    "newUsableB": 0,
+    "newVerifiedVideo": 0,
+    "regularizedAdded": 0
+  },
+  "next": "Continue other DC scenes; prioritize new usable assets and exact temporal anchors, do not repeat inaccessible leads."
+}
