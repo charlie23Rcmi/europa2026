@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "In Bruges scene-level research and Ocean's Twelve GPS; Germany and series screening",
+  "next": "Germany and series screening; strategic handoff",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -457,7 +457,7 @@
       "indexPath": "research/cinema/discovery/09-Christmas/INDEX.json"
     },
     "international": {
-      "count": 3,
+      "count": 6,
       "indexPath": "research/cinema/discovery/10-International-Hits/ADDITIONAL-INDEX.json"
     }
   },
@@ -532,6 +532,11 @@
     "additionalDossiers": 3,
     "publishedMinuteReferences": 3,
     "exactSecondReferences": 0,
+    "verifiedMedia": 0
+  },
+  "batch069": {
+    "additionalDossiers": 3,
+    "subtitleAnchors": 1,
     "verifiedMedia": 0
   }
 }

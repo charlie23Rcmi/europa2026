@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-INT-004",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Markt / Belfry",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-004.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-INT-005",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Jan van Eyckplein",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-005.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-INT-006",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Minnewaterbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-006.json",
+      "disposition": "in_documentation"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 3,
+    "subtitleAnchors": 1,
+    "verifiedMedia": 0
+  },
+  "sources": [
+    "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
+    "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
+    "https://subtitlecat.com/subs/641/In.Bruges.2008.1080p.BluRay.x264.AC3-ETRG.English.html"
+  ],
+  "limitations": [
+    "Subtitle anchor only; exact frame unverified. No GPS, distance or full dedup certification."
+  ]
+}

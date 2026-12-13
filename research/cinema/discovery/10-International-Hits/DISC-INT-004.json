@@ -1,0 +1,52 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-INT-004",
+  "production": "In Bruges",
+  "year": 2008,
+  "day": 5,
+  "pointId": "d5-3",
+  "sceneDescription": "Ray and Ken discuss climbing the tower",
+  "location": {
+    "address": "Markt / Belfry, Bruges, Belgium",
+    "coordinates": null,
+    "source": "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Markt%20%2F%20Belfry%2C%20Bruges"
+  },
+  "filmTimestamp": {
+    "value": "00:05:02",
+    "precision": "dialogue anchor approximate to second; subtitle start 00:05:02.542",
+    "edition": "1080p BluRay x264 AC3 ETRG",
+    "source": "https://subtitlecat.com/subs/641/In.Bruges.2008.1080p.BluRay.x264.AC3-ETRG.English.html",
+    "verification": "indexed subtitle cue and location description corroborated; exact frame and independent playback not verified"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://clip.cafe/in-bruges-2008/coming-up-whats-up-there/",
+    "status": "indexed clip page, not opened or played"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
+    "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
+    "https://subtitlecat.com/subs/641/In.Bruges.2008.1080p.BluRay.x264.AC3-ETRG.English.html"
+  ],
+  "strategicReview": {
+    "classification": "conditional high priority at itinerary landmark",
+    "note": "Public exterior only; exact pose and visit timing unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending full historical review"
+  },
+  "limitations": [
+    "No camera GPS, verified walking distance, new inspected image or playback."
+  ]
+}

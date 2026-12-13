@@ -27,6 +27,30 @@
       "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
       "disposition": "in_documentation",
       "publishedMinute": 32
+    },
+    {
+      "id": "DISC-INT-004",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Markt / Belfry",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-004.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-INT-005",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Jan van Eyckplein",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-005.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-INT-006",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Minnewaterbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-006.json",
+      "disposition": "in_documentation"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-INT-006",
+  "production": "In Bruges",
+  "year": 2008,
+  "day": 5,
+  "pointId": "extra-d5-pdf-1",
+  "sceneDescription": "Harry walks across bridge",
+  "location": {
+    "address": "Minnewaterbrug, Bruges, Belgium",
+    "coordinates": null,
+    "source": "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minnewaterbrug%2C%20Bruges"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
+    "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges"
+  ],
+  "strategicReview": {
+    "classification": "conditional exterior",
+    "note": "Public exterior only; exact pose and visit timing unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending full historical review"
+  },
+  "limitations": [
+    "No camera GPS, verified walking distance, new inspected image or playback."
+  ]
+}
