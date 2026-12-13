@@ -1,3 +1,8 @@
+## V0.7.68 — Laboratorio Panorámica Explorer (2026-12-12)
+- Publicación exclusivamente experimental. Producción V0.7.67 sin cambios funcionales.
+- Auditoría 04 (49058291510): aprobada en 390 y 1280 px; 10/10 jornadas, 162/162 registros, detalle individual, subpuntos sintéticos y aislamiento del almacenamiento real.
+- Las imágenes externas se simularon en QA; hoteles de ejemplo, decisiones temporales y enlaces generales a Cine/Photo Spots. Pendiente aprobación visual e integración real.
+
 # Europa 2026 — Historial de cambios
 
 ## V0.7.67 — Candidato de producción aprobado visualmente
