@@ -1,5 +1,12 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.67 — 2026-12-12 — Photo Spots en Laboratorio (QA)
+- Galería experimental estilo Instagram; catálogo por jornada, carga diferida de hasta 24 referencias iniciales, filtros, ampliación con instrucciones y GPS cuando consta en la fuente.
+- Inventario original intacto: 150 locaciones, 166 aprobadas, 72 preseleccionadas y 18 rechazadas en los expedientes; 7 duplicados exactos identificados. No se certifica disponibilidad de imágenes externas ni duplicados visuales con URL diferente.
+- Auditoría 49051579292 aprobada: fidelidad de expedientes, navegación móvil/escritorio, paginación, caché de jornada y aislamiento. Imágenes simuladas durante QA.
+- Decisiones temporales exportables, sin almacenamiento local ni Firebase. Producción V0.7.66a y sus módulos funcionales sin cambios. Publicación exclusiva del Laboratorio, pendiente revisión visual del usuario.
+
+
 ## V0.7.66a — 2026-12-12 — Menú hamburguesa de cuenta
 - Cabecera: se sustituye la franja de sincronización por un menú desplegable con indicador de estado, controles de sesión originales y opciones de publicación inicial conservadas.
 - Accesibilidad: área táctil 44px, aria-expanded, cierre exterior/Escape/navegación, foco al cerrar por Escape y panel adaptado a pantalla móvil.
