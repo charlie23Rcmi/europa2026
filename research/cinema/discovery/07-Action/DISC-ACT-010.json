@@ -1,0 +1,51 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ACT-010",
+  "production": "Fast & Furious 6",
+  "year": 2013,
+  "day": 3,
+  "pointId": "d3-14",
+  "sceneDescription": "Bridge establishing sequence",
+  "location": {
+    "address": "Lambeth Palace Road, London, UK",
+    "coordinates": [
+      51.49477,
+      -0.121
+    ],
+    "precision": "community source scene pin; not camera",
+    "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+    "mapsUrl": "https://www.google.com/maps?q=51.49477,-0.121"
+  },
+  "filmTimestamp": {
+    "value": "00:04:30",
+    "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+    "verification": "Published community source page read directly; no independent playback or edition check"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "origin": "Big Ben",
+    "originCoordinates": [
+      51.501,
+      -0.124
+    ],
+    "straightLineMeters": 723,
+    "walkingMeters": null,
+    "method": "haversine; not a confirmed stop"
+  },
+  "sourceUrls": [
+    "https://movieloci.com/11257-Fast-amp-Furious-6"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending historical check"
+  },
+  "limitations": [
+    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent."
+  ]
+}

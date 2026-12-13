@@ -76,6 +76,42 @@
       "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-009.json",
       "disposition": "in_documentation",
       "classification": "reserve_no_detour"
+    },
+    {
+      "id": "DISC-ACT-010",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "Lambeth Palace Road",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-010.json",
+      "disposition": "in_documentation",
+      "meters": 723
+    },
+    {
+      "id": "DISC-ACT-011",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "Grant's Quay Wharf",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-011.json",
+      "disposition": "in_documentation",
+      "meters": 562
+    },
+    {
+      "id": "DISC-ACT-012",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "King Charles Street",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-012.json",
+      "disposition": "in_documentation",
+      "meters": 102
+    },
+    {
+      "id": "DISC-ACT-013",
+      "production": "Kingsman: The Secret Service",
+      "day": 3,
+      "locationLabel": "Savile Row",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
+      "disposition": "in_documentation",
+      "meters": null
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ACT-011",
+  "production": "Fast & Furious 6",
+  "year": 2013,
+  "day": 3,
+  "pointId": "opt-3-4",
+  "sceneDescription": "Tej buys cars; Hobbs present",
+  "location": {
+    "address": "Grant's Quay Wharf, London, UK",
+    "coordinates": [
+      51.50853,
+      -0.08407
+    ],
+    "precision": "community source scene pin; not camera",
+    "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+    "mapsUrl": "https://www.google.com/maps?q=51.50853,-0.08407"
+  },
+  "filmTimestamp": {
+    "value": "00:36:46",
+    "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+    "verification": "Published community source page read directly; no independent playback or edition check"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "origin": "Tower of London",
+    "originCoordinates": [
+      51.508,
+      -0.076
+    ],
+    "straightLineMeters": 562,
+    "walkingMeters": null,
+    "method": "haversine; not a confirmed stop"
+  },
+  "sourceUrls": [
+    "https://movieloci.com/11257-Fast-amp-Furious-6"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending historical check"
+  },
+  "limitations": [
+    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent."
+  ]
+}

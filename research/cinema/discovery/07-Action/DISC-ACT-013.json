@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-ACT-013",
+  "production": "Kingsman: The Secret Service",
+  "year": 2014,
+  "day": 3,
+  "pointId": "d3-9",
+  "sceneDescription": "Harry and Eggsy walking toward tailor shop",
+  "location": {
+    "address": "Savile Row, London, UK",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.sceen-it.com/sceen/1589/Kingsman-The-Secret-Service/Savile-Row",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Savile+Row+London"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "origin": "Mayfair",
+    "originCoordinates": [
+      51.51,
+      -0.148
+    ],
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": "haversine; not a confirmed stop"
+  },
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/1589/Kingsman-The-Secret-Service/Savile-Row",
+    "https://www.huntsmansavilerow.com/pages/kingsman"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending historical check"
+  },
+  "limitations": [
+    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent."
+  ]
+}
