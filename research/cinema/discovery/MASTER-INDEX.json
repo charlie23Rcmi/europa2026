@@ -10,12 +10,17 @@
       "production": "Batman Begins",
       "locationLabel": "Senate House tribunal",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-001.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Courtroom attribution conflict; interior access unknown."
+      }
     },
     {
       "id": "DISC-BAT-002",
@@ -23,12 +28,17 @@
       "production": "The Dark Knight Rises",
       "locationLabel": "Senate House baile",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-002.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Published 00:33:40; interior access and GPS unresolved."
+      }
     },
     {
       "id": "DISC-BAT-003",
@@ -36,12 +46,17 @@
       "production": "The Dark Knight Rises",
       "locationLabel": "Senate House rescate",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-003.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Distinct rescue sequence, interior access and time unknown."
+      }
     },
     {
       "id": "DISC-BAT-004",
@@ -49,12 +64,17 @@
       "production": "The Batman",
       "locationLabel": "Lethaby Building",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-004.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Interior police station; no matching accessible exterior."
+      }
     },
     {
       "id": "DISC-BAT-005",
@@ -119,12 +139,17 @@
       "production": "Batman Begins",
       "locationLabel": "CityPoint",
       "userApproval": "pending",
-      "autonomousPreselection": "historical_proposal",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-008.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Contextual B and related sequence lead, exact exterior time and distance missing."
+      }
     },
     {
       "id": "DISC-BAT-009",
@@ -132,12 +157,17 @@
       "production": "Batman Begins",
       "locationLabel": "Farmiloe Building",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-009.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Interior police station; no public access established."
+      }
     },
     {
       "id": "DISC-BAT-010",
@@ -158,12 +188,17 @@
       "production": "Batman Begins",
       "locationLabel": "Garrick Theatre",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-011.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Theatre interior, access and time not established."
+      }
     },
     {
       "id": "DISC-BAT-012",
@@ -171,12 +206,17 @@
       "production": "The Batman",
       "locationLabel": "Somerset House",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-012.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Production reported, exact scene unidentified."
+      }
     },
     {
       "id": "DISC-BAT-013",
@@ -203,12 +243,17 @@
       "production": "The Batman",
       "locationLabel": "Two Temple Place residencia",
       "userApproval": "pending",
-      "autonomousPreselection": "historical_proposal",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-014.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Two Temple Place exterior independently corroborated; approximate distance 679 m, opening video lead; exact time pending."
+      }
     },
     {
       "id": "DISC-BAT-015",
@@ -216,12 +261,17 @@
       "production": "The Batman",
       "locationLabel": "Kingsway Tram Tunnel",
       "userApproval": "pending",
-      "autonomousPreselection": "historical_proposal",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-015.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Restricted tunnel, no entry; external framing unresolved."
+      }
     },
     {
       "id": "DISC-BAT-016",
@@ -229,12 +279,17 @@
       "production": "Batman Begins",
       "locationLabel": "Antigua fábrica Guinness",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
-      "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-016.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Industrial exterior source confirms production, exact frame and current site unresolved."
+      }
     },
     {
       "id": "DISC-BAT-017",
@@ -242,12 +297,17 @@
       "production": "The Dark Knight",
       "locationLabel": "University of Westminster",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
-      "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "309 Regent Street Gotham News reference; interior and time unresolved."
+      }
     },
     {
       "id": "DISC-BAT-018",
@@ -255,12 +315,17 @@
       "production": "The Batman",
       "locationLabel": "Two Temple Place conferencia",
       "userApproval": "pending",
-      "autonomousPreselection": "historical_proposal",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-018.json"
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-018.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Two Temple Place press conference corroborated; A and comparison previously documented; exact time pending."
+      }
     },
     {
       "id": "DISC-BAT-019",

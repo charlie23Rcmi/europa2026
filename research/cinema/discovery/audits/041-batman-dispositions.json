@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-BAT-001",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-001.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Courtroom attribution conflict; interior access unknown."
+    },
+    {
+      "id": "DISC-BAT-002",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-002.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Published 00:33:40; interior access and GPS unresolved."
+    },
+    {
+      "id": "DISC-BAT-003",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-003.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Distinct rescue sequence, interior access and time unknown."
+    },
+    {
+      "id": "DISC-BAT-004",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-004.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Interior police station; no matching accessible exterior."
+    },
+    {
+      "id": "DISC-BAT-008",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-008.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Contextual B and related sequence lead, exact exterior time and distance missing."
+    },
+    {
+      "id": "DISC-BAT-009",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-009.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Interior police station; no public access established."
+    },
+    {
+      "id": "DISC-BAT-011",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Theatre interior, access and time not established."
+    },
+    {
+      "id": "DISC-BAT-012",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-012.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Production reported, exact scene unidentified."
+    },
+    {
+      "id": "DISC-BAT-014",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-014.json",
+      "disposition": "research_complete_candidate",
+      "note": "Two Temple Place exterior independently corroborated; approximate distance 679 m, opening video lead; exact time pending."
+    },
+    {
+      "id": "DISC-BAT-015",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-015.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Restricted tunnel, no entry; external framing unresolved."
+    },
+    {
+      "id": "DISC-BAT-016",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-016.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Industrial exterior source confirms production, exact frame and current site unresolved."
+    },
+    {
+      "id": "DISC-BAT-017",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-017.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "309 Regent Street Gotham News reference; interior and time unresolved."
+    },
+    {
+      "id": "DISC-BAT-018",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-018.json",
+      "disposition": "research_complete_candidate",
+      "note": "Two Temple Place press conference corroborated; A and comparison previously documented; exact time pending."
+    }
+  ],
+  "counts": {
+    "regularizedAdded": 13,
+    "candidates": 2,
+    "reserves": 11,
+    "newDossiers": 2,
+    "auditPath": "research/cinema/discovery/audits/041-batman-dispositions.json"
+  },
+  "sourcesNew": [
+    "https://www.whereitwas.com/locations/university-of-westminster-city-of-westminster",
+    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/",
+    "https://twotempleplace.org/venue-hire/filming-and-photography/",
+    "https://mapsofmovies.com/f/the-batman/"
+  ],
+  "limitations": [
+    "No exact new time or visual obtained this lot. Candidates conditional; not ready for publication. No exhaustive historical deduplication. Retired BAT-010 unchanged and excluded from regularized count."
+  ]
+}

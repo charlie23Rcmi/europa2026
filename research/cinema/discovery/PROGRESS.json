@@ -3,7 +3,7 @@
   "baseline": 110,
   "indexed": 110,
   "explicitCandidateApprovals": 36,
-  "regularized": 55,
+  "regularized": 68,
   "completeV42": 0,
   "independentAudits": 0,
   "checkpoints": [
@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Batman remaining records, GPS and duplicate checks",
+  "next": "Marvel pending baseline records; targeted new evidence; Batman candidates require exact time and deduplication",
   "portalChanged": true,
-  "individualDrafts": 66,
+  "individualDrafts": 68,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -318,5 +318,12 @@
     "newVideoLead": 1,
     "newExactTimes": 0,
     "regularizedAdded": 0
+  },
+  "batch041": {
+    "regularizedAdded": 13,
+    "candidates": 2,
+    "reserves": 11,
+    "newDossiers": 2,
+    "auditPath": "research/cinema/discovery/audits/041-batman-dispositions.json"
   }
 }

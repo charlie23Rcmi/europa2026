@@ -1,0 +1,41 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-017",
+  "production": "The Dark Knight",
+  "year": 2008,
+  "day": 3,
+  "pointId": "d3-9",
+  "sceneDescription": "Gotham News scene; exact room and time unknown",
+  "location": {
+    "address": "University of Westminster, 309 Regent Street, London",
+    "coordinates": null,
+    "source": "https://www.whereitwas.com/locations/university-of-westminster-city-of-westminster",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=University%20of%20Westminster%2C%20309%20Regent%20Street%2C%20London"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.whereitwas.com/locations/university-of-westminster-city-of-westminster"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search result read; exact frame not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "reserve_unresolved_evidence",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "No confirmed GPS, time, visual match or public access. Do not add detour."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-016",
+  "production": "Batman Begins",
+  "year": 2005,
+  "day": 3,
+  "pointId": null,
+  "sceneDescription": "Industrial exterior; exact frame and surviving structure not established",
+  "location": {
+    "address": "Former Guinness factory, Park Royal, London",
+    "coordinates": null,
+    "source": "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Former%20Guinness%20factory%2C%20Park%20Royal%2C%20London"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search result read; exact frame not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "reserve_unresolved_evidence",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "No confirmed GPS, time, visual match or public access. Do not add detour."
+  ]
+}
