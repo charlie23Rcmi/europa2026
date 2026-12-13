@@ -1,0 +1,48 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-015",
+  "production": "GoldenEye",
+  "year": 1995,
+  "day": 3,
+  "pointId": "d3-9",
+  "sceneDescription": "Hotel exterior standing for St Petersburg",
+  "location": {
+    "address": "The Langham, Portland Place, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://licencetolocate.com/cities/london",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Langham%2C%20Portland%20Place%2C%20London"
+  },
+  "distance": {
+    "originCoordinates": null,
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://licencetolocate.com/cities/london"
+  ],
+  "relatedDiscoveryIds": [],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search excerpts inspected; direct image and playback not verified"
+  },
+  "access": {
+    "public": "exterior only; visit conditions unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+  ]
+}

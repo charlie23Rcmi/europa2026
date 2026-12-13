@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    [
+      "011",
+      "Skyfall",
+      2012,
+      "82 Cadogan Square, London",
+      "Residence of M",
+      "d3-8",
+      "https://www.reelstreets.com/films/skyfall/",
+      null,
+      null
+    ],
+    [
+      "014",
+      "Spectre",
+      2015,
+      "Admiralty Place, London",
+      "Madeleine looks back before kidnapping; related to safe house sequence",
+      "d3-11",
+      "https://www.extstreet.com/BondWalk.html",
+      "02:00:55",
+      null
+    ],
+    [
+      "015",
+      "GoldenEye",
+      1995,
+      "The Langham, Portland Place, London",
+      "Hotel exterior standing for St Petersburg",
+      "d3-9",
+      "https://licencetolocate.com/cities/london",
+      null,
+      null
+    ],
+    [
+      "017",
+      "A View to a Kill",
+      1985,
+      "Old War Office, Whitehall, London",
+      "MI6 exterior",
+      "d3-12",
+      "https://www.jamesbondlocations.co.uk/location/old-war-office-building/",
+      null,
+      [
+        51.5051,
+        -0.1261
+      ]
+    ],
+    [
+      "021",
+      "Quantum of Solace",
+      2008,
+      "Barbican Estate, London",
+      "M and Tanner in MI6 courtyard",
+      "opt-3-6",
+      "https://www.thejamesbonddossier.com/films/quantum-of-solace/locations.htm",
+      null,
+      null
+    ],
+    [
+      "022",
+      "Quantum of Solace",
+      2008,
+      "The Water Gardens, Burwood Place, London",
+      "Mitchell apartment exterior",
+      "d3-6",
+      "https://extranet.transworldconsortium.co.uk/sites/the-water-gardens-united-kingdom/",
+      null,
+      null
+    ]
+  ],
+  "counts": {
+    "newDossiers": 6,
+    "newPublishedTemporalLeads": 1,
+    "newGPSReferences": 1,
+    "newA": 0,
+    "newB": 0,
+    "newVideos": 0,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Search excerpts only; timestamp association must be checked on direct source page. No new verified media."
+  ]
+}

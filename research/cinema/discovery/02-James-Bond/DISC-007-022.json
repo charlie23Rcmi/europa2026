@@ -1,0 +1,48 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-022",
+  "production": "Quantum of Solace",
+  "year": 2008,
+  "day": 3,
+  "pointId": "d3-6",
+  "sceneDescription": "Mitchell apartment exterior",
+  "location": {
+    "address": "The Water Gardens, Burwood Place, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://extranet.transworldconsortium.co.uk/sites/the-water-gardens-united-kingdom/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Water%20Gardens%2C%20Burwood%20Place%2C%20London"
+  },
+  "distance": {
+    "originCoordinates": null,
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://extranet.transworldconsortium.co.uk/sites/the-water-gardens-united-kingdom/"
+  ],
+  "relatedDiscoveryIds": [],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search excerpts inspected; direct image and playback not verified"
+  },
+  "access": {
+    "public": "exterior only; visit conditions unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+  ]
+}

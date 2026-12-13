@@ -1,0 +1,48 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-021",
+  "production": "Quantum of Solace",
+  "year": 2008,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "M and Tanner in MI6 courtyard",
+  "location": {
+    "address": "Barbican Estate, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.thejamesbonddossier.com/films/quantum-of-solace/locations.htm",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barbican%20Estate%2C%20London"
+  },
+  "distance": {
+    "originCoordinates": null,
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.thejamesbonddossier.com/films/quantum-of-solace/locations.htm"
+  ],
+  "relatedDiscoveryIds": [],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search excerpts inspected; direct image and playback not verified"
+  },
+  "access": {
+    "public": "exterior only; visit conditions unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+  ]
+}

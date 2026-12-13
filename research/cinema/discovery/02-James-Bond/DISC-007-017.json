@@ -1,0 +1,54 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-017",
+  "production": "A View to a Kill",
+  "year": 1985,
+  "day": 3,
+  "pointId": "d3-12",
+  "sceneDescription": "MI6 exterior",
+  "location": {
+    "address": "Old War Office, Whitehall, London",
+    "coordinates": [
+      51.5051,
+      -0.1261
+    ],
+    "precision": "published building reference, not camera",
+    "source": "https://www.jamesbondlocations.co.uk/location/old-war-office-building/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20War%20Office%2C%20Whitehall%2C%20London"
+  },
+  "distance": {
+    "originCoordinates": [
+      51.503,
+      -0.127
+    ],
+    "straightLineMeters": 242,
+    "walkingMeters": null,
+    "method": "approximate haversine from Downing Street inventory reference"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.jamesbondlocations.co.uk/location/old-war-office-building/"
+  ],
+  "relatedDiscoveryIds": [],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search excerpts inspected; direct image and playback not verified"
+  },
+  "access": {
+    "public": "exterior only; visit conditions unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+  ]
+}

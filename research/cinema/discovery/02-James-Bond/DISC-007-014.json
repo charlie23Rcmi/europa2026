@@ -1,0 +1,55 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-014",
+  "production": "Spectre",
+  "year": 2015,
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneDescription": "Madeleine looks back before kidnapping; related to safe house sequence",
+  "location": {
+    "address": "Admiralty Place, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.extstreet.com/BondWalk.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Admiralty%20Place%2C%20London"
+  },
+  "distance": {
+    "originCoordinates": null,
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": null
+  },
+  "filmTimestamp": {
+    "value": "02:00:55",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "verification": "search result shows published timestamp; exact association with frame needs direct page check; not playback"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.extstreet.com/BondWalk.html",
+    "https://www.extstreet.com/Spectre.html"
+  ],
+  "relatedDiscoveryIds": [
+    "DISC-007-007"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web search excerpts inspected; direct image and playback not verified"
+  },
+  "access": {
+    "public": "exterior only; visit conditions unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+  ]
+}

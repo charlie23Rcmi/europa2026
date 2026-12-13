@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Ten unapproved Bond and six DC records; reconcile one retired Batman error; update continuity and strategic handoff",
+  "next": "Four remaining Bond drafts, six DC drafts, and documentary dispositions",
   "portalChanged": true,
-  "individualDrafts": 93,
+  "individualDrafts": 99,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -388,5 +388,14 @@
     "candidates": 1,
     "reserves": 9,
     "auditPath": "research/cinema/discovery/audits/051-marvel-final-dispositions.json"
+  },
+  "batch052": {
+    "newDossiers": 6,
+    "newPublishedTemporalLeads": 1,
+    "newGPSReferences": 1,
+    "newA": 0,
+    "newB": 0,
+    "newVideos": 0,
+    "regularizedAdded": 0
   }
 }
