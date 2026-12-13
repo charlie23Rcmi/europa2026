@@ -153,7 +153,7 @@ try{
    for(let d=2;d<=11;d++){
     await page.locator('.explorer-day[data-day="'+d+'"]').click();await page.locator('.explorer-line[data-day="'+d+'"]').waitFor();
     const ids=await page.locator('.explorer-line [data-source-id],.explorer-line [data-arrival-id]').evaluateAll(ns=>ns.flatMap(n=>[n.dataset.sourceId,n.dataset.arrivalId].filter(Boolean)));
-    const counts={};const expected=source[d].map(([t,name])=>{const slug=name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');counts[slug]=(counts[slug]||0)+1;return 'd'+d+'-'+slug+'-'+counts[slug]});
+    const counts={};const expected=source[d].map(([t,name])=>{const slug=name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');counts[slug]=(counts[slug]||0)+1;return 'd'+d+'-'+slug+'-'+counts[slug]});
     assert.deepEqual([...new Set(ids)].sort(),expected.sort());assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
    await page.locator('.explorer-day[data-day="3"]').click();await page.locator('.explorer-line[data-day="3"]').waitFor();
