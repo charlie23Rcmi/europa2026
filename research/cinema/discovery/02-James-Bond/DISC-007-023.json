@@ -1,0 +1,51 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-023",
+  "production": "The World Is Not Enough",
+  "year": 1999,
+  "day": 3,
+  "pointId": "opt-3-5",
+  "sceneDescription": "Boats enter dock",
+  "location": {
+    "address": "St Saviour's Dock, London, UK",
+    "coordinates": null,
+    "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+    "precision": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Saviour's%20Dock%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": {
+    "value": "00:09:10",
+    "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+    "verification": "direct source page read; not independent playback"
+  },
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/52145762724481433482460461675042079304583.jpg",
+    "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+    "status": "direct pixels inspected; contextual exterior without clear actor portrait"
+  },
+  "realPhotos": [],
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "strategicReview": {
+    "classification": "conditional exterior",
+    "note": "No confirmed walking route or visit access"
+  },
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+    "https://www.sceen-it.com/sceen/1443/The-World-Is-Not-Enough/St-Saviors-Dock"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
+  ]
+}

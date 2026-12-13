@@ -1,0 +1,43 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-029",
+  "production": "Spectre",
+  "year": 2015,
+  "day": 3,
+  "pointId": "opt-3-5",
+  "sceneDescription": "Interior spiral staircase; CGI exterior elsewhere",
+  "location": {
+    "address": "Former City Hall, London, UK",
+    "coordinates": null,
+    "source": "https://www.thejamesbonddossier.com/films/spectre/locations/london.htm",
+    "precision": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Former%20City%20Hall%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "strategicReview": {
+    "classification": "reserve",
+    "note": "No confirmed walking route or visit access"
+  },
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.thejamesbonddossier.com/films/spectre/locations/london.htm",
+    "https://moviemaps.org/movies/18v"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-030",
+  "production": "No Time to Die",
+  "year": 2021,
+  "day": 4,
+  "pointId": null,
+  "sceneDescription": "Woodland sequence; exact frame unresolved",
+  "location": {
+    "address": "Buttersteep Forest, Windsor Great Park, UK",
+    "coordinates": null,
+    "source": "https://extranet.transworldconsortium.co.uk/sites/windsor-great-park-united-kingdom/",
+    "precision": null,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Buttersteep%20Forest%2C%20Windsor%20Great%20Park%2C%20UK"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "strategicReview": {
+    "classification": "reserve",
+    "note": "No confirmed walking route or visit access"
+  },
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://extranet.transworldconsortium.co.uk/sites/windsor-great-park-united-kingdom/",
+    "https://cinetrotter.com/en/movies/no-time-to-die-2021-qydcf325ijghatclrbua"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
+  ]
+}

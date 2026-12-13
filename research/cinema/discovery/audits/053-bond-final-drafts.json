@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "023",
+      "production": "The World Is Not Enough",
+      "year": 1999,
+      "day": 3,
+      "address": "St Saviour's Dock, London, UK",
+      "scene": "Boats enter dock",
+      "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+      "time": "00:09:10",
+      "A": "https://www.extstreet.com/stills/52145762724481433482460461675042079304583.jpg",
+      "extra": "https://www.sceen-it.com/sceen/1443/The-World-Is-Not-Enough/St-Saviors-Dock",
+      "point": "opt-3-5"
+    },
+    {
+      "id": "024",
+      "production": "Spectre",
+      "year": 2015,
+      "day": 3,
+      "address": "1 Stanley Gardens, Notting Hill, London, UK",
+      "scene": "Bond's apartment exterior; interior at Pinewood",
+      "source": "https://extstreet.com/Spectre.html",
+      "time": "00:19:25",
+      "A": "https://extstreet.com/stills/2203460084213828946.jpg",
+      "B": "https://bondlocations.com/wp-content/uploads/2023/02/spectre-4207.jpg",
+      "extra": "https://bondlocations.com/2023/03/03/spectre-james-bonds-apartment-in-london/",
+      "coords": [
+        51.5123,
+        -0.2043
+      ],
+      "geo": "https://www.scenefound.com/locations/places/178",
+      "point": null
+    },
+    {
+      "id": "029",
+      "production": "Spectre",
+      "year": 2015,
+      "day": 3,
+      "address": "Former City Hall, London, UK",
+      "scene": "Interior spiral staircase; CGI exterior elsewhere",
+      "source": "https://www.thejamesbonddossier.com/films/spectre/locations/london.htm",
+      "extra": "https://moviemaps.org/movies/18v",
+      "point": "opt-3-5"
+    },
+    {
+      "id": "030",
+      "production": "No Time to Die",
+      "year": 2021,
+      "day": 4,
+      "address": "Buttersteep Forest, Windsor Great Park, UK",
+      "scene": "Woodland sequence; exact frame unresolved",
+      "source": "https://extranet.transworldconsortium.co.uk/sites/windsor-great-park-united-kingdom/",
+      "extra": "https://cinetrotter.com/en/movies/no-time-to-die-2021-qydcf325ijghatclrbua",
+      "point": null
+    }
+  ],
+  "counts": {
+    "newDossiers": 4,
+    "newPublishedTimes": 2,
+    "newAContext": 2,
+    "newB": 1,
+    "newGPSReferences": 1,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "No new verified video; no walking distance or deduplication closure."
+  ]
+}

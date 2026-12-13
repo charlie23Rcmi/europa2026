@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Four remaining Bond drafts, six DC drafts, and documentary dispositions",
+  "next": "Six DC remaining; consolidate ten Bond dossiers",
   "portalChanged": true,
-  "individualDrafts": 99,
+  "individualDrafts": 103,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -396,6 +396,14 @@
     "newA": 0,
     "newB": 0,
     "newVideos": 0,
+    "regularizedAdded": 0
+  },
+  "batch053": {
+    "newDossiers": 4,
+    "newPublishedTimes": 2,
+    "newAContext": 2,
+    "newB": 1,
+    "newGPSReferences": 1,
     "regularizedAdded": 0
   }
 }

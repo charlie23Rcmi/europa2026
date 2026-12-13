@@ -1,0 +1,63 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-007-024",
+  "production": "Spectre",
+  "year": 2015,
+  "day": 3,
+  "pointId": null,
+  "sceneDescription": "Bond's apartment exterior; interior at Pinewood",
+  "location": {
+    "address": "1 Stanley Gardens, Notting Hill, London, UK",
+    "coordinates": [
+      51.5123,
+      -0.2043
+    ],
+    "source": "https://www.scenefound.com/locations/places/178",
+    "precision": "published building pin not camera",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=1%20Stanley%20Gardens%2C%20Notting%20Hill%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": {
+    "value": "00:19:25",
+    "source": "https://extstreet.com/Spectre.html",
+    "verification": "direct source page read; not independent playback"
+  },
+  "primaryFilmStill": {
+    "url": "https://extstreet.com/stills/2203460084213828946.jpg",
+    "source": "https://extstreet.com/Spectre.html",
+    "status": "direct pixels inspected; contextual exterior without clear actor portrait"
+  },
+  "realPhotos": [
+    {
+      "url": "https://bondlocations.com/wp-content/uploads/2023/02/spectre-4207.jpg",
+      "source": "https://bondlocations.com/2023/03/03/spectre-james-bonds-apartment-in-london/",
+      "credit": "Piotr Zając",
+      "match": "same building; different angle/daylight",
+      "verified": "pixels inspected"
+    }
+  ],
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "strategicReview": {
+    "classification": "conditional Notting Hill outing",
+    "note": "No confirmed walking route or visit access"
+  },
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://extstreet.com/Spectre.html",
+    "https://bondlocations.com/2023/03/03/spectre-james-bonds-apartment-in-london/",
+    "https://www.scenefound.com/locations/places/178"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
+  ]
+}
