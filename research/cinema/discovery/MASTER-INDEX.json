@@ -11,11 +11,11 @@
       "locationLabel": "Senate House tribunal",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-001.json"
     },
     {
       "id": "DISC-BAT-002",
@@ -24,11 +24,11 @@
       "locationLabel": "Senate House baile",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-002.json"
     },
     {
       "id": "DISC-BAT-003",
@@ -37,11 +37,11 @@
       "locationLabel": "Senate House rescate",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-003.json"
     },
     {
       "id": "DISC-BAT-004",
@@ -120,11 +120,11 @@
       "locationLabel": "CityPoint",
       "userApproval": "pending",
       "autonomousPreselection": "historical_proposal",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-008.json"
     },
     {
       "id": "DISC-BAT-009",
@@ -133,11 +133,11 @@
       "locationLabel": "Farmiloe Building",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-009.json"
     },
     {
       "id": "DISC-BAT-010",
@@ -159,11 +159,11 @@
       "locationLabel": "Garrick Theatre",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-011.json"
     },
     {
       "id": "DISC-BAT-012",

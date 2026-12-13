@@ -1,0 +1,57 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-003",
+  "production": "The Dark Knight Rises",
+  "year": 2012,
+  "day": 3,
+  "pointId": "opt-3-0",
+  "sceneDescription": "Rescate de Bruce y Lucius; distinta secuencia del baile.",
+  "location": {
+    "address": "Senate House, Crush Hall",
+    "coordinates": null,
+    "source": "https://moviemaps.org/locations/5q",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senate%20House%2C%20Crush%20Hall%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "galleryLeads": [
+    {
+      "url": "https://moviemaps.org/images/3ne",
+      "status": "gallery page accessible; image pixels not verified"
+    }
+  ],
+  "distance": {
+    "origin": "British Museum",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://moviemaps.org/locations/5q",
+    "https://moviemaps.org/images/3ne",
+    "https://www.london.ac.uk/about/services/conference-event-hire/filming-senate-house"
+  ],
+  "access": {
+    "public": "interior; public access not established"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
+  ]
+}

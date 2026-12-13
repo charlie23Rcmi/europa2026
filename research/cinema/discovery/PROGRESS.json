@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Batman remaining baseline records; reopen DC reserves only on new useful evidence",
+  "next": "Batman remaining records, GPS and duplicate checks",
   "portalChanged": true,
-  "individualDrafts": 55,
+  "individualDrafts": 61,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -302,5 +302,13 @@
     "candidates": 5,
     "reserves": 11,
     "auditPath": "research/cinema/discovery/audits/037-dc-dispositions.json"
+  },
+  "batch038": {
+    "newDossiers": 6,
+    "newB": 1,
+    "newGalleryPages": 3,
+    "newPublishedTime": 1,
+    "newVideoPage": 1,
+    "regularizedAdded": 0
   }
 }

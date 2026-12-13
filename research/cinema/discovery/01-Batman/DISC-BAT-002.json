@@ -1,0 +1,66 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-002",
+  "production": "The Dark Knight Rises",
+  "year": 2012,
+  "day": 3,
+  "pointId": "opt-3-0",
+  "sceneDescription": "Bruce Wayne asiste a baile benéfico y conversa con Selina.",
+  "location": {
+    "address": "Senate House, Crush Hall",
+    "coordinates": null,
+    "source": "https://moviemaps.org/locations/5q",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senate%20House%2C%20Crush%20Hall%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "galleryLeads": [
+    {
+      "url": "https://moviemaps.org/images/3nc",
+      "status": "gallery page accessible; image pixels not verified"
+    }
+  ],
+  "distance": {
+    "origin": "British Museum",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": {
+    "value": "00:33:40",
+    "source": "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/",
+    "verification": "published clip start; independent playback not performed"
+  },
+  "videoEvidence": {
+    "url": "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/",
+    "duration": 109,
+    "status": "page and transcript accessible; playback untested"
+  },
+  "sourceUrls": [
+    "https://moviemaps.org/locations/5q",
+    "https://moviemaps.org/images/3nc",
+    "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/",
+    "https://www.london.ac.uk/about/services/conference-event-hire/filming-senate-house"
+  ],
+  "access": {
+    "public": "interior; public access not established"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
+  ]
+}

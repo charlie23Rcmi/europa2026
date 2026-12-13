@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-BAT-001",
+      "location": "Senate House, Malet Street",
+      "gallery": "https://moviemaps.org/images/2ma",
+      "time": null,
+      "video": null
+    },
+    {
+      "id": "DISC-BAT-002",
+      "location": "Senate House, Crush Hall",
+      "gallery": "https://moviemaps.org/images/3nc",
+      "time": "00:33:40",
+      "video": "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/"
+    },
+    {
+      "id": "DISC-BAT-003",
+      "location": "Senate House, Crush Hall",
+      "gallery": "https://moviemaps.org/images/3ne",
+      "time": null,
+      "video": null
+    },
+    {
+      "id": "DISC-BAT-008",
+      "location": "CityPoint, Ropemaker Street",
+      "gallery": null,
+      "time": null,
+      "video": null
+    },
+    {
+      "id": "DISC-BAT-009",
+      "location": "Farmiloe Building, 28–36 St John Street",
+      "gallery": null,
+      "time": null,
+      "video": null
+    },
+    {
+      "id": "DISC-BAT-011",
+      "location": "Garrick Theatre, Charing Cross Road",
+      "gallery": null,
+      "time": null,
+      "video": null
+    }
+  ],
+  "counts": {
+    "newDossiers": 6,
+    "newB": 1,
+    "newGalleryPages": 3,
+    "newPublishedTime": 1,
+    "newVideoPage": 1,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "No walking distance, independent playback or duplicate closure; interior access unknown; only CityPoint B visually inspected."
+  ]
+}

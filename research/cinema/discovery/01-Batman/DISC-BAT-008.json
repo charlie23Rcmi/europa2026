@@ -1,0 +1,57 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-008",
+  "production": "Batman Begins",
+  "year": 2005,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Bruce llega al restaurante; interior filmado en Canary Wharf.",
+  "location": {
+    "address": "CityPoint, Ropemaker Street",
+    "coordinates": null,
+    "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CityPoint%2C%20Ropemaker%20Street%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not retrieved"
+  },
+  "realPhotos": [
+    {
+      "url": "https://www.movie-locations.com/movies/0/28-Weeks-Later-CityPoint.jpg",
+      "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
+      "match": "CityPoint entrance; contextual B",
+      "verified": "direct image visually inspected 2026-12-13"
+    }
+  ],
+  "contextFilmStills": [],
+  "galleryLeads": [],
+  "distance": {
+    "origin": "St Paul's Cathedral",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/b/Batman-Begins.php"
+  ],
+  "access": {
+    "public": "exterior only; access not confirmed"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
+  ]
+}

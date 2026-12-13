@@ -1,0 +1,50 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-009",
+  "production": "Batman Begins",
+  "year": 2005,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Interior comisaría de Gotham; fachada no equivale a escena.",
+  "location": {
+    "address": "Farmiloe Building, 28–36 St John Street",
+    "coordinates": null,
+    "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Farmiloe%20Building%2C%2028%E2%80%9336%20St%20John%20Street%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "galleryLeads": [],
+  "distance": {
+    "origin": "St Paul's Cathedral",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/b/Batman-Begins.php"
+  ],
+  "access": {
+    "public": "interior; public access not established"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
+  ]
+}

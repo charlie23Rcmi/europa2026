@@ -64,3 +64,5 @@
 - 2026-12-13: lote 032, fotograma nuevo Trafalgar Square recuperado visualmente; dos candidatos video Old Bailey indexados, reproducción no comprobada. Sin regularizaciones.
 
 - 2026-12-13: lote 033, cuatro fotos B contextuales inspeccionadas y nueva página de clip navideño; reproducción no probada. Sin regularizaciones.
+
+- 2026-12-13: lote 037 recuperado: corte documental 55/110. Lote 038: seis expedientes Batman nuevos, una B inspeccionada, tres galerías accesibles y un tiempo publicado; sin nuevas regularizaciones.

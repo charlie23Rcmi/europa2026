@@ -1,0 +1,50 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-011",
+  "production": "Batman Begins",
+  "year": 2005,
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneDescription": "Interior de ópera, no escena de calle.",
+  "location": {
+    "address": "Garrick Theatre, Charing Cross Road",
+    "coordinates": null,
+    "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Garrick%20Theatre%2C%20Charing%20Cross%20Road%2C%20London",
+    "streetView": {
+      "url": null,
+      "verified": false
+    }
+  },
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not retrieved"
+  },
+  "realPhotos": [],
+  "contextFilmStills": [],
+  "galleryLeads": [],
+  "distance": {
+    "origin": "Trafalgar Square",
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://www.movie-locations.com/movies/b/Batman-Begins.php"
+  ],
+  "access": {
+    "public": "interior; public access not established"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
+  ]
+}
