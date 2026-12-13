@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-13",
+  "methodology": "V3.0 / V4.2",
+  "scope": "First resumption review; no dispositions changed; duplicate verification remains open",
+  "records": [
+    {
+      "id": "DISC-007-001",
+      "result": "Exterior Eiffel Tower corroborated by official tower site and CineTrotter; restaurant timestamp is not exterior evidence",
+      "sources": [
+        "https://www.toureiffel.paris/en/news/history-and-culture/eiffel-tower-movie-diva",
+        "https://cinetrotter.com/en/movies/a-view-to-a-kill-1985-kb5ox2penmsecarepkla",
+        "https://www.extstreet.com/A_View_to_a_Kill.html"
+      ],
+      "temporalStatus": "pending exterior",
+      "day": 10,
+      "strategic": "optional; confirm actual access"
+    },
+    {
+      "id": "DISC-007-002",
+      "publishedAnchor": "00:20:58",
+      "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+      "day": 10,
+      "strategic": "optional; origin alternative; public pedestrian viewpoint"
+    },
+    {
+      "id": "DISC-007-003",
+      "publishedAnchor": "00:55:48",
+      "source": "https://extstreet.com/GoldenEye.html",
+      "day": 3,
+      "strategic": "potential free time; seasonal rink restricts courtyard"
+    },
+    {
+      "id": "DISC-007-004",
+      "publishedAnchor": "00:24:02",
+      "source": "https://www.extstreet.com/Tomorrow_Never_Dies.html",
+      "day": 3,
+      "strategic": "potential free time; Strand exterior fallback"
+    },
+    {
+      "id": "DISC-007-005",
+      "result": "Bank junction establishing shot corroborated by CineTrotter, London on Location and ReelStreets; not same scene as Somerset House",
+      "sources": [
+        "https://cinetrotter.com/en/movies/tomorrow-never-dies-1997-fmnarxitfgzozkht4gkq",
+        "https://londononlocation.co.uk/films/tomorrow-never-dies/",
+        "https://www.reelstreets.com/films/tomorrow-never-dies/"
+      ],
+      "day": 3,
+      "temporalStatus": "pending",
+      "strategic": "optional; GPS not yet verified for this record"
+    }
+  ],
+  "counts": {
+    "reviewed": 5,
+    "publishedTemporalAnchorsReconfirmed": 3,
+    "newLocationCorroborations": 2,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Published times are frame anchors, not independently verified start/end or edition.",
+    "No new image/video playback, walking routes or exhaustive duplicate audit.",
+    "Historical approvals unchanged."
+  ],
+  "next": "Complete GPS/time gaps and individual duplicate comparisons, then update master dispositions where justified."
+}
