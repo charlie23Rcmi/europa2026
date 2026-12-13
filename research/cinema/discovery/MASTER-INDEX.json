@@ -180,7 +180,12 @@
       "technicalCertification": "pending",
       "evidenceStatus": "unverified_chat_recovery",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": null,
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Historical geographic error retained as excluded record; no reinstatement or detour. Counted only for inventory reconciliation, not completed research."
+      }
     },
     {
       "id": "DISC-BAT-011",
@@ -582,12 +587,17 @@
       "production": "Skyfall",
       "locationLabel": "Cadogan Square",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-011.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Residence exterior reported; precise GPS/time absent."
+      }
     },
     {
       "id": "DISC-007-012",
@@ -641,12 +651,17 @@
       "production": "Spectre",
       "locationLabel": "Admiralty Place",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-014.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published temporal lead, exact association and GPS unresolved; related to safe house sequence, no separate detour."
+      }
     },
     {
       "id": "DISC-007-015",
@@ -654,12 +669,17 @@
       "production": "GoldenEye",
       "locationLabel": "The Langham",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-015.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Hotel exterior identified; GPS/time and scene frame pending."
+      }
     },
     {
       "id": "DISC-007-016",
@@ -690,12 +710,17 @@
       "production": "A View to a Kill",
       "locationLabel": "Old War Office",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-017.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "242 m approximate from Downing Street; timestamp and visual evidence absent."
+      }
     },
     {
       "id": "DISC-007-018",
@@ -772,12 +797,17 @@
       "production": "Quantum of Solace",
       "locationLabel": "Barbican",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-021.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-021.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Courtyard access and exact time/GPS unresolved."
+      }
     },
     {
       "id": "DISC-007-022",
@@ -785,12 +815,17 @@
       "production": "Quantum of Solace",
       "locationLabel": "The Water Gardens",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-022.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-022.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Residential location; exact frame, time and access unresolved."
+      }
     },
     {
       "id": "DISC-007-023",
@@ -798,12 +833,17 @@
       "production": "The World Is Not Enough",
       "locationLabel": "St Saviour's Dock",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-023.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-023.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published 00:09:10 and contextual A; exact dock position and practical distance pending."
+      }
     },
     {
       "id": "DISC-007-024",
@@ -811,12 +851,17 @@
       "production": "Spectre",
       "locationLabel": "1 Stanley Gardens",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-024.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-024.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published 00:19:25, building reference GPS and A/B documented; candidate conditional on Notting Hill hotel outing; distance, dedup and exact framing pending."
+      }
     },
     {
       "id": "DISC-007-025",
@@ -916,12 +961,17 @@
       "production": "Spectre",
       "locationLabel": "City Hall",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-029.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-029.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Interior spiral staircase; public access not established."
+      }
     },
     {
       "id": "DISC-007-030",
@@ -929,12 +979,17 @@
       "production": "No Time to Die",
       "locationLabel": "Buttersteep Forest",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-030.json"
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-030.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Forest outside urban Windsor route; exact scene and access unresolved; no detour."
+      }
     },
     {
       "id": "DISC-DC-001",
@@ -1194,12 +1249,17 @@
       "production": "Superman IV",
       "locationLabel": "Aldwych",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-015.json"
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published 00:13:42 and contextual A; station interior, access not established."
+      }
     },
     {
       "id": "DISC-DC-016",
@@ -1207,12 +1267,17 @@
       "production": "Aquaman and the Lost Kingdom",
       "locationLabel": "Piccadilly",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-016.json"
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-016.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Production confirmed, final scene unidentified."
+      }
     },
     {
       "id": "DISC-DC-017",
@@ -1256,12 +1321,17 @@
       "production": "Superman",
       "locationLabel": "Estreno Empire",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "homage",
+      "disposition": "closed_homage_not_filming",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "closed_homage_not_filming",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-019.json"
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-019.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Historical premiere, not a movie scene; contextual exterior homage only."
+      }
     },
     {
       "id": "DISC-DC-020",
@@ -1269,12 +1339,17 @@
       "production": "The Flash",
       "locationLabel": "Flight Club",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-020.json"
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-020.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Interior bar scene identified; time, access and GPS pending."
+      }
     },
     {
       "id": "DISC-DC-021",
@@ -1282,12 +1357,17 @@
       "production": "The Flash",
       "locationLabel": "City Road",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-021.json"
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-021.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Street approach scene identified; time and GPS pending."
+      }
     },
     {
       "id": "DISC-DC-022",
@@ -1295,12 +1375,17 @@
       "production": "The Flash",
       "locationLabel": "Goodenough College",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-022.json"
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-022.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Interior court hearing; no public access confirmed."
+      }
     },
     {
       "id": "DISC-MV-001",

@@ -74,3 +74,5 @@
 - 2026-12-13: lote 048, quince disposiciones Marvel consolidadas (ocho candidatas condicionales y siete reservas); corte documental 83/110. Sin certificación ni cambios de portal.
 
 - 2026-12-13: lote 051, diez disposiciones Marvel restantes (una candidata condicional, nueve reservas); 93/110 regularizados documentalmente. Sin nuevas evidencias audiovisuales ni certificación.
+
+- 2026-12-13: lote 055: 16 disposiciones adicionales y una atribución errónea reconciliada. Inventario base 110/110 conciliado, 109 regularizados y 1 retirado. Investigación y certificación siguen abiertas.

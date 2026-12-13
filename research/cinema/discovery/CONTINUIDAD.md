@@ -46,3 +46,7 @@ Lote 023: 1cb75dfb74c9a4308444b711f5818b5561dbacc7.
 Fotos 01/02: 49850a11bfa273e992c31fe596ba41a8e5c864cd / 6530976394ddce91a13700b3226e2bc3d1e4bfd2.
 Fotos 03 + portal: 08a7efeabb42fd510eb052cb52de337afd42281f.
 Los detalles históricos adicionales permanecen en los archivos originales; este punto de continuidad no garantiza que todo el contenido de conversaciones pasadas esté transcrito literalmente.
+
+
+## Reanudación y corte del 13 de diciembre de 2026
+Lotes 025–055: inventario histórico conciliado 110/110 (109 disposiciones de investigación/homenaje y 1 error retirado). No equivale a escenas completas. Pendientes: índice estratégico por día, verificación independiente de tiempos, GPS, duplicidades y accesibilidad, prioridades adicionales fuera del inventario base. No publicar sin coordinador. Respetar aprobaciones históricas.

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-13",
+  "scope": "Baseline inventory reconciliation only; no external research in this batch",
+  "records": [
+    {
+      "id": "DISC-007-011",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-011.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Residence exterior reported; precise GPS/time absent."
+    },
+    {
+      "id": "DISC-007-014",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-014.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Published temporal lead, exact association and GPS unresolved; related to safe house sequence, no separate detour."
+    },
+    {
+      "id": "DISC-007-015",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-015.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Hotel exterior identified; GPS/time and scene frame pending."
+    },
+    {
+      "id": "DISC-007-017",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-017.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "242 m approximate from Downing Street; timestamp and visual evidence absent."
+    },
+    {
+      "id": "DISC-007-021",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-021.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Courtyard access and exact time/GPS unresolved."
+    },
+    {
+      "id": "DISC-007-022",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-022.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Residential location; exact frame, time and access unresolved."
+    },
+    {
+      "id": "DISC-007-023",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-023.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Published 00:09:10 and contextual A; exact dock position and practical distance pending."
+    },
+    {
+      "id": "DISC-007-024",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-024.json",
+      "disposition": "research_complete_candidate",
+      "note": "Published 00:19:25, building reference GPS and A/B documented; candidate conditional on Notting Hill hotel outing; distance, dedup and exact framing pending."
+    },
+    {
+      "id": "DISC-007-029",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-029.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Interior spiral staircase; public access not established."
+    },
+    {
+      "id": "DISC-007-030",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-030.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Forest outside urban Windsor route; exact scene and access unresolved; no detour."
+    },
+    {
+      "id": "DISC-DC-015",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-015.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Published 00:13:42 and contextual A; station interior, access not established."
+    },
+    {
+      "id": "DISC-DC-016",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-016.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Production confirmed, final scene unidentified."
+    },
+    {
+      "id": "DISC-DC-019",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-019.json",
+      "disposition": "closed_homage_not_filming",
+      "note": "Historical premiere, not a movie scene; contextual exterior homage only."
+    },
+    {
+      "id": "DISC-DC-020",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-020.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Interior bar scene identified; time, access and GPS pending."
+    },
+    {
+      "id": "DISC-DC-021",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-021.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Street approach scene identified; time and GPS pending."
+    },
+    {
+      "id": "DISC-DC-022",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-022.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Interior court hearing; no public access confirmed."
+    },
+    {
+      "id": "DISC-BAT-010",
+      "disposition": "retired_geographic_error",
+      "note": "Historical geographic error retained as excluded record; no reinstatement or detour. Counted only for inventory reconciliation, not completed research."
+    }
+  ],
+  "counts": {
+    "reserve_unresolved_evidence": 62,
+    "research_complete_candidate": 36,
+    "reserve_verified_research": 9,
+    "retired_geographic_error": 1,
+    "closed_homage_not_filming": 2
+  },
+  "baseline": 110,
+  "reconciled": 110,
+  "regularized": 109,
+  "retired": 1,
+  "limitations": [
+    "No full V4.2 certification, exhaustive duplicate audit, playback or new external evidence in this batch.",
+    "No final strategic day-level index yet; additional franchise priorities not covered by this baseline.",
+    "Prior source/visual claims require independent coordinator review. No production portal changes."
+  ]
+}
