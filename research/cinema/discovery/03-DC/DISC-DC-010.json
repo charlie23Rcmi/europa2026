@@ -13,12 +13,15 @@
   },
   "location": {
     "address": "Queen Anne statue, St Paul's Churchyard, London, UK",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://www.movie-locations.com/movies/f/Flash-2023.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Queen%20Anne%20statue%2C%20St%20Paul's%20Churchyard%2C%20London%2C%20UK",
+    "coordinates": [
+      51.513344,
+      -0.098818
+    ],
+    "precision": "churchyard reference, not statue",
+    "source": "https://www.latlong.net/location/the-flash-2023-locations-1789",
+    "mapsUrl": "https://www.google.com/maps?q=51.513344,-0.098818",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.513344,-0.098818",
       "verified": false
     }
   },
@@ -49,8 +52,9 @@
     ],
     "originSource": "research/inventory.json#opt-3-6",
     "originStatus": "alternativo",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 92,
+    "walkingMeters": null,
+    "method": "haversine from approximate inventory point to published reference"
   },
   "access": {
     "public": null,
@@ -77,7 +81,8 @@
     "https://www.movie-locations.com/movies/f/Flash-2023.php",
     "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/",
     "https://www.thewrap.com/the-flash-2023-movie-ending-explained/",
-    "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html"
+    "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html",
+    "https://www.latlong.net/location/the-flash-2023-locations-1789"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

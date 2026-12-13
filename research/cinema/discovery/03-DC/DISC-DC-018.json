@@ -22,12 +22,15 @@
   },
   "location": {
     "address": "11 Old Square, Lincoln's Inn, London WC2A 3UE, UK",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://moviemaps.org/locations/8ed",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=11%20Old%20Square%2C%20Lincoln's%20Inn%2C%20London%20WC2A%203UE%2C%20UK",
+    "coordinates": [
+      51.517003,
+      -0.113452
+    ],
+    "precision": "8–10 Old Square vicinity, not verified number 11",
+    "source": "https://globalfilmlocations.net/tag/old-square/",
+    "mapsUrl": "https://www.google.com/maps?q=51.517003,-0.113452",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.517003,-0.113452",
       "verified": false
     }
   },
@@ -49,8 +52,9 @@
     ],
     "originSource": "research/inventory.json#opt-3-0",
     "originStatus": "alternativo",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 963,
+    "walkingMeters": null,
+    "method": "haversine from approximate inventory point to published reference"
   },
   "access": {
     "public": null,
@@ -74,7 +78,8 @@
     "https://moviemaps.org/locations/8ed",
     "https://moviemaps.org/movies/22b",
     "https://findthatlocation.com/film-title/wonder-woman",
-    "https://clip.cafe/wonder-woman-2017/you-come-with-me-first-to-deliver-this-and-then-well-get-you-a-ticket-uh/"
+    "https://clip.cafe/wonder-woman-2017/you-come-with-me-first-to-deliver-this-and-then-well-get-you-a-ticket-uh/",
+    "https://globalfilmlocations.net/tag/old-square/"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

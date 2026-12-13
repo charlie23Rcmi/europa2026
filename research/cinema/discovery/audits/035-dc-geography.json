@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-DC-004",
+      "coords": [
+        51.513344,
+        -0.098818
+      ],
+      "source": "https://www.latlong.net/location/the-flash-2023-locations-1789",
+      "precision": "churchyard reference, not entrance",
+      "meters": 92
+    },
+    {
+      "id": "DISC-DC-010",
+      "coords": [
+        51.513344,
+        -0.098818
+      ],
+      "source": "https://www.latlong.net/location/the-flash-2023-locations-1789",
+      "precision": "churchyard reference, not statue",
+      "meters": 92
+    },
+    {
+      "id": "DISC-DC-005",
+      "coords": [
+        51.507923,
+        -0.128188
+      ],
+      "source": "https://www.latlong.net/location/wonder-woman-2017-locations-195",
+      "precision": "square reference, not camera",
+      "meters": 16
+    },
+    {
+      "id": "DISC-DC-012",
+      "coords": [
+        51.519379,
+        -0.122256
+      ],
+      "source": "https://www.latlong.net/location/wonder-woman-2017-locations-195",
+      "precision": "building reference",
+      "meters": 331
+    },
+    {
+      "id": "DISC-DC-017",
+      "coords": [
+        51.517347,
+        -0.113778
+      ],
+      "source": "https://ventureapp.world/film-locations/wonder-woman/stone-buildings/",
+      "precision": "published location reference; source not independently certified",
+      "meters": 933
+    },
+    {
+      "id": "DISC-DC-018",
+      "coords": [
+        51.517003,
+        -0.113452
+      ],
+      "source": "https://globalfilmlocations.net/tag/old-square/",
+      "precision": "8–10 Old Square vicinity, not verified number 11",
+      "meters": 963
+    }
+  ],
+  "counts": {
+    "newReferencePins": 6,
+    "distinctPins": 5,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Complementary geographic sources only, no blanket authorization; exact camera, walking routes, source visual test and access not certified."
+  ]
+}

@@ -18,12 +18,15 @@
   },
   "location": {
     "address": "Trafalgar Square, London, UK",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://moviemaps.org/movies/22b",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trafalgar%20Square%2C%20London%2C%20UK",
+    "coordinates": [
+      51.507923,
+      -0.128188
+    ],
+    "precision": "square reference, not camera",
+    "source": "https://www.latlong.net/location/wonder-woman-2017-locations-195",
+    "mapsUrl": "https://www.google.com/maps?q=51.507923,-0.128188",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.507923,-0.128188",
       "verified": false
     }
   },
@@ -46,8 +49,9 @@
     ],
     "originSource": "research/inventory.json#d3-11",
     "originStatus": "propuesto",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 16,
+    "walkingMeters": null,
+    "method": "haversine from approximate inventory point to published reference"
   },
   "access": {
     "public": null,
@@ -65,7 +69,8 @@
     "https://moviemaps.org/movies/22b",
     "https://findthatlocation.com/film-title/wonder-woman",
     "https://www.screenglobalproduction.com/news/2017/06/05/wonder-woman-filmed-the-uk-and-italys-amalfi-coast",
-    "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square"
+    "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square",
+    "https://www.latlong.net/location/wonder-woman-2017-locations-195"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
