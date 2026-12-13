@@ -40,7 +40,8 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "duplicateControl": {
-    "status": "pending full historical check; Piccadilly HP7.1 possible existing portal overlap"
+    "status": "pending",
+    "note": "Check Harry and Arthur Ministry entrance, Order of the Phoenix, Great Scotland Yard; unrelated Piccadilly note removed."
   },
   "limitations": [
     "No exact time, image or video verified. No confirmed stop or walking route."

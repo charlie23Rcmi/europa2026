@@ -33,15 +33,11 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "origin": "Bateaux Mouches París",
-    "originPointId": "opt-10-0",
-    "originCoordinates": [
-      48.864,
-      2.306
-    ],
-    "straightLineMeters": 1283,
+    "origin": "Trocadéro",
+    "originPointId": "extra-d10-proposal-2",
+    "straightLineMeters": null,
     "walkingMeters": null,
-    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
+    "method": "Linked inventory point has no coordinates; alternate Bateaux Mouches distance retained separately."
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
@@ -72,5 +68,16 @@
     "relatedPointId": "extra-d10-proposal-2",
     "classification": "conditional related landmark",
     "note": "Esplanade general viewpoint; not camera"
+  },
+  "alternateOriginDistance": {
+    "origin": "Bateaux Mouches París",
+    "originPointId": "opt-10-0",
+    "originCoordinates": [
+      48.864,
+      2.306
+    ],
+    "straightLineMeters": 1283,
+    "walkingMeters": null,
+    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
   }
 }
