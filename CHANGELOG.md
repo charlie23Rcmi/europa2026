@@ -4,7 +4,7 @@
 - Cabecera: se sustituye la franja de sincronización por un menú desplegable con indicador de estado, controles de sesión originales y opciones de publicación inicial conservadas.
 - Accesibilidad: área táctil 44px, aria-expanded, cierre exterior/Escape/navegación, foco al cerrar por Escape y panel adaptado a pantalla móvil.
 - Firebase: sin cambios en SDK, rutas, reglas, transacciones, autenticación, claves locales ni selección de hoteles. Funciones desde markSeen hasta final del archivo idénticas al candidato V0.7.66.
-- QA: prueba de apertura/cierre, visibilidad, límites de pantalla y navegación; autenticación real no se ejecuta en pruebas aisladas. Pendiente resultado antes de trasladar a main.
+- QA: run 49047350231: integridad aprobada; en móvil el título de portada quedó detrás del panel desplegable y Playwright no pudo pulsarlo. Se corrige la prueba para efectuar un clic real en una región no interactiva y visible fuera del panel; se exige retorno de foco al cerrar por Escape. Se limita la altura del panel y se habilita scroll interno. No se omite ni fuerza la interacción. Autenticación real no se ejecuta en pruebas aisladas; nueva auditoría pendiente.
 
 ## V0.7.66 — 2026-12-12 — Candidato de publicación autorizado
 - Inicio: opción 01 aprobada por Charlie; menú visual y cinco accesos fijos. Se conserva el Laboratorio como enlace separado.

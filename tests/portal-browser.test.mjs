@@ -86,8 +86,12 @@ try{
    assert.equal(await panel.getByRole('button',{name:'Iniciar sesión con Google'}).isVisible(),true);
    assert.equal(await panel.getByRole('status').isVisible(),true);
    const bounds=await panel.boundingBox();assert(bounds.x>=0&&bounds.x+bounds.width<=viewport.width+1);
-   await page.keyboard.press('Escape');assert.equal(await panel.isVisible(),false);assert.equal(await toggle.getAttribute('aria-expanded'),'false');
-   await toggle.click();await page.locator('.eu-home h1').click();assert.equal(await panel.isVisible(),false);
+   await page.keyboard.press('Escape');assert.equal(await panel.isVisible(),false);assert.equal(await toggle.getAttribute('aria-expanded'),'false');assert.equal(await toggle.evaluate(el=>el===document.activeElement),true);
+   await toggle.click();
+   // A real pointer outside the overlay, not an element covered by the overlay.
+   const outside=await page.evaluate(()=>{const p=document.querySelector('#hotel-cloud').getBoundingClientRect(),t=document.querySelector('#eu-account-toggle').getBoundingClientRect();const inside=(r,x,y)=>x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom;for(let y=innerHeight-100;y>0;y-=12)for(let x=8;x<innerWidth-8;x+=16){if(!inside(p,x,y)&&!inside(t,x,y)){const el=document.elementFromPoint(x,y);if(el?.closest('#app')&&!el.closest('a,button,summary,input,select,textarea,label'))return {x,y}}}return null});
+   assert(outside,'No exposed noninteractive area outside account panel');
+   await page.mouse.click(outside.x,outside.y);assert.equal(await panel.isVisible(),false);
    await toggle.click();await page.evaluate(()=>{location.hash='#itinerario'});await page.locator('#app a[href="#dia-01"]').waitFor();assert.equal(await panel.isVisible(),false);
    console.log('PASS account disclosure');
   });

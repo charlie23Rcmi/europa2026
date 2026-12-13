@@ -79,3 +79,6 @@ body > header.eu-account-header > small{margin-left:auto;text-align:right;font-s
 .eu-account-action:disabled{opacity:.6;cursor:not-allowed}
 .eu-account-toggle:focus-visible,.eu-account-action:focus-visible{outline:var(--eu-focus);outline-offset:2px}
 @media(max-width:360px){body > header.eu-account-header{padding:10px 3%;gap:5px}body > header.eu-account-header > a{font-size:.8rem}body > header.eu-account-header > small{font-size:.65rem}}
+
+/* Keep the account disclosure usable on short/mobile viewports. */
+.eu-account-panel{max-height:min(65dvh,480px);overflow-y:auto;overscroll-behavior:contain}
