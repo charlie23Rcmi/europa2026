@@ -49,8 +49,8 @@
   },
   "filmTimestamp": null,
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
+    "url": "https://www.youtube.com/watch?v=oIRrhW_Dyoo",
+    "status": "Side-by-side theatrical/Snyder comparison listing; direct open failed, no playback",
     "duration": null,
     "sceneOffset": null
   },

@@ -49,8 +49,8 @@
   },
   "filmTimestamp": null,
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
+    "url": "https://www.youtube.com/watch?v=9QJ2mqXdr5I",
+    "status": "Movieclips listing matches theatrical rescue sequence; direct open failed, no playback",
     "duration": null,
     "sceneOffset": null
   },

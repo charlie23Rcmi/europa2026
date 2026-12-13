@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-DC-005",
+      "image": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/32506.jpg/w/600/h/340/crop/true/nos/2782_wonder%20woman_trafalgar%20square_2.jpg",
+      "source": "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square",
+      "status": "pixels inspected; scene matches"
+    },
+    {
+      "id": "DISC-DC-001",
+      "video": "https://www.youtube.com/watch?v=9QJ2mqXdr5I",
+      "status": "indexed; opening failed"
+    },
+    {
+      "id": "DISC-DC-002",
+      "video": "https://www.youtube.com/watch?v=oIRrhW_Dyoo",
+      "status": "indexed; opening failed"
+    },
+    {
+      "id": "DISC-DC-003",
+      "status": "no new validated evidence"
+    },
+    {
+      "id": "DISC-DC-006",
+      "status": "Find That Location corroborates exterior but no new usable image or timestamp"
+    }
+  ],
+  "counts": {
+    "reviewed": 5,
+    "newA": 1,
+    "newVideoLeads": 2,
+    "newVerifiedVideo": 0,
+    "regularizedAdded": 0,
+    "auditPath": "research/cinema/discovery/audits/032-dc-new-media.json"
+  },
+  "limitations": [
+    "No playback, portal embedding, new timestamp or exact camera verification."
+  ]
+}

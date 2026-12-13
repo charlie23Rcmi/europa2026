@@ -28,9 +28,10 @@
     }
   },
   "primaryFilmStill": {
-    "url": null,
-    "source": "https://moviemaps.org/movies/22b",
-    "status": "gallery source identified; direct image not retrieved"
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/32506.jpg/w/600/h/340/crop/true/nos/2782_wonder%20woman_trafalgar%20square_2.jpg",
+    "source": "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square",
+    "status": "direct image pixels inspected 2026-12-13; identifiable Trafalgar Square, period crowd and team; exact camera and portal embedding not certified",
+    "credit": "Production rights holders per Sceen It; link only"
   },
   "realPhotos": [],
   "contextFilmStills": [],
@@ -63,7 +64,8 @@
   "sourceUrls": [
     "https://moviemaps.org/movies/22b",
     "https://findthatlocation.com/film-title/wonder-woman",
-    "https://www.screenglobalproduction.com/news/2017/06/05/wonder-woman-filmed-the-uk-and-italys-amalfi-coast"
+    "https://www.screenglobalproduction.com/news/2017/06/05/wonder-woman-filmed-the-uk-and-italys-amalfi-coast",
+    "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
