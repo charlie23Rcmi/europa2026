@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Oxford access and scene timestamps; London Harry Potter exterior candidates and historical dedup",
+  "next": "London Harry Potter exterior candidates and historical dedup; remaining franchise priorities",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -468,5 +468,11 @@
     "publishedTimes": 2,
     "referenceGPS": 1,
     "verifiedMedia": 0
+  },
+  "batch061": {
+    "updatedDossiers": 3,
+    "recoveredPublishedTime": 1,
+    "closedOnTripReported": 1,
+    "verifiedPlayback": 0
   }
 }

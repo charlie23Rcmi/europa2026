@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-HP-003",
+      "access": {
+        "classification": "reserve_closed_on_trip_date",
+        "visitDate": "2026-12-23",
+        "source": "https://www.new.ox.ac.uk/planned-closures",
+        "note": "Christmas closure Dec 23–Jan 4 reported in preceding research; not independently rechecked in recovery."
+      },
+      "time": {
+        "value": "00:51:09",
+        "source": "https://clip.cafe/harry-potter-the-goblet-of-fire-2005/is-that-a/",
+        "verification": "Published time reported in preceding interrupted research; not independently rechecked or played in this recovery."
+      }
+    },
+    {
+      "id": "DISC-HP-004",
+      "access": {
+        "classification": "conditional_ticket_and_time",
+        "visitDate": "2026-12-23",
+        "source": "https://visit.bodleian.ox.ac.uk/christmas",
+        "note": "Specific tour slot, photography rules and access not independently confirmed in this recovery."
+      },
+      "time": null
+    },
+    {
+      "id": "DISC-HP-005",
+      "access": {
+        "classification": "conditional_ticket_and_time",
+        "visitDate": "2026-12-23",
+        "source": "https://visit.bodleian.ox.ac.uk/christmas",
+        "note": "Specific tour slot, photography rules and access not independently confirmed in this recovery."
+      },
+      "time": null
+    }
+  ],
+  "counts": {
+    "updatedDossiers": 3,
+    "recoveredPublishedTime": 1,
+    "closedOnTripReported": 1,
+    "verifiedPlayback": 0
+  },
+  "limitations": [
+    "Recovered preceding interrupted report; no fresh external verification in recovery. No ticket availability or photo permission certified."
+  ]
+}

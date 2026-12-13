@@ -25,7 +25,7 @@
       "day": 4,
       "locationLabel": "New College cloisters, Oxford",
       "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-003.json",
-      "disposition": "in_documentation",
+      "disposition": "reserve_closed_on_trip_date",
       "userApproval": "pending"
     },
     {
