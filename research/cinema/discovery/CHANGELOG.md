@@ -70,3 +70,5 @@
 - 2026-12-13: lotes 039–041 Batman, dos nuevos expedientes finales y 13 disposiciones documentales (dos candidatas condicionales, once reservas); 68/110. Sin certificación independiente.
 
 - 2026-12-13: lote 042, cuatro expedientes Loki S02E02, cuatro referencias GPS y un clip oficial indexado; sin segundos exactos ni regularizaciones.
+
+- 2026-12-13: lote 048, quince disposiciones Marvel consolidadas (ocho candidatas condicionales y siete reservas); corte documental 83/110. Sin certificación ni cambios de portal.

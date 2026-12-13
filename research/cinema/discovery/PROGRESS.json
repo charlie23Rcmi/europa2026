@@ -3,7 +3,7 @@
   "baseline": 110,
   "indexed": 110,
   "explicitCandidateApprovals": 36,
-  "regularized": 68,
+  "regularized": 83,
   "completeV42": 0,
   "independentAudits": 0,
   "checkpoints": [
@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Marvel remaining geographic and scene-level duplicate review; consolidate candidates and reserves",
+  "next": "Remaining ten Marvel dossiers: targeted geographic, timing and historical duplicate checks; 16 other baseline pending; retired geographic error reconciliation",
   "portalChanged": true,
   "individualDrafts": 93,
   "batch002": {
@@ -268,8 +268,8 @@
     "auditPath": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json"
   },
   "checkpointStatus": {
-    "reached": 50,
-    "regularized": 55,
+    "reached": 75,
+    "regularized": 83,
     "baseline": 110,
     "date": "2026-12-13"
   },
@@ -370,5 +370,11 @@
     "newDistanceCalculations": 6,
     "regularizedAdded": 0,
     "auditPath": "research/cinema/discovery/audits/047-marvel-proximity.json"
+  },
+  "batch048": {
+    "regularizedAdded": 15,
+    "candidates": 8,
+    "reserves": 7,
+    "auditPath": "research/cinema/discovery/audits/048-marvel-checkpoint.json"
   }
 }

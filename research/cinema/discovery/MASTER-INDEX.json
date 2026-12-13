@@ -1321,12 +1321,17 @@
       "production": "Spider-Man: Far From Home",
       "locationLabel": "Tower Bridge Wharf",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-002.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Battle production includes studio and CGI; exact real exterior unresolved."
+      }
     },
     {
       "id": "DISC-MV-003",
@@ -1334,12 +1339,17 @@
       "production": "Avengers: Age of Ultron",
       "locationLabel": "St Bartholomew-the-Great",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-003.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Church interior; visit access and frame/time pending."
+      }
     },
     {
       "id": "DISC-MV-004",
@@ -1373,12 +1383,17 @@
       "production": "Doctor Strange",
       "locationLabel": "Exeter College",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-006.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-006.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "College chapel; access and specific time pending."
+      }
     },
     {
       "id": "DISC-MV-007",
@@ -1425,12 +1440,17 @@
       "production": "Loki S02E02",
       "locationLabel": "Noël Coward Theatre",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-010.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-010.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "341 m; premiere exterior; shared official clip listing, exact time absent."
+      }
     },
     {
       "id": "DISC-MV-011",
@@ -1438,12 +1458,17 @@
       "production": "Loki S02E02",
       "locationLabel": "Brydges Place",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-011.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "272 m; alley scene; shared chase interval, exact frame absent."
+      }
     },
     {
       "id": "DISC-MV-012",
@@ -1451,12 +1476,17 @@
       "production": "Loki S02E02",
       "locationLabel": "Surrey Steps",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-012.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "576 m; steps; shared chase interval, exact frame absent."
+      }
     },
     {
       "id": "DISC-MV-013",
@@ -1464,12 +1494,17 @@
       "production": "Loki S02E02",
       "locationLabel": "Somerset House",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-013.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "488 m; lower levels; access conditional."
+      }
     },
     {
       "id": "DISC-MV-014",
@@ -1516,12 +1551,17 @@
       "production": "Secret Invasion S01E03",
       "locationLabel": "Trinity House",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-017.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "269 m; inspected actor frame; exact time pending."
+      }
     },
     {
       "id": "DISC-MV-018",
@@ -1542,12 +1582,17 @@
       "production": "X-Men: First Class",
       "locationLabel": "Australia House",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-019.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-019.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Kremlin interior not generally open; no detour."
+      }
     },
     {
       "id": "DISC-MV-020",
@@ -1555,12 +1600,17 @@
       "production": "X-Men: First Class",
       "locationLabel": "Café de Paris",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-020.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-020.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Former club closed; original interior access uncertain."
+      }
     },
     {
       "id": "DISC-MV-021",
@@ -1568,12 +1618,17 @@
       "production": "Agents of SHIELD S01E01",
       "locationLabel": "Notre-Dame",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-021.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-021.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "518 m from Barrio Latino; inspected frame and approximate episode interval."
+      }
     },
     {
       "id": "DISC-MV-022",
@@ -1581,12 +1636,17 @@
       "production": "Agents of SHIELD S01E01",
       "locationLabel": "Avenue de l'Opéra",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-022.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-022.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "597 m from Opéra Garnier; inspected frame and approximate interval."
+      }
     },
     {
       "id": "DISC-MV-023",
@@ -1594,12 +1654,17 @@
       "production": "Agents of SHIELD S01E01",
       "locationLabel": "Le Relais Odéon",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-023.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-023.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "299 m from Saint Germain; inspected frame and approximate interval."
+      }
     },
     {
       "id": "DISC-MV-024",
@@ -1607,12 +1672,17 @@
       "production": "Agents of SHIELD S01E01",
       "locationLabel": "Avenue Kléber",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-024.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-024.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "992 m; rooftop not accessible for replication; exterior contextual only."
+      }
     },
     {
       "id": "DISC-MV-025",
@@ -1620,12 +1690,17 @@
       "production": "Ant-Man and the Wasp: Quantumania",
       "locationLabel": "Design Museum",
       "userApproval": "pending",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-025.json"
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-025.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "1553 m from Royal Albert Hall; temporary event, no detour."
+      }
     },
     {
       "id": "DISC-NH-001",

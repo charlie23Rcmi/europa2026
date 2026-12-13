@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-MV-010",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-010.json",
+      "disposition": "research_complete_candidate",
+      "note": "341 m; premiere exterior; shared official clip listing, exact time absent."
+    },
+    {
+      "id": "DISC-MV-011",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-011.json",
+      "disposition": "research_complete_candidate",
+      "note": "272 m; alley scene; shared chase interval, exact frame absent."
+    },
+    {
+      "id": "DISC-MV-012",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-012.json",
+      "disposition": "research_complete_candidate",
+      "note": "576 m; steps; shared chase interval, exact frame absent."
+    },
+    {
+      "id": "DISC-MV-013",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-013.json",
+      "disposition": "research_complete_candidate",
+      "note": "488 m; lower levels; access conditional."
+    },
+    {
+      "id": "DISC-MV-017",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-017.json",
+      "disposition": "research_complete_candidate",
+      "note": "269 m; inspected actor frame; exact time pending."
+    },
+    {
+      "id": "DISC-MV-021",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-021.json",
+      "disposition": "research_complete_candidate",
+      "note": "518 m from Barrio Latino; inspected frame and approximate episode interval."
+    },
+    {
+      "id": "DISC-MV-022",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-022.json",
+      "disposition": "research_complete_candidate",
+      "note": "597 m from Opéra Garnier; inspected frame and approximate interval."
+    },
+    {
+      "id": "DISC-MV-023",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-023.json",
+      "disposition": "research_complete_candidate",
+      "note": "299 m from Saint Germain; inspected frame and approximate interval."
+    },
+    {
+      "id": "DISC-MV-002",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-002.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Battle production includes studio and CGI; exact real exterior unresolved."
+    },
+    {
+      "id": "DISC-MV-003",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-003.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Church interior; visit access and frame/time pending."
+    },
+    {
+      "id": "DISC-MV-006",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-006.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "College chapel; access and specific time pending."
+    },
+    {
+      "id": "DISC-MV-019",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-019.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Kremlin interior not generally open; no detour."
+    },
+    {
+      "id": "DISC-MV-020",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-020.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Former club closed; original interior access uncertain."
+    },
+    {
+      "id": "DISC-MV-024",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-024.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "992 m; rooftop not accessible for replication; exterior contextual only."
+    },
+    {
+      "id": "DISC-MV-025",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-025.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "1553 m from Royal Albert Hall; temporary event, no detour."
+    }
+  ],
+  "counts": {
+    "regularizedAdded": 15,
+    "candidates": 8,
+    "reserves": 7,
+    "baselineRegularized": 83,
+    "baseline": 110,
+    "completeV42Added": 0
+  },
+  "limitations": [
+    "Documentary disposition only, based on previous lots; no new external evidence in this batch. Candidate labels indicate conditional preselection, not full research or readiness. No exact individual timestamp or exhaustive duplicate certification."
+  ]
+}
