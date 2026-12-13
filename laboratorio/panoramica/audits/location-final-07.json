@@ -1,0 +1,33 @@
+{
+  "version": "V0.7.68a",
+  "status": "functional_accepted_with_documented_image_exceptions",
+  "scope": "Laboratory only; no production release",
+  "testedCommit": "aec0343b8fa1dbe33bdb3c748a924e70b161776d",
+  "workflowRun": 49076225176,
+  "tests": {
+    "mobile390": "pass",
+    "desktop1280": "pass",
+    "days": "10/10",
+    "sourceCoverage": "pass",
+    "supplementaryCatalog": 19,
+    "discoveryOriginCatalog": 40,
+    "hotelOutings": "pass both London hotels days 2–4",
+    "isolatedState": "pass"
+  },
+  "images": {
+    "audited": 281,
+    "loaded": 251,
+    "failed": 30,
+    "photoSpotsFailedUrls": 22,
+    "originalCinemaFailedUrls": 0,
+    "discoveryFailedUrls": 8,
+    "identityReview": "retain quarantine even if load succeeds",
+    "releaseException": "User authorized deferring outstanding opportunities; preserve dossiers and quarantine; future JSON updates can restore after validation"
+  },
+  "limitations": [
+    "Live image decoding does not establish visual identity or future availability.",
+    "Laboratory uses simulated hotel selections and isolated storage, not Firebase.",
+    "User acceptance pending; no production promotion."
+  ],
+  "publicationPolicy": "Only laboratory assets may be published; production files and research sources remain unchanged."
+}
