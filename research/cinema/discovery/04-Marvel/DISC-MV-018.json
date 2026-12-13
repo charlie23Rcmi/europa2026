@@ -26,7 +26,8 @@
   "sourceUrls": [
     "https://moviemaps.org/movies/39o",
     "https://mapsofmovies.com/es/f/doctor-strange/",
-    "https://www.youtube.com/watch?v=ycIFXaKMe5g"
+    "https://www.youtube.com/watch?v=ycIFXaKMe5g",
+    "https://clip.cafe/doctor-strange-2016/master-kaecilius/"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
@@ -45,5 +46,11 @@
   },
   "limitations": [
     "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
-  ]
+  ],
+  "temporalLead": {
+    "value": "00:02:26",
+    "source": "https://clip.cafe/doctor-strange-2016/master-kaecilius/",
+    "duration": 9,
+    "verification": "Published movie timestamp and transcript read 2026-12-13; dialogue matches opening confrontation; exact street frame and playback unverified"
+  }
 }
