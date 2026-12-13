@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-13",
+  "scope": "Nine additional priority dossiers reread against itinerary inventory",
+  "records": [
+    {
+      "id": "DISC-MI-001",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-001.json",
+      "day": 10,
+      "pointId": "extra-d10-proposal-2",
+      "pointDay": 10,
+      "coordinates": [
+        48.862,
+        2.28873
+      ],
+      "time": "00:47:00",
+      "publishedMinute": null,
+      "frame": "https://extstreet.com/stills/42601807959754427362303047950333714561126877922842.jpg",
+      "distance": 1283,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MI-007",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-007.json",
+      "day": 3,
+      "pointId": "d3-10",
+      "pointDay": 3,
+      "coordinates": null,
+      "time": "00:19:11",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MI-010",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-010.json",
+      "day": 3,
+      "pointId": "extra-d3-proposal-1",
+      "pointDay": 3,
+      "coordinates": null,
+      "time": "00:32:45",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MI-011",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
+      "day": 3,
+      "pointId": "d3-12",
+      "pointDay": 3,
+      "coordinates": null,
+      "time": "00:39:02",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-HP-007",
+      "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "day": 3,
+      "pointId": "d3-11",
+      "pointDay": 3,
+      "coordinates": [
+        51.506,
+        -0.1263
+      ],
+      "time": null,
+      "publishedMinute": null,
+      "frame": null,
+      "distance": 252,
+      "duplicateStatus": "pending full historical check; Piccadilly HP7.1 possible existing portal overlap",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-ACT-012",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-012.json",
+      "day": 3,
+      "pointId": "d3-12",
+      "pointDay": 3,
+      "coordinates": [
+        51.5022,
+        -0.12771
+      ],
+      "time": "01:07:46",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": 102,
+      "duplicateStatus": "pending historical check",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-INT-003",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "day": 7,
+      "pointId": null,
+      "pointDay": null,
+      "coordinates": null,
+      "time": null,
+      "publishedMinute": 32,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "partial",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-INT-004",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-004.json",
+      "day": 5,
+      "pointId": "d5-3",
+      "pointDay": 5,
+      "coordinates": null,
+      "time": "00:05:02",
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "pending full historical review",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-SER-001",
+      "path": "research/cinema/discovery/11-Series/DISC-SER-001.json",
+      "day": 7,
+      "pointId": null,
+      "pointDay": null,
+      "coordinates": null,
+      "time": null,
+      "publishedMinute": null,
+      "frame": null,
+      "distance": null,
+      "duplicateStatus": "pending full historical check",
+      "publicationAuthorized": false
+    }
+  ],
+  "counts": {
+    "reviewed": 9,
+    "linkedSameDay": 7,
+    "unlinked": 2,
+    "withCoordinates": 3,
+    "withTime": 6,
+    "minuteOnly": 1,
+    "withFrameReference": 1,
+    "certified": 0
+  },
+  "issues": [
+    "MI-001 distance 1283 m refers to Bateaux Mouches, not its linked Trocadéro point; do not display as Trocadéro distance.",
+    "HP-007 duplicate note references Piccadilly rather than its own scene; needs targeted check.",
+    "INT-003 and SER-001 lack itinerary links.",
+    "All nine lack final historical scene deduplication; no external links or playback verified in this batch."
+  ]
+}

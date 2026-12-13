@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Verify dossier-level day and point assignments, historical scene duplicates, evidence and coordinator handoff",
+  "next": "Resolve priority itinerary links and mismatched distance metadata, then coordinator handoff",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -561,5 +561,15 @@
     "total": 157,
     "excluded": 1,
     "provisional": true
+  },
+  "batch073": {
+    "reviewed": 9,
+    "linkedSameDay": 7,
+    "unlinked": 2,
+    "withCoordinates": 3,
+    "withTime": 6,
+    "minuteOnly": 1,
+    "withFrameReference": 1,
+    "certified": 0
   }
 }
