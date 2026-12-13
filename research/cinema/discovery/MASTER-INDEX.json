@@ -1335,11 +1335,11 @@
       "locationLabel": "St Bartholomew-the-Great",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-003.json"
     },
     {
       "id": "DISC-MV-004",
@@ -1374,11 +1374,11 @@
       "locationLabel": "Exeter College",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-006.json"
     },
     {
       "id": "DISC-MV-007",
@@ -1387,11 +1387,11 @@
       "locationLabel": "National Liberal Club",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-007.json"
     },
     {
       "id": "DISC-MV-008",
@@ -1400,11 +1400,11 @@
       "locationLabel": "CityPoint",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-008.json"
     },
     {
       "id": "DISC-MV-009",
@@ -1530,11 +1530,11 @@
       "locationLabel": "Great Scotland Yard",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-018.json"
     },
     {
       "id": "DISC-MV-019",

@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-006",
+  "production": "Doctor Strange",
+  "year": 2016,
+  "day": 4,
+  "pointId": "d4-1",
+  "sceneDescription": "Kaleidoscopic church scene",
+  "location": {
+    "address": "Exeter College Chapel, Oxford",
+    "coordinates": null,
+    "source": "https://moviemaps.org/movies/39o",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Exeter%20College%20Chapel%2C%20Oxford"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://moviemaps.org/movies/39o",
+    "https://www.exeter.ox.ac.uk/hollywood-comes-to-exeter/"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web source text or search result read; location corroborated"
+  },
+  "access": {
+    "public": "visit-date access unverified; interiors conditional"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+  ]
+}

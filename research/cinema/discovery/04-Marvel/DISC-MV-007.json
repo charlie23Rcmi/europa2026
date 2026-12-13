@@ -1,0 +1,49 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-007",
+  "production": "Doctor Strange",
+  "year": 2016,
+  "day": 3,
+  "pointId": "d3-11",
+  "sceneDescription": "Opening escape from library",
+  "location": {
+    "address": "National Liberal Club, Whitehall Court, London",
+    "coordinates": null,
+    "source": "https://mapsofmovies.com/es/f/doctor-strange/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=National%20Liberal%20Club%2C%20Whitehall%20Court%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=ycIFXaKMe5g",
+    "status": "search listing retrieved; playback and individual shot offsets not verified"
+  },
+  "sourceUrls": [
+    "https://mapsofmovies.com/es/f/doctor-strange/",
+    "https://www.imdb.com/title/tt1211837/locations/",
+    "https://www.youtube.com/watch?v=ycIFXaKMe5g"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web source text or search result read; location corroborated"
+  },
+  "access": {
+    "public": "visit-date access unverified; interiors conditional"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+  ]
+}

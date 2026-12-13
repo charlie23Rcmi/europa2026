@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    [
+      "003",
+      "Avengers: Age of Ultron",
+      2015,
+      3,
+      "St Bartholomew-the-Great, West Smithfield, London",
+      "Thor's vision of Asgard",
+      "opt-3-6",
+      "https://moviemaps.org/movies/r9",
+      "https://www.gamesradar.com/avengers-age-ultron-uk-locations-guide/",
+      null
+    ],
+    [
+      "006",
+      "Doctor Strange",
+      2016,
+      4,
+      "Exeter College Chapel, Oxford",
+      "Kaleidoscopic church scene",
+      "d4-1",
+      "https://moviemaps.org/movies/39o",
+      "https://www.exeter.ox.ac.uk/hollywood-comes-to-exeter/",
+      null
+    ],
+    [
+      "007",
+      "Doctor Strange",
+      2016,
+      3,
+      "National Liberal Club, Whitehall Court, London",
+      "Opening escape from library",
+      "d3-11",
+      "https://mapsofmovies.com/es/f/doctor-strange/",
+      "https://www.imdb.com/title/tt1211837/locations/",
+      "https://www.youtube.com/watch?v=ycIFXaKMe5g"
+    ],
+    [
+      "008",
+      "Doctor Strange",
+      2016,
+      3,
+      "CityPoint, Ropemaker Street, London",
+      "Ancient One falls to street",
+      "opt-3-6",
+      "https://moviemaps.org/movies/39o",
+      "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29",
+      null
+    ],
+    [
+      "018",
+      "Doctor Strange",
+      2016,
+      3,
+      "Northumberland Avenue / Great Scotland Yard, London",
+      "Opening confrontation with Ancient One",
+      "d3-11",
+      "https://moviemaps.org/movies/39o",
+      "https://mapsofmovies.com/es/f/doctor-strange/",
+      "https://www.youtube.com/watch?v=ycIFXaKMe5g"
+    ]
+  ],
+  "counts": {
+    "newDossiers": 5,
+    "newUniqueVideoListings": 1,
+    "newExactTimes": 0,
+    "newA": 0,
+    "newB": 0,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Source-text corroboration only; no image inspection or playback. Point IDs proposed, no distance claimed."
+  ]
+}

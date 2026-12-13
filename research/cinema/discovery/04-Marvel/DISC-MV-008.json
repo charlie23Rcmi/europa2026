@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-008",
+  "production": "Doctor Strange",
+  "year": 2016,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Ancient One falls to street",
+  "location": {
+    "address": "CityPoint, Ropemaker Street, London",
+    "coordinates": null,
+    "source": "https://moviemaps.org/movies/39o",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CityPoint%2C%20Ropemaker%20Street%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://moviemaps.org/movies/39o",
+    "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web source text or search result read; location corroborated"
+  },
+  "access": {
+    "public": "visit-date access unverified; interiors conditional"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+  ]
+}

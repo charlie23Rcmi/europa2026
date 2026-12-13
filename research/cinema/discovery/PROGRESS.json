@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Marvel remaining records and Loki exact frame review",
+  "next": "Marvel GPS and exact timing; remaining Marvel records",
   "portalChanged": true,
-  "individualDrafts": 72,
+  "individualDrafts": 77,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -331,6 +331,14 @@
     "newGPSReferences": 4,
     "newOfficialVideoListings": 1,
     "newExactTimes": 0,
+    "regularizedAdded": 0
+  },
+  "batch043": {
+    "newDossiers": 5,
+    "newUniqueVideoListings": 1,
+    "newExactTimes": 0,
+    "newA": 0,
+    "newB": 0,
     "regularizedAdded": 0
   }
 }

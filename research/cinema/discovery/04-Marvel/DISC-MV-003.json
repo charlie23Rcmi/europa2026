@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-003",
+  "production": "Avengers: Age of Ultron",
+  "year": 2015,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Thor's vision of Asgard",
+  "location": {
+    "address": "St Bartholomew-the-Great, West Smithfield, London",
+    "coordinates": null,
+    "source": "https://moviemaps.org/movies/r9",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Bartholomew-the-Great%2C%20West%20Smithfield%2C%20London"
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://moviemaps.org/movies/r9",
+    "https://www.gamesradar.com/avengers-age-ultron-uk-locations-guide/"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "web source text or search result read; location corroborated"
+  },
+  "access": {
+    "public": "visit-date access unverified; interiors conditional"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+  ]
+}
