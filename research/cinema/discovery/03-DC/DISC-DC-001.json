@@ -81,5 +81,12 @@
   },
   "limitations": [
     "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+  ],
+  "additionalVideoEvidence": [
+    {
+      "url": "https://www.showtimes.com/videos/justice-league-movie-clip---rescue-18220/",
+      "duration": 58,
+      "status": "page opened and matching description read 2026-12-13; playback and exterior frame unverified"
+    }
   ]
 }
