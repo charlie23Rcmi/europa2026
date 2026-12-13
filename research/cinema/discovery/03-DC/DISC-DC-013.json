@@ -49,14 +49,15 @@
   },
   "filmTimestamp": null,
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
+    "url": "https://comics2film.com/wonder-woman-1984-clip-so-many-wonderful-things",
+    "status": "page opened and description matches Christmas encounter; embedded playback not tested",
     "duration": null,
     "sceneOffset": null
   },
   "sourceUrls": [
     "https://www.atlasofwonders.com/2020/12/where-was-wonder-woman-1984-filmed.html",
-    "https://mapsofmovies.com/f/wonder-woman-1984/"
+    "https://mapsofmovies.com/f/wonder-woman-1984/",
+    "https://comics2film.com/wonder-woman-1984-clip-so-many-wonderful-things"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

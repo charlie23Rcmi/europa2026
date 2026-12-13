@@ -62,3 +62,5 @@
 - 2026-12-13: lote 030, once disposiciones restantes de Bond aprobado consolidadas: siete candidatas y cuatro reservas; 39/110 regularizados. Diez Bond sin aprobación quedan pendientes. Sin certificación independiente ni cambios de portal.
 
 - 2026-12-13: lote 032, fotograma nuevo Trafalgar Square recuperado visualmente; dos candidatos video Old Bailey indexados, reproducción no comprobada. Sin regularizaciones.
+
+- 2026-12-13: lote 033, cuatro fotos B contextuales inspeccionadas y nueva página de clip navideño; reproducción no probada. Sin regularizaciones.

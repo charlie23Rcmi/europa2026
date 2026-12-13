@@ -287,5 +287,14 @@
     "newVerifiedVideo": 0,
     "regularizedAdded": 0,
     "auditPath": "research/cinema/discovery/audits/032-dc-new-media.json"
+  },
+  "batch033": {
+    "reviewed": 6,
+    "newB": 4,
+    "newVideoPage": 1,
+    "newVerifiedPlayback": 0,
+    "newA": 0,
+    "newTimes": 0,
+    "regularizedAdded": 0
   }
 }

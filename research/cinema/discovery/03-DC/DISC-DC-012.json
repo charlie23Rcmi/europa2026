@@ -36,7 +36,16 @@
     "source": "https://findthatlocation.com/film-title/wonder-woman",
     "status": "gallery source identified; direct image not retrieved"
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://www.movie-locations.com/movies/w/Wonder-Woman-Victoria-House.jpg",
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "credit": "movie-locations.com watermark",
+      "match": "location reference, exact camera comparison pending",
+      "verified": "direct pixels inspected 2026-12-13",
+      "portalEmbedding": "untested"
+    }
+  ],
   "contextFilmStills": [],
   "geometry": {
     "exactMatch": false
@@ -73,7 +82,8 @@
   "sourceUrls": [
     "https://findthatlocation.com/film-title/wonder-woman",
     "https://moviemaps.org/movies/22b",
-    "https://clip.cafe/wonder-woman-2017/promise-me-you-will-protect-it-with-your-life/"
+    "https://clip.cafe/wonder-woman-2017/promise-me-you-will-protect-it-with-your-life/",
+    "https://www.movie-locations.com/movies/w/Wonder-Woman.php"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

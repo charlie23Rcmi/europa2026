@@ -36,7 +36,24 @@
     "source": "https://moviemaps.org/locations/8e7",
     "status": "gallery source identified; direct image not retrieved"
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://www.movie-locations.com/movies/w/Wonder-Woman-Sicilian-Avenue-entrance.jpg",
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "credit": "movie-locations.com watermark",
+      "match": "location reference, exact camera comparison pending",
+      "verified": "direct pixels inspected 2026-12-13",
+      "portalEmbedding": "untested"
+    },
+    {
+      "url": "https://www.movie-locations.com/movies/w/Wonder-Woman-Sicilian-Avenue.jpg",
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "credit": "movie-locations.com watermark",
+      "match": "location reference, exact camera comparison pending",
+      "verified": "direct pixels inspected 2026-12-13",
+      "portalEmbedding": "untested"
+    }
+  ],
   "contextFilmStills": [],
   "geometry": {
     "exactMatch": false
@@ -68,7 +85,8 @@
   "sourceUrls": [
     "https://moviemaps.org/locations/8e7",
     "https://findthatlocation.com/film-title/wonder-woman",
-    "https://www.youtube.com/watch?v=EYjQBFCbRbE"
+    "https://www.youtube.com/watch?v=EYjQBFCbRbE",
+    "https://www.movie-locations.com/movies/w/Wonder-Woman.php"
   ],
   "sourceVerification": {
     "date": "2026-12-11",

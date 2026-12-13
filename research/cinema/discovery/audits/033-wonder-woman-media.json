@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-DC-011",
+      "images": [
+        "https://www.movie-locations.com/movies/w/Wonder-Woman-Sicilian-Avenue-entrance.jpg",
+        "https://www.movie-locations.com/movies/w/Wonder-Woman-Sicilian-Avenue.jpg"
+      ],
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "status": "direct pixels inspected, contextual B"
+    },
+    {
+      "id": "DISC-DC-012",
+      "images": [
+        "https://www.movie-locations.com/movies/w/Wonder-Woman-Victoria-House.jpg"
+      ],
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "status": "direct pixels inspected, contextual B"
+    },
+    {
+      "id": "DISC-DC-017",
+      "images": [
+        "https://www.movie-locations.com/movies/w/Wonder-Woman-Stone-Buildings-2018.jpg"
+      ],
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "status": "direct pixels inspected, contextual B"
+    },
+    {
+      "id": "DISC-DC-013",
+      "url": "https://comics2film.com/wonder-woman-1984-clip-so-many-wonderful-things",
+      "status": "page opened; playback untested"
+    },
+    {
+      "id": "DISC-DC-014",
+      "status": "no new validated asset"
+    },
+    {
+      "id": "DISC-DC-018",
+      "status": "location corroborated by Find That Location; no new validated asset"
+    }
+  ],
+  "counts": {
+    "reviewed": 6,
+    "newB": 4,
+    "newVideoPage": 1,
+    "newVerifiedPlayback": 0,
+    "newA": 0,
+    "newTimes": 0,
+    "regularizedAdded": 0
+  }
+}

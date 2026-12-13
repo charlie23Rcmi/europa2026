@@ -36,7 +36,16 @@
     "source": "https://moviemaps.org/locations/8ee",
     "status": "gallery source identified; direct image not retrieved"
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "url": "https://www.movie-locations.com/movies/w/Wonder-Woman-Stone-Buildings-2018.jpg",
+      "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+      "credit": "movie-locations.com watermark",
+      "match": "location reference, exact camera comparison pending",
+      "verified": "direct pixels inspected 2026-12-13",
+      "portalEmbedding": "untested"
+    }
+  ],
   "contextFilmStills": [],
   "geometry": {
     "exactMatch": false
@@ -73,7 +82,8 @@
   "sourceUrls": [
     "https://moviemaps.org/locations/8ee",
     "https://moviemaps.org/movies/22b",
-    "https://clip.cafe/wonder-woman-2017/no-no-no-no-babies-oh-oh/t/2"
+    "https://clip.cafe/wonder-woman-2017/no-no-no-no-babies-oh-oh/t/2",
+    "https://www.movie-locations.com/movies/w/Wonder-Woman.php"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
