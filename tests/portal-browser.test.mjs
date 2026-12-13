@@ -61,7 +61,7 @@ async function visit(page,hash,selector,initial=false){
   assert.equal(await page.locator('#app .hoteloption').count(),13);
  }
  if(hash==='#cine-gaming')await page.waitForFunction(()=>document.querySelectorAll('#app .ox-scene').length===34);
- if(hash==='#panoramica')await page.waitForFunction(()=>document.querySelectorAll('#app .pan-day').length===10);
+ if(hash==='#panoramica'){await page.locator('html[data-explorer-ready=true]').waitFor();assert.equal(await page.locator('#app .pan-day').count(),1);assert.equal(await page.locator('.explorer-day').count(),10);}
  if(hash==='#photo-spots')await page.locator('.psg[data-gallery-ready=true]').waitFor({timeout:30000});
  console.log('PASS',hash,selector);
 }
@@ -136,6 +136,32 @@ try{
    const quickNames=await page.locator('#app .hotel-quick-card .hoteloption h3').allTextContents();
    assert.deepEqual(quickNames,actualNames);
    console.log('PASS',viewport.width,'hotel cache persistence')
+  });
+  await check(viewport.width+' integrated Panoramica',page,async()=>{
+   const key='europa2026.routes.selection.v1',decKey='europa2026.photo-spots.decisions.v1';
+   const before=await page.evaluate(k=>localStorage.getItem(k),decKey);
+   for(const hotel of ['hi-west','pp-royal',null]){
+    await page.evaluate(({key,hotel})=>{const value=JSON.parse(localStorage.getItem(key)||'{}');if(hotel)value['london-hotel']=hotel;else delete value['london-hotel'];localStorage.setItem(key,JSON.stringify(value))},{key,hotel});
+    await page.goto(origin+'/#panoramica');await page.locator('html[data-explorer-ready=true]').waitFor();
+    const cards=page.locator('.explorer-line .explorer-detail.hotel');
+    if(hotel){assert.equal(await cards.first().getAttribute('data-hotel-id'),hotel);assert.equal(await page.locator('.hotel-outing').count(),1)}else{assert.equal(await cards.first().getAttribute('data-hotel-id'),null);assert.equal(await page.locator('.hotel-outing').count(),0)}
+    assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k))['london-hotel']||null,key),hotel);
+   }
+   const source=JSON.parse(await fs.readFile('data/itinerario-detalle.json','utf8')).detailedPlans;
+   for(let d=2;d<=11;d++){
+    await page.locator('.explorer-day[data-day="'+d+'"]').click();await page.locator('.explorer-line[data-day="'+d+'"]').waitFor();
+    const ids=await page.locator('.explorer-line [data-source-id],.explorer-line [data-arrival-id]').evaluateAll(ns=>ns.flatMap(n=>[n.dataset.sourceId,n.dataset.arrivalId].filter(Boolean)));
+    const counts={};const expected=source[d].map(([t,name])=>{const slug=name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');counts[slug]=(counts[slug]||0)+1;return 'd'+d+'-'+slug+'-'+counts[slug]});
+    assert.deepEqual([...new Set(ids)].sort(),expected.sort());assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   await page.locator('.explorer-day[data-day="3"]').click();await page.locator('.explorer-line[data-day="3"]').waitFor();
+   const big=page.locator('#pan-d3-big-ben-1');await big.locator(':scope > summary').click();assert.equal(await big.locator('.pan-approval').count(),0);
+   assert.equal(new URL(await big.locator('a.pan-gallery').getAttribute('href')).searchParams.get('tbm'),'isch');
+   const original=page.url(),tabs=context.pages().length;
+   for(const kind of ['photos','cine']){await big.locator('button[data-kind="'+kind+'"]').click();const im=big.locator('.linked-panel .linked-image img').first();await im.waitFor({state:'visible'});assert(await im.evaluate(n=>{const g=n.closest('.linked-grid');return getComputedStyle(g).gridTemplateColumns.split(' ').length===1&&Math.abs(n.getBoundingClientRect().width-g.getBoundingClientRect().width)<2}));assert.equal(page.url(),original);assert.equal(context.pages().length,tabs);await big.locator('button[data-kind="'+kind+'"]').click();assert(await big.locator('.linked-panel').isHidden())}
+   assert.equal(await page.evaluate(k=>localStorage.getItem(k),decKey),before);assert.equal(await page.getByText('Ejemplo QA',{exact:false}).count(),0);
+   await page.evaluate(()=>pendingJump('#panoramica','pan-d3-big-ben-1'));assert(await big.isVisible());
+   console.log('PASS production Panoramica: hotel state, 10 days, inline images and decisions '+viewport.width);
   });
   await page.waitForTimeout(500);
   if(errors.length)failures.push(viewport.width+' runtime: '+errors.join('; '));
