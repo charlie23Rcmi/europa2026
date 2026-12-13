@@ -7,17 +7,22 @@
   "pointId": "opt-3-6",
   "sceneDescription": "Hunt hobbles away",
   "location": {
-    "address": "Austin Friars, London, UK",
+    "address": "23 Austin Friars, London, UK",
     "coordinates": null,
     "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Austin%20Friars%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=23+Austin+Friars+London"
   },
   "filmTimestamp": {
     "value": "01:58:20",
     "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
     "verification": "Published timestamp and named scene directly read on 2026-12-13; edition and independent playback unverified"
   },
-  "primaryFilmStill": null,
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/1219653592952811423873905667530353468577499827158590568674.jpg",
+    "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+    "status": "reported recovered in prior turn; not independently rechecked in this batch",
+    "match": "Tom Cruise walking, according to prior report"
+  },
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
@@ -41,6 +46,6 @@
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
   },
   "limitations": [
-    "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check."
+    "GPS, distance, playback and exhaustive duplicate check pending; image link recovered from preceding conversation, not rechecked in this batch."
   ]
 }

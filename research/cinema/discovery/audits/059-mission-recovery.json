@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "scope": "Recovery of interrupted lot 059",
+  "records": [
+    {
+      "id": "DISC-MI-008",
+      "location": {
+        "address": "23 Austin Friars, London, UK",
+        "coordinates": null,
+        "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=23+Austin+Friars+London"
+      },
+      "frame": {
+        "url": "https://www.extstreet.com/stills/1219653592952811423873905667530353468577499827158590568674.jpg",
+        "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+        "status": "reported recovered in prior turn; not independently rechecked in this batch",
+        "match": "Tom Cruise walking, according to prior report"
+      }
+    }
+  ],
+  "limitations": [
+    "Four other reported frame URLs were unavailable in the preceding visible report; do not count as persisted or independently verified."
+  ]
+}

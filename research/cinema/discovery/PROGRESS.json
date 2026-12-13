@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Mission London GPS and actual photo frames; Harry Potter / Fantastic Beasts research",
+  "next": "Harry Potter and Fantastic Beasts, plus remaining Mission image links and GPS",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -453,5 +453,10 @@
     "newPublishedTimes": 6,
     "newVerifiedMedia": 0,
     "baselineReconciledUnchanged": 110
+  },
+  "batch059": {
+    "persistedImageReferences": 1,
+    "otherReportedFramesNotRecovered": 4,
+    "newGPS": 0
   }
 }
