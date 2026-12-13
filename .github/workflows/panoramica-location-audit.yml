@@ -16,3 +16,10 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node tests/panoramica-lab.test.mjs
+
+      - run: node tests/panoramica-images-live.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: panoramica-image-report
+          path: panoramica-image-report.json
