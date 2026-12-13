@@ -376,5 +376,11 @@
     "candidates": 8,
     "reserves": 7,
     "auditPath": "research/cinema/discovery/audits/048-marvel-checkpoint.json"
+  },
+  "batch049": {
+    "newPublishedSceneTimes": 1,
+    "newGPSReferences": 1,
+    "newDistances": 1,
+    "regularizedAdded": 0
   }
 }
