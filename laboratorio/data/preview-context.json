@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "0120571db0d33d849550e3b2017f744ce4823b32",
+  "itinerario": {
+    "days": [
+      {
+        "id": "dia-01",
+        "day": 1,
+        "date": "2026-12-20",
+        "city": "Guatemala – Bogotá – Londres"
+      },
+      {
+        "id": "dia-02",
+        "day": 2,
+        "date": "2026-12-21",
+        "city": "Londres"
+      },
+      {
+        "id": "dia-03",
+        "day": 3,
+        "date": "2026-12-22",
+        "city": "Londres panorámico"
+      },
+      {
+        "id": "dia-04",
+        "day": 4,
+        "date": "2026-12-23",
+        "city": "Oxford y Windsor"
+      },
+      {
+        "id": "dia-05",
+        "day": 5,
+        "date": "2026-12-24",
+        "city": "Londres – Brujas"
+      },
+      {
+        "id": "dia-06",
+        "day": 6,
+        "date": "2026-12-25",
+        "city": "Brujas – Bruselas – La Haya – Ámsterdam"
+      },
+      {
+        "id": "dia-07",
+        "day": 7,
+        "date": "2026-12-26",
+        "city": "Ámsterdam"
+      },
+      {
+        "id": "dia-08",
+        "day": 8,
+        "date": "2026-12-27",
+        "city": "Ámsterdam – Colonia – Rin – Frankfurt"
+      },
+      {
+        "id": "dia-09",
+        "day": 9,
+        "date": "2026-12-28",
+        "city": "Frankfurt – Reims – París"
+      },
+      {
+        "id": "dia-10",
+        "day": 10,
+        "date": "2026-12-29",
+        "city": "París panorámico"
+      },
+      {
+        "id": "dia-11",
+        "day": 11,
+        "date": "2026-12-30",
+        "city": "París – Versalles"
+      },
+      {
+        "id": "dia-12",
+        "day": 12,
+        "date": "2026-12-31",
+        "city": "París – Ginebra – Londres – Bogotá"
+      },
+      {
+        "id": "dia-13",
+        "day": 13,
+        "date": "2027-01-01",
+        "city": "Bogotá – Guatemala"
+      }
+    ]
+  },
+  "vuelos": {
+    "flights": [
+      {
+        "number": "AV35"
+      },
+      {
+        "number": "AV120"
+      },
+      {
+        "number": "LX4605"
+      },
+      {
+        "number": "LX354"
+      },
+      {
+        "number": "AV121"
+      },
+      {
+        "number": "AV34"
+      }
+    ]
+  },
+  "hoteles": {
+    "photosByPointId": {
+      "pp-royal": [
+        "https://media.radissonhotels.net/image/park-plaza-london-park-royal/exterior/16256-114927-f84409470_3XL.jpg?impolicy=HomeHero",
+        "https://media.radissonhotels.net/image/park-plaza-london-park-royal/guest-room/16256-114927-f63604178_3XL.jpg?impolicy=HomeHero",
+        "https://media.radissonhotels.net/image/park-plaza-london-park-royal/barlounge/16256-114927-f63604184_3XL.jpg?impolicy=HomeHero"
+      ]
+    }
+  }
+}

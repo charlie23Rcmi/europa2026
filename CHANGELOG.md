@@ -1,5 +1,11 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.64a — 2026-12-12 — Acceso a laboratorio visual
+- Producción: se añade únicamente el acceso Laboratorio de desarrollo al inicio y se actualiza la etiqueta visible.
+- Laboratorio: vista independiente del menú V0.7.66-dev2, proveniente del commit 0120571db0d33d849550e3b2017f744ce4823b32. Recursos JS/CSS/JSON en carpeta propia, sin cargar Firebase, sin leer ni escribir almacenamiento local. Enlaces de módulos y días llevan a producción; no se presentan módulos experimentales adicionales.
+- No se fusiona la rama de estandarización ni la rama de diseño. No se cambian datos, rutas, investigaciones ni lógica de producción.
+- Auditoría del candidato original: run 49041323804 aprobado. Publicación y verificación del nuevo acceso pendientes.
+
 ## V0.7.54i — 2026-12-04
 - Módulo: Cine y gaming. Fotografías 04 (Royal Albert Hall) y 06 (Albert Memorial) sustituidas y aprobadas por el usuario.
 - Commits de fotografías: `59640eea27a016d5a7ad40dc4a416fa67b0e0872` y `406739783390b41869c2db83444ad20002fa423a`.
