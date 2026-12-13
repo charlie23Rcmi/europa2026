@@ -1,0 +1,2163 @@
+{
+  "schemaVersion": 1,
+  "version": "V0.7.68a",
+  "sourceRevision": "2e04d6322000b2ab0fcd301fb476911c3816b8a9",
+  "stage": "25-percent inventory baseline; not final certification",
+  "sources": [
+    "research/inventory.json",
+    "research/photo-spots/master.json",
+    "research/cinema/master.json",
+    "data/cine-gaming.json",
+    "research/cinema/discovery/MASTER-INDEX.json",
+    "data/itinerario-detalle.json",
+    "data/referencias-visuales.json"
+  ],
+  "counts": {
+    "inventory": 157,
+    "photoSpots": 150,
+    "photoSpotsDirect": 150,
+    "historicalCinema": 7,
+    "historicalCinemaDirect": 7,
+    "cinemaV42": 36,
+    "discovery": 110,
+    "discoveryWithDossier": 55,
+    "discoveryWithoutDossier": 55,
+    "itineraryRows": 162,
+    "visualCatalogKeys": 7
+  },
+  "photoSpots": [
+    {
+      "id": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "path": "research/photo-spots/points/D02/lhr.json",
+      "status": "direct"
+    },
+    {
+      "id": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "path": "research/photo-spots/points/D02/hi-west.json",
+      "status": "direct"
+    },
+    {
+      "id": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "path": "research/photo-spots/points/D02/pp-royal.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-0",
+      "day": 3,
+      "name": "South Kensington",
+      "path": "research/photo-spots/points/D03/d3-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "path": "research/photo-spots/points/D03/d3-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "path": "research/photo-spots/points/D03/d3-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "path": "research/photo-spots/points/D03/d3-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-4",
+      "day": 3,
+      "name": "Victoria and Albert Museum",
+      "path": "research/photo-spots/points/D03/d3-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-5",
+      "day": 3,
+      "name": "Harrods",
+      "path": "research/photo-spots/points/D03/d3-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-6",
+      "day": 3,
+      "name": "Hyde Park",
+      "path": "research/photo-spots/points/D03/d3-6.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-7",
+      "day": 3,
+      "name": "Chelsea",
+      "path": "research/photo-spots/points/D03/d3-7.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-8",
+      "day": 3,
+      "name": "Belgravia",
+      "path": "research/photo-spots/points/D03/d3-8.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-9",
+      "day": 3,
+      "name": "Mayfair",
+      "path": "research/photo-spots/points/D03/d3-9.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-10",
+      "day": 3,
+      "name": "Piccadilly Circus",
+      "path": "research/photo-spots/points/D03/d3-10.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-11",
+      "day": 3,
+      "name": "Trafalgar Square",
+      "path": "research/photo-spots/points/D03/d3-11.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-12",
+      "day": 3,
+      "name": "Downing Street",
+      "path": "research/photo-spots/points/D03/d3-12.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-13",
+      "day": 3,
+      "name": "Westminster Abbey",
+      "path": "research/photo-spots/points/D03/d3-13.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-14",
+      "day": 3,
+      "name": "Big Ben",
+      "path": "research/photo-spots/points/D03/d3-14.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-15",
+      "day": 3,
+      "name": "Buckingham Palace",
+      "path": "research/photo-spots/points/D03/d3-15.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-0",
+      "day": 3,
+      "name": "British Museum",
+      "path": "research/photo-spots/points/D03/opt-3-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-1",
+      "day": 3,
+      "name": "Covent Garden",
+      "path": "research/photo-spots/points/D03/opt-3-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-2",
+      "day": 3,
+      "name": "Soho Londres",
+      "path": "research/photo-spots/points/D03/opt-3-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-3",
+      "day": 3,
+      "name": "Leicester Square",
+      "path": "research/photo-spots/points/D03/opt-3-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-4",
+      "day": 3,
+      "name": "Tower of London",
+      "path": "research/photo-spots/points/D03/opt-3-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-5",
+      "day": 3,
+      "name": "Tower Bridge",
+      "path": "research/photo-spots/points/D03/opt-3-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-3-6",
+      "day": 3,
+      "name": "St Paul's Cathedral",
+      "path": "research/photo-spots/points/D03/opt-3-6.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d3-pdf-1",
+      "day": 3,
+      "name": "Palacio de Westminster y Parlamento",
+      "path": "research/photo-spots/points/D03/extra-d3-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d3-pdf-2",
+      "day": 3,
+      "name": "Río Támesis",
+      "path": "research/photo-spots/points/D03/extra-d3-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d3-pdf-3",
+      "day": 3,
+      "name": "City de Londres",
+      "path": "research/photo-spots/points/D03/extra-d3-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d3-proposal-1",
+      "day": 3,
+      "name": "Westminster Bridge",
+      "path": "research/photo-spots/points/D03/extra-d3-proposal-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d3-proposal-2",
+      "day": 3,
+      "name": "London Eye",
+      "path": "research/photo-spots/points/D03/extra-d3-proposal-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-0",
+      "day": 4,
+      "name": "Londres",
+      "path": "research/photo-spots/points/D04/d4-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-1",
+      "day": 4,
+      "name": "Bridge of Sighs Oxford",
+      "path": "research/photo-spots/points/D04/d4-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-2",
+      "day": 4,
+      "name": "University Church of St Mary Oxford",
+      "path": "research/photo-spots/points/D04/d4-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-3",
+      "day": 4,
+      "name": "Cornmarket Street Oxford",
+      "path": "research/photo-spots/points/D04/d4-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-4",
+      "day": 4,
+      "name": "High Street Oxford",
+      "path": "research/photo-spots/points/D04/d4-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-5",
+      "day": 4,
+      "name": "Windsor Castle",
+      "path": "research/photo-spots/points/D04/d4-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "d4-6",
+      "day": 4,
+      "name": "Londres",
+      "path": "research/photo-spots/points/D04/d4-6.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d4-pdf-1",
+      "day": 4,
+      "name": "Centro histórico de Oxford",
+      "path": "research/photo-spots/points/D04/extra-d4-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d4-pdf-2",
+      "day": 4,
+      "name": "Centro histórico de Windsor",
+      "path": "research/photo-spots/points/D04/extra-d4-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d4-pdf-3",
+      "day": 4,
+      "name": "Plaza central de Windsor",
+      "path": "research/photo-spots/points/D04/extra-d4-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "d5-0",
+      "day": 5,
+      "name": "Londres",
+      "path": "research/photo-spots/points/D05/d5-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d5-1",
+      "day": 5,
+      "name": "Folkestone Eurotunnel",
+      "path": "research/photo-spots/points/D05/d5-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d5-2",
+      "day": 5,
+      "name": "Coquelles Eurotunnel",
+      "path": "research/photo-spots/points/D05/d5-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "dover",
+      "day": 5,
+      "name": "Puerto de Dover, Reino Unido",
+      "path": "research/photo-spots/points/D05/dover.json",
+      "status": "direct"
+    },
+    {
+      "id": "calais",
+      "day": 5,
+      "name": "Puerto de Calais, Francia",
+      "path": "research/photo-spots/points/D05/calais.json",
+      "status": "direct"
+    },
+    {
+      "id": "ibis-brugge",
+      "day": 5,
+      "name": "Ibis Styles Brugge Centrum",
+      "path": "research/photo-spots/points/D05/ibis-brugge.json",
+      "status": "direct"
+    },
+    {
+      "id": "green-brugge",
+      "day": 5,
+      "name": "Green Park Hotel Brugge",
+      "path": "research/photo-spots/points/D05/green-brugge.json",
+      "status": "direct"
+    },
+    {
+      "id": "brussels-hotel",
+      "day": 5,
+      "name": "Bruselas — hotel pendiente",
+      "path": "research/photo-spots/points/D05/brussels-hotel.json",
+      "status": "direct"
+    },
+    {
+      "id": "d5-3",
+      "day": 5,
+      "name": "Brujas Markt",
+      "path": "research/photo-spots/points/D05/d5-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-5-0",
+      "day": 5,
+      "name": "Basílica de la Santa Sangre Brujas",
+      "path": "research/photo-spots/points/D05/opt-5-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-5-1",
+      "day": 5,
+      "name": "Burg Brujas",
+      "path": "research/photo-spots/points/D05/opt-5-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-5-2",
+      "day": 5,
+      "name": "Puente de San Bonifacio Brujas",
+      "path": "research/photo-spots/points/D05/opt-5-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d5-pdf-1",
+      "day": 5,
+      "name": "Minnewater (Lago del Amor)",
+      "path": "research/photo-spots/points/D05/extra-d5-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d5-pdf-2",
+      "day": 5,
+      "name": "Canal Dijver",
+      "path": "research/photo-spots/points/D05/extra-d5-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d5-pdf-3",
+      "day": 5,
+      "name": "Canales y puentes de Brujas",
+      "path": "research/photo-spots/points/D05/extra-d5-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d5-pdf-4",
+      "day": 5,
+      "name": "Región de Flandes",
+      "path": "research/photo-spots/points/D05/extra-d5-pdf-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-0",
+      "day": 6,
+      "name": "Brujas",
+      "path": "research/photo-spots/points/D06/d6-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-1",
+      "day": 6,
+      "name": "Sablon Bruselas",
+      "path": "research/photo-spots/points/D06/d6-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-2",
+      "day": 6,
+      "name": "Palacio de Justicia Bruselas",
+      "path": "research/photo-spots/points/D06/d6-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-3",
+      "day": 6,
+      "name": "Parlamento Europeo Bruselas",
+      "path": "research/photo-spots/points/D06/d6-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-4",
+      "day": 6,
+      "name": "Atomium",
+      "path": "research/photo-spots/points/D06/d6-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-5",
+      "day": 6,
+      "name": "Parque del Cincuentenario",
+      "path": "research/photo-spots/points/D06/d6-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-6",
+      "day": 6,
+      "name": "Laeken Bruselas",
+      "path": "research/photo-spots/points/D06/d6-6.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-7",
+      "day": 6,
+      "name": "Plaza de España Bruselas",
+      "path": "research/photo-spots/points/D06/d6-7.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-8",
+      "day": 6,
+      "name": "Manneken Pis",
+      "path": "research/photo-spots/points/D06/d6-8.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-9",
+      "day": 6,
+      "name": "Grand Place",
+      "path": "research/photo-spots/points/D06/d6-9.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d6-pdf-1",
+      "day": 6,
+      "name": "Ayuntamiento de Bruselas",
+      "path": "research/photo-spots/points/D06/extra-d6-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d6-pdf-2",
+      "day": 6,
+      "name": "Casas de los gremios",
+      "path": "research/photo-spots/points/D06/extra-d6-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d6-pdf-3",
+      "day": 6,
+      "name": "Casa del Rey",
+      "path": "research/photo-spots/points/D06/extra-d6-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d6-pdf-4",
+      "day": 6,
+      "name": "Centro histórico de Bruselas",
+      "path": "research/photo-spots/points/D06/extra-d6-pdf-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-10",
+      "day": 6,
+      "name": "Palacio de la Paz La Haya",
+      "path": "research/photo-spots/points/D06/d6-10.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-11",
+      "day": 6,
+      "name": "Binnenhof La Haya",
+      "path": "research/photo-spots/points/D06/d6-11.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-12",
+      "day": 6,
+      "name": "Palacio Noordeinde",
+      "path": "research/photo-spots/points/D06/d6-12.json",
+      "status": "direct"
+    },
+    {
+      "id": "d6-13",
+      "day": 6,
+      "name": "Ámsterdam",
+      "path": "research/photo-spots/points/D06/d6-13.json",
+      "status": "direct"
+    },
+    {
+      "id": "corendon",
+      "day": 6,
+      "name": "Corendon Plaza Amsterdam Schiphol Airport",
+      "path": "research/photo-spots/points/D06/corendon.json",
+      "status": "direct"
+    },
+    {
+      "id": "ibis-schiphol",
+      "day": 6,
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "path": "research/photo-spots/points/D06/ibis-schiphol.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-0",
+      "day": 7,
+      "name": "Riekermolen Ámsterdam",
+      "path": "research/photo-spots/points/D07/d7-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-1",
+      "day": 7,
+      "name": "RAI Amsterdam",
+      "path": "research/photo-spots/points/D07/d7-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-2",
+      "day": 7,
+      "name": "Museumplein",
+      "path": "research/photo-spots/points/D07/d7-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-3",
+      "day": 7,
+      "name": "Rijksmuseum",
+      "path": "research/photo-spots/points/D07/d7-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-4",
+      "day": 7,
+      "name": "Stedelijk Museum",
+      "path": "research/photo-spots/points/D07/d7-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-5",
+      "day": 7,
+      "name": "Van Gogh Museum",
+      "path": "research/photo-spots/points/D07/d7-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-6",
+      "day": 7,
+      "name": "Leidseplein",
+      "path": "research/photo-spots/points/D07/d7-6.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-7",
+      "day": 7,
+      "name": "Heineken Experience",
+      "path": "research/photo-spots/points/D07/d7-7.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-8",
+      "day": 7,
+      "name": "Holocaust Names Monument",
+      "path": "research/photo-spots/points/D07/d7-8.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-9",
+      "day": 7,
+      "name": "Sinagoga Portuguesa Ámsterdam",
+      "path": "research/photo-spots/points/D07/d7-9.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-10",
+      "day": 7,
+      "name": "Waterlooplein",
+      "path": "research/photo-spots/points/D07/d7-10.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-11",
+      "day": 7,
+      "name": "NEMO Science Museum",
+      "path": "research/photo-spots/points/D07/d7-11.json",
+      "status": "direct"
+    },
+    {
+      "id": "d7-12",
+      "day": 7,
+      "name": "Museo Marítimo Ámsterdam",
+      "path": "research/photo-spots/points/D07/d7-12.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-7-0",
+      "day": 7,
+      "name": "Marken Países Bajos",
+      "path": "research/photo-spots/points/D07/opt-7-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-7-1",
+      "day": 7,
+      "name": "Volendam Países Bajos",
+      "path": "research/photo-spots/points/D07/opt-7-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d7-pdf-1",
+      "day": 7,
+      "name": "Concertgebouw",
+      "path": "research/photo-spots/points/D07/extra-d7-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d7-pdf-2",
+      "day": 7,
+      "name": "Barrio judío",
+      "path": "research/photo-spots/points/D07/extra-d7-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d7-pdf-3",
+      "day": 7,
+      "name": "Puerto de Ámsterdam",
+      "path": "research/photo-spots/points/D07/extra-d7-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d7-pdf-4",
+      "day": 7,
+      "name": "Réplica del galeón Amsterdam",
+      "path": "research/photo-spots/points/D07/extra-d7-pdf-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d7-pdf-5",
+      "day": 7,
+      "name": "Canales de Ámsterdam",
+      "path": "research/photo-spots/points/D07/extra-d7-pdf-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "d8-0",
+      "day": 8,
+      "name": "Ámsterdam",
+      "path": "research/photo-spots/points/D08/d8-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d8-1",
+      "day": 8,
+      "name": "Catedral de Colonia",
+      "path": "research/photo-spots/points/D08/d8-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d8-2",
+      "day": 8,
+      "name": "Boppard",
+      "path": "research/photo-spots/points/D08/d8-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d8-3",
+      "day": 8,
+      "name": "St Goar",
+      "path": "research/photo-spots/points/D08/d8-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d8-proposal-1",
+      "day": 8,
+      "name": "Centro histórico de Colonia",
+      "path": "research/photo-spots/points/D08/extra-d8-proposal-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d8-4",
+      "day": 8,
+      "name": "Römerberg Frankfurt",
+      "path": "research/photo-spots/points/D08/d8-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "novotel",
+      "day": 8,
+      "name": "Novotel Frankfurt City",
+      "path": "research/photo-spots/points/D08/novotel.json",
+      "status": "direct"
+    },
+    {
+      "id": "messe",
+      "day": 8,
+      "name": "Frankfurt Messe affiliated by Meliá",
+      "path": "research/photo-spots/points/D08/messe.json",
+      "status": "direct"
+    },
+    {
+      "id": "mercure",
+      "day": 8,
+      "name": "Mercure Frankfurt Langen Airport",
+      "path": "research/photo-spots/points/D08/mercure.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d8-pdf-1",
+      "day": 8,
+      "name": "Valle de Loreley",
+      "path": "research/photo-spots/points/D08/extra-d8-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d8-pdf-2",
+      "day": 8,
+      "name": "Castillos y pueblos del Rin",
+      "path": "research/photo-spots/points/D08/extra-d8-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d8-proposal-2",
+      "day": 8,
+      "name": "Distrito financiero de Frankfurt",
+      "path": "research/photo-spots/points/D08/extra-d8-proposal-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d9-0",
+      "day": 9,
+      "name": "Frankfurt",
+      "path": "research/photo-spots/points/D09/d9-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d9-1",
+      "day": 9,
+      "name": "Verdún región",
+      "path": "research/photo-spots/points/D09/d9-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d9-2",
+      "day": 9,
+      "name": "Catedral de Reims",
+      "path": "research/photo-spots/points/D09/d9-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d9-3",
+      "day": 9,
+      "name": "París",
+      "path": "research/photo-spots/points/D09/d9-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d9-pdf-3",
+      "day": 9,
+      "name": "Iluminaciones de París",
+      "path": "research/photo-spots/points/D09/extra-d9-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d9-pdf-1",
+      "day": 9,
+      "name": "Centro histórico de Reims",
+      "path": "research/photo-spots/points/D09/extra-d9-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d9-pdf-2",
+      "day": 9,
+      "name": "Región de Champagne",
+      "path": "research/photo-spots/points/D09/extra-d9-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "ibis-nanterre",
+      "day": 9,
+      "name": "Ibis Nanterre",
+      "path": "research/photo-spots/points/D09/ibis-nanterre.json",
+      "status": "direct"
+    },
+    {
+      "id": "ibis-defense",
+      "day": 9,
+      "name": "Ibis Paris La Défense Courbevoie",
+      "path": "research/photo-spots/points/D09/ibis-defense.json",
+      "status": "direct"
+    },
+    {
+      "id": "bb-nanterre",
+      "day": 9,
+      "name": "B&B Nanterre Rueil Malmaison",
+      "path": "research/photo-spots/points/D09/bb-nanterre.json",
+      "status": "direct"
+    },
+    {
+      "id": "d10-0",
+      "day": 10,
+      "name": "Place de la Concorde",
+      "path": "research/photo-spots/points/D10/d10-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d10-1",
+      "day": 10,
+      "name": "Opéra Garnier",
+      "path": "research/photo-spots/points/D10/d10-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d10-2",
+      "day": 10,
+      "name": "Champs Élysées",
+      "path": "research/photo-spots/points/D10/d10-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d10-3",
+      "day": 10,
+      "name": "Arc de Triomphe",
+      "path": "research/photo-spots/points/D10/d10-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "d10-4",
+      "day": 10,
+      "name": "Saint Germain des Prés",
+      "path": "research/photo-spots/points/D10/d10-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d10-5",
+      "day": 10,
+      "name": "Grands Boulevards París",
+      "path": "research/photo-spots/points/D10/d10-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-1",
+      "day": 10,
+      "name": "Torre Eiffel",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-2",
+      "day": 10,
+      "name": "Trocadéro",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-3",
+      "day": 10,
+      "name": "Champ de Mars",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-4",
+      "day": 10,
+      "name": "Rue de l’Université",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-5",
+      "day": 10,
+      "name": "Avenue de Camoëns",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-5.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-6",
+      "day": 10,
+      "name": "Pont de Bir-Hakeim",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-6.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-10-0",
+      "day": 10,
+      "name": "Bateaux Mouches París",
+      "path": "research/photo-spots/points/D10/opt-10-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-10-1",
+      "day": 10,
+      "name": "Barrio Latino París",
+      "path": "research/photo-spots/points/D10/opt-10-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-pdf-1",
+      "day": 10,
+      "name": "Río Sena",
+      "path": "research/photo-spots/points/D10/extra-d10-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-7",
+      "day": 10,
+      "name": "Notre-Dame de París",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-7.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d10-proposal-8",
+      "day": 10,
+      "name": "Louvre exterior",
+      "path": "research/photo-spots/points/D10/extra-d10-proposal-8.json",
+      "status": "direct"
+    },
+    {
+      "id": "d11-0",
+      "day": 11,
+      "name": "París",
+      "path": "research/photo-spots/points/D11/d11-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d11-1",
+      "day": 11,
+      "name": "Palacio de Versalles",
+      "path": "research/photo-spots/points/D11/d11-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d11-2",
+      "day": 11,
+      "name": "Jardines de Versalles",
+      "path": "research/photo-spots/points/D11/d11-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d11-3",
+      "day": 11,
+      "name": "París",
+      "path": "research/photo-spots/points/D11/d11-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-11-0",
+      "day": 11,
+      "name": "Montmartre París",
+      "path": "research/photo-spots/points/D11/opt-11-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "opt-11-1",
+      "day": 11,
+      "name": "Sacré-Cœur París",
+      "path": "research/photo-spots/points/D11/opt-11-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d11-pdf-1",
+      "day": 11,
+      "name": "Galería de los Espejos",
+      "path": "research/photo-spots/points/D11/extra-d11-pdf-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d11-pdf-2",
+      "day": 11,
+      "name": "Capilla Real de Versalles",
+      "path": "research/photo-spots/points/D11/extra-d11-pdf-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d11-pdf-3",
+      "day": 11,
+      "name": "Aposentos visitables",
+      "path": "research/photo-spots/points/D11/extra-d11-pdf-3.json",
+      "status": "direct"
+    },
+    {
+      "id": "extra-d11-pdf-4",
+      "day": 11,
+      "name": "Calles de Montmartre",
+      "path": "research/photo-spots/points/D11/extra-d11-pdf-4.json",
+      "status": "direct"
+    },
+    {
+      "id": "d12-0",
+      "day": 12,
+      "name": "París",
+      "path": "research/photo-spots/points/D12/d12-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d12-1",
+      "day": 12,
+      "name": "Aeropuerto Charles de Gaulle",
+      "path": "research/photo-spots/points/D12/d12-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d12-2",
+      "day": 12,
+      "name": "Aeropuerto Ginebra",
+      "path": "research/photo-spots/points/D12/d12-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d12-3",
+      "day": 12,
+      "name": "Heathrow",
+      "path": "research/photo-spots/points/D12/d12-3.json",
+      "status": "direct"
+    }
+  ],
+  "historicalCinema": [
+    {
+      "id": "lhr",
+      "day": 2,
+      "name": "Aeropuerto Heathrow",
+      "path": "research/cinema/points/D02/lhr.json",
+      "status": "direct"
+    },
+    {
+      "id": "hi-west",
+      "day": 2,
+      "name": "Holiday Inn London West",
+      "path": "research/cinema/points/D02/hi-west.json",
+      "status": "direct"
+    },
+    {
+      "id": "pp-royal",
+      "day": 2,
+      "name": "Park Plaza London Park Royal",
+      "path": "research/cinema/points/D02/pp-royal.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-1",
+      "day": 3,
+      "name": "Royal Albert Hall",
+      "path": "research/cinema/points/D03/d3-1.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-0",
+      "day": 3,
+      "name": "South Kensington",
+      "path": "research/cinema/points/D03/d3-0.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-2",
+      "day": 3,
+      "name": "Albert Memorial",
+      "path": "research/cinema/points/D03/d3-2.json",
+      "status": "direct"
+    },
+    {
+      "id": "d3-3",
+      "day": 3,
+      "name": "Natural History Museum",
+      "path": "research/cinema/points/D03/d3-3.json",
+      "status": "direct"
+    }
+  ],
+  "cinemaV42": [
+    {
+      "id": "CIN-D02-P01-01-S01",
+      "day": 2,
+      "location": "Cabina Boeing 747 de British Airways, hangar Heathrow",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-02-S01",
+      "day": 2,
+      "location": "Terminal 3, llegadas",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-02-S02",
+      "day": 2,
+      "location": "Heathrow representado; rodaje del fotograma de actores pendiente",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "day": 2,
+      "location": "Heathrow como referencia visual/VFX",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-04-S01",
+      "day": 2,
+      "location": "Terminal 5",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-05-S01",
+      "day": 2,
+      "location": "Terminal 5",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-05-S02",
+      "day": 2,
+      "location": "Terminal 5 representa Terminal 2",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-05-S03",
+      "day": 2,
+      "location": "Terminal 5 Short Stay Car Park",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-05-S04",
+      "day": 2,
+      "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P01-40-S01",
+      "day": 2,
+      "location": "Terminal 2",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D02-P02-01-S01",
+      "day": 2,
+      "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "day": 3,
+      "location": "Albert Memorial, Kensington Gardens, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "day": 3,
+      "location": "Westminster Bridge, extremo oriental, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "day": 3,
+      "location": "Westminster Station, Parliament Street, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "day": 3,
+      "location": "Canon Alley, St Paul's Cathedral, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "day": 3,
+      "location": "St Paul's Cathedral, Canon Alley side, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "day": 3,
+      "location": "Criterion Restaurant, 224 Piccadilly, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "day": 3,
+      "location": "National Gallery, Sackler room, Trafalgar Square, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "day": 3,
+      "location": "Buckingham Palace, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "day": 3,
+      "location": "11 Stanhope Mews South, London SW7",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P01-09-S01",
+      "day": 3,
+      "location": "Frente al 21 Cornwall Gardens, London SW7 4AW, United Kingdom",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P02-02-E02",
+      "day": 3,
+      "location": "Royal Albert Hall, South Steps, Prince Consort Road, London, United Kingdom",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "day": 3,
+      "location": "Hintze Hall",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "day": 3,
+      "location": "Hintze Hall",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "day": 3,
+      "location": "Hintze Hall, Charles Darwin statue",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "day": 3,
+      "location": "Minerals Gallery",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "day": 3,
+      "location": "Hintze Hall",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "day": 4,
+      "location": "New College Lane and Catte Street, Oxford",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "day": 4,
+      "location": "Clarendon precinct facing Catte Street, Oxford",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-BS-03",
+      "day": 4,
+      "location": "Sheldonian Theatre, Broad Street, Oxford",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "day": 4,
+      "location": "New College, Holywell Street, Oxford",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-RC-02",
+      "day": 4,
+      "location": "Broad Street, Oxford",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "day": 4,
+      "location": "Bridge of Sighs, Oxford",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "day": 4,
+      "location": "Windsor Castle, Windsor",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-BB-01",
+      "day": 3,
+      "location": "Big Ben, Westminster, London SW1A 0AA",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    },
+    {
+      "id": "CIN-D03-V4-BB-03",
+      "day": 3,
+      "location": "Parliament Street looking north toward Whitehall, London",
+      "status": "pending",
+      "reason": "Explicit crosswalk required"
+    }
+  ],
+  "discovery": [
+    {
+      "id": "DISC-BAT-001",
+      "location": "Senate House tribunal",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-002",
+      "location": "Senate House baile",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-003",
+      "location": "Senate House rescate",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-004",
+      "location": "Lethaby Building",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-005",
+      "location": "St Paul's Cathedral",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-BAT-006",
+      "location": "Bank Junction",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-006.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-BAT-007",
+      "location": "Canary Wharf",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-007.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-BAT-008",
+      "location": "CityPoint",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-009",
+      "location": "Farmiloe Building",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-010",
+      "location": "Palace Theatre atribución errónea",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-011",
+      "location": "Garrick Theatre",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-012",
+      "location": "Somerset House",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-013",
+      "location": "Freemasons' Hall",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-013.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-BAT-014",
+      "location": "Two Temple Place residencia",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-015",
+      "location": "Kingsway Tram Tunnel",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-016",
+      "location": "Antigua fábrica Guinness",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-017",
+      "location": "University of Westminster",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-018",
+      "location": "Two Temple Place conferencia",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-BAT-019",
+      "location": "Central Hall Westminster",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-001",
+      "location": "Torre Eiffel",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-002",
+      "location": "Pont Alexandre III",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-003",
+      "location": "Somerset House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-004",
+      "location": "Somerset House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-005",
+      "location": "Bank Junction",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-006",
+      "location": "Rules Restaurant",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-007",
+      "location": "Hildebrand Safe House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-008",
+      "location": "Horse Guards Avenue",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-009",
+      "location": "Westminster Bridge",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-010",
+      "location": "Pont d'Iéna",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-011",
+      "location": "Cadogan Square",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-012",
+      "location": "Whitehall Place",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-013",
+      "location": "Trinity Square",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-014",
+      "location": "Admiralty Place",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-015",
+      "location": "The Langham",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-016",
+      "location": "Malaysia House",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-017",
+      "location": "Old War Office",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-018",
+      "location": "Sotheby's",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-019",
+      "location": "College of Arms",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-020",
+      "location": "Pont des Invalides",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-021",
+      "location": "Barbican",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-022",
+      "location": "The Water Gardens",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-023",
+      "location": "St Saviour's Dock",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-024",
+      "location": "1 Stanley Gardens",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-025",
+      "location": "The Mall",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-026",
+      "location": "Avenue d'Eylau",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-027",
+      "location": "Magere Brug",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-028",
+      "location": "Reguliersgracht 36",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-007-029",
+      "location": "City Hall",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-007-030",
+      "location": "Buttersteep Forest",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-DC-001",
+      "location": "Old Bailey",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-001.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-002",
+      "location": "Old Bailey",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-002.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-003",
+      "location": "British Museum Diana",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-003.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-004",
+      "location": "St Paul's tribunal",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-004.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-005",
+      "location": "Trafalgar Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-005.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-006",
+      "location": "Louvre",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-006.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-007",
+      "location": "Torre Eiffel",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-007.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-008",
+      "location": "Senate House",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-008.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-009",
+      "location": "Smithfield Street",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-009.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-010",
+      "location": "St Paul's George Clooney",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-010.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-011",
+      "location": "Sicilian Avenue",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-011.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-012",
+      "location": "Bloomsbury Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-012.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-013",
+      "location": "Torrington Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-013.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-014",
+      "location": "British Museum galería asiria",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-014.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-015",
+      "location": "Aldwych",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-DC-016",
+      "location": "Piccadilly",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-DC-017",
+      "location": "Stone Buildings",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-017.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-018",
+      "location": "Old Square",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-018.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-DC-019",
+      "location": "Estreno Empire",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-DC-020",
+      "location": "Flight Club",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-DC-021",
+      "location": "City Road",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-DC-022",
+      "location": "Goodenough College",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-001",
+      "location": "Tower Bridge",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-002",
+      "location": "Tower Bridge Wharf",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-003",
+      "location": "St Bartholomew-the-Great",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-004",
+      "location": "Trafalgar Square",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-005",
+      "location": "King Charles Street",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-006",
+      "location": "Exeter College",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-007",
+      "location": "National Liberal Club",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-008",
+      "location": "CityPoint",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-009",
+      "location": "Ironmonger Lane",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-010",
+      "location": "Noël Coward Theatre",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-011",
+      "location": "Brydges Place",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-012",
+      "location": "Surrey Steps",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-013",
+      "location": "Somerset House",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-014",
+      "location": "Somerset House",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-015",
+      "location": "Piccadilly Circus",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-016",
+      "location": "Senate House",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-017",
+      "location": "Trinity House",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-018",
+      "location": "Great Scotland Yard",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-019",
+      "location": "Australia House",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-020",
+      "location": "Café de Paris",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-021",
+      "location": "Notre-Dame",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-022",
+      "location": "Avenue de l'Opéra",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-023",
+      "location": "Le Relais Odéon",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-024",
+      "location": "Avenue Kléber",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-MV-025",
+      "location": "Design Museum",
+      "path": null,
+      "status": "pending",
+      "reason": "No individual dossier"
+    },
+    {
+      "id": "DISC-NH-001",
+      "location": "280 Westbourne Park Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-002",
+      "location": "142 Portobello Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-003",
+      "location": "13 Blenheim Crescent",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-004",
+      "location": "Portobello Road Market",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-005",
+      "location": "Coronet Cinema",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-006",
+      "location": "The Ritz",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-007",
+      "location": "Empire Cinema",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-008",
+      "location": "The Savoy",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-009",
+      "location": "Westbourne Park / Portobello Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-010",
+      "location": "201 Portobello Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-011",
+      "location": "91 Lansdowne Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-012",
+      "location": "Rosmead Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-013",
+      "location": "105 Golborne Road",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    },
+    {
+      "id": "DISC-NH-014",
+      "location": "Portobello Road cuatro estaciones",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json",
+      "status": "pending",
+      "reason": "Requires individual location and evidence review"
+    }
+  ],
+  "limitations": [
+    "Catalog-level identity only; image-level verification pending",
+    "No proximity inferred from name alone",
+    "Visual catalog query keys require crosswalk",
+    "Original research unchanged"
+  ]
+}

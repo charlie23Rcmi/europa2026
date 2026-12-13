@@ -1,0 +1,70 @@
+{
+  "version": "V0.7.68a",
+  "auditRun": 49075601421,
+  "total": 281,
+  "loaded": 251,
+  "failed": 30,
+  "photoSpotIds": [
+    "PS-D02-LHR-02",
+    "PS-D03-P01-01",
+    "PS-D03-P04-04",
+    "PS-D03-P09-03",
+    "PS-D03-P11-05",
+    "PS-D03-P12-02",
+    "PS-D03-P24-05",
+    "PS-D03-P16-02",
+    "PS-D03-P20-01",
+    "PS-D03-P25-05",
+    "PS-D03-P21-01",
+    "PS-D03-P22-03",
+    "PS-D03-P23-02",
+    "PS-D03-P23-05",
+    "PS-D03-P23-08",
+    "PS-D03-P26-07",
+    "PS-D06-PAZ-02",
+    "PS-D06-BIN-01",
+    "PS-D06-NOO-01",
+    "PS-D09-REI-01",
+    "PS-D02-HIW-02",
+    "PS-D03-P28-04",
+    "PS-D05-GREEN-02",
+    "PS-D11-ESP-01"
+  ],
+  "cinemaImageBasenames": [
+    "Golde030.jpg",
+    "Golde030n.jpg",
+    "Golde029n.jpg",
+    "thun006n.jpg",
+    "daf006.jpg",
+    "daf006n.jpg",
+    "daf012.jpg",
+    "diamondsareforever12n-535x301.jpg"
+  ],
+  "policy": "Reconciled against individual third live report. Keep failed URLs and identity-review IDs quarantined. Restored original cinema URLs only. Discovery recovery deferred; no original dossiers changed.",
+  "recoveredPhotoSpotIds": [
+    "PS-D02-LHR-03",
+    "PS-D03-P18-05",
+    "PS-D03-P18-06",
+    "PS-D10-TRO-01",
+    "PS-D04-P04-03",
+    "PS-D06-JUS-01",
+    "PS-D06-CIN-02"
+  ],
+  "scopeDecision": {
+    "photoSpotsFailedUrls": 22,
+    "photoSpotsAffectedIds": 23,
+    "originalCinemaFailedUrls": 0,
+    "discoveryFailedUrls": 8,
+    "discoveryBlocksRelease": false
+  },
+  "identityReviewIds": [
+    "PS-D03-P04-04",
+    "PS-D03-P24-05",
+    "PS-D03-P23-02",
+    "PS-D03-P23-05",
+    "PS-D03-P23-08",
+    "PS-D03-P28-04",
+    "PS-D11-ESP-01"
+  ],
+  "identityReviewNote": "Filename or source metadata suggests unrelated portraits/news/artist profiles; not a visual determination. Hold until independent identity verification even if HTTP load succeeds. Includes one recovered URL."
+}

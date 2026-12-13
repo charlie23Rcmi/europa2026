@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "2e04d6322000b2ab0fcd301fb476911c3816b8a9",
+  "policy": "Explicit same-day inventory relation; district and contextual cinema are labeled, not exact camera positions. Unmapped records excluded; Discovery not yet integrated.",
+  "days": {
+    "2": {
+      "d2-llegada-prevista-a-londres-1": {
+        "pointId": "lhr",
+        "place": "Aeropuerto Heathrow",
+        "photoCount": 4,
+        "cinemaIds": [
+          "CIN-D02-P01-02-S01",
+          "CIN-D02-P01-02-S02",
+          "CIN-D02-P01-03-S01",
+          "CIN-D02-P01-04-S01",
+          "CIN-D02-P01-05-S01",
+          "CIN-D02-P01-05-S02",
+          "CIN-D02-P01-05-S03",
+          "CIN-D02-P01-05-S04",
+          "CIN-D02-P01-40-S01"
+        ]
+      }
+    },
+    "3": {
+      "d3-south-kensington-1": {
+        "pointId": "d3-0",
+        "place": "South Kensington",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-P01-V4-01"
+        ]
+      },
+      "d3-royal-albert-hall-1": {
+        "pointId": "d3-1",
+        "place": "Royal Albert Hall",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-P02-02-E02"
+        ]
+      },
+      "d3-albert-memorial-1": {
+        "pointId": "d3-2",
+        "place": "Albert Memorial",
+        "photoCount": 2,
+        "cinemaIds": [
+          "CIN-D03-P03-01-S01"
+        ]
+      },
+      "d3-natural-history-museum-1": {
+        "pointId": "d3-3",
+        "place": "Natural History Museum",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-P04-01-S01"
+        ]
+      },
+      "d3-victoria-and-albert-museum-1": {
+        "pointId": "d3-4",
+        "place": "Victoria and Albert Museum",
+        "photoCount": 4,
+        "cinemaIds": []
+      },
+      "d3-knightsbridge-y-harrods-1": {
+        "pointId": "d3-5",
+        "place": "Harrods",
+        "photoCount": 4,
+        "cinemaIds": []
+      },
+      "d3-hyde-park-1": {
+        "pointId": "d3-6",
+        "place": "Hyde Park",
+        "photoCount": 4,
+        "cinemaIds": []
+      },
+      "d3-chelsea-1": {
+        "pointId": "d3-7",
+        "place": "Chelsea",
+        "photoCount": 3,
+        "cinemaIds": []
+      },
+      "d3-belgravia-1": {
+        "pointId": "d3-8",
+        "place": "Belgravia",
+        "photoCount": 3,
+        "cinemaIds": []
+      },
+      "d3-mayfair-1": {
+        "pointId": "d3-9",
+        "place": "Mayfair",
+        "photoCount": 4,
+        "cinemaIds": []
+      },
+      "d3-piccadilly-circus-1": {
+        "pointId": "d3-10",
+        "place": "Piccadilly Circus",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-V4-PIC-01"
+        ]
+      },
+      "d3-trafalgar-square-1": {
+        "pointId": "d3-11",
+        "place": "Trafalgar Square",
+        "photoCount": 4,
+        "cinemaIds": [
+          "CIN-D03-V4-TR-01"
+        ]
+      },
+      "d3-downing-street-1": {
+        "pointId": "d3-12",
+        "place": "Downing Street",
+        "photoCount": 3,
+        "cinemaIds": []
+      },
+      "d3-westminster-abbey-1": {
+        "pointId": "d3-13",
+        "place": "Westminster Abbey",
+        "photoCount": 6,
+        "cinemaIds": []
+      },
+      "d3-parlamento-1": {
+        "pointId": "extra-d3-pdf-1",
+        "place": "Palacio de Westminster y Parlamento",
+        "photoCount": 6,
+        "cinemaIds": []
+      },
+      "d3-big-ben-1": {
+        "pointId": "d3-14",
+        "place": "Big Ben",
+        "photoCount": 6,
+        "cinemaIds": [
+          "CIN-D03-V4-BB-01"
+        ]
+      },
+      "d3-buckingham-palace-1": {
+        "pointId": "d3-15",
+        "place": "Buckingham Palace",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-V4-BP-01"
+        ]
+      },
+      "d3-opcional-museo-britanico-1": {
+        "pointId": "opt-3-0",
+        "place": "British Museum",
+        "photoCount": 4,
+        "cinemaIds": []
+      },
+      "d3-covent-garden-1": {
+        "pointId": "opt-3-1",
+        "place": "Covent Garden",
+        "photoCount": 5,
+        "cinemaIds": []
+      },
+      "d3-soho-1": {
+        "pointId": "opt-3-2",
+        "place": "Soho Londres",
+        "photoCount": 5,
+        "cinemaIds": []
+      },
+      "d3-leicester-square-1": {
+        "pointId": "opt-3-3",
+        "place": "Leicester Square",
+        "photoCount": 5,
+        "cinemaIds": []
+      },
+      "d3-piccadilly-circus-2": {
+        "pointId": "d3-10",
+        "place": "Piccadilly Circus",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-V4-PIC-01"
+        ]
+      },
+      "d3-tamesis-1": {
+        "pointId": "extra-d3-pdf-2",
+        "place": "Río Támesis",
+        "photoCount": 5,
+        "cinemaIds": []
+      },
+      "d3-piccadilly-circus-3": {
+        "pointId": "d3-10",
+        "place": "Piccadilly Circus",
+        "photoCount": 5,
+        "cinemaIds": [
+          "CIN-D03-V4-PIC-01"
+        ]
+      },
+      "d3-soho-2": {
+        "pointId": "opt-3-2",
+        "place": "Soho Londres",
+        "photoCount": 5,
+        "cinemaIds": []
+      },
+      "d3-torre-de-londres-1": {
+        "pointId": "opt-3-4",
+        "place": "Tower of London",
+        "photoCount": 2,
+        "cinemaIds": []
+      },
+      "d3-tower-bridge-1": {
+        "pointId": "opt-3-5",
+        "place": "Tower Bridge",
+        "photoCount": 9,
+        "cinemaIds": []
+      },
+      "d3-catedral-de-san-pablo-1": {
+        "pointId": "opt-3-6",
+        "place": "St Paul's Cathedral",
+        "photoCount": 8,
+        "cinemaIds": [
+          "CIN-D03-V4-SP-01",
+          "CIN-D03-V4-SP-02"
+        ]
+      },
+      "d3-city-1": {
+        "pointId": "extra-d3-pdf-3",
+        "place": "City de Londres",
+        "photoCount": 8,
+        "cinemaIds": []
+      }
+    },
+    "4": {
+      "d4-puente-de-los-suspiros-1": {
+        "pointId": "d4-1",
+        "place": "Bridge of Sighs Oxford",
+        "photoCount": 6,
+        "cinemaIds": [
+          "CIN-D04-V4-BS-01",
+          "CIN-D04-V4-RC-03"
+        ]
+      },
+      "d4-saint-mary-1": {
+        "pointId": "d4-2",
+        "place": "University Church of St Mary Oxford",
+        "photoCount": 4,
+        "cinemaIds": []
+      },
+      "d4-cornmarket-1": {
+        "pointId": "d4-3",
+        "place": "Cornmarket Street Oxford",
+        "photoCount": 2,
+        "cinemaIds": []
+      },
+      "d4-high-street-1": {
+        "pointId": "d4-4",
+        "place": "High Street Oxford",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d4-centro-historico-de-windsor-1": {
+        "pointId": "extra-d4-pdf-2",
+        "place": "Centro histórico de Windsor",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d4-exterior-del-castillo-1": {
+        "pointId": "d4-5",
+        "place": "Windsor Castle",
+        "photoCount": 3,
+        "cinemaIds": [
+          "CIN-D04-V4-KR-01"
+        ]
+      }
+    },
+    "5": {
+      "d5-plaza-mayor-1": {
+        "pointId": "d5-3",
+        "place": "Brujas Markt",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d5-basilica-santa-sangre-1": {
+        "pointId": "opt-5-0",
+        "place": "Basílica de la Santa Sangre Brujas",
+        "photoCount": 2,
+        "cinemaIds": []
+      },
+      "d5-plaza-buro-1": {
+        "pointId": "opt-5-1",
+        "place": "Burg Brujas",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d5-paseo-por-canales-1": {
+        "pointId": "extra-d5-pdf-3",
+        "place": "Canales y puentes de Brujas",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d5-puente-de-san-bonifacio-vista-desde-el-barco-1": {
+        "pointId": "opt-5-2",
+        "place": "Puente de San Bonifacio Brujas",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d5-lago-del-amor-vista-desde-el-barco-1": {
+        "pointId": "extra-d5-pdf-1",
+        "place": "Minnewater (Lago del Amor)",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d5-canal-dijver-vista-desde-el-barco-1": {
+        "pointId": "extra-d5-pdf-2",
+        "place": "Canal Dijver",
+        "photoCount": 3,
+        "cinemaIds": []
+      }
+    },
+    "6": {
+      "d6-sablon-1": {
+        "pointId": "d6-1",
+        "place": "Sablon Bruselas",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-palacio-de-justicia-1": {
+        "pointId": "d6-2",
+        "place": "Palacio de Justicia Bruselas",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-parlamento-europeo-1": {
+        "pointId": "d6-3",
+        "place": "Parlamento Europeo Bruselas",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d6-atomium-1": {
+        "pointId": "d6-4",
+        "place": "Atomium",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d6-cincuentenario-1": {
+        "pointId": "d6-5",
+        "place": "Parque del Cincuentenario",
+        "photoCount": 2,
+        "cinemaIds": []
+      },
+      "d6-laeken-1": {
+        "pointId": "d6-6",
+        "place": "Laeken Bruselas",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d6-plaza-de-espana-1": {
+        "pointId": "d6-7",
+        "place": "Plaza de España Bruselas",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d6-manneken-pis-1": {
+        "pointId": "d6-8",
+        "place": "Manneken Pis",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-recorrido-a-pie-hasta-grand-place-1": {
+        "pointId": "d6-9",
+        "place": "Grand Place",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d6-casa-del-rey-grand-place-1": {
+        "pointId": "extra-d6-pdf-3",
+        "place": "Casa del Rey",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-casas-de-los-gremios-grand-place-1": {
+        "pointId": "extra-d6-pdf-2",
+        "place": "Casas de los gremios",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-ayuntamiento-grand-place-1": {
+        "pointId": "extra-d6-pdf-1",
+        "place": "Ayuntamiento de Bruselas",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-palacio-de-la-paz-1": {
+        "pointId": "d6-10",
+        "place": "Palacio de la Paz La Haya",
+        "photoCount": 2,
+        "cinemaIds": []
+      },
+      "d6-parlamento-1": {
+        "pointId": "d6-11",
+        "place": "Binnenhof La Haya",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d6-palacio-real-1": {
+        "pointId": "d6-12",
+        "place": "Palacio Noordeinde",
+        "photoCount": 1,
+        "cinemaIds": []
+      }
+    },
+    "7": {
+      "d7-molino-de-rembrandt-breve-parada-1": {
+        "pointId": "d7-0",
+        "place": "Riekermolen Ámsterdam",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-centro-de-convenciones-rai-1": {
+        "pointId": "d7-1",
+        "place": "RAI Amsterdam",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-plaza-de-los-museos-1": {
+        "pointId": "d7-2",
+        "place": "Museumplein",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-concertgebouw-1": {
+        "pointId": "extra-d7-pdf-1",
+        "place": "Concertgebouw",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-rijksmuseum-1": {
+        "pointId": "d7-3",
+        "place": "Rijksmuseum",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-stedelijk-museum-1": {
+        "pointId": "d7-4",
+        "place": "Stedelijk Museum",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-van-gogh-museum-1": {
+        "pointId": "d7-5",
+        "place": "Van Gogh Museum",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-leidseplein-1": {
+        "pointId": "d7-6",
+        "place": "Leidseplein",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-antigua-fabrica-heineken-1": {
+        "pointId": "d7-7",
+        "place": "Heineken Experience",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-barrio-judio-1": {
+        "pointId": "extra-d7-pdf-2",
+        "place": "Barrio judío",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-monumento-al-holocausto-1": {
+        "pointId": "d7-8",
+        "place": "Holocaust Names Monument",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-sinagogas-1": {
+        "pointId": "d7-9",
+        "place": "Sinagoga Portuguesa Ámsterdam",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-mercado-de-pulgas-1": {
+        "pointId": "d7-10",
+        "place": "Waterlooplein",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-puerto-y-exterior-de-nemo-1": {
+        "pointId": "d7-11",
+        "place": "NEMO Science Museum",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-exterior-del-museo-maritimo-1": {
+        "pointId": "d7-12",
+        "place": "Museo Marítimo Ámsterdam",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d7-replica-del-galeon-amsterdam-exterior-1": {
+        "pointId": "extra-d7-pdf-4",
+        "place": "Réplica del galeón Amsterdam",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-opcional-canales-1": {
+        "pointId": "extra-d7-pdf-5",
+        "place": "Canales de Ámsterdam",
+        "photoCount": 2,
+        "cinemaIds": []
+      },
+      "d7-marken-1": {
+        "pointId": "opt-7-0",
+        "place": "Marken Países Bajos",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d7-volendam-1": {
+        "pointId": "opt-7-1",
+        "place": "Volendam Países Bajos",
+        "photoCount": 2,
+        "cinemaIds": []
+      }
+    },
+    "8": {
+      "d8-catedral-de-colonia-1": {
+        "pointId": "d8-1",
+        "place": "Catedral de Colonia",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d8-boppard-embarque-hora-estimada-1": {
+        "pointId": "d8-2",
+        "place": "Boppard",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d8-valle-de-loreley-vistas-desde-el-barco-1": {
+        "pointId": "extra-d8-pdf-1",
+        "place": "Valle de Loreley",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d8-st-goar-desembarque-hora-estimada-1": {
+        "pointId": "d8-3",
+        "place": "St Goar",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d8-tiempo-libre-romerberg-1": {
+        "pointId": "d8-4",
+        "place": "Römerberg Frankfurt",
+        "photoCount": 1,
+        "cinemaIds": []
+      }
+    },
+    "9": {
+      "d9-region-de-verdun-paso-1": {
+        "pointId": "d9-1",
+        "place": "Verdún región",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d9-catedral-de-reims-1": {
+        "pointId": "d9-2",
+        "place": "Catedral de Reims",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d9-incluida-clasico-vi-iluminaciones-de-paris-1": {
+        "pointId": "extra-d9-pdf-3",
+        "place": "Iluminaciones de París",
+        "photoCount": 2,
+        "cinemaIds": []
+      }
+    },
+    "10": {
+      "d10-plaza-de-la-concordia-1": {
+        "pointId": "d10-0",
+        "place": "Place de la Concorde",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d10-opera-1": {
+        "pointId": "d10-1",
+        "place": "Opéra Garnier",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d10-campos-eliseos-1": {
+        "pointId": "d10-2",
+        "place": "Champs Élysées",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d10-arco-de-triunfo-1": {
+        "pointId": "d10-3",
+        "place": "Arc de Triomphe",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d10-saint-germain-1": {
+        "pointId": "d10-4",
+        "place": "Saint Germain des Prés",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d10-grandes-bulevares-1": {
+        "pointId": "d10-5",
+        "place": "Grands Boulevards París",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d10-opcional-paseo-por-sena-1": {
+        "pointId": "opt-10-0",
+        "place": "Bateaux Mouches París",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d10-barrio-latino-opcional-1": {
+        "pointId": "opt-10-1",
+        "place": "Barrio Latino París",
+        "photoCount": 1,
+        "cinemaIds": []
+      }
+    },
+    "11": {
+      "d11-palacio-y-acceso-1": {
+        "pointId": "d11-1",
+        "place": "Palacio de Versalles",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d11-galeria-de-los-espejos-1": {
+        "pointId": "extra-d11-pdf-1",
+        "place": "Galería de los Espejos",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d11-capilla-real-1": {
+        "pointId": "extra-d11-pdf-2",
+        "place": "Capilla Real de Versalles",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d11-aposentos-reales-1": {
+        "pointId": "extra-d11-pdf-3",
+        "place": "Aposentos visitables",
+        "photoCount": 0,
+        "cinemaIds": []
+      },
+      "d11-jardines-1": {
+        "pointId": "d11-2",
+        "place": "Jardines de Versalles",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d11-opcional-montmartre-1": {
+        "pointId": "opt-11-0",
+        "place": "Montmartre París",
+        "photoCount": 1,
+        "cinemaIds": []
+      },
+      "d11-sacre-c-ur-opcional-1": {
+        "pointId": "opt-11-1",
+        "place": "Sacré-Cœur París",
+        "photoCount": 1,
+        "cinemaIds": []
+      }
+    }
+  },
+  "hotels": {
+    "hi-west": {
+      "day": 2,
+      "pointId": "hi-west",
+      "place": "Holiday Inn London West",
+      "photoCount": 3,
+      "cinemaIds": [
+        "CIN-D02-P02-01-S01"
+      ]
+    },
+    "pp-royal": {
+      "day": 2,
+      "pointId": "pp-royal",
+      "place": "Park Plaza London Park Royal",
+      "photoCount": 2,
+      "cinemaIds": []
+    }
+  }
+}
