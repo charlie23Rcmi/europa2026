@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-XMAS-001",
+      "production": "The Claus Family 2",
+      "day": 6,
+      "locationLabel": "Comics Art Museum, Brussels",
+      "documentPath": "research/cinema/discovery/09-Christmas/DISC-XMAS-001.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_scene_unidentified"
+    }
+  ],
+  "existingNotDuplicated": [
+    "research/cinema/v4/recovery/CIN-D05-V4-CF-01.json",
+    "research/cinema/v4/recovery/CIN-D05-V4-CF-02.json"
+  ],
+  "screening": [
+    {
+      "production": "The Claus Family 3",
+      "decision": "exclude identified Les Gets and Ice Mountain locations",
+      "source": "https://readysteadycut.com/2023/11/13/the-claus-family-3-filming-locations/"
+    },
+    {
+      "production": "A Paris Christmas Waltz",
+      "decision": "do not infer Paris location from narrative; Bucharest doubles Paris; exact Paris footage not established",
+      "source": "https://www.urban.ro/exclusiv-a-paris-christmas-waltz-netflix-filmat-in-romania/"
+    },
+    {
+      "production": "The Christmas Switch",
+      "decision": "exclude Swedish locations",
+      "source": "https://press.visitsweden.com/netflix-the-christmas-switch-filming-locations-sweden"
+    },
+    {
+      "production": "Jingle Bell Heist",
+      "decision": "follow-up London lead; Brixton likely outside route",
+      "source": "https://4filming.com/jingle-bell-heist-2025-filming-locations/"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 1,
+    "existingDuplicatesAvoided": 2,
+    "newPublishedTimes": 0,
+    "verifiedMedia": 0
+  }
+}

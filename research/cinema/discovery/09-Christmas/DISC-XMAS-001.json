@@ -1,0 +1,43 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-XMAS-001",
+  "production": "The Claus Family 2",
+  "year": 2021,
+  "day": 6,
+  "pointId": null,
+  "sceneDescription": "Reported filming at Belgian Comics Art Museum; specific scene and actor unidentified",
+  "location": {
+    "address": "Rue des Sables 20, Brussels, Belgium",
+    "coordinates": null,
+    "source": "https://thecinemaholic.com/where-was-the-claus-family-2-filmed/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Belgian+Comics+Art+Museum+Brussels"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://thecinemaholic.com/where-was-the-claus-family-2-filmed/",
+    "https://about.netflix.com/en/news/christmas-cant-come-soon-enough-production-has-started-for-the-claus-family"
+  ],
+  "strategicReview": {
+    "classification": "reserve_scene_unidentified",
+    "note": "Secondary source names museum; Netflix confirms production, not museum. No detour recommended."
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/CIN-D05-V4-CF-01.json",
+      "research/cinema/v4/recovery/CIN-D05-V4-CF-02.json"
+    ]
+  }
+}

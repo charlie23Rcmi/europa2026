@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Adventure exact scene timestamps and Netflix Christmas locations; strategic handoff",
+  "next": "Jingle Bell Heist London and international hits; series and strategic handoff",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -451,6 +451,10 @@
     "adventure": {
       "count": 5,
       "indexPath": "research/cinema/discovery/08-Adventure/INDEX.json"
+    },
+    "christmas": {
+      "count": 1,
+      "indexPath": "research/cinema/discovery/09-Christmas/INDEX.json"
     }
   },
   "batch057": {
@@ -513,5 +517,11 @@
     "publishedTimes": 0,
     "verifiedMedia": 0,
     "geographicExclusions": 1
+  },
+  "batch067": {
+    "additionalDossiers": 1,
+    "existingDuplicatesAvoided": 2,
+    "newPublishedTimes": 0,
+    "verifiedMedia": 0
   }
 }

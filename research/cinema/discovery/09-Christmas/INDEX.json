@@ -1,0 +1,14 @@
+{
+  "baselineExcluded": true,
+  "records": [
+    {
+      "id": "DISC-XMAS-001",
+      "production": "The Claus Family 2",
+      "day": 6,
+      "locationLabel": "Comics Art Museum, Brussels",
+      "documentPath": "research/cinema/discovery/09-Christmas/DISC-XMAS-001.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_scene_unidentified"
+    }
+  ]
+}
