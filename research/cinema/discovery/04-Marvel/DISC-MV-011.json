@@ -1,0 +1,66 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-011",
+  "production": "Loki",
+  "year": 2023,
+  "seasonEpisode": "S02E02",
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Brad exits into alley; B-15 takes TemPad",
+  "location": {
+    "address": "Brydges Place, London",
+    "coordinates": [
+      51.50980556,
+      -0.12572222
+    ],
+    "precision": "published map marker from DMS",
+    "source": "https://mculocationscout.com/2023/10/14/london-england-mcu-location-scout-4/",
+    "mapsUrl": "https://www.google.com/maps?q=51.50980556,-0.12572222",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50980556,-0.12572222",
+      "verified": false
+    }
+  },
+  "distance": {
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "straightLineMeters": 272,
+    "walkingMeters": null,
+    "method": "haversine, approximate itinerary anchor and source map reference"
+  },
+  "filmTimestamp": null,
+  "temporalLead": {
+    "range": "00:03:50–00:06:35",
+    "source": "https://www.subtitlecat.com/subs/569/Loki.S02E02.1080p.WEB.H264-LAZYCUNTS.html",
+    "verification": "subtitle dialogue sequence only; exact location frames not established; theatre premiere precedes chase"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+    "status": "official clip indexed 2026-10-27; direct opening failed; playback and individual location offsets unverified"
+  },
+  "sourceUrls": [
+    "https://mculocationscout.com/2023/10/14/london-england-mcu-location-scout-4/",
+    "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+    "https://www.subtitlecat.com/subs/569/Loki.S02E02.1080p.WEB.H264-LAZYCUNTS.html",
+    "https://ew.com/tv/loki-season-2-episode-2-director-mcdonalds/"
+  ],
+  "access": {
+    "public": "visit access unverified; lower levels conditional; no restricted entry"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once."
+  ]
+}

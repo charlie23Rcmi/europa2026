@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-MV-010",
+      "coords": [
+        51.5109484318641,
+        -0.1286289730904116
+      ],
+      "meters": 341,
+      "precision": "map center, not camera"
+    },
+    {
+      "id": "DISC-MV-011",
+      "coords": [
+        51.50980556,
+        -0.12572222
+      ],
+      "meters": 272,
+      "precision": "published map marker from DMS"
+    },
+    {
+      "id": "DISC-MV-012",
+      "coords": [
+        51.51161111,
+        -0.11569444
+      ],
+      "meters": 576,
+      "precision": "published map marker from DMS"
+    },
+    {
+      "id": "DISC-MV-013",
+      "coords": [
+        51.51061188369007,
+        -0.1173123182524023
+      ],
+      "meters": 488,
+      "precision": "published Street View reference"
+    }
+  ],
+  "source": "https://mculocationscout.com/2023/10/14/london-england-mcu-location-scout-4/",
+  "video": "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+  "subtitleSource": "https://www.subtitlecat.com/subs/569/Loki.S02E02.1080p.WEB.H264-LAZYCUNTS.html",
+  "counts": {
+    "newDossiers": 4,
+    "newGPSReferences": 4,
+    "newOfficialVideoListings": 1,
+    "newExactTimes": 0,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "No independent playback or image retrieval. Theatre time range not assigned. Coordinates are source map references; access and walking routes pending."
+  ]
+}

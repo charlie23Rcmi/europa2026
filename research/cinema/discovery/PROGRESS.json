@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Marvel pending baseline records; targeted new evidence; Batman candidates require exact time and deduplication",
+  "next": "Marvel remaining records and Loki exact frame review",
   "portalChanged": true,
-  "individualDrafts": 68,
+  "individualDrafts": 72,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -325,5 +325,12 @@
     "reserves": 11,
     "newDossiers": 2,
     "auditPath": "research/cinema/discovery/audits/041-batman-dispositions.json"
+  },
+  "batch042": {
+    "newDossiers": 4,
+    "newGPSReferences": 4,
+    "newOfficialVideoListings": 1,
+    "newExactTimes": 0,
+    "regularizedAdded": 0
   }
 }

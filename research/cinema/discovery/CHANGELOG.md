@@ -68,3 +68,5 @@
 - 2026-12-13: lote 037 recuperado: corte documental 55/110. Lote 038: seis expedientes Batman nuevos, una B inspeccionada, tres galerías accesibles y un tiempo publicado; sin nuevas regularizaciones.
 
 - 2026-12-13: lotes 039–041 Batman, dos nuevos expedientes finales y 13 disposiciones documentales (dos candidatas condicionales, once reservas); 68/110. Sin certificación independiente.
+
+- 2026-12-13: lote 042, cuatro expedientes Loki S02E02, cuatro referencias GPS y un clip oficial indexado; sin segundos exactos ni regularizaciones.
