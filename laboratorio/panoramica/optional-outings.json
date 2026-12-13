@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "version": "V0.7.68a",
+  "status": "approved_scope_pending_interface",
+  "optionalOutings": [
+    {
+      "id": "london-notting-hill-after-hotel",
+      "title": "Notting Hill — Ruta cinematográfica",
+      "days": [
+        2,
+        3,
+        4
+      ],
+      "preferredDay": 3,
+      "placement": "after_hotel_return",
+      "once": true,
+      "hotelIds": [
+        "hi-west",
+        "pp-royal"
+      ],
+      "source": "research/cinema/discovery/MASTER-INDEX.json",
+      "sceneIds": [
+        "DISC-NH-001",
+        "DISC-NH-002",
+        "DISC-NH-004"
+      ],
+      "relatedSceneIds": [
+        "DISC-NH-005",
+        "DISC-NH-009",
+        "DISC-NH-010",
+        "DISC-NH-011",
+        "DISC-NH-012"
+      ],
+      "stops": [
+        {
+          "name": "Portobello Road Market",
+          "address": "Portobello Road, London, UK"
+        },
+        {
+          "name": "Librería de William",
+          "address": "142 Portobello Road, London, UK"
+        },
+        {
+          "name": "Puerta azul",
+          "address": "280 Westbourne Park Road, London, UK"
+        }
+      ],
+      "conditions": "Optional personal outing, no change to contracted tour; check return time, energy, transport and light; do not assume shop opening. Original Discovery dispositions remain unchanged.",
+      "exclude": [
+        "DISC-NH-003",
+        "DISC-NH-007",
+        "DISC-NH-013",
+        "DISC-NH-014"
+      ]
+    }
+  ],
+  "cinemaHotelReview": {
+    "sceneId": "CIN-D02-P02-01-S01",
+    "existingHotelId": "hi-west",
+    "alternateHotelId": "pp-royal",
+    "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH",
+    "status": "alternate_link_pending_route_verification_and_user_decision",
+    "source": "research/cinema/points/D02/hi-west.json"
+  }
+}
