@@ -32,7 +32,8 @@
     "PS-D09-REI-01",
     "PS-D02-HIW-02",
     "PS-D03-P28-04",
-    "PS-D05-GREEN-02"
+    "PS-D05-GREEN-02",
+    "PS-D11-ESP-01"
   ],
   "cinemaImageBasenames": [
     "9COPY-900x641.jpg.webp",
@@ -65,5 +66,15 @@
     "originalCinemaFailedUrls": 4,
     "discoveryFailedUrls": 11,
     "discoveryBlocksRelease": false
-  }
+  },
+  "identityReviewIds": [
+    "PS-D03-P04-04",
+    "PS-D03-P24-05",
+    "PS-D03-P23-02",
+    "PS-D03-P23-05",
+    "PS-D03-P23-08",
+    "PS-D03-P28-04",
+    "PS-D11-ESP-01"
+  ],
+  "identityReviewNote": "Filename or source metadata suggests unrelated portraits/news/artist profiles; not a visual determination. Hold until independent identity verification even if HTTP load succeeds. Includes one recovered URL."
 }
