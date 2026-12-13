@@ -12,12 +12,15 @@
   "sceneDescription": "Bond corre hacia audiencia; fotograma de espaldas ante columnas.",
   "location": {
     "address": "Trinity Square, London",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://www.extstreet.com/Skyfall.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trinity%20Square%2C%20London",
+    "coordinates": [
+      51.5099,
+      -0.0784
+    ],
+    "precision": "building reference, not exact running position",
+    "source": "https://licencetolocate.com/locations/skyfall-ten-trinity-square",
+    "mapsUrl": "https://www.google.com/maps?q=51.5099,-0.0784",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5099,-0.0784",
       "verified": false
     }
   },
@@ -39,9 +42,9 @@
       -0.076
     ],
     "originSource": "research/inventory.json#opt-3-4",
-    "straightLineMeters": null,
+    "straightLineMeters": 269,
     "walkingMeters": null,
-    "method": null
+    "method": "haversine; approximate itinerary origin and published location reference; not walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -51,7 +54,7 @@
   "filmTimestamp": {
     "value": "01:41:07",
     "source": "https://www.extstreet.com/Skyfall.html",
-    "verification": "published index, not independent playback"
+    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
   },
   "videoEvidence": {
     "status": "pending",
@@ -62,7 +65,9 @@
   "sourceUrls": [
     "https://www.extstreet.com/Skyfall.html",
     "https://lifeofbond.com/skyfall-filming-locations/",
-    "https://www.cinemovie.tv/index.php/behind-the-scenes/skyfall-movie-production-notes?highlight=WyJlcGljIl0%3D"
+    "https://www.cinemovie.tv/index.php/behind-the-scenes/skyfall-movie-production-notes?highlight=WyJlcGljIl0%3D",
+    "https://licencetolocate.com/locations/skyfall-ten-trinity-square",
+    "https://www.reelstreets.com/films/skyfall/"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -71,9 +76,16 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "strategicReview": {
+    "classification": "tiempo libre",
+    "conditional": true,
+    "distanceBand": "0–300 m",
+    "note": "No confirmed descent or walking route; complementary GPS source, not a new blanket portal authorization."
   }
 }

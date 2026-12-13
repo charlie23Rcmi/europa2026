@@ -52,3 +52,5 @@
 - 2026-12-11: NH-PHOTO-03: auditoría documental 14 expedientes, 43 URLs únicas, cartel deduplicado; publicación candidata V0.7.54y; sin certificación técnica o visual.
 
 - 2026-12-11: pausa expresa del director; CONTINUIDAD.md registra reglas, decisiones, investigaciones, versiones, arquitectura, commits y pendientes. PROGRESS marca pausa; no se cambia el portal ni los expedientes.
+
+- 2026-12-13: reanudación autorizada; lotes 025–027, 15 expedientes Bond revisados, cinco referencias GPS añadidas (una de sector), un nuevo tiempo publicado y cuatro reconsultados en lote 027. Sin nuevas regularizaciones ni cambios de portal.

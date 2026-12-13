@@ -12,12 +12,15 @@
   "sceneDescription": "Bond sale de subasta con catálogo; fachada número 35 visible.",
   "location": {
     "address": "34–35 New Bond Street, London",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://www.extstreet.com/Octopussy.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=34%E2%80%9335%20New%20Bond%20Street%2C%20London",
+    "coordinates": [
+      51.513,
+      -0.1449
+    ],
+    "precision": "building reference; Mayfair origin is a district pin",
+    "source": "https://licencetolocate.com/locations/octopussy-sothebys",
+    "mapsUrl": "https://www.google.com/maps?q=51.513,-0.1449",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.513,-0.1449",
       "verified": false
     }
   },
@@ -39,9 +42,9 @@
       -0.148
     ],
     "originSource": "research/inventory.json#d3-9",
-    "straightLineMeters": null,
+    "straightLineMeters": 397,
     "walkingMeters": null,
-    "method": null
+    "method": "haversine; approximate itinerary origin and published location reference; not walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -51,7 +54,7 @@
   "filmTimestamp": {
     "value": "00:23:54",
     "source": "https://www.extstreet.com/Octopussy.html",
-    "verification": "published index, not independent playback"
+    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
   },
   "videoEvidence": {
     "status": "pending",
@@ -61,7 +64,8 @@
   },
   "sourceUrls": [
     "https://www.extstreet.com/Octopussy.html",
-    "https://tokyofox.net/2011/02/17/london-pt-007-james-bond-filming-locations/"
+    "https://tokyofox.net/2011/02/17/london-pt-007-james-bond-filming-locations/",
+    "https://licencetolocate.com/locations/octopussy-sothebys"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -70,9 +74,16 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "strategicReview": {
+    "classification": "tiempo libre",
+    "conditional": true,
+    "distanceBand": "301–600 m",
+    "note": "No confirmed descent or walking route; complementary GPS source, not a new blanket portal authorization."
   }
 }

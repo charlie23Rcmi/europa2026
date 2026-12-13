@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-007-012",
+      "pointId": "d3-11",
+      "day": 3,
+      "coordinates": [
+        51.5065,
+        -0.1235
+      ],
+      "source": "https://licencetolocate.com/locations/skyfall-whitehall-place",
+      "publishedAnchor": "01:38:52",
+      "temporalSource": "https://www.extstreet.com/Skyfall.html",
+      "straightLineMeters": 353,
+      "precision": "vicinity only; source explicitly allows 1–2 km error; not sufficient for exact shot",
+      "classification": "reserva"
+    },
+    {
+      "id": "DISC-007-013",
+      "pointId": "opt-3-4",
+      "day": 3,
+      "coordinates": [
+        51.5099,
+        -0.0784
+      ],
+      "source": "https://licencetolocate.com/locations/skyfall-ten-trinity-square",
+      "publishedAnchor": "01:41:07",
+      "temporalSource": "https://www.extstreet.com/Skyfall.html",
+      "straightLineMeters": 269,
+      "precision": "building reference, not exact running position",
+      "classification": "tiempo libre"
+    },
+    {
+      "id": "DISC-007-016",
+      "pointId": "d3-11",
+      "day": 3,
+      "coordinates": [
+        51.5076,
+        -0.1283
+      ],
+      "source": "https://licencetolocate.com/locations/tld-malaysia-house",
+      "publishedAnchor": "00:22:24",
+      "temporalSource": "https://www.extstreet.com/The_Living_Daylights.html",
+      "straightLineMeters": 49,
+      "precision": "building reference; private, exterior only",
+      "classification": "tiempo libre"
+    },
+    {
+      "id": "DISC-007-018",
+      "pointId": "d3-9",
+      "day": 3,
+      "coordinates": [
+        51.513,
+        -0.1449
+      ],
+      "source": "https://licencetolocate.com/locations/octopussy-sothebys",
+      "publishedAnchor": "00:23:54",
+      "temporalSource": "https://www.extstreet.com/Octopussy.html",
+      "straightLineMeters": 397,
+      "precision": "building reference; Mayfair origin is a district pin",
+      "classification": "tiempo libre"
+    },
+    {
+      "id": "DISC-007-019",
+      "pointId": "opt-3-6",
+      "day": 3,
+      "coordinates": [
+        51.5118,
+        -0.1003
+      ],
+      "source": "https://licencetolocate.com/locations/ohmss-college-of-arms",
+      "publishedAnchor": "00:47:56",
+      "temporalSource": "https://www.extstreet.com/On_Her_Majesty%27s_Secret_Service.html",
+      "straightLineMeters": 292,
+      "precision": "building reference; photo from public street; exact frame not inspected",
+      "classification": "tiempo libre"
+    }
+  ],
+  "counts": {
+    "reviewed": 5,
+    "newGPSReferences": 5,
+    "buildingPins": 4,
+    "vicinityPins": 1,
+    "newPublishedAnchors": 1,
+    "reconfirmed": 4,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "No individual duplicate certification; no independent playback; no walking route or confirmed descent."
+  ]
+}

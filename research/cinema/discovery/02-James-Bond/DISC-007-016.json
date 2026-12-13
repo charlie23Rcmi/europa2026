@@ -12,12 +12,15 @@
   "sceneDescription": "Fachada con rótulo ficticio Universal Exports.",
   "location": {
     "address": "Malaysia House, Trafalgar Square, London",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://www.extstreet.com/The_Living_Daylights.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Malaysia%20House%2C%20Trafalgar%20Square%2C%20London",
+    "coordinates": [
+      51.5076,
+      -0.1283
+    ],
+    "precision": "building reference; private, exterior only",
+    "source": "https://licencetolocate.com/locations/tld-malaysia-house",
+    "mapsUrl": "https://www.google.com/maps?q=51.5076,-0.1283",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5076,-0.1283",
       "verified": false
     }
   },
@@ -39,9 +42,9 @@
       -0.128
     ],
     "originSource": "research/inventory.json#d3-11",
-    "straightLineMeters": null,
+    "straightLineMeters": 49,
     "walkingMeters": null,
-    "method": null
+    "method": "haversine; approximate itinerary origin and published location reference; not walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -51,7 +54,7 @@
   "filmTimestamp": {
     "value": "00:22:24",
     "source": "https://www.extstreet.com/The_Living_Daylights.html",
-    "verification": "published index, not independent playback"
+    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
   },
   "videoEvidence": {
     "status": "pending",
@@ -62,7 +65,9 @@
   "sourceUrls": [
     "https://www.extstreet.com/The_Living_Daylights.html",
     "https://tokyofox.net/2011/02/17/london-pt-007-james-bond-filming-locations/",
-    "https://jamesbond007.se/eng/event/30-arsjubileum_iskallt_uppdrag_film"
+    "https://jamesbond007.se/eng/event/30-arsjubileum_iskallt_uppdrag_film",
+    "https://licencetolocate.com/locations/tld-malaysia-house",
+    "https://bondlocations.com/2024/03/12/malaysia-house/"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -71,9 +76,16 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "strategicReview": {
+    "classification": "tiempo libre",
+    "conditional": true,
+    "distanceBand": "0–300 m",
+    "note": "No confirmed descent or walking route; complementary GPS source, not a new blanket portal authorization."
   }
 }

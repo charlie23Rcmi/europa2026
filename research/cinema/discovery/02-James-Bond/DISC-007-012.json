@@ -12,12 +12,15 @@
   "sceneDescription": "Silva sale por entrada ficticia de metro y sube a coche policial; el fotograma corresponde al coche, no necesariamente al umbral.",
   "location": {
     "address": "Whitehall Place / Northumberland Avenue, London",
-    "coordinates": null,
-    "precision": null,
-    "source": "https://www.extstreet.com/Skyfall.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Whitehall%20Place%20%2F%20Northumberland%20Avenue%2C%20London",
+    "coordinates": [
+      51.5065,
+      -0.1235
+    ],
+    "precision": "vicinity only; source explicitly allows 1–2 km error; not sufficient for exact shot",
+    "source": "https://licencetolocate.com/locations/skyfall-whitehall-place",
+    "mapsUrl": "https://www.google.com/maps?q=51.5065,-0.1235",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5065,-0.1235",
       "verified": false
     }
   },
@@ -39,9 +42,9 @@
       -0.128
     ],
     "originSource": "research/inventory.json#d3-11",
-    "straightLineMeters": null,
+    "straightLineMeters": 353,
     "walkingMeters": null,
-    "method": null
+    "method": "haversine; approximate itinerary origin and published location reference; not walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -51,7 +54,7 @@
   "filmTimestamp": {
     "value": "01:38:52",
     "source": "https://www.extstreet.com/Skyfall.html",
-    "verification": "published index, not independent playback"
+    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
   },
   "videoEvidence": {
     "status": "pending",
@@ -62,7 +65,10 @@
   "sourceUrls": [
     "https://www.extstreet.com/Skyfall.html",
     "https://lifeofbond.com/skyfall-filming-locations/",
-    "https://bondlocations.com/2020/12/12/skyfall-locations-gallery/"
+    "https://bondlocations.com/2020/12/12/skyfall-locations-gallery/",
+    "https://licencetolocate.com/locations/skyfall-whitehall-place",
+    "https://www.reelstreets.com/films/skyfall/",
+    "https://huntingbond.com/embankment-station-skyfall/"
   ],
   "userApproval": {
     "production": "candidate_approved",
@@ -71,9 +77,16 @@
   "technicalCertification": "pending",
   "status": "incomplete_do_not_close",
   "limitations": [
-    "GPS destination, distance, exact B, video, poster, access and historical dedup pending."
+    "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "strategicReview": {
+    "classification": "reserva",
+    "conditional": true,
+    "distanceBand": "uncertain",
+    "note": "No confirmed descent or walking route; complementary GPS source, not a new blanket portal authorization."
   }
 }
