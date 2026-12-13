@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "scope": "Documentary consolidation of remaining approved Bond records based on previously read dossiers and lots 025–029; no new source or playback verification",
+  "records": [
+    {
+      "id": "DISC-007-001",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Exterior Eiffel confirmed historically; exterior timestamp missing, restaurant frame studio conflict."
+    },
+    {
+      "id": "DISC-007-005",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Bank Junction location described; GPS and timestamp not established for this record."
+    },
+    {
+      "id": "DISC-007-010",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Conflicting riverbank references and missing temporal anchor."
+    },
+    {
+      "id": "DISC-007-012",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Vicinity pin uncertainty too large for practical shot; published anchor refers to car."
+    },
+    {
+      "id": "DISC-007-013",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "disposition": "research_complete_candidate",
+      "note": "269 m direct; building reference and published 01:41:07; optional origin."
+    },
+    {
+      "id": "DISC-007-016",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "disposition": "research_complete_candidate",
+      "note": "49 m direct; exterior only; published 00:22:24."
+    },
+    {
+      "id": "DISC-007-018",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "disposition": "research_complete_candidate",
+      "note": "397 m from district pin; published 00:23:54; public exterior."
+    },
+    {
+      "id": "DISC-007-019",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "disposition": "research_complete_candidate",
+      "note": "292 m direct; published 00:47:56; exact framing not inspected."
+    },
+    {
+      "id": "DISC-007-020",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "disposition": "research_complete_candidate",
+      "note": "346 m direct; published 00:20:38; contextual public riverbank photo, no stunt."
+    },
+    {
+      "id": "DISC-007-025",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "disposition": "research_complete_candidate",
+      "note": "352 m direct; published 01:13:13; memorial pin not crossing camera."
+    },
+    {
+      "id": "DISC-007-026",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "disposition": "research_complete_candidate",
+      "note": "328 m from provisional metro reference; published 00:08:02; private building exterior."
+    }
+  ],
+  "counts": {
+    "regularizedAdded": 11,
+    "candidates": 7,
+    "reserves": 4,
+    "approvedBondRegularized": 20,
+    "baselineRegularized": 39,
+    "baseline": 110
+  },
+  "limitations": [
+    "Historical approvals preserved; reserves are dispositions not completed research.",
+    "Prior duplicate review covered selected historical dossiers and consolidated matrices, not exhaustive scene-level certification.",
+    "No new route, visual or source accessibility test; individual dossier statuses historical; master disposition governs."
+  ]
+}

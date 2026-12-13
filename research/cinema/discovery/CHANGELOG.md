@@ -58,3 +58,5 @@
 - 2026-12-13: lote 028: cinco expedientes Bond revisados, 20/20 aprobados revisados acumulados, fuentes temporales contrastadas y distancia provisional Avenue d’Eylau desde estación Trocadéro. Sin nuevas regularizaciones.
 
 - 2026-12-13: lote 029, nueve disposiciones Bond consolidadas (ocho candidatas y una reserva); corte documental 28/110. No certificación independiente ni cambios de portal.
+
+- 2026-12-13: lote 030, once disposiciones restantes de Bond aprobado consolidadas: siete candidatas y cuatro reservas; 39/110 regularizados. Diez Bond sin aprobación quedan pendientes. Sin certificación independiente ni cambios de portal.

@@ -287,16 +287,21 @@
       "production": "A View to a Kill",
       "locationLabel": "Torre Eiffel",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Exterior Eiffel confirmed historically; exterior timestamp missing, restaurant frame studio conflict."
       }
     },
     {
@@ -374,16 +379,21 @@
       "production": "Tomorrow Never Dies",
       "locationLabel": "Bank Junction",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "location_source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Bank Junction location described; GPS and timestamp not established for this record."
       }
     },
     {
@@ -484,16 +494,21 @@
       "production": "A View to a Kill",
       "locationLabel": "Pont d'Iéna",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Conflicting riverbank references and missing temporal anchor."
       }
     },
     {
@@ -515,16 +530,21 @@
       "production": "Skyfall",
       "locationLabel": "Whitehall Place",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Vicinity pin uncertainty too large for practical shot; published anchor refers to car."
       }
     },
     {
@@ -533,16 +553,21 @@
       "production": "Skyfall",
       "locationLabel": "Trinity Square",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "269 m direct; building reference and published 01:41:07; optional origin."
       }
     },
     {
@@ -577,16 +602,21 @@
       "production": "The Living Daylights",
       "locationLabel": "Malaysia House",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "49 m direct; exterior only; published 00:22:24."
       }
     },
     {
@@ -608,16 +638,21 @@
       "production": "Octopussy",
       "locationLabel": "Sotheby's",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_frame_inspected_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "397 m from district pin; published 00:23:54; public exterior."
       }
     },
     {
@@ -626,16 +661,21 @@
       "production": "On Her Majesty's Secret Service",
       "locationLabel": "College of Arms",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "location_source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "292 m direct; published 00:47:56; exact framing not inspected."
       }
     },
     {
@@ -644,16 +684,21 @@
       "production": "A View to a Kill",
       "locationLabel": "Pont des Invalides",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "346 m direct; published 00:20:38; contextual public riverbank photo, no stunt."
       }
     },
     {
@@ -714,16 +759,21 @@
       "production": "No Time to Die",
       "locationLabel": "The Mall",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "partial_geography_and_real_photo_recovered",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "352 m direct; published 01:13:13; memorial pin not crossing camera."
       }
     },
     {
@@ -732,16 +782,21 @@
       "production": "Thunderball",
       "locationLabel": "Avenue d'Eylau",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "328 m from provisional metro reference; published 00:08:02; private building exterior."
       }
     },
     {
