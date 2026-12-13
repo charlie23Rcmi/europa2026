@@ -110,8 +110,11 @@ try{
    await page.goto(origin+'/#photo-spots');await page.locator('.psg[data-gallery-ready=true]').waitFor();
    assert.equal(requests.length,1);assert.equal(await page.locator('.psg-cell').count(),6);
    await page.locator('[data-day="3"]').click();await page.waitForFunction(()=>document.querySelectorAll('.psg-cell').length===24);
-   await page.selectOption('#state','pending');await page.locator('.psg-cell.loaded').first().waitFor();
-   await page.locator('.psg-cell.loaded').first().click();const dialog=page.locator('.psg dialog');assert(await dialog.isVisible());
+   // Day 03 has no pending references; verify empty state, then select a documented pending record in Oxford.
+   await page.selectOption('#state','pending');await page.waitForFunction(()=>document.querySelector('.psg #status').textContent.includes('No hay referencias'));
+   await page.locator('[data-day="4"]').click();await page.waitForFunction(()=>Array.from(document.querySelectorAll('.psg-cell')).some(n=>n.dataset.spot==='PS-D04-P03-03'));
+   await page.locator('.psg-cell[data-spot="PS-D04-P03-03"].loaded').waitFor();
+   await page.locator('.psg-cell[data-spot="PS-D04-P03-03"]').click();const dialog=page.locator('.psg dialog');assert(await dialog.isVisible());
    await dialog.getByRole('button',{name:'Aprobar',exact:true}).click();
    const decisions=await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.photo-spots.decisions.v1')||'{}'));assert(Object.values(decisions).some(d=>d.status==='approved'&&d.directUrl));
    await page.locator('.psg #close').click();await page.reload();await page.locator('.psg[data-gallery-ready=true]').waitFor();assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.photo-spots.decisions.v1'))),decisions);
