@@ -62,7 +62,7 @@ async function visit(page,hash,selector,initial=false){
  }
  if(hash==='#cine-gaming')await page.waitForFunction(()=>document.querySelectorAll('#app .ox-scene').length===34);
  if(hash==='#panoramica')await page.waitForFunction(()=>document.querySelectorAll('#app .pan-day').length===10);
- if(hash==='#photo-spots')await page.getByText(/Comprobación finalizada/).waitFor({timeout:30000});
+ if(hash==='#photo-spots')await page.locator('.psg[data-gallery-ready=true]').waitFor({timeout:30000});
  console.log('PASS',hash,selector);
 }
 const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .ox-scene'],['#cine-accion','#app .dx-footer'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview']];
@@ -103,6 +103,19 @@ try{
    assert.deepEqual(await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage))),before);
    await page.locator('header a').click();await page.locator('html[data-portal-ready="true"]').waitFor();
    console.log('PASS laboratory isolation');
+  });
+  await check(viewport.width+' integrated Photo Spots',page,async()=>{
+   const requests=[];const track=r=>{if(r.url().includes('/photo-spots/data/day-'))requests.push(r.url())};page.on('request',track);
+   await page.evaluate(()=>localStorage.setItem('europa2026.routes.selection.v1',JSON.stringify({'london-hotel':'pp-royal'})));
+   await page.goto(origin+'/#photo-spots');await page.locator('.psg[data-gallery-ready=true]').waitFor();
+   assert.equal(requests.length,1);assert.equal(await page.locator('.psg-cell').count(),6);
+   await page.locator('[data-day="3"]').click();await page.waitForFunction(()=>document.querySelectorAll('.psg-cell').length===24);
+   await page.selectOption('#state','pending');await page.locator('.psg-cell.loaded').first().waitFor();
+   await page.locator('.psg-cell.loaded').first().click();const dialog=page.locator('.psg dialog');assert(await dialog.isVisible());
+   await dialog.getByRole('button',{name:'Aprobar',exact:true}).click();
+   const decisions=await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.photo-spots.decisions.v1')||'{}'));assert(Object.values(decisions).some(d=>d.status==='approved'&&d.directUrl));
+   await page.locator('.psg #close').click();await page.reload();await page.locator('.psg[data-gallery-ready=true]').waitFor();assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.photo-spots.decisions.v1'))),decisions);
+   page.off('request',track);console.log('PASS integrated Photo Spots');
   });
   await check(viewport.width+' hotel cache persistence',page,async()=>{
    // Synthetic selections in the isolated browser only. Firebase requests remain blocked.

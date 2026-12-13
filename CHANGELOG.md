@@ -1,5 +1,10 @@
 # Europa 2026 — Historial de cambios
 
+## V0.7.67 — Candidato de producción aprobado visualmente
+- Integra galería aprobada en #photo-spots. Mantiene navegación general, selección hotelera de routeRead y misma clave/formato de decisiones locales; no altera Firebase ni expedientes.
+- Catálogo por jornada compartido con el Laboratorio; CSS separado. No hay nuevos duplicados de datos ni copias de imágenes externas.
+- Pruebas de regresión e integración pendientes de resultado. Disponibilidad externa y sesión real no certificadas automáticamente.
+
 ## V0.7.67 — 2026-12-12 — Photo Spots en Laboratorio (QA)
 - Galería experimental estilo Instagram; catálogo por jornada, carga diferida de hasta 24 referencias iniciales, filtros, ampliación con instrucciones y GPS cuando consta en la fuente.
 - Inventario original intacto: 150 locaciones, 166 aprobadas, 72 preseleccionadas y 18 rechazadas en los expedientes; 7 duplicados exactos identificados. No se certifica disponibilidad de imágenes externas ni duplicados visuales con URL diferente.
