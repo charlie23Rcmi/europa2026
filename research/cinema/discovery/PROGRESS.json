@@ -3,7 +3,7 @@
   "baseline": 110,
   "indexed": 110,
   "explicitCandidateApprovals": 36,
-  "regularized": 39,
+  "regularized": 55,
   "completeV42": 0,
   "independentAudits": 0,
   "checkpoints": [
@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue DC new evidence, temporal anchors and GPS",
+  "next": "Batman remaining baseline records; reopen DC reserves only on new useful evidence",
   "portalChanged": true,
   "individualDrafts": 55,
   "batch002": {
@@ -268,8 +268,8 @@
     "auditPath": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json"
   },
   "checkpointStatus": {
-    "reached": 25,
-    "regularized": 28,
+    "reached": 50,
+    "regularized": 55,
     "baseline": 110,
     "date": "2026-12-13"
   },
@@ -296,5 +296,11 @@
     "newA": 0,
     "newTimes": 0,
     "regularizedAdded": 0
+  },
+  "batch037": {
+    "regularizedAdded": 16,
+    "candidates": 5,
+    "reserves": 11,
+    "auditPath": "research/cinema/discovery/audits/037-dc-dispositions.json"
   }
 }
