@@ -78,3 +78,5 @@
 - 2026-12-13: lote 055: 16 disposiciones adicionales y una atribución errónea reconciliada. Inventario base 110/110 conciliado, 109 regularizados y 1 retirado. Investigación y certificación siguen abiertas.
 
 - 2026-12-13: lote 056, cinco expedientes nuevos Mission Impossible fuera de inventario base; cinco tiempos publicados, tres fotogramas contextuales inspeccionados. Sin certificación ni modificación de portal.
+
+- 2026-12-13: lote 058, seis expedientes nuevos Mission Impossible Londres con tiempos publicados en Ext.Street. GPS, imágenes y duplicidades pendientes.

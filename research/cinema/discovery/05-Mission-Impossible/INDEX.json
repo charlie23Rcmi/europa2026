@@ -51,6 +51,66 @@
       "disposition": "in_documentation",
       "userApproval": "pending",
       "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-006",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-006.json",
+      "locationLabel": "Air Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-007",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-007.json",
+      "locationLabel": "Great Windmill Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-008",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-008.json",
+      "locationLabel": "Austin Friars",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-009",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-009.json",
+      "locationLabel": "Trafalgar Square",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-010",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-010.json",
+      "locationLabel": "Westminster Bridge",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-011",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
+      "locationLabel": "King Charles Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
     }
   ]
 }

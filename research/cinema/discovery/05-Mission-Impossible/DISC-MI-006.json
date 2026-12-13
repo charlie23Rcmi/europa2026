@@ -1,0 +1,46 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MI-006",
+  "production": "Mission: Impossible – Rogue Nation",
+  "year": 2015,
+  "day": 3,
+  "pointId": "d3-10",
+  "sceneDescription": "Record shop",
+  "location": {
+    "address": "Air Street, London, UK",
+    "coordinates": null,
+    "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Air%20Street%2C%20London%2C%20UK"
+  },
+  "filmTimestamp": {
+    "value": "00:06:15",
+    "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+    "verification": "Published timestamp and named scene directly read on 2026-12-13; edition and independent playback unverified"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london"
+  ],
+  "access": {
+    "public": "Exterior proposed; exact position, temporary props and public access unverified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
+  },
+  "limitations": [
+    "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check."
+  ]
+}
