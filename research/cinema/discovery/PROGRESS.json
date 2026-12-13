@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Strategic day-level handoff, verify exact timestamps, GPS and historical duplicates; additional franchise priorities outside baseline remain open",
+  "next": "Mission Impossible Paris GPS and itinerary relationships; further franchise priorities",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -428,5 +428,17 @@
       "closed_homage_not_filming": 2
     },
     "auditPath": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json"
+  },
+  "batch056": {
+    "additionalDossiers": 5,
+    "newPublishedTimes": 5,
+    "newContextAInspected": 3,
+    "baselineReconciledUnchanged": 110
+  },
+  "additionalResearch": {
+    "missionImpossible": {
+      "count": 5,
+      "indexPath": "research/cinema/discovery/05-Mission-Impossible/INDEX.json"
+    }
   }
 }

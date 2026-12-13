@@ -1,0 +1,50 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MI-003",
+  "production": "Mission: Impossible – Fallout",
+  "year": 2018,
+  "day": 10,
+  "pointId": "extra-d10-proposal-6",
+  "sceneDescription": "Ethan discovered by policewoman",
+  "location": {
+    "address": "Pont de Bir-Hakeim, Paris, France",
+    "coordinates": null,
+    "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pont%20de%20Bir-Hakeim%2C%20Paris%2C%20France"
+  },
+  "filmTimestamp": {
+    "value": "01:01:29",
+    "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
+    "https://moviemaps.org/movies/3m3"
+  ],
+  "access": {
+    "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json"
+    ],
+    "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
+  },
+  "limitations": [
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "baselineExcluded": true,
+  "records": [
+    {
+      "id": "DISC-MI-001",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-001.json",
+      "locationLabel": "Esplanade Joseph Wresinski, Trocadéro",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-002",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-002.json",
+      "locationLabel": "Rue des Pyramides",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-003",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-003.json",
+      "locationLabel": "Pont de Bir-Hakeim",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-004",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-004.json",
+      "locationLabel": "Quai Saint-Michel",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    },
+    {
+      "id": "DISC-MI-005",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-005.json",
+      "locationLabel": "Jardin du Palais-Royal",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending"
+    }
+  ]
+}

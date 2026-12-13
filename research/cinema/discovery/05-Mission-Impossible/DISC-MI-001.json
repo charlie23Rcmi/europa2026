@@ -1,0 +1,56 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MI-001",
+  "production": "Mission: Impossible – Fallout",
+  "year": 2018,
+  "day": 10,
+  "pointId": "extra-d10-proposal-2",
+  "sceneDescription": "Walker and Sloane in Paris",
+  "location": {
+    "address": "Esplanade Joseph Wresinski, Trocadéro, Paris, France",
+    "coordinates": null,
+    "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Esplanade%20Joseph%20Wresinski%2C%20Trocad%C3%A9ro%2C%20Paris%2C%20France"
+  },
+  "filmTimestamp": {
+    "value": "00:47:00",
+    "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+  },
+  "primaryFilmStill": {
+    "url": "https://extstreet.com/stills/42601807959754427362303047950333714561126877922842.jpg",
+    "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "status": "direct image opened and visually inspected 2026-12-13",
+    "match": "Two distant silhouettes, Eiffel Tower; contextual pose",
+    "role": "contextual reference"
+  },
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+    "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
+    "https://moviemaps.org/movies/3m3"
+  ],
+  "access": {
+    "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json"
+    ],
+    "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
+  },
+  "limitations": [
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+  ]
+}
