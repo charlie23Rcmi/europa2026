@@ -1,14 +1,13 @@
 {
   "version": "V0.7.68a",
-  "auditRun": 49073721562,
+  "auditRun": 49074620337,
   "total": 281,
-  "loaded": 236,
-  "failed": 45,
-  "errors": 42,
-  "timeouts": 3,
+  "loaded": 241,
+  "failed": 40,
+  "errors": 39,
+  "timeouts": 1,
   "photoSpotIds": [
     "PS-D02-LHR-02",
-    "PS-D02-LHR-03",
     "PS-D03-P01-01",
     "PS-D03-P04-04",
     "PS-D03-P09-03",
@@ -16,8 +15,6 @@
     "PS-D03-P12-02",
     "PS-D03-P24-05",
     "PS-D03-P16-02",
-    "PS-D03-P18-05",
-    "PS-D03-P18-06",
     "PS-D03-P20-01",
     "PS-D03-P25-05",
     "PS-D03-P21-01",
@@ -33,11 +30,9 @@
     "PS-D06-BIN-01",
     "PS-D06-NOO-01",
     "PS-D09-REI-01",
-    "PS-D11-ESP-01",
     "PS-D02-HIW-02",
     "PS-D03-P28-04",
-    "PS-D05-GREEN-02",
-    "PS-D10-TRO-01"
+    "PS-D05-GREEN-02"
   ],
   "cinemaImageBasenames": [
     "9COPY-900x641.jpg.webp",
@@ -56,5 +51,19 @@
     "daf012.jpg",
     "diamondsareforever12n-535x301.jpg"
   ],
-  "policy": "Quarantine inaccessible references without deleting dossiers. No replacement without verified identity and load. Photo Spots IDs and cinema file names are scoped to the audited gallery."
+  "policy": "Keep unavailable references quarantined; restore only exact original references recovered on repeat live browser audit. Discovery recovery deferred by user. Original dossiers unchanged.",
+  "recoveredPhotoSpotIds": [
+    "PS-D02-LHR-03",
+    "PS-D03-P18-05",
+    "PS-D03-P18-06",
+    "PS-D11-ESP-01",
+    "PS-D10-TRO-01"
+  ],
+  "scopeDecision": {
+    "photoSpotsFailedUrls": 25,
+    "photoSpotsAffectedIds": 26,
+    "originalCinemaFailedUrls": 4,
+    "discoveryFailedUrls": 11,
+    "discoveryBlocksRelease": false
+  }
 }
