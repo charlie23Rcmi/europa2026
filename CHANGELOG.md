@@ -1,3 +1,10 @@
+## V0.7.68a — Panorámica Explorer, producción (2026-12-13)
+- Diseño revisión 3 aprobado por Charlie: selector de jornadas, tarjetas contraíbles, Galería original (Google Imágenes), Photo Spots y Cine dentro de cada tarjeta, imágenes de ancho completo sin recortes y sin controles de aprobación en Panorámica.
+- Integración con routeRead, panoramaActivities, panoramaCinema, decisiones Photo Spots y navegación existentes. Sin cambios al módulo Firebase, claves de selección, expedientes originales ni catálogos de investigación.
+- Auditoría 49082729446: integridad 8/8; navegador 390 y 1280 px, diez jornadas, ambos hoteles de Londres y ausencia de selección, galerías internas, persistencia local y regresión general aprobadas. Pruebas con imágenes simuladas y Firebase bloqueado; sesión real y accesibilidad externa no certificadas por esta auditoría.
+- Excepciones fotográficas autorizadas: conservar cuarentena y ocultar fallos de carga; no bloquear publicación por recuperación pendiente. Auditoría externa r3: 240/281 imágenes accesibles en esa ejecución; disponibilidad variable.
+- Respaldo: backup/production-before-v0768a, commit 545461be88b5e7fffc8eef2074ede25987ebc600.
+
 ## V0.7.68 — Laboratorio Panorámica Explorer (2026-12-12)
 - Publicación exclusivamente experimental. Producción V0.7.67 sin cambios funcionales.
 - Auditoría 04 (49058291510): aprobada en 390 y 1280 px; 10/10 jornadas, 162/162 registros, detalle individual, subpuntos sintéticos y aislamiento del almacenamiento real.
