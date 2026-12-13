@@ -2,7 +2,7 @@
 (async()=>{
 const get=async p=>{const r=await fetch('../../data/'+p+'.json');if(!r.ok)throw Error(p);return r.json()};
 const [pan,hotels,detail,qaRoutes,refs]=await Promise.all(['panoramica','hoteles','itinerario-detalle','rutas','referencias-visuales'].map(get));
-window.europaCatalogs={panoramica:pan,hoteles,'referencias-visuales':refs};const detailedPlans=detail.detailedPlans;
+window.europaCatalogs={panoramica:pan,hoteles:hotels,'referencias-visuales':refs};const detailedPlans=detail.detailedPlans;
 const storage=new Map(),localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,String(v))};
 const foodGroups=Object.fromEntries(qaRoutes.alternatives.map(a=>[a.id,a.options.map(o=>o.pointId)])),foodHotels=Object.fromEntries(qaRoutes.points.map(p=>[p.id,[p.name]]));const selections={'london-hotel':'pp-royal','brujas-hotel':'ibis-brugge','amsterdam-hotel':'ibis-schiphol','frankfurt-hotel':'novotel','paris-hotel':'novotel-paris-defense'};const routeRead=()=>selections;
 const routeEl=(tag,txt,parent)=>{const n=document.createElement(tag);n.textContent=txt;if(parent)parent.append(n);return n},routeLink=(p,t,url)=>{const a=routeEl('a',t,p);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a},segmentURL=(a,b,m)=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(a.query)+'&destination='+encodeURIComponent(b.query)+'&travelmode='+m;
