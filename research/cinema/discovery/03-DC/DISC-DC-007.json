@@ -22,9 +22,9 @@
     }
   },
   "primaryFilmStill": {
-    "url": null,
+    "url": "https://www.extstreet.com/stills/65774080433408928886095.jpg",
     "source": "https://www.extstreet.com/Superman_II.html",
-    "status": "direct image not retrieved"
+    "status": "direct pixels inspected 2026-12-13; press and tower structure visible; no principal superhero visible; exact camera unverified"
   },
   "realPhotos": [],
   "contextFilmStills": [],
@@ -44,12 +44,15 @@
     "hours": null,
     "limitations": "visit-date access pending"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:11:30",
+    "source": "https://www.extstreet.com/Superman_II.html",
+    "verification": "published frame time read 2026-12-13; not independent playback",
+    "edition": "Richard Lester theatrical version"
+  },
   "videoEvidence": {
-    "url": null,
-    "status": "pending",
-    "duration": null,
-    "sceneOffset": null
+    "url": "https://www.youtube.com/watch?v=QV_SqP_TM70",
+    "status": "indexed Paris rescue sequence; direct opening failed, press frame and playback unverified"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Superman_II.html",
