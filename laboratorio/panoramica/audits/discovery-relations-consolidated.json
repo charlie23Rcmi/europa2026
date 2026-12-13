@@ -1,0 +1,1074 @@
+{
+  "sourceCommit": "5b836a46771e74b1016a541d777088215a5947fa",
+  "scope": "Documentary origin audit; not scene identity, image certification, or publication. No new research.",
+  "total": 110,
+  "documented": 55,
+  "audited": 55,
+  "validOrigins": 54,
+  "exceptions": [
+    {
+      "id": "DISC-NH-003",
+      "day": 3,
+      "pointId": null,
+      "location": "13 Blenheim Crescent, London, United Kingdom",
+      "origin": null,
+      "meters": null,
+      "valid": false,
+      "disposition": "closed_homage_not_filming",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "relation": "no_origin_assigned",
+      "display": false
+    }
+  ],
+  "missingDistance": 26,
+  "withoutDocument": [
+    {
+      "id": "DISC-BAT-001",
+      "location": "Senate House tribunal",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-002",
+      "location": "Senate House baile",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-003",
+      "location": "Senate House rescate",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-004",
+      "location": "Lethaby Building",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-008",
+      "location": "CityPoint",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-009",
+      "location": "Farmiloe Building",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-010",
+      "location": "Palace Theatre atribución errónea",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-011",
+      "location": "Garrick Theatre",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-012",
+      "location": "Somerset House",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-014",
+      "location": "Two Temple Place residencia",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-015",
+      "location": "Kingsway Tram Tunnel",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-016",
+      "location": "Antigua fábrica Guinness",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-017",
+      "location": "University of Westminster",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-BAT-018",
+      "location": "Two Temple Place conferencia",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-011",
+      "location": "Cadogan Square",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-014",
+      "location": "Admiralty Place",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-015",
+      "location": "The Langham",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-017",
+      "location": "Old War Office",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-021",
+      "location": "Barbican",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-022",
+      "location": "The Water Gardens",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-023",
+      "location": "St Saviour's Dock",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-024",
+      "location": "1 Stanley Gardens",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-029",
+      "location": "City Hall",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-007-030",
+      "location": "Buttersteep Forest",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-015",
+      "location": "Aldwych",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-016",
+      "location": "Piccadilly",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-019",
+      "location": "Estreno Empire",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-020",
+      "location": "Flight Club",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-021",
+      "location": "City Road",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-DC-022",
+      "location": "Goodenough College",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-001",
+      "location": "Tower Bridge",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-002",
+      "location": "Tower Bridge Wharf",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-003",
+      "location": "St Bartholomew-the-Great",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-004",
+      "location": "Trafalgar Square",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-005",
+      "location": "King Charles Street",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-006",
+      "location": "Exeter College",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-007",
+      "location": "National Liberal Club",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-008",
+      "location": "CityPoint",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-009",
+      "location": "Ironmonger Lane",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-010",
+      "location": "Noël Coward Theatre",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-011",
+      "location": "Brydges Place",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-012",
+      "location": "Surrey Steps",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-013",
+      "location": "Somerset House",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-014",
+      "location": "Somerset House",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-015",
+      "location": "Piccadilly Circus",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-016",
+      "location": "Senate House",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-017",
+      "location": "Trinity House",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-018",
+      "location": "Great Scotland Yard",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-019",
+      "location": "Australia House",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-020",
+      "location": "Café de Paris",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-021",
+      "location": "Notre-Dame",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-022",
+      "location": "Avenue de l'Opéra",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-023",
+      "location": "Le Relais Odéon",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-024",
+      "location": "Avenue Kléber",
+      "status": "documentation_pending"
+    },
+    {
+      "id": "DISC-MV-025",
+      "location": "Design Museum",
+      "status": "documentation_pending"
+    }
+  ],
+  "rows": [
+    {
+      "id": "DISC-BAT-005",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "St Paul's Cathedral, London, United Kingdom",
+      "origin": "St Paul's Cathedral",
+      "meters": 41,
+      "valid": true,
+      "disposition": "research_complete_candidate",
+      "approval": "pending",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-BAT-006",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "Bank Junction, London, United Kingdom",
+      "origin": "St Paul's Cathedral",
+      "meters": 623,
+      "valid": true,
+      "disposition": "research_complete_candidate",
+      "approval": "pending",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-006.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-BAT-007",
+      "day": 3,
+      "pointId": "opt-3-5",
+      "location": "Canary Wharf, London, United Kingdom",
+      "origin": "Tower Bridge",
+      "meters": 3540,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-007.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-BAT-013",
+      "day": 3,
+      "pointId": "opt-3-1",
+      "location": "Freemasons' Hall, London, United Kingdom",
+      "origin": "Covent Garden",
+      "meters": 399,
+      "valid": true,
+      "disposition": "reserve_unresolved_evidence",
+      "approval": "pending",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-013.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-BAT-019",
+      "day": 3,
+      "pointId": "d3-13",
+      "location": "Central Hall Westminster, London, United Kingdom",
+      "origin": "Westminster Abbey",
+      "meters": 183,
+      "valid": true,
+      "disposition": "reserve_unresolved_evidence",
+      "approval": "pending",
+      "document": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-001",
+      "day": 10,
+      "pointId": "extra-d10-proposal-1",
+      "location": "Torre Eiffel, Paris",
+      "origin": "Torre Eiffel",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-002",
+      "day": 10,
+      "pointId": "opt-10-0",
+      "location": "Pont Alexandre III, Paris",
+      "origin": "Bateaux Mouches París",
+      "meters": 557,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-003",
+      "day": 3,
+      "pointId": "opt-3-1",
+      "location": "Somerset House, Strand, London",
+      "origin": "Covent Garden",
+      "meters": 462,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-004",
+      "day": 3,
+      "pointId": "opt-3-1",
+      "location": "Somerset House, Strand, London",
+      "origin": "Covent Garden",
+      "meters": 462,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-005",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "Bank Junction, London",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-006",
+      "day": 3,
+      "pointId": "opt-3-1",
+      "location": "35 Maiden Lane, London, UK",
+      "origin": "Covent Garden",
+      "meters": 147,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-007",
+      "day": 3,
+      "pointId": "d3-11",
+      "location": "35 Spring Gardens, London, UK",
+      "origin": "Trafalgar Square",
+      "meters": 167,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-008",
+      "day": 3,
+      "pointId": "d3-12",
+      "location": "Horse Guards Avenue, London, UK",
+      "origin": "Downing Street",
+      "meters": 329,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-009",
+      "day": 3,
+      "pointId": "d3-14",
+      "location": "Westminster Bridge, London, UK",
+      "origin": "Big Ben",
+      "meters": 156,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-010",
+      "day": 10,
+      "pointId": "extra-d10-proposal-1",
+      "location": "Pont d'Iéna, Paris",
+      "origin": "Torre Eiffel",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-012",
+      "day": 3,
+      "pointId": "d3-11",
+      "location": "Whitehall Place / Northumberland Avenue, London",
+      "origin": "Trafalgar Square",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-013",
+      "day": 3,
+      "pointId": "opt-3-4",
+      "location": "Trinity Square, London",
+      "origin": "Tower of London",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-016",
+      "day": 3,
+      "pointId": "d3-11",
+      "location": "Malaysia House, Trafalgar Square, London",
+      "origin": "Trafalgar Square",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-018",
+      "day": 3,
+      "pointId": "d3-9",
+      "location": "34–35 New Bond Street, London",
+      "origin": "Mayfair",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-019",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "College of Arms, Queen Victoria Street, London",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-020",
+      "day": 10,
+      "pointId": "opt-10-0",
+      "location": "Pont des Invalides, Paris",
+      "origin": "Bateaux Mouches París",
+      "meters": 346,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-025",
+      "day": 3,
+      "pointId": "d3-11",
+      "location": "The Mall near Carlton House Terrace, London, UK",
+      "origin": "Trafalgar Square",
+      "meters": 352,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-026",
+      "day": 10,
+      "pointId": "extra-d10-proposal-2",
+      "location": "35 Avenue d'Eylau, Paris",
+      "origin": "Trocadéro",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-027",
+      "day": 7,
+      "pointId": "d7-8",
+      "location": "Magere Brug, Amsterdam",
+      "origin": "Holocaust Names Monument",
+      "meters": 205,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-007-028",
+      "day": 7,
+      "pointId": "d7-8",
+      "location": "Reguliersgracht 36, Amsterdam",
+      "origin": "Holocaust Names Monument",
+      "meters": 582,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-001",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "Old Bailey, London, UK",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-001.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-002",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "Old Bailey, London, UK",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-002.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-003",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "British Museum, Great Russell Street, London, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-003.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-004",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "St Paul's Churchyard, London, UK",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-004.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-005",
+      "day": 3,
+      "pointId": "d3-11",
+      "location": "Trafalgar Square, London, UK",
+      "origin": "Trafalgar Square",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-005.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-006",
+      "day": 10,
+      "pointId": "extra-d10-proposal-8",
+      "location": "Musée du Louvre, Paris, France",
+      "origin": "Louvre exterior",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-006.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-007",
+      "day": 10,
+      "pointId": "extra-d10-proposal-1",
+      "location": "Eiffel Tower, Paris, France",
+      "origin": "Torre Eiffel",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-007.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-008",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "Senate House, southwest side of Russell Square, London, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-008.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-009",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "Smithfield Street / Cowcross Street, London, UK",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-009.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-010",
+      "day": 3,
+      "pointId": "opt-3-6",
+      "location": "Queen Anne statue, St Paul's Churchyard, London, UK",
+      "origin": "St Paul's Cathedral",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-010.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-011",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "Sicilian Avenue, London WC1A 2QH, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-011.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-012",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "Bloomsbury Square / Victoria House, London, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-012.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-013",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "Torrington Square, Bloomsbury, London, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-013.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-014",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "British Museum, Great Russell Street, London WC1B 3DG, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-014.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-017",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "Stone Buildings, Lincoln's Inn, London WC2A, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-017.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-DC-018",
+      "day": 3,
+      "pointId": "opt-3-0",
+      "location": "11 Old Square, Lincoln's Inn, London WC2A 3UE, UK",
+      "origin": "British Museum",
+      "meters": null,
+      "valid": true,
+      "disposition": "in_documentation",
+      "approval": "candidate_approved",
+      "document": "research/cinema/discovery/03-DC/DISC-DC-018.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-001",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "280 Westbourne Park Road, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 2605,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-002",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "142 Portobello Road, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 2351,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-003",
+      "day": 3,
+      "pointId": null,
+      "location": "13 Blenheim Crescent, London, United Kingdom",
+      "origin": null,
+      "meters": null,
+      "valid": false,
+      "disposition": "closed_homage_not_filming",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "relation": "no_origin_assigned",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-004",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "Portobello Road Market, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 2397,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-005",
+      "day": 3,
+      "pointId": "d3-1",
+      "location": "Coronet Cinema, London, United Kingdom",
+      "origin": "Royal Albert Hall",
+      "meters": 1629,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-006",
+      "day": 3,
+      "pointId": "d3-9",
+      "location": "The Ritz, London, United Kingdom",
+      "origin": "Mayfair",
+      "meters": 552,
+      "valid": true,
+      "disposition": "research_complete_candidate",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-007",
+      "day": 3,
+      "pointId": "opt-3-3",
+      "location": "Empire Cinema, London, United Kingdom",
+      "origin": "Leicester Square",
+      "meters": 104,
+      "valid": true,
+      "disposition": "reserve_unresolved_evidence",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-008",
+      "day": 3,
+      "pointId": "opt-3-1",
+      "location": "The Savoy, London, United Kingdom",
+      "origin": "Covent Garden",
+      "meters": 346,
+      "valid": true,
+      "disposition": "research_complete_candidate",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-009",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "Westbourne Park / Portobello Road, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 2576,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-010",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "201 Portobello Road, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 2496,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-011",
+      "day": 3,
+      "pointId": "d3-1",
+      "location": "91 Lansdowne Road, London, United Kingdom",
+      "origin": "Royal Albert Hall",
+      "meters": 2485,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-012",
+      "day": 3,
+      "pointId": "d3-1",
+      "location": "Rosmead Road, London, United Kingdom",
+      "origin": "Royal Albert Hall",
+      "meters": 2518,
+      "valid": true,
+      "disposition": "reserve_verified_research",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-013",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "105 Golborne Road, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 3086,
+      "valid": true,
+      "disposition": "reserve_unresolved_evidence",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    },
+    {
+      "id": "DISC-NH-014",
+      "day": 3,
+      "pointId": "d3-2",
+      "location": "Portobello Road cuatro estaciones, London, United Kingdom",
+      "origin": "Albert Memorial",
+      "meters": 2397,
+      "valid": true,
+      "disposition": "reserve_unresolved_evidence",
+      "approval": "pending",
+      "document": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json",
+      "relation": "documented_origin_not_necessarily_same_place",
+      "display": false
+    }
+  ]
+}
