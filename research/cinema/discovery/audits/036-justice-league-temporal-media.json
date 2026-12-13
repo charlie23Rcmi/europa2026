@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-DC-001",
+      "newVideo": {
+        "url": "https://www.showtimes.com/videos/justice-league-movie-clip---rescue-18220/",
+        "duration": 58,
+        "status": "page opened and matching description read 2026-12-13; playback and exterior frame unverified"
+      }
+    },
+    {
+      "id": "DISC-DC-002",
+      "approximateMinute": 25,
+      "source": "https://www.imdb.com/news/ni63236970/",
+      "verification": "indexed article describes interior sequence around minute 25; exterior frame time not established; not playback"
+    },
+    {
+      "id": "DISC-DC-005",
+      "status": "search returned unrelated dialogue; no new timestamp"
+    },
+    {
+      "id": "DISC-DC-013",
+      "status": "no matching timestamp recovered"
+    }
+  ],
+  "counts": {
+    "newAccessibleVideoPage": 1,
+    "newApproximateSequenceMinute": 1,
+    "newExactTimes": 0,
+    "newVerifiedPlayback": 0,
+    "regularizedAdded": 0
+  }
+}
