@@ -305,16 +305,21 @@
       "production": "A View to a Kill",
       "locationLabel": "Pont Alexandre III",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "source_checked_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
       }
     },
     {
@@ -323,16 +328,21 @@
       "production": "GoldenEye",
       "locationLabel": "Somerset House",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "geography_and_additional_frame_verified_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Seasonal ice rink; exterior alternative; conditional free time."
       }
     },
     {
@@ -341,16 +351,21 @@
       "production": "Tomorrow Never Dies",
       "locationLabel": "Somerset House",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "geography_and_additional_frame_verified_partial",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Seasonal ice rink; exterior alternative; conditional free time."
       }
     },
     {
@@ -377,16 +392,21 @@
       "production": "Spectre",
       "locationLabel": "Rules Restaurant",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "partial_geography_and_real_photo_recovered",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
       }
     },
     {
@@ -395,16 +415,21 @@
       "production": "Spectre",
       "locationLabel": "Hildebrand Safe House",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "partial_geography_and_real_photo_recovered",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Separate from pending Admiralty Place shot; same sequence, do not duplicate as new scene."
       }
     },
     {
@@ -413,16 +438,21 @@
       "production": "No Time to Die",
       "locationLabel": "Horse Guards Avenue",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "partial_geography_and_real_photo_recovered",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
       }
     },
     {
@@ -431,16 +461,21 @@
       "production": "Spectre",
       "locationLabel": "Westminster Bridge",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "partial_geography_and_real_photo_recovered",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Bridge versus studio replica unresolved for exact frame; historical approval preserved; reserve for contextual photo only."
       }
     },
     {
@@ -715,16 +750,21 @@
       "production": "Diamonds Are Forever",
       "locationLabel": "Magere Brug",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "current_source_pixels_verified_portal_and_video_pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Distinct bridge and residence exterior; published time anchors; private residence exterior only where applicable."
       }
     },
     {
@@ -733,16 +773,21 @@
       "production": "Diamonds Are Forever",
       "locationLabel": "Reguliersgracht 36",
       "userApproval": "candidate_approved",
-      "autonomousPreselection": "not_evaluated",
-      "disposition": "in_documentation",
-      "technicalCertification": "pending",
-      "evidenceStatus": "current_source_pixels_verified_portal_and_video_pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
       "source": "conversation inventory, not independent evidence",
       "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
       "visualAudit": {
         "path": "research/cinema/discovery/audits/005-visual-integrity.json",
         "status": "hold_pending_visual_release",
         "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Distinct bridge and residence exterior; published time anchors; private residence exterior only where applicable."
       }
     },
     {

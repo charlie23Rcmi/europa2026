@@ -56,3 +56,5 @@
 - 2026-12-13: reanudación autorizada; lotes 025–027, 15 expedientes Bond revisados, cinco referencias GPS añadidas (una de sector), un nuevo tiempo publicado y cuatro reconsultados en lote 027. Sin nuevas regularizaciones ni cambios de portal.
 
 - 2026-12-13: lote 028: cinco expedientes Bond revisados, 20/20 aprobados revisados acumulados, fuentes temporales contrastadas y distancia provisional Avenue d’Eylau desde estación Trocadéro. Sin nuevas regularizaciones.
+
+- 2026-12-13: lote 029, nueve disposiciones Bond consolidadas (ocho candidatas y una reserva); corte documental 28/110. No certificación independiente ni cambios de portal.

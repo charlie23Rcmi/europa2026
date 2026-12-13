@@ -3,7 +3,7 @@
   "baseline": 110,
   "indexed": 110,
   "explicitCandidateApprovals": 36,
-  "regularized": 19,
+  "regularized": 28,
   "completeV42": 0,
   "independentAudits": 0,
   "checkpoints": [
@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Individual duplicate control and justified disposition of approved Bond records; then DC",
+  "next": "Review remaining 11 approved Bond dispositions and 10 pending Bond records; then DC",
   "portalChanged": true,
   "individualDrafts": 55,
   "batch002": {
@@ -260,5 +260,17 @@
     "newDistance": 1,
     "regularizedAdded": 0,
     "auditPath": "research/cinema/discovery/audits/028-bond-final-approved-review.json"
+  },
+  "batch029": {
+    "regularizedAdded": 9,
+    "candidates": 8,
+    "reserves": 1,
+    "auditPath": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json"
+  },
+  "checkpointStatus": {
+    "reached": 25,
+    "regularized": 28,
+    "baseline": 110,
+    "date": "2026-12-13"
   }
 }

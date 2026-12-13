@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "scope": "Documentary disposition, not technical certification",
+  "records": [
+    {
+      "id": "DISC-007-002",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "disposition": "research_complete_candidate",
+      "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
+    },
+    {
+      "id": "DISC-007-003",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "disposition": "research_complete_candidate",
+      "note": "Seasonal ice rink; exterior alternative; conditional free time."
+    },
+    {
+      "id": "DISC-007-004",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "disposition": "research_complete_candidate",
+      "note": "Seasonal ice rink; exterior alternative; conditional free time."
+    },
+    {
+      "id": "DISC-007-006",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "disposition": "research_complete_candidate",
+      "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
+    },
+    {
+      "id": "DISC-007-007",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "disposition": "research_complete_candidate",
+      "note": "Separate from pending Admiralty Place shot; same sequence, do not duplicate as new scene."
+    },
+    {
+      "id": "DISC-007-008",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "disposition": "research_complete_candidate",
+      "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
+    },
+    {
+      "id": "DISC-007-009",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "disposition": "reserve_unresolved_evidence",
+      "note": "Bridge versus studio replica unresolved for exact frame; historical approval preserved; reserve for contextual photo only."
+    },
+    {
+      "id": "DISC-007-027",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "disposition": "research_complete_candidate",
+      "note": "Distinct bridge and residence exterior; published time anchors; private residence exterior only where applicable."
+    },
+    {
+      "id": "DISC-007-028",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "disposition": "research_complete_candidate",
+      "note": "Distinct bridge and residence exterior; published time anchors; private residence exterior only where applicable."
+    }
+  ],
+  "duplicateControl": {
+    "method": "Compare historical scene descriptions in closure matrix and individual handoff, relevant original dossiers, existing Discovery index and prior lots 025–028. No exhaustive audit of every historical point file.",
+    "checked": [
+      "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+      "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+      "research/cinema/v4/recovery/CIN-D03-V4-BB-02.json",
+      "research/cinema/v4/recovery/CIN-D03-V4-WB-01.json",
+      "research/cinema/v4/recovery/CIN-D04-V4-OX-01.json",
+      "research/cinema/v4/recovery/CIN-D03-P02-02-E02.json"
+    ],
+    "findings": [
+      "Westminster Bridge Die Another Day is distinct from Spectre confrontation; Oxford DB5 is distinct from Somerset House; related Admiralty Place scene remains pending."
+    ]
+  },
+  "counts": {
+    "regularizedAdded": 9,
+    "candidates": 8,
+    "reserves": 1,
+    "baselineRegularized": 28,
+    "baseline": 110,
+    "completeV42Added": 0
+  },
+  "limitations": [
+    "Dispositions based on existing dossier evidence and previous reviews, not new source playback, image test or independent certification. Individual dossier statuses remain historical; consolidated master disposition prevails."
+  ]
+}
