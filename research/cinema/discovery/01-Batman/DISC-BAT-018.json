@@ -1,0 +1,63 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-018",
+  "production": "The Batman",
+  "year": 2022,
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Rueda de prensa ante residencia",
+  "location": {
+    "address": "Two Temple Place, London",
+    "coordinates": [
+      51.5111,
+      -0.1143
+    ],
+    "precision": "Temple Place street reference, not exact camera",
+    "source": "https://www.framepin.co/en/location/temple-place",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Two%20Temple%20Place%2C%20London"
+  },
+  "distance": {
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "straightLineMeters": 679,
+    "walkingMeters": null,
+    "method": "approximate straight line, optional origin"
+  },
+  "primaryFilmStill": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/55064.jpg/w/600/h/340/crop/true/nos/4397_the%20batman_two%20temple%20place_0.png",
+    "source": "https://www.sceen-it.com/sceen/4397/The-Batman/Two-Temple-Place",
+    "status": "pixels inspected 2026-12-13; scene match"
+  },
+  "comparisonEvidence": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbH6BkaItl2nLesiqekgEfTOVDvf-J4cwivB6Ekd5tnjgnoHp0OLCTBB5wdMXBuRmEQNR3yYBARA7G3iW8GYknPQC6fmEixhnGrRnFVpY9eQBej-ur5HYAFV3mwwOjgjrO1JUfYnMxAojfOs-9WwmqlOGox_GW3MyCuuwbA8swrXCqeA/s1600/6.jpg",
+      "source": "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+      "status": "pixels inspected; composite A/B, not separate assets; credit Atlas of Wonders / Warner Bros / Google Maps"
+    }
+  ],
+  "videoEvidence": null,
+  "filmTimestamp": null,
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/4397/The-Batman/Two-Temple-Place",
+    "https://mapsofmovies.com/f/the-batman/",
+    "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+    "https://www.framepin.co/en/location/temple-place"
+  ],
+  "access": {
+    "public": "public exterior only; visit-date conditions not checked"
+  },
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
+  ]
+}

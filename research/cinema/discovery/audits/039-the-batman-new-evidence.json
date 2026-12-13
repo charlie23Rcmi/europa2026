@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    [
+      "004",
+      "Lethaby Building, Southampton Row",
+      "Interior comisaría, escalera de escape",
+      "https://mapsofmovies.com/f/the-batman/"
+    ],
+    [
+      "012",
+      "Somerset House",
+      "Rodaje documentado; escena sin identificar",
+      "https://en.wikipedia.org/wiki/Production_of_The_Batman_%28film%29"
+    ],
+    [
+      "014",
+      "Two Temple Place",
+      "Exterior residencia del alcalde en apertura",
+      "https://www.framepin.co/en/location/temple-place"
+    ],
+    [
+      "015",
+      "Kingsway Tram Tunnel",
+      "Acceso ficticio Batcueva; interior de estudio",
+      "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html"
+    ],
+    [
+      "018",
+      "Two Temple Place",
+      "Rueda de prensa ante residencia",
+      "https://www.sceen-it.com/sceen/4397/The-Batman/Two-Temple-Place"
+    ]
+  ],
+  "counts": {
+    "newDossiers": 5,
+    "newA": 1,
+    "newComparisonAB": 1,
+    "newVideoLead": 1,
+    "newExactTimes": 0,
+    "regularizedAdded": 0
+  },
+  "limitations": [
+    "Two Temple Place distance provisional from Covent Garden; no exact time recovered; Somerset House scene unresolved."
+  ]
+}

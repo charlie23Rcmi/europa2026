@@ -1,0 +1,55 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-014",
+  "production": "The Batman",
+  "year": 2022,
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Exterior residencia del alcalde en apertura",
+  "location": {
+    "address": "Two Temple Place, London",
+    "coordinates": [
+      51.5111,
+      -0.1143
+    ],
+    "precision": "Temple Place street reference, not exact camera",
+    "source": "https://www.framepin.co/en/location/temple-place",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Two%20Temple%20Place%2C%20London"
+  },
+  "distance": {
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "straightLineMeters": 679,
+    "walkingMeters": null,
+    "method": "approximate straight line, optional origin"
+  },
+  "primaryFilmStill": null,
+  "comparisonEvidence": [],
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=YrJTClYqPOs",
+    "status": "Vudu opening ten minutes listing; playback and exact shot offset unverified"
+  },
+  "filmTimestamp": null,
+  "sourceUrls": [
+    "https://www.framepin.co/en/location/temple-place",
+    "https://mapsofmovies.com/f/the-batman/",
+    "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html"
+  ],
+  "access": {
+    "public": "public exterior only; visit-date conditions not checked"
+  },
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
+  ]
+}

@@ -14,7 +14,7 @@
   ],
   "next": "Batman remaining records, GPS and duplicate checks",
   "portalChanged": true,
-  "individualDrafts": 61,
+  "individualDrafts": 66,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -309,6 +309,14 @@
     "newGalleryPages": 3,
     "newPublishedTime": 1,
     "newVideoPage": 1,
+    "regularizedAdded": 0
+  },
+  "batch039": {
+    "newDossiers": 5,
+    "newA": 1,
+    "newComparisonAB": 1,
+    "newVideoLead": 1,
+    "newExactTimes": 0,
     "regularizedAdded": 0
   }
 }

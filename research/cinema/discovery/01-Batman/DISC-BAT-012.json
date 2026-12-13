@@ -1,0 +1,48 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-012",
+  "production": "The Batman",
+  "year": 2022,
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Rodaje documentado; escena sin identificar",
+  "location": {
+    "address": "Somerset House, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://en.wikipedia.org/wiki/Production_of_The_Batman_%28film%29",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Somerset%20House%2C%20London"
+  },
+  "distance": {
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": "approximate straight line, optional origin"
+  },
+  "primaryFilmStill": null,
+  "comparisonEvidence": [],
+  "videoEvidence": null,
+  "filmTimestamp": null,
+  "sourceUrls": [
+    "https://en.wikipedia.org/wiki/Production_of_The_Batman_%28film%29",
+    "https://mapsofmovies.com/f/the-batman/"
+  ],
+  "access": {
+    "public": "access not established; no entry into restricted areas"
+  },
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-015",
+  "production": "The Batman",
+  "year": 2022,
+  "day": 3,
+  "pointId": "opt-3-1",
+  "sceneDescription": "Acceso ficticio Batcueva; interior de estudio",
+  "location": {
+    "address": "Kingsway Tram Tunnel, London",
+    "coordinates": null,
+    "precision": null,
+    "source": "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kingsway%20Tram%20Tunnel%2C%20London"
+  },
+  "distance": {
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "straightLineMeters": null,
+    "walkingMeters": null,
+    "method": "approximate straight line, optional origin"
+  },
+  "primaryFilmStill": null,
+  "comparisonEvidence": [],
+  "videoEvidence": null,
+  "filmTimestamp": null,
+  "sourceUrls": [
+    "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+    "https://mapsofmovies.com/f/the-batman/"
+  ],
+  "access": {
+    "public": "access not established; no entry into restricted areas"
+  },
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "limitations": [
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
+  ]
+}
