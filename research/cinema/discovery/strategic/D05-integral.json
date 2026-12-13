@@ -1,0 +1,55 @@
+{
+  "day": 5,
+  "baseline": [],
+  "additional": [
+    {
+      "id": "DISC-INT-004",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Markt / Belfry",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-004.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-INT-005",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Jan van Eyckplein",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-005.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-INT-006",
+      "production": "In Bruges",
+      "day": 5,
+      "locationLabel": "Minnewaterbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-006.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ],
+  "publicationAuthorized": false,
+  "limitations": [
+    "Baseline day inferred by location label; verify original dossier day and exact itinerary point before use. Additional triage inherited."
+  ]
+}

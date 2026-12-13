@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Baseline day index, full historical duplicate control and coordinator handoff",
+  "next": "Verify dossier-level day and point assignments, historical scene duplicates, evidence and coordinator handoff",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -554,5 +554,12 @@
     "priority": 9,
     "reserve": 15,
     "conditional": 23
+  },
+  "batch072": {
+    "baselineIndexed": 110,
+    "additionalIndexed": 47,
+    "total": 157,
+    "excluded": 1,
+    "provisional": true
   }
 }

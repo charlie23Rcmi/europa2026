@@ -1,0 +1,2416 @@
+{
+  "day": 3,
+  "baseline": [
+    {
+      "id": "DISC-BAT-001",
+      "folder": "01-Batman",
+      "production": "Batman Begins",
+      "locationLabel": "Senate House tribunal",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Courtroom attribution conflict; interior access unknown."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-002",
+      "folder": "01-Batman",
+      "production": "The Dark Knight Rises",
+      "locationLabel": "Senate House baile",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Published 00:33:40; interior access and GPS unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-003",
+      "folder": "01-Batman",
+      "production": "The Dark Knight Rises",
+      "locationLabel": "Senate House rescate",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Distinct rescue sequence, interior access and time unknown."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-004",
+      "folder": "01-Batman",
+      "production": "The Batman",
+      "locationLabel": "Lethaby Building",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Interior police station; no matching accessible exterior."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-005",
+      "folder": "01-Batman",
+      "production": "The Batman Part II",
+      "locationLabel": "St Paul's Cathedral",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Rodaje St Paul's corroborado; escena final inédita; no minuto aplicable.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-006",
+      "folder": "01-Batman",
+      "production": "The Batman Part II",
+      "locationLabel": "Bank Junction",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-006.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Rodaje Bank Junction corroborado; no minuto aplicable.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-007",
+      "folder": "01-Batman",
+      "production": "The Batman Part II",
+      "locationLabel": "Canary Wharf",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Rodaje sector Canary Wharf corroborado, edificio exacto no certificado; 3.54 km desde Tower Bridge; no desvío.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-008",
+      "folder": "01-Batman",
+      "production": "Batman Begins",
+      "locationLabel": "CityPoint",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Contextual B and related sequence lead, exact exterior time and distance missing."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-009",
+      "folder": "01-Batman",
+      "production": "Batman Begins",
+      "locationLabel": "Farmiloe Building",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Interior police station; no public access established."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-011",
+      "folder": "01-Batman",
+      "production": "Batman Begins",
+      "locationLabel": "Garrick Theatre",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Theatre interior, access and time not established."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-012",
+      "folder": "01-Batman",
+      "production": "The Batman",
+      "locationLabel": "Somerset House",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Production reported, exact scene unidentified."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-013",
+      "folder": "01-Batman",
+      "production": "The Batman Part II",
+      "locationLabel": "Freemasons' Hall",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "MovieWalks afirma rodaje, otra fuente sólo preparación; conservar como reserva, no confirmar escena.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-014",
+      "folder": "01-Batman",
+      "production": "The Batman",
+      "locationLabel": "Two Temple Place residencia",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Two Temple Place exterior independently corroborated; approximate distance 679 m, opening video lead; exact time pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-015",
+      "folder": "01-Batman",
+      "production": "The Batman",
+      "locationLabel": "Kingsway Tram Tunnel",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Restricted tunnel, no entry; external framing unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-016",
+      "folder": "01-Batman",
+      "production": "Batman Begins",
+      "locationLabel": "Antigua fábrica Guinness",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-016.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Industrial exterior source confirms production, exact frame and current site unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-017",
+      "folder": "01-Batman",
+      "production": "The Dark Knight",
+      "locationLabel": "University of Westminster",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "309 Regent Street Gotham News reference; interior and time unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-018",
+      "folder": "01-Batman",
+      "production": "The Batman",
+      "locationLabel": "Two Temple Place conferencia",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-018.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/041-batman-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Two Temple Place press conference corroborated; A and comparison previously documented; exact time pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-BAT-019",
+      "folder": "01-Batman",
+      "production": "The Batman Part II",
+      "locationLabel": "Central Hall Westminster",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Anuncio de rodaje en Central Hall; ejecución no corroborada de forma suficiente en fuente primaria.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-003",
+      "folder": "02-James-Bond",
+      "production": "GoldenEye",
+      "locationLabel": "Somerset House",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-003.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Seasonal ice rink; exterior alternative; conditional free time."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-004",
+      "folder": "02-James-Bond",
+      "production": "Tomorrow Never Dies",
+      "locationLabel": "Somerset House",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-004.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Seasonal ice rink; exterior alternative; conditional free time."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-005",
+      "folder": "02-James-Bond",
+      "production": "Tomorrow Never Dies",
+      "locationLabel": "Bank Junction",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Bank Junction location described; GPS and timestamp not established for this record."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-006",
+      "folder": "02-James-Bond",
+      "production": "Spectre",
+      "locationLabel": "Rules Restaurant",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-007",
+      "folder": "02-James-Bond",
+      "production": "Spectre",
+      "locationLabel": "Hildebrand Safe House",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Separate from pending Admiralty Place shot; same sequence, do not duplicate as new scene."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-008",
+      "folder": "02-James-Bond",
+      "production": "No Time to Die",
+      "locationLabel": "Horse Guards Avenue",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-008.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-009",
+      "folder": "02-James-Bond",
+      "production": "Spectre",
+      "locationLabel": "Westminster Bridge",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-009.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Bridge versus studio replica unresolved for exact frame; historical approval preserved; reserve for contextual photo only."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-011",
+      "folder": "02-James-Bond",
+      "production": "Skyfall",
+      "locationLabel": "Cadogan Square",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Residence exterior reported; precise GPS/time absent."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-012",
+      "folder": "02-James-Bond",
+      "production": "Skyfall",
+      "locationLabel": "Whitehall Place",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-012.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Vicinity pin uncertainty too large for practical shot; published anchor refers to car."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-013",
+      "folder": "02-James-Bond",
+      "production": "Skyfall",
+      "locationLabel": "Trinity Square",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-013.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "269 m direct; building reference and published 01:41:07; optional origin."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-014",
+      "folder": "02-James-Bond",
+      "production": "Spectre",
+      "locationLabel": "Admiralty Place",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published temporal lead, exact association and GPS unresolved; related to safe house sequence, no separate detour."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-015",
+      "folder": "02-James-Bond",
+      "production": "GoldenEye",
+      "locationLabel": "The Langham",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Hotel exterior identified; GPS/time and scene frame pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-016",
+      "folder": "02-James-Bond",
+      "production": "The Living Daylights",
+      "locationLabel": "Malaysia House",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-016.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "49 m direct; exterior only; published 00:22:24."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-017",
+      "folder": "02-James-Bond",
+      "production": "A View to a Kill",
+      "locationLabel": "Old War Office",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "242 m approximate from Downing Street; timestamp and visual evidence absent."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-018",
+      "folder": "02-James-Bond",
+      "production": "Octopussy",
+      "locationLabel": "Sotheby's",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-018.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "397 m from district pin; published 00:23:54; public exterior."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-019",
+      "folder": "02-James-Bond",
+      "production": "On Her Majesty's Secret Service",
+      "locationLabel": "College of Arms",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-019.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "292 m direct; published 00:47:56; exact framing not inspected."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-021",
+      "folder": "02-James-Bond",
+      "production": "Quantum of Solace",
+      "locationLabel": "Barbican",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-021.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Courtyard access and exact time/GPS unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-022",
+      "folder": "02-James-Bond",
+      "production": "Quantum of Solace",
+      "locationLabel": "The Water Gardens",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-022.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Residential location; exact frame, time and access unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-023",
+      "folder": "02-James-Bond",
+      "production": "The World Is Not Enough",
+      "locationLabel": "St Saviour's Dock",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-023.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published 00:09:10 and contextual A; exact dock position and practical distance pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-024",
+      "folder": "02-James-Bond",
+      "production": "Spectre",
+      "locationLabel": "1 Stanley Gardens",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-024.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published 00:19:25, building reference GPS and A/B documented; candidate conditional on Notting Hill hotel outing; distance, dedup and exact framing pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-025",
+      "folder": "02-James-Bond",
+      "production": "No Time to Die",
+      "locationLabel": "The Mall",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-025.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "352 m direct; published 01:13:13; memorial pin not crossing camera."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-029",
+      "folder": "02-James-Bond",
+      "production": "Spectre",
+      "locationLabel": "City Hall",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-029.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Interior spiral staircase; public access not established."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-001",
+      "folder": "03-DC",
+      "production": "Justice League",
+      "locationLabel": "Old Bailey",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Exterior GPS and exact time absent."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-002",
+      "folder": "03-DC",
+      "production": "Zack Snyder's Justice League",
+      "locationLabel": "Old Bailey",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Same location as theatrical cut; distinguish frame before separate opportunity."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-003",
+      "folder": "03-DC",
+      "production": "Justice League",
+      "locationLabel": "British Museum Diana",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Specific room and action unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-004",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "St Paul's tribunal",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "92 m; published clip anchor; exterior B."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-005",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "Trafalgar Square",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "16 m; film still available, exact time pending; visual candidate only."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-008",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "Senate House",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Published dialogue anchor and B; GPS missing."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-009",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "Smithfield Street",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Useful brothers pose; published interval and B; GPS missing."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-010",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "St Paul's George Clooney",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-010.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "92 m; published subtitle anchor and exterior B; digital statue alteration."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-011",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "Sicilian Avenue",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "B and official video listing; time and GPS missing."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-012",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "Bloomsbury Square",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "331 m; published dialogue anchor and B."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-013",
+      "folder": "03-DC",
+      "production": "Wonder Woman 1984",
+      "locationLabel": "Torrington Square",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Christmas clip page; GPS and time missing."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-014",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "British Museum galería asiria",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Opening narration not exact gallery timestamp; room location pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-015",
+      "folder": "03-DC",
+      "production": "Superman IV",
+      "locationLabel": "Aldwych",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Published 00:13:42 and contextual A; station interior, access not established."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-016",
+      "folder": "03-DC",
+      "production": "Aquaman and the Lost Kingdom",
+      "locationLabel": "Piccadilly",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-016.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Production confirmed, final scene unidentified."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-017",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "Stone Buildings",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "933 m; conditional joint outing; published dialogue anchor and B."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-018",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "Old Square",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-018.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "963 m; vicinity pin not exact address; no A/B."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-019",
+      "folder": "03-DC",
+      "production": "Superman",
+      "locationLabel": "Estreno Empire",
+      "userApproval": "pending",
+      "autonomousPreselection": "homage",
+      "disposition": "closed_homage_not_filming",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "closed_homage_not_filming",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-019.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Historical premiere, not a movie scene; contextual exterior homage only."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-020",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "Flight Club",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-020.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Interior bar scene identified; time, access and GPS pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-021",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "City Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-021.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Street approach scene identified; time and GPS pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-022",
+      "folder": "03-DC",
+      "production": "The Flash",
+      "locationLabel": "Goodenough College",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-022.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Interior court hearing; no public access confirmed."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-001",
+      "folder": "04-Marvel",
+      "production": "Spider-Man: Far From Home",
+      "locationLabel": "Tower Bridge",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Actor frame recovered; exact GPS/time and overlap with existing portal scene unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-002",
+      "folder": "04-Marvel",
+      "production": "Spider-Man: Far From Home",
+      "locationLabel": "Tower Bridge Wharf",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Battle production includes studio and CGI; exact real exterior unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-003",
+      "folder": "04-Marvel",
+      "production": "Avengers: Age of Ultron",
+      "locationLabel": "St Bartholomew-the-Great",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Church interior; visit access and frame/time pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-004",
+      "folder": "04-Marvel",
+      "production": "Captain America: The First Avenger",
+      "locationLabel": "Trafalgar Square",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Contextual frame without protagonist; exact time and historical duplication unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-005",
+      "folder": "04-Marvel",
+      "production": "Captain America: The First Avenger",
+      "locationLabel": "King Charles Street",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Location corroborated; no exact time, GPS or visual reference."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-007",
+      "folder": "04-Marvel",
+      "production": "Doctor Strange",
+      "locationLabel": "National Liberal Club",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Opening escape interior; access and precise timing unresolved."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-008",
+      "folder": "04-Marvel",
+      "production": "Doctor Strange",
+      "locationLabel": "CityPoint",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Ancient One fall location corroborated; exact time and GPS absent; no replicable actor frame."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-009",
+      "folder": "04-Marvel",
+      "production": "Thor: The Dark World",
+      "locationLabel": "Ironmonger Lane",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Driving sequence; GPS/time missing, no safe matching pedestrian framing established."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-010",
+      "folder": "04-Marvel",
+      "production": "Loki S02E02",
+      "locationLabel": "Noël Coward Theatre",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-010.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "341 m; premiere exterior; shared official clip listing, exact time absent."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-011",
+      "folder": "04-Marvel",
+      "production": "Loki S02E02",
+      "locationLabel": "Brydges Place",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "272 m; alley scene; shared chase interval, exact frame absent."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-012",
+      "folder": "04-Marvel",
+      "production": "Loki S02E02",
+      "locationLabel": "Surrey Steps",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "576 m; steps; shared chase interval, exact frame absent."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-013",
+      "folder": "04-Marvel",
+      "production": "Loki S02E02",
+      "locationLabel": "Somerset House",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "488 m; lower levels; access conditional."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-014",
+      "folder": "04-Marvel",
+      "production": "X-Men: First Class",
+      "locationLabel": "Somerset House",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Published scene time 00:13:23 and sourced GPS; 512 m from Covent Garden; exact exterior frame and dedup pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-015",
+      "folder": "04-Marvel",
+      "production": "Eternals",
+      "locationLabel": "Piccadilly Circus",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-015.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Actor frame recovered; exact time, GPS and portal dedup pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-016",
+      "folder": "04-Marvel",
+      "production": "Secret Invasion S01E02",
+      "locationLabel": "Senate House",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-016.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Interior meeting; public access and exact episode time unconfirmed."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-017",
+      "folder": "04-Marvel",
+      "production": "Secret Invasion S01E03",
+      "locationLabel": "Trinity House",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-017.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "269 m; inspected actor frame; exact time pending."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-018",
+      "folder": "04-Marvel",
+      "production": "Doctor Strange",
+      "locationLabel": "Great Scotland Yard",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-018.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/051-marvel-final-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Opening confrontation sequence anchor 00:02:26; no precise exterior frame, GPS or distance."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-019",
+      "folder": "04-Marvel",
+      "production": "X-Men: First Class",
+      "locationLabel": "Australia House",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-019.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Kremlin interior not generally open; no detour."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-020",
+      "folder": "04-Marvel",
+      "production": "X-Men: First Class",
+      "locationLabel": "Café de Paris",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-020.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Former club closed; original interior access uncertain."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-025",
+      "folder": "04-Marvel",
+      "production": "Ant-Man and the Wasp: Quantumania",
+      "locationLabel": "Design Museum",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-025.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "1553 m from Royal Albert Hall; temporary event, no detour."
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-001",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "280 Westbourne Park Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Puerta azul; sector occidental no confirmado en itinerario.",
+        "temporalReference": "01:23:28"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-002",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "142 Portobello Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Fachada real de rodaje; sector occidental.",
+        "temporalReference": "00:05:19"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-003",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "13 Blenheim Crescent",
+      "userApproval": "pending",
+      "autonomousPreselection": "context_only",
+      "disposition": "closed_homage_not_filming",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "closed_homage_not_filming",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Librería inspiradora; no contabilizar como rodaje.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-004",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "Portobello Road Market",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Mercado al inicio; distinto del montaje estacional.",
+        "temporalReference": "00:02:35"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-005",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "Coronet Cinema",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-005.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Interior Coronet; fuente también sitúa otra visita al minuto 48. Exterior no replica interior.",
+        "temporalReference": "~00:56:00"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-006",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "The Ritz",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-006.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Ritz, referencia publicada; acceso interior no asumido.",
+        "temporalReference": "00:23:18"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-007",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "Empire Cinema",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "ReelStreets atribuye escena a Odeon; LatLong y Cinemaholic a Empire/Cineworld. No usar GPS Empire como confirmado para la escena.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-008",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "The Savoy",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-008.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Llegada al Savoy; no confundir minuto del exterior con conferencia interior.",
+        "temporalReference": "01:52:42"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-009",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "Westbourne Park / Portobello Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-009.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Cruce y choque; GPS de 303 Westbourne Park Road es referencia cercana, no punto de impacto.",
+        "temporalReference": "00:11:32"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-010",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "201 Portobello Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-010.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "201 Portobello, escena inicial del tatuaje; montaje estacional separado, captura 17 no prueba de encuadre exacto.",
+        "temporalReference": "~00:02:00"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-011",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "91 Lansdowne Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Casa de amigos; tiempo publicado y dirección corroborados.",
+        "temporalReference": "00:45:18"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-012",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "Rosmead Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_verified_research",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_verified_research",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-012.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Verja jardín privado; sólo exterior permitido.",
+        "temporalReference": "00:47:43"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-013",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "105 Golborne Road",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-013.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Fuente Tokyo Fox sitúa restaurante al minuto 3 pero dice 106; otras fuentes 105; tiempo 01:49:24 es trayecto posterior, no misma escena.",
+        "temporalReference": "~00:03:00"
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-NH-014",
+      "folder": "10-International-Hits",
+      "production": "Notting Hill",
+      "locationLabel": "Portobello Road cuatro estaciones",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-NH-014.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
+        "date": "2026-12-11",
+        "note": "Montaje estaciones confirmado; fotogramas 16–18, tiempo de película no confirmado. Solapamiento con NH-010 sólo en ubicación, no escena inicial.",
+        "temporalReference": null
+      },
+      "provisionalDay": 3,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    }
+  ],
+  "additional": [
+    {
+      "id": "DISC-MI-006",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-006.json",
+      "locationLabel": "Air Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-007",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-007.json",
+      "locationLabel": "Great Windmill Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-008",
+      "production": "Mission: Impossible – Rogue Nation",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-008.json",
+      "locationLabel": "Austin Friars",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-009",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-009.json",
+      "locationLabel": "Trafalgar Square",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-010",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-010.json",
+      "locationLabel": "Westminster Bridge",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-011",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "day": 3,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
+      "locationLabel": "King Charles Street",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-001",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 3,
+      "locationLabel": "Leadenhall Market / Bull's Head Passage",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-001.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-002",
+      "production": "Harry Potter and the Philosopher's Stone",
+      "day": 3,
+      "locationLabel": "King's Cross Station",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-002.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-006",
+      "production": "Fantastic Beasts: The Crimes of Grindelwald",
+      "day": 3,
+      "locationLabel": "Lothbury, London",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-006.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-007",
+      "production": "Harry Potter and the Order of the Phoenix",
+      "day": 3,
+      "locationLabel": "Great Scotland Yard / Scotland Place",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 252,
+      "origin": "Trafalgar Square",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-008",
+      "production": "Harry Potter and the Deathly Hallows: Part 1",
+      "day": 3,
+      "locationLabel": "Piccadilly Circus",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-008.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 11,
+      "origin": "Piccadilly Circus",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-HP-009",
+      "production": "Harry Potter and the Half-Blood Prince",
+      "day": 3,
+      "locationLabel": "Millennium Bridge",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-009.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 502,
+      "origin": "St Paul's Cathedral",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-005",
+      "production": "The Bourne Ultimatum",
+      "day": 3,
+      "locationLabel": "Waterloo Station, London, UK",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-005.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-010",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "Lambeth Palace Road",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-010.json",
+      "disposition": "in_documentation",
+      "meters": 723,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-011",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "Grant's Quay Wharf",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-011.json",
+      "disposition": "in_documentation",
+      "meters": 562,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-012",
+      "production": "Fast & Furious 6",
+      "day": 3,
+      "locationLabel": "King Charles Street",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-012.json",
+      "disposition": "in_documentation",
+      "meters": 102,
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-013",
+      "production": "Kingsman: The Secret Service",
+      "day": 3,
+      "locationLabel": "Savile Row",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
+      "disposition": "in_documentation",
+      "meters": null,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-001",
+      "production": "Transformers: The Last Knight",
+      "day": 3,
+      "locationLabel": "The Mall, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-001.json",
+      "disposition": "in_documentation",
+      "classification": "conditional_priority",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-002",
+      "production": "Indiana Jones and the Last Crusade",
+      "day": 3,
+      "locationLabel": "Lawrence Hall, Westminster, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-002.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_interior",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-004",
+      "production": "Andor",
+      "day": 3,
+      "locationLabel": "Barbican Centre, London, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-004.json",
+      "disposition": "in_documentation",
+      "classification": "conditional_scene_pending",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ADV-005",
+      "production": "Jurassic World: Rebirth",
+      "day": 3,
+      "locationLabel": "Painted Hall, Old Royal Naval College, Greenwich, UK",
+      "documentPath": "research/cinema/discovery/08-Adventure/DISC-ADV-005.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ],
+  "publicationAuthorized": false,
+  "limitations": [
+    "Baseline day inferred by location label; verify original dossier day and exact itinerary point before use. Additional triage inherited."
+  ]
+}

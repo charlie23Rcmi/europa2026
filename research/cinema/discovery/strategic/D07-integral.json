@@ -1,0 +1,141 @@
+{
+  "day": 7,
+  "baseline": [
+    {
+      "id": "DISC-007-027",
+      "folder": "02-James-Bond",
+      "production": "Diamonds Are Forever",
+      "locationLabel": "Magere Brug",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Distinct bridge and residence exterior; published time anchors; private residence exterior only where applicable."
+      },
+      "provisionalDay": 7,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-028",
+      "folder": "02-James-Bond",
+      "production": "Diamonds Are Forever",
+      "locationLabel": "Reguliersgracht 36",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-028.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Distinct bridge and residence exterior; published time anchors; private residence exterior only where applicable."
+      },
+      "provisionalDay": 7,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    }
+  ],
+  "additional": [
+    {
+      "id": "DISC-INT-001",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Heiligeweg 45",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-001.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 24,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-INT-002",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Handboogstraat",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-002.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 26,
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-INT-003",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Aluminiumbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 32,
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-SER-001",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Magere Brug",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-001.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-SER-002",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Oude Turfmarkt 139",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-002.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ],
+  "publicationAuthorized": false,
+  "limitations": [
+    "Baseline day inferred by location label; verify original dossier day and exact itinerary point before use. Additional triage inherited."
+  ]
+}

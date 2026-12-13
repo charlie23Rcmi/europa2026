@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "scope": "integral provisional strategic index",
+  "days": [
+    {
+      "day": 2,
+      "baseline": 0,
+      "additional": 0,
+      "total": 0,
+      "path": "research/cinema/discovery/strategic/D02-integral.json"
+    },
+    {
+      "day": 3,
+      "baseline": 94,
+      "additional": 21,
+      "total": 115,
+      "path": "research/cinema/discovery/strategic/D03-integral.json"
+    },
+    {
+      "day": 4,
+      "baseline": 2,
+      "additional": 4,
+      "total": 6,
+      "path": "research/cinema/discovery/strategic/D04-integral.json"
+    },
+    {
+      "day": 5,
+      "baseline": 0,
+      "additional": 3,
+      "total": 3,
+      "path": "research/cinema/discovery/strategic/D05-integral.json"
+    },
+    {
+      "day": 6,
+      "baseline": 0,
+      "additional": 1,
+      "total": 1,
+      "path": "research/cinema/discovery/strategic/D06-integral.json"
+    },
+    {
+      "day": 7,
+      "baseline": 2,
+      "additional": 5,
+      "total": 7,
+      "path": "research/cinema/discovery/strategic/D07-integral.json"
+    },
+    {
+      "day": 8,
+      "baseline": 0,
+      "additional": 0,
+      "total": 0,
+      "path": "research/cinema/discovery/strategic/D08-integral.json"
+    },
+    {
+      "day": 9,
+      "baseline": 0,
+      "additional": 0,
+      "total": 0,
+      "path": "research/cinema/discovery/strategic/D09-integral.json"
+    },
+    {
+      "day": 10,
+      "baseline": 11,
+      "additional": 13,
+      "total": 24,
+      "path": "research/cinema/discovery/strategic/D10-integral.json"
+    },
+    {
+      "day": 11,
+      "baseline": 0,
+      "additional": 0,
+      "total": 0,
+      "path": "research/cinema/discovery/strategic/D11-integral.json"
+    },
+    {
+      "day": 12,
+      "baseline": 0,
+      "additional": 0,
+      "total": 0,
+      "path": "research/cinema/discovery/strategic/D12-integral.json"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "DISC-BAT-010",
+      "folder": "01-Batman",
+      "production": "The Dark Knight Rises",
+      "locationLabel": "Palace Theatre atribución errónea",
+      "userApproval": "pending",
+      "autonomousPreselection": "not_evaluated",
+      "disposition": "retired_geographic_error",
+      "technicalCertification": "pending",
+      "evidenceStatus": "unverified_chat_recovery",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": null,
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/055-baseline-final-reconciliation.json",
+        "date": "2026-12-13",
+        "note": "Historical geographic error retained as excluded record; no reinstatement or detour. Counted only for inventory reconciliation, not completed research."
+      },
+      "provisionalDay": null,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    }
+  ],
+  "baselineCount": 110,
+  "additionalCount": 47,
+  "total": 157,
+  "uniqueBaselineIds": 110,
+  "limitations": [
+    "Baseline assignment by location label, not dossier readback. No full scene deduplication or certification. Empty days do not establish absence of filming locations."
+  ]
+}

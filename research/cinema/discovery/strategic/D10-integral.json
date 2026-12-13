@@ -1,0 +1,476 @@
+{
+  "day": 10,
+  "baseline": [
+    {
+      "id": "DISC-007-001",
+      "folder": "02-James-Bond",
+      "production": "A View to a Kill",
+      "locationLabel": "Torre Eiffel",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-001.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Exterior Eiffel confirmed historically; exterior timestamp missing, restaurant frame studio conflict."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-002",
+      "folder": "02-James-Bond",
+      "production": "A View to a Kill",
+      "locationLabel": "Pont Alexandre III",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-002.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/029-bond-disposition-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "Published temporal and geographic reference sufficient for candidate; access conditional."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-010",
+      "folder": "02-James-Bond",
+      "production": "A View to a Kill",
+      "locationLabel": "Pont d'Iéna",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-010.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Conflicting riverbank references and missing temporal anchor."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-020",
+      "folder": "02-James-Bond",
+      "production": "A View to a Kill",
+      "locationLabel": "Pont des Invalides",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-020.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "346 m direct; published 00:20:38; contextual public riverbank photo, no stunt."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-007-026",
+      "folder": "02-James-Bond",
+      "production": "Thunderball",
+      "locationLabel": "Avenue d'Eylau",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/02-James-Bond/DISC-007-026.json",
+      "visualAudit": {
+        "path": "research/cinema/discovery/audits/005-visual-integrity.json",
+        "status": "hold_pending_visual_release",
+        "date": "2026-12-10"
+      },
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/030-bond-approved-dispositions.json",
+        "date": "2026-12-13",
+        "note": "328 m from provisional metro reference; published 00:08:02; private building exterior."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-006",
+      "folder": "03-DC",
+      "production": "Wonder Woman",
+      "locationLabel": "Louvre",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-006.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Opening narration not exact exterior timestamp; GPS absent."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-DC-007",
+      "folder": "03-DC",
+      "production": "Superman II",
+      "locationLabel": "Torre Eiffel",
+      "userApproval": "candidate_approved",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/03-DC/DISC-DC-007.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/037-dc-dispositions.json",
+        "date": "2026-12-13",
+        "note": "Published timestamp and A; exact exterior sector GPS pending."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-021",
+      "folder": "04-Marvel",
+      "production": "Agents of SHIELD S01E01",
+      "locationLabel": "Notre-Dame",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-021.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "518 m from Barrio Latino; inspected frame and approximate episode interval."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-022",
+      "folder": "04-Marvel",
+      "production": "Agents of SHIELD S01E01",
+      "locationLabel": "Avenue de l'Opéra",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-022.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "597 m from Opéra Garnier; inspected frame and approximate interval."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-023",
+      "folder": "04-Marvel",
+      "production": "Agents of SHIELD S01E01",
+      "locationLabel": "Le Relais Odéon",
+      "userApproval": "pending",
+      "autonomousPreselection": "candidate",
+      "disposition": "research_complete_candidate",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "research_complete_candidate",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-023.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "299 m from Saint Germain; inspected frame and approximate interval."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    },
+    {
+      "id": "DISC-MV-024",
+      "folder": "04-Marvel",
+      "production": "Agents of SHIELD S01E01",
+      "locationLabel": "Avenue Kléber",
+      "userApproval": "pending",
+      "autonomousPreselection": "reserve",
+      "disposition": "reserve_unresolved_evidence",
+      "technicalCertification": "pending_coordinator",
+      "evidenceStatus": "reserve_unresolved_evidence",
+      "source": "conversation inventory, not independent evidence",
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-024.json",
+      "consolidatedAudit": {
+        "path": "research/cinema/discovery/audits/048-marvel-checkpoint.json",
+        "date": "2026-12-13",
+        "note": "992 m; rooftop not accessible for replication; exterior contextual only."
+      },
+      "provisionalDay": 10,
+      "dayAssignmentMethod": "inferred from location label; dossier day and route not certified",
+      "publicationAuthorized": false
+    }
+  ],
+  "additional": [
+    {
+      "id": "DISC-MI-001",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-001.json",
+      "locationLabel": "Esplanade Joseph Wresinski, Trocadéro",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "priority_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-002",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-002.json",
+      "locationLabel": "Rue des Pyramides",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-003",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-003.json",
+      "locationLabel": "Pont de Bir-Hakeim",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-004",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-004.json",
+      "locationLabel": "Quai Saint-Michel",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-MI-005",
+      "production": "Mission: Impossible – Fallout",
+      "day": 10,
+      "documentPath": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-005.json",
+      "locationLabel": "Jardin du Palais-Royal",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "technicalCertification": "pending",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-001",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "104 Avenue Kléber, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-001.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-002",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Rue de Rivoli, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-002.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-003",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Pont Neuf, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-003.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-004",
+      "production": "The Bourne Identity",
+      "day": 10,
+      "locationLabel": "Gare du Nord, Paris, France",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-004.json",
+      "disposition": "in_documentation",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-006",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Parvis du Trocadéro",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-006.json",
+      "disposition": "in_documentation",
+      "classification": "candidate_conditional",
+      "strategicDisposition": "conditional_review",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-007",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Arc de Triomphe",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-007.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_context_only",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-008",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Rue Foyatier, Montmartre",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-008.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    },
+    {
+      "id": "DISC-ACT-009",
+      "production": "John Wick: Chapter 4",
+      "day": 10,
+      "locationLabel": "Sacré-Cœur",
+      "documentPath": "research/cinema/discovery/07-Action/DISC-ACT-009.json",
+      "disposition": "in_documentation",
+      "classification": "reserve_no_detour",
+      "strategicDisposition": "reserve",
+      "publicationAuthorized": false,
+      "reviewNeeded": [
+        "historical deduplication",
+        "exact scene evidence and coordinates",
+        "actual itinerary and access"
+      ]
+    }
+  ],
+  "publicationAuthorized": false,
+  "limitations": [
+    "Baseline day inferred by location label; verify original dossier day and exact itinerary point before use. Additional triage inherited."
+  ]
+}
