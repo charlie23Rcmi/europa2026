@@ -59,5 +59,10 @@
   "status": "incomplete_do_not_close",
   "limitations": [
     "Exact film time, historical scene deduplication and visit access pending. No playback verification."
-  ]
+  ],
+  "temporalLead": {
+    "value": "00:15:32",
+    "source": "https://clip.cafe/the-batman-2022/i-asked-him-to-come-pete/",
+    "status": "related interior dialogue mentioning press downstairs; not exterior press conference timestamp"
+  }
 }

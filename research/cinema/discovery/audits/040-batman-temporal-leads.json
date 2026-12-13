@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-BAT-008",
+      "time": "01:09:54",
+      "status": "related sequence start",
+      "source": "https://thesource4ym.com/batman-begins/"
+    },
+    {
+      "id": "DISC-BAT-001",
+      "range": "00:24:18–00:25:09",
+      "status": "courtroom attribution conflict"
+    },
+    {
+      "id": "DISC-BAT-018",
+      "time": "00:15:32",
+      "status": "related interior only"
+    },
+    {
+      "id": "DISC-BAT-016",
+      "source": "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/",
+      "status": "former Guinness factory industrial filming lead; exact shot unresolved"
+    },
+    {
+      "id": "DISC-BAT-017",
+      "source": "https://www.whereitwas.com/filming-locations/batman-films-london",
+      "status": "Gotham News scene lead; campus and exact scene unresolved"
+    }
+  ],
+  "counts": {
+    "newPublishedSequenceLeads": 3,
+    "newExactLocationTimes": 0,
+    "newVideoLeads": 1,
+    "regularizedAdded": 0
+  }
+}

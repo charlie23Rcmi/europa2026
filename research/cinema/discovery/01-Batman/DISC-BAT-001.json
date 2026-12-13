@@ -53,5 +53,12 @@
   },
   "limitations": [
     "GPS, distance, exact frame, historical deduplication and visit-date access pending."
-  ]
+  ],
+  "temporalLead": {
+    "range": "00:24:18–00:25:09",
+    "edition": "HMAX WEB-DL",
+    "source": "https://www.subtitlecat.com/subs/439/Batman.Begins.2005.1080p.HMAX.WEB-DL.DDP.5.1.H.264-PiRaTeS.%5Beng%5D.html",
+    "status": "subtitle timing read; UCL Rockefeller Building also used as courtroom; do not assign this interval to Senate House without frame comparison",
+    "conflictSource": "https://magazine.ucl.ac.uk/spring-2025/portico-magazine-spring-2025-portico-magazine-ucl/features/starring-ucl-portico-magazine-ucl/"
+  }
 }

@@ -35,10 +35,20 @@
     "straightLineMeters": null,
     "walkingMeters": null
   },
-  "filmTimestamp": null,
-  "videoEvidence": null,
+  "filmTimestamp": {
+    "value": "01:09:54",
+    "source": "https://thesource4ym.com/batman-begins/",
+    "verification": "published chapter 21 discussion clip start; exact CityPoint facade frame not verified"
+  },
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=k1qRUItgGf4",
+    "status": "indexed hotel sequence; playback and exterior shot unverified"
+  },
   "sourceUrls": [
-    "https://www.movie-locations.com/movies/b/Batman-Begins.php"
+    "https://www.movie-locations.com/movies/b/Batman-Begins.php",
+    "https://thesource4ym.com/batman-begins/",
+    "https://www.youtube.com/watch?v=k1qRUItgGf4",
+    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/"
   ],
   "access": {
     "public": "exterior only; access not confirmed"
