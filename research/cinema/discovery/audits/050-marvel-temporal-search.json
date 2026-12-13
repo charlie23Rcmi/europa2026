@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-MV-018",
+      "temporalLead": {
+        "value": "00:02:26",
+        "source": "https://clip.cafe/doctor-strange-2016/master-kaecilius/",
+        "duration": 9,
+        "verification": "Published movie timestamp and transcript read 2026-12-13; dialogue matches opening confrontation; exact street frame and playback unverified"
+      }
+    },
+    {
+      "id": "DISC-MV-004",
+      "source": "https://cinetrotter.com/es/movies/captain-america-the-first-avenger-2011-3x2437536zein6jsrpaq",
+      "status": "location and victory scene corroborated; timestamp absent"
+    },
+    {
+      "id": "DISC-MV-005",
+      "source": "https://cinetrotter.com/es/movies/captain-america-the-first-avenger-2011-3x2437536zein6jsrpaq",
+      "status": "allied HQ exterior corroborated; timestamp absent"
+    },
+    {
+      "id": "DISC-MV-001",
+      "source": "https://clip.cafe/spider-man-far-from-home-2019/sir-is-it-still-safe-on-the-top-or-should-we-all-come-down/",
+      "status": "indexed bus dialogue; direct opening failed; no timestamp recovered"
+    },
+    {
+      "id": "DISC-MV-008",
+      "source": "https://mculocationscout.com/2020/09/04/sidewalk-new-york-mcu-location-scout/",
+      "status": "additional scene corroboration; no timing"
+    }
+  ],
+  "counts": {
+    "newPublishedSequenceAnchors": 1,
+    "newExactLocationTimes": 0,
+    "newAccessibleClipPages": 1,
+    "newVerifiedPlayback": 0,
+    "regularizedAdded": 0
+  }
+}
