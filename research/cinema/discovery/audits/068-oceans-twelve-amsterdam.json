@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-INT-001",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Heiligeweg 45",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-001.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 24
+    },
+    {
+      "id": "DISC-INT-002",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Handboogstraat",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-002.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 26
+    },
+    {
+      "id": "DISC-INT-003",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Aluminiumbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 32
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 3,
+    "publishedMinuteReferences": 3,
+    "exactSecondReferences": 0,
+    "verifiedMedia": 0
+  },
+  "sources": [
+    "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
+    "https://www.sceen-it.com/sceen/246/Ocean-s-Twelve/Heiligeweg-45"
+  ],
+  "otherLeads": [
+    {
+      "production": "In Bruges",
+      "source": "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
+      "status": "official locations confirmed; scene-level research pending"
+    },
+    {
+      "production": "Skylines",
+      "source": "https://www.frankfurt-tipp.de/en/index/news/s/ugc/frankfurt-is-a-popular-filming-location-for-television-and-feature-films.html",
+      "status": "city-level lead only; no scene claimed"
+    }
+  ],
+  "limitations": [
+    "Minute precision only; no GPS, new verified images, independent playback or full historical dedup."
+  ]
+}

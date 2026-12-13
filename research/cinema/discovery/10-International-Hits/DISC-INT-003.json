@@ -1,0 +1,48 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-INT-003",
+  "production": "Ocean's Twelve",
+  "year": 2004,
+  "day": 7,
+  "pointId": null,
+  "sceneDescription": "Danny and Rusty stop on bridge to discuss money",
+  "location": {
+    "address": "Aluminiumbrug, Amsterdam, Netherlands",
+    "coordinates": null,
+    "source": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aluminiumbrug%2C%20Amsterdam"
+  },
+  "filmTimestamp": {
+    "publishedMinute": 32,
+    "value": null,
+    "precision": "minute only; seconds unknown",
+    "source": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
+    "verification": "direct source page read; not independent playback"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
+  ],
+  "strategicReview": {
+    "classification": "conditional exterior portrait with two or three male characters",
+    "note": "No confirmed itinerary distance yet"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "partial",
+    "note": "No matching filename in recursive tree search; full historical scene content not yet checked"
+  },
+  "limitations": [
+    "GPS, seconds, image, access and walking distance unverified."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "baselineExcluded": true,
+  "records": [
+    {
+      "id": "DISC-INT-001",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Heiligeweg 45",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-001.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 24
+    },
+    {
+      "id": "DISC-INT-002",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Handboogstraat",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-002.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 26
+    },
+    {
+      "id": "DISC-INT-003",
+      "production": "Ocean's Twelve",
+      "day": 7,
+      "locationLabel": "Aluminiumbrug",
+      "documentPath": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "disposition": "in_documentation",
+      "publishedMinute": 32
+    }
+  ]
+}
