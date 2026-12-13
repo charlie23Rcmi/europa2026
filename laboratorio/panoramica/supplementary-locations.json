@@ -1,0 +1,199 @@
+{
+  "version": "V0.7.68a",
+  "scope": "Supplementary Photo Spots cards; no contracted itinerary or estimated time changes",
+  "source": "location-crosswalk.json + inventory.json + day catalogs",
+  "locations": [
+    {
+      "pointId": "extra-d3-proposal-1",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 2,
+      "place": "Westminster Bridge",
+      "photoCount": 2,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d3-proposal-2",
+      "day": 3,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 4,
+      "place": "London Eye",
+      "photoCount": 4,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d4-pdf-1",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 7,
+      "place": "Centro histórico de Oxford",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d4-pdf-3",
+      "day": 4,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 6,
+      "place": "Plaza central de Windsor",
+      "photoCount": 2,
+      "hotel": false
+    },
+    {
+      "pointId": "ibis-brugge",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Ibis Styles Brugge Centrum",
+      "query": "Ibis Styles Brugge Centrum, Belgium",
+      "photoCount": 1,
+      "hotel": true
+    },
+    {
+      "pointId": "green-brugge",
+      "day": 5,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 2,
+      "place": "Green Park Hotel Brugge",
+      "query": "Green Park Hotel Brugge, Belgium",
+      "photoCount": 2,
+      "hotel": true
+    },
+    {
+      "pointId": "extra-d6-pdf-4",
+      "day": 6,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 2,
+      "place": "Centro histórico de Bruselas",
+      "photoCount": 2,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d8-proposal-1",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Centro histórico de Colonia",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d8-proposal-2",
+      "day": 8,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Distrito financiero de Frankfurt",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d9-pdf-1",
+      "day": 9,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Centro histórico de Reims",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-1",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Torre Eiffel",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-2",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Trocadéro",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-3",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Champ de Mars",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-4",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Rue de l’Université",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-5",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Avenue de Camoëns",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-pdf-1",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Río Sena",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-7",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Notre-Dame de París",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d10-proposal-8",
+      "day": 10,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Louvre exterior",
+      "photoCount": 1,
+      "hotel": false
+    },
+    {
+      "pointId": "extra-d11-pdf-4",
+      "day": 11,
+      "valid": true,
+      "hasExplorerCard": false,
+      "opportunities": 1,
+      "place": "Calles de Montmartre",
+      "photoCount": 1,
+      "hotel": false
+    }
+  ]
+}
