@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-SER-002",
+  "production": "Ted Lasso",
+  "season": 3,
+  "episode": 6,
+  "episodeTitle": "Sunflowers",
+  "year": 2023,
+  "day": 7,
+  "pointId": null,
+  "sceneDescription": "Jamie teaches Roy to ride a bicycle",
+  "location": {
+    "address": "Oude Turfmarkt 139, Amsterdam, Netherlands",
+    "coordinates": null,
+    "source": "https://www.sceen-it.com/sceen/7121/Ted-Lasso/Rokin",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oude%20Turfmarkt%20139%2C%20Amsterdam"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/7121/Ted-Lasso/Rokin",
+    "https://lassoism.com/Ted-Lasso-S03E06-sunflowers.php"
+  ],
+  "strategicReview": {
+    "classification": "conditional exterior two male characters",
+    "note": "Exact GPS hidden behind source login; no new detour until itinerary proximity calculated."
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending full historical check"
+  },
+  "limitations": [
+    "Source pages opened and scene text confirmed; image pixels and exact time not verified."
+  ]
+}

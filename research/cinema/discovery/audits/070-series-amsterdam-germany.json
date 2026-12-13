@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-SER-001",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Magere Brug",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-001.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-SER-002",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Oude Turfmarkt 139",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-002.json",
+      "disposition": "in_documentation"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 2,
+    "confirmedSceneDescriptions": 2,
+    "publishedTimes": 0,
+    "verifiedMedia": 0
+  },
+  "germany": {
+    "production": "Skylines",
+    "decision": "no dossier: no exact scene found",
+    "sources": [
+      "https://about.netflix.com/en/news/skylines-start-of-production-for-german-netflix-original-series-about-frankfurts-hip-hop-and-drug-scene",
+      "https://www.rnd.de/medien/dritte-deutsche-netflix-serie-ein-drehbesuch-bei-skylines-ADDMYG3F2H7MJUQ2BVCKCTTY2Y.html"
+    ]
+  },
+  "limitations": [
+    "No exact time, GPS, visual inspection, distance or exhaustive historical duplicate check."
+  ]
+}

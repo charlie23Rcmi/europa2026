@@ -1,0 +1,21 @@
+{
+  "baselineExcluded": true,
+  "records": [
+    {
+      "id": "DISC-SER-001",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Magere Brug",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-001.json",
+      "disposition": "in_documentation"
+    },
+    {
+      "id": "DISC-SER-002",
+      "production": "Ted Lasso",
+      "day": 7,
+      "locationLabel": "Oude Turfmarkt 139",
+      "documentPath": "research/cinema/discovery/11-Series/DISC-SER-002.json",
+      "disposition": "in_documentation"
+    }
+  ]
+}

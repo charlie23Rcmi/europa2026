@@ -1,0 +1,45 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-SER-001",
+  "production": "Ted Lasso",
+  "season": 3,
+  "episode": 6,
+  "episodeTitle": "Sunflowers",
+  "year": 2023,
+  "day": 7,
+  "pointId": null,
+  "sceneDescription": "Roy and Jamie run across bridge",
+  "location": {
+    "address": "Magere Brug, Amsterdam, Netherlands",
+    "coordinates": null,
+    "source": "https://www.sceen-it.com/sceen/7118/Ted-Lasso/Skinny-Bridge",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Magere%20Brug%2C%20Amsterdam"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "sourceUrls": [
+    "https://www.sceen-it.com/sceen/7118/Ted-Lasso/Skinny-Bridge",
+    "https://lassoism.com/Ted-Lasso-S03E06-sunflowers.php"
+  ],
+  "strategicReview": {
+    "classification": "conditional exterior two male characters",
+    "note": "Exact GPS hidden behind source login; no new detour until itinerary proximity calculated."
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending full historical check"
+  },
+  "limitations": [
+    "Source pages opened and scene text confirmed; image pixels and exact time not verified."
+  ]
+}
