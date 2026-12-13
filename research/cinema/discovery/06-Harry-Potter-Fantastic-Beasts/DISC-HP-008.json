@@ -1,0 +1,50 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-HP-008",
+  "production": "Harry Potter and the Deathly Hallows: Part 1",
+  "year": 2010,
+  "day": 3,
+  "pointId": "d3-10",
+  "sceneDescription": "Trio arrives after wedding escape",
+  "location": {
+    "address": "Piccadilly Circus, London, UK",
+    "coordinates": [
+      51.5101,
+      -0.134
+    ],
+    "precision": "published representative planning point, not camera",
+    "source": "https://magicinlondon.co.uk/locations?evidence=confirmed",
+    "mapsUrl": "https://www.google.com/maps?q=51.5101,-0.134"
+  },
+  "distance": {
+    "origin": "Piccadilly Circus",
+    "originCoordinates": [
+      51.51,
+      -0.134
+    ],
+    "straightLineMeters": 11,
+    "walkingMeters": null,
+    "method": "haversine; itinerary reference not confirmed stop"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": {
+    "url": "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
+    "status": "indexed dialogue matches sequence; direct opening failed; not recovered"
+  },
+  "sourceUrls": [
+    "https://magicinlondon.co.uk/locations?evidence=confirmed"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending full historical check; Piccadilly HP7.1 possible existing portal overlap"
+  },
+  "limitations": [
+    "No exact time, image or video verified. No confirmed stop or walking route."
+  ]
+}

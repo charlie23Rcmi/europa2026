@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "DISC-HP-007",
+      "production": "Harry Potter and the Order of the Phoenix",
+      "day": 3,
+      "locationLabel": "Great Scotland Yard / Scotland Place",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 252,
+      "origin": "Trafalgar Square"
+    },
+    {
+      "id": "DISC-HP-008",
+      "production": "Harry Potter and the Deathly Hallows: Part 1",
+      "day": 3,
+      "locationLabel": "Piccadilly Circus",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-008.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 11,
+      "origin": "Piccadilly Circus"
+    },
+    {
+      "id": "DISC-HP-009",
+      "production": "Harry Potter and the Half-Blood Prince",
+      "day": 3,
+      "locationLabel": "Millennium Bridge",
+      "documentPath": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-009.json",
+      "disposition": "in_documentation",
+      "userApproval": "pending",
+      "meters": 502,
+      "origin": "St Paul's Cathedral"
+    }
+  ],
+  "counts": {
+    "additionalDossiers": 3,
+    "referenceGPS": 3,
+    "distances": 3,
+    "newPublishedTimes": 0,
+    "verifiedMedia": 0
+  },
+  "limitations": [
+    "Piccadilly possible existing scene; no publication or certification. Clip page inaccessible."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-HP-009",
+  "production": "Harry Potter and the Half-Blood Prince",
+  "year": 2009,
+  "day": 3,
+  "pointId": "opt-3-6",
+  "sceneDescription": "Opening bridge destruction, contextual exterior",
+  "location": {
+    "address": "Millennium Bridge, London, UK",
+    "coordinates": [
+      51.5095,
+      -0.0985
+    ],
+    "precision": "published representative planning point, not camera",
+    "source": "https://magicinlondon.co.uk/locations?evidence=confirmed",
+    "mapsUrl": "https://www.google.com/maps?q=51.5095,-0.0985"
+  },
+  "distance": {
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "straightLineMeters": 502,
+    "walkingMeters": null,
+    "method": "haversine; itinerary reference not confirmed stop"
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://magicinlondon.co.uk/locations?evidence=confirmed"
+  ],
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending full historical check; Piccadilly HP7.1 possible existing portal overlap"
+  },
+  "limitations": [
+    "No exact time, image or video verified. No confirmed stop or walking route."
+  ]
+}
