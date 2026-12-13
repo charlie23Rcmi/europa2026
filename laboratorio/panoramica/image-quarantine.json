@@ -1,11 +1,9 @@
 {
   "version": "V0.7.68a",
-  "auditRun": 49074620337,
+  "auditRun": 49075601421,
   "total": 281,
-  "loaded": 241,
-  "failed": 40,
-  "errors": 39,
-  "timeouts": 1,
+  "loaded": 251,
+  "failed": 30,
   "photoSpotIds": [
     "PS-D02-LHR-02",
     "PS-D03-P01-01",
@@ -23,9 +21,6 @@
     "PS-D03-P23-05",
     "PS-D03-P23-08",
     "PS-D03-P26-07",
-    "PS-D04-P04-03",
-    "PS-D06-JUS-01",
-    "PS-D06-CIN-02",
     "PS-D06-PAZ-02",
     "PS-D06-BIN-01",
     "PS-D06-NOO-01",
@@ -36,35 +31,30 @@
     "PS-D11-ESP-01"
   ],
   "cinemaImageBasenames": [
-    "9COPY-900x641.jpg.webp",
-    "Mission-Impossible-Fallout-Canon-Alley.jpg",
-    "Mission-Impossible-Fallout-St-Pauls-entrance.jpg",
-    "Gentlemen-Princess-Victoria-bar.jpg",
     "Golde030.jpg",
     "Golde030n.jpg",
     "Golde029n.jpg",
-    "COPY2IMG_20171111_154236-576x1024.jpg.webp",
-    "SPECTRE-Madeleine-leaves-Bond-movie-shot-scaled.jpg.webp",
-    "SPECTRE-Madeleine-leaves-Bond-movie-shot2-scaled.jpg.webp",
     "thun006n.jpg",
     "daf006.jpg",
     "daf006n.jpg",
     "daf012.jpg",
     "diamondsareforever12n-535x301.jpg"
   ],
-  "policy": "Keep unavailable references quarantined; restore only exact original references recovered on repeat live browser audit. Discovery recovery deferred by user. Original dossiers unchanged.",
+  "policy": "Reconciled against individual third live report. Keep failed URLs and identity-review IDs quarantined. Restored original cinema URLs only. Discovery recovery deferred; no original dossiers changed.",
   "recoveredPhotoSpotIds": [
     "PS-D02-LHR-03",
     "PS-D03-P18-05",
     "PS-D03-P18-06",
-    "PS-D11-ESP-01",
-    "PS-D10-TRO-01"
+    "PS-D10-TRO-01",
+    "PS-D04-P04-03",
+    "PS-D06-JUS-01",
+    "PS-D06-CIN-02"
   ],
   "scopeDecision": {
-    "photoSpotsFailedUrls": 25,
-    "photoSpotsAffectedIds": 26,
-    "originalCinemaFailedUrls": 4,
-    "discoveryFailedUrls": 11,
+    "photoSpotsFailedUrls": 22,
+    "photoSpotsAffectedIds": 23,
+    "originalCinemaFailedUrls": 0,
+    "discoveryFailedUrls": 8,
     "discoveryBlocksRelease": false
   },
   "identityReviewIds": [
