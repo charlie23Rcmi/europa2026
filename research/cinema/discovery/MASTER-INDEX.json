@@ -1569,11 +1569,11 @@
       "locationLabel": "Notre-Dame",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-021.json"
     },
     {
       "id": "DISC-MV-022",
@@ -1582,11 +1582,11 @@
       "locationLabel": "Avenue de l'Opéra",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-022.json"
     },
     {
       "id": "DISC-MV-023",
@@ -1595,11 +1595,11 @@
       "locationLabel": "Le Relais Odéon",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-023.json"
     },
     {
       "id": "DISC-MV-024",
@@ -1608,11 +1608,11 @@
       "locationLabel": "Avenue Kléber",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-024.json"
     },
     {
       "id": "DISC-MV-025",
@@ -1621,11 +1621,11 @@
       "locationLabel": "Design Museum",
       "userApproval": "pending",
       "autonomousPreselection": "not_evaluated",
-      "disposition": "pending_regularization",
+      "disposition": "in_documentation",
       "technicalCertification": "pending",
-      "evidenceStatus": "unverified_chat_recovery",
+      "evidenceStatus": "source_checked_partial",
       "source": "conversation inventory, not independent evidence",
-      "documentPath": null
+      "documentPath": "research/cinema/discovery/04-Marvel/DISC-MV-025.json"
     },
     {
       "id": "DISC-NH-001",

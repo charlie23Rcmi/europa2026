@@ -1,0 +1,52 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-025",
+  "production": "Ant-Man and the Wasp: Quantumania",
+  "year": 2023,
+  "seasonEpisode": null,
+  "day": 3,
+  "pointId": null,
+  "sceneDescription": "Humanitarian awards red carpet; also foundation offices",
+  "location": {
+    "address": "Design Museum, London",
+    "coordinates": [
+      51.500306163592235,
+      -0.20040869373141482
+    ],
+    "precision": "embedded map center; not camera",
+    "source": "https://mculocationscout.com/2023/04/19/humanitarian-global-service-awards-mcu-location-scout/",
+    "mapsUrl": "https://www.google.com/maps?q=51.500306163592235,-0.20040869373141482",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.500306163592235,-0.20040869373141482",
+      "verified": false
+    }
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "temporalLead": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://mculocationscout.com/2023/04/19/humanitarian-global-service-awards-mcu-location-scout/",
+    "https://mculocationscout.com/2023/04/19/pymvandyne-foundation-mcu-location-scout/"
+  ],
+  "access": {
+    "public": "visit access not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+    "Red carpet image inspected but excluded from proposed photo references because it depicts a romantic pair and temporary event staging."
+  ]
+}

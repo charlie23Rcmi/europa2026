@@ -1,0 +1,57 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-024",
+  "production": "Agents of S.H.I.E.L.D.",
+  "year": 2013,
+  "seasonEpisode": "S01E01",
+  "day": 10,
+  "pointId": null,
+  "sceneDescription": "Rooftop sequence; public exterior contextual only",
+  "location": {
+    "address": "82 Avenue Kléber, Paris",
+    "coordinates": [
+      48.86678347121374,
+      2.287036112468149
+    ],
+    "precision": "embedded map center; not camera",
+    "source": "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
+    "mapsUrl": "https://www.google.com/maps?q=48.86678347121374,2.287036112468149",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.86678347121374,2.287036112468149",
+      "verified": false
+    }
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "temporalLead": {
+    "range": "00:03:02–00:05:20",
+    "source": "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html",
+    "edition": "720p WEB-DL ECI",
+    "verification": "dialogue anchors delimit approximate sequence; not exact frame or independent playback"
+  },
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
+    "https://www.seeing-stars.com/Locations/SHIELD/Paris.shtml",
+    "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html"
+  ],
+  "access": {
+    "public": "public sidewalk only; no rooftop entry"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending."
+  ]
+}

@@ -12,9 +12,9 @@
     83,
     110
   ],
-  "next": "Remaining Marvel: Agents of SHIELD Paris and Quantumania; then targeted temporal and proximity review",
+  "next": "Marvel strategic distance and duplicate control, consolidate dispositions; remaining baseline records",
   "portalChanged": true,
-  "individualDrafts": 88,
+  "individualDrafts": 93,
   "batch002": {
     "gpsReferences": 5,
     "realPhotoLinks": 8,
@@ -355,6 +355,15 @@
     "newVideoLeads": 1,
     "newGPSReferences": 1,
     "newExactTimes": 0,
+    "regularizedAdded": 0
+  },
+  "batch046": {
+    "newDossiers": 5,
+    "newGPSReferences": 5,
+    "newA": 3,
+    "newSequenceIntervals": 1,
+    "newExactTimes": 0,
+    "newVideos": 0,
     "regularizedAdded": 0
   }
 }

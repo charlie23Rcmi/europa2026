@@ -1,0 +1,61 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-MV-021",
+  "production": "Agents of S.H.I.E.L.D.",
+  "year": 2013,
+  "seasonEpisode": "S01E01",
+  "day": 10,
+  "pointId": null,
+  "sceneDescription": "Agent by the Seine with radio",
+  "location": {
+    "address": "Seine bank opposite Notre-Dame, Paris",
+    "coordinates": [
+      48.851,
+      2.3523889
+    ],
+    "precision": "published Street View DMS position",
+    "source": "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
+    "mapsUrl": "https://www.google.com/maps?q=48.851,2.3523889",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.851,2.3523889",
+      "verified": false
+    }
+  },
+  "distance": {
+    "straightLineMeters": null,
+    "walkingMeters": null
+  },
+  "filmTimestamp": null,
+  "temporalLead": {
+    "range": "00:03:02–00:05:20",
+    "source": "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html",
+    "edition": "720p WEB-DL ECI",
+    "verification": "dialogue anchors delimit approximate sequence; not exact frame or independent playback"
+  },
+  "primaryFilmStill": {
+    "url": "https://mculocationscout.com/wp-content/uploads/2023/07/shield-s01e01-13-parisseine.jpg",
+    "source": "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
+    "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+  },
+  "realPhotos": [],
+  "videoEvidence": null,
+  "sourceUrls": [
+    "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
+    "https://www.seeing-stars.com/Locations/SHIELD/Paris.shtml",
+    "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html"
+  ],
+  "access": {
+    "public": "visit access not verified"
+  },
+  "userApproval": {
+    "scene": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "incomplete_do_not_close",
+  "duplicateControl": {
+    "status": "pending"
+  },
+  "limitations": [
+    "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending."
+  ]
+}
