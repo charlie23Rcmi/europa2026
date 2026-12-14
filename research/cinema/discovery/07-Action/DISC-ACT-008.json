@@ -4,25 +4,50 @@
   "production": "John Wick: Chapter 4",
   "year": 2023,
   "day": 10,
-  "pointId": null,
+  "pointId": "d10-5",
   "sceneDescription": "Staircase sequence",
   "location": {
     "address": "Rue Foyatier, Montmartre, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.8853,
+      2.34243
+    ],
     "source": "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rue%20Foyatier%2C%20Montmartre%2C%20Paris"
+    "mapsUrl": "https://www.google.com/maps?q=48.8853,2.34243",
+    "coordinateSource": "https://www.cirkwi.com/fr/point-interet/2147543-rue-foyatier",
+    "precision": "published landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8853,2.34243",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
-  "videoEvidence": null,
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=hrq7sSV3dkA",
+    "publisher": "Movieclips",
+    "status": "search listing matches stairs sequence; playback not verified"
+  },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 1625,
+    "walkingMeters": null,
+    "origin": "Grands Boulevards París",
+    "originPointId": "d10-5",
+    "originCoordinates": [
+      48.871,
+      2.347
+    ],
+    "originSource": "research/inventory.json#d10-5",
+    "method": "Haversine approximate itinerary and landmark pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.871,2.347&destination=48.8853,2.34243&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed"
+    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed",
+    "https://www.cirkwi.com/fr/point-interet/2147543-rue-foyatier",
+    "https://britishcinematographer.co.uk/dan-laustsen-asc-dff-john-wick-chapter-4/",
+    "https://www.youtube.com/watch?v=hrq7sSV3dkA"
   ],
   "strategicReview": {
     "classification": "reserve_no_detour",
@@ -32,11 +57,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification."
-  ]
+    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+    "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Cinematographer confirms actual Rue Foyatier filming. Public stairway; no stunt recreation. Movieclips listing identified, playback not tested."
+  }
 }
