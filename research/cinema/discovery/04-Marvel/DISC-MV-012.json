@@ -29,7 +29,9 @@
     ],
     "straightLineMeters": 576,
     "walkingMeters": null,
-    "method": "haversine, approximate itinerary anchor and source map reference"
+    "method": "Haversine approximate pins; not walking",
+    "originSource": "research/inventory.json#opt-3-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.512,-0.124&destination=51.51161111,-0.11569444&travelmode=walking"
   },
   "filmTimestamp": null,
   "temporalLead": {
@@ -56,11 +58,21 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once."
-  ]
+    "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once.",
+    "Walking and panorama not certified; no new media verified; exact scene timestamp unresolved"
+  ],
+  "episode": {
+    "season": 2,
+    "episode": 2,
+    "title": "Breaking Brad"
+  },
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "MCU Location Scout search excerpt confirms named chase location; exact scene time unresolved"
+  }
 }
