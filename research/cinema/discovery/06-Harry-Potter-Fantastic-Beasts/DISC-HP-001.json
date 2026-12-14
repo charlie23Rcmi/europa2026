@@ -14,37 +14,54 @@
     ],
     "precision": "published representative planning pin, not entrance",
     "source": "https://magicinlondon.co.uk/locations",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market%20%2F%20Bull's%20Head%20Passage%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.5128,-0.0836",
+    "addressNote": "City of London official trail identifies 42 Bull's Head Passage; London x London reports number 4. Retain market pin and verify doorway on site.",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5128,-0.0836",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:18:35",
     "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
-    "verification": "direct source page read; edition and independent playback unverified"
+    "verification": "Ext.Street named scene entry directly read 2026-12-14; independent playback not performed"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 749,
+    "walkingMeters": null,
+    "origin": "Tower of London",
+    "originPointId": "opt-3-4",
+    "originCoordinates": [
+      51.508,
+      -0.076
+    ],
+    "originSource": "research/inventory.json#opt-3-4",
+    "method": "Haversine approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.076&destination=51.5128,-0.0836&travelmode=walking"
   },
   "sourceUrls": [
     "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
     "https://www.visitlondon.com/blog/leadenhall-market-guide",
     "https://wherewasthemovie.com/en/locations/leadenhall-market/",
-    "https://magicinlondon.co.uk/locations"
+    "https://magicinlondon.co.uk/locations",
+    "https://www.cityoflondon.gov.uk/things-to-do/walks-and-itineraries/self-guided-walks-and-trails/the-city-on-screen-self-guided-walk",
+    "https://www.londonxlondon.com/leadenhall-market/"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
     "Market planning pin; exact door number disputed",
-    "No verified image or walking distance; no full duplicate audit."
+    "No verified image or walking distance; no full duplicate audit.",
+    "2026-12-14: published timing rechecked; walking, media playback, panorama, and exhaustive dedup not certified."
   ]
 }
