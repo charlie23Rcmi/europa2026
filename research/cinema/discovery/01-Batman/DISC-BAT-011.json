@@ -8,43 +8,94 @@
   "sceneDescription": "Interior de ópera, no escena de calle.",
   "location": {
     "address": "Garrick Theatre, Charing Cross Road",
-    "coordinates": null,
+    "coordinates": [
+      51.51,
+      -0.12778
+    ],
     "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Garrick%20Theatre%2C%20Charing%20Cross%20Road%2C%20London",
+    "mapsUrl": "https://www.google.com/maps?q=51.51,-0.12778",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51,-0.12778",
       "verified": false
-    }
+    },
+    "coordinateSource": "https://en.wikipedia.org/wiki/Garrick_Theatre",
+    "precision": "published building reference, not cinematic camera"
   },
   "primaryFilmStill": {
     "url": null,
-    "status": "not retrieved"
+    "status": "not retrieved; authorized media exception"
   },
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Garrick_Theatre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Garrick_Theatre.jpg",
+      "author": "APK",
+      "license": "CC BY 4.0",
+      "cameraCoordinates": [
+        51.509792,
+        -0.128147
+      ],
+      "cameraBearing": 14.69754,
+      "verification": "original file link returned image pixels; inspected 2026-12-13",
+      "match": "exterior contextual; film scene interior"
+    }
+  ],
   "contextFilmStills": [],
   "galleryLeads": [],
   "distance": {
     "origin": "Trafalgar Square",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": 223,
+    "walkingMeters": null,
+    "method": "Haversine from approximate itinerary pin; routing unavailable",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Trafalgar%20Square%20London&destination=Garrick%20Theatre%2C%20Charing%20Cross%20Road&travelmode=walking"
   },
-  "filmTimestamp": null,
-  "videoEvidence": null,
+  "filmTimestamp": {
+    "value": "00:13:19",
+    "seconds": 799,
+    "source": "https://clip.cafe/batman-begins-2005/whats-wrong-bruce-no-no-it-me/",
+    "precision": "published related dialogue immediately after opera; interior frame time unresolved",
+    "verification": "indexed clip metadata and transcript retrieved 2026-12-13; direct playback not verified"
+  },
+  "videoEvidence": {
+    "videoId": "V01",
+    "url": "https://clip.cafe/batman-begins-2005/whats-wrong-bruce-no-no-it-me/",
+    "provider": "Clip.Cafe",
+    "duration": 16,
+    "status": "indexed metadata accessible; direct playback not verified; media exception applies"
+  },
   "sourceUrls": [
-    "https://www.movie-locations.com/movies/b/Batman-Begins.php"
+    "https://www.movie-locations.com/movies/b/Batman-Begins.php",
+    "https://en.wikipedia.org/wiki/Garrick_Theatre",
+    "https://commons.wikimedia.org/wiki/File:Garrick_Theatre.jpg",
+    "https://clip.cafe/batman-begins-2005/whats-wrong-bruce-no-no-it-me/",
+    "https://thegarricktheatre.co.uk/your-visit/"
   ],
   "access": {
-    "public": "interior; public access not established"
+    "public": "Exterior from public street; interior ticket/venue permission required"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Historical exhaustive match pending"
   },
   "limitations": [
-    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
-  ]
+    "Walking distance and Street View panorama not certified.",
+    "No independent film playback.",
+    "Exact opera interior time unresolved; A exception, B exterior only.",
+    "Historical duplicate review partial."
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "B01 exterior only; film interior not established"
+  }
 }
