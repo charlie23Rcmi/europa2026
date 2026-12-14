@@ -23,6 +23,16 @@
         "streetView": {
           "url": null,
           "verified": false
+        },
+        "attribution": {
+          "candidate": "Epsom Downs Racecourse, Epsom, Surrey KT18 5LQ",
+          "sources": [
+            "https://www.visitsurrey.com/ideas-and-inspiration/film-and-tv/",
+            "https://findthatlocation.com/film-title/love-actually",
+            "https://epsomdownsevents.thejockeyclub.co.uk/venue-hire/film-location/"
+          ],
+          "qualification": "Venue attribution corroborated; approved actor still not independently matched; historical Heathrow/Epsom distinction retained.",
+          "navigationAuthorized": false
         }
       },
       "geometry": {
@@ -45,7 +55,12 @@
         "historicalMeters": null,
         "method": null
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "01:54:00",
+        "source": "https://cinetrotter.com/en/movies/love-actually-2003-ouqvx5ps55rvrcfuslia",
+        "precision": "minute-level published airport sequence lead, not exact ending frame; source groups opening and closing",
+        "edition": null
+      },
       "filmTimeReferences": [],
       "primaryFilmStill": {
         "id": "CIN-D02-P01-02-S02-A",
@@ -73,7 +88,15 @@
         }
       ],
       "contextFilmStills": [],
-      "videoEvidence": [],
+      "videoEvidence": [
+        {
+          "id": "V01",
+          "url": "https://www.youtube.com/watch?v=H_8PW_hR3EU",
+          "provider": "YouTube",
+          "status": "indexed final scene; playback and exact frame not verified",
+          "approval": "candidate"
+        }
+      ],
       "access": {
         "description": "Rodaje exacto del fotograma de actores no corroborado; no sugerir traslado.",
         "source": null,
@@ -82,7 +105,12 @@
       "sourceUrls": [
         "https://findthatlocation.com/film-title/love-actually/location/791",
         "https://www.scenefound.com/locations/movies/love-actually/end-scene",
-        "https://mediacentre.heathrow.com/pressrelease/detail/13594"
+        "https://mediacentre.heathrow.com/pressrelease/detail/13594",
+        "https://cinetrotter.com/en/movies/love-actually-2003-ouqvx5ps55rvrcfuslia",
+        "https://www.visitsurrey.com/ideas-and-inspiration/film-and-tv/",
+        "https://findthatlocation.com/film-title/love-actually",
+        "https://epsomdownsevents.thejockeyclub.co.uk/venue-hire/film-location/",
+        "https://www.youtube.com/watch?v=H_8PW_hR3EU"
       ],
       "userApproval": {
         "status": "approved",
@@ -90,7 +118,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_complete_with_historical_exception_pending_coordinator",
       "practicalDecision": {
         "status": "historical_exception",
         "instruction": "Conflicto Heathrow/Epsom; no desplazamiento específico"
@@ -99,7 +127,8 @@
         "El fotograma recuperado muestra actores, no montaje de pasajeros reales. No certificar Heathrow; posible Epsom Downs. No sustituir por otro.",
         "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
         "Preserve historical A; no exact recreation claim or new off-itinerary location. B missing.",
-        "Conflicto Heathrow/Epsom; no desplazamiento específico"
+        "Conflicto Heathrow/Epsom; no desplazamiento específico",
+        "2026-12-14: Visit Surrey and Find That Location corroborate racecourse attribution; CineTrotter gives rounded airport sequence lead 1h54, not exact finale timestamp. No new off-itinerary pin or route authorized. Exact image match and technical certification pending."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -363,7 +392,20 @@
           "finding": "CineTrotter places staged ending reunion at Epsom Downs; Movie Locations and SceneFound broadly attribute bookends to Heathrow. Exact historical actor frame not independently matched. Retain hold, no new location or substitution."
         }
       },
-      "audiovisualRecord": null
+      "audiovisualRecord": null,
+      "componentReview": {
+        "gps": "historical exception: no exact actor frame pin, no off-itinerary detour",
+        "maps": "historical generic Heathrow search preserved, not navigational",
+        "streetView": "no applicable certified interior view",
+        "distance": "not applicable to retained no-detour historical opportunity",
+        "time": "approximate source lead, exact ending frame unresolved",
+        "A": "approved historical still retained without substitution; pixels not reopened",
+        "B": "historical exception; no exact matched real photograph",
+        "video": "indexed final sequence candidate; no playback claim",
+        "access": "venue hire site identified; visitor access not established; no visit recommended",
+        "replication": "no exact recreation promised; preserve approved image only",
+        "duplicates": "distinct from opening montage; cross-inventory review pending"
+      }
     },
     {
       "version": "4.2",
