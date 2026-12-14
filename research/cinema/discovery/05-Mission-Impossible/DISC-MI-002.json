@@ -16,12 +16,20 @@
     "mapsUrl": "https://www.google.com/maps?q=48.86388,2.33218",
     "coordinateSource": "https://mapcarta.com/fr/26952170",
     "sceneSource": "https://www.moviemaps.org/locations/7wz",
-    "precision": "Joan of Arc statue reference, not motorcycle frame"
+    "precision": "Joan of Arc statue reference, not motorcycle frame",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.86388,2.33218",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:57:44",
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+    "verification": "Ext.Street full entry read 2026-12-14; published scene time, independent playback not performed",
+    "alternative": {
+      "value": "00:57:51",
+      "source": "https://shotonlocation-eng.blogspot.com/2022/03/?m=1"
+    }
   },
   "primaryFilmStill": null,
   "realPhotos": [],
@@ -35,14 +43,17 @@
     ],
     "straightLineMeters": 851,
     "walkingMeters": null,
-    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
+    "method": "Haversine approximate references, not walking",
+    "originSource": "research/inventory.json#d10-0",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.866,2.321&destination=48.86388,2.33218&travelmode=walking"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
     "https://moviemaps.org/movies/3m3",
     "https://www.moviemaps.org/locations/7wz",
-    "https://mapcarta.com/fr/26952170"
+    "https://mapcarta.com/fr/26952170",
+    "https://shotonlocation-eng.blogspot.com/2022/03/?m=1"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -51,7 +62,7 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "checked": [
@@ -60,7 +71,8 @@
     "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
   },
   "limitations": [
-    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback.",
+    "2026-12-14: published times rechecked; exact camera, independent playback, direct media recheck, walking and panorama unverified. "
   ],
   "strategicReview": {
     "relatedPointId": null,
