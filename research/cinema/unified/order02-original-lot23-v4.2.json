@@ -1,0 +1,939 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D04-V4-BS-03",
+      "origin": "Cine original",
+      "production": "X-Men: First Class",
+      "year": 2011,
+      "day": 4,
+      "country": "United Kingdom",
+      "pointId": "d4-1",
+      "sceneDescription": "Director-selected second MovieMaps frame A02 associated with Oxford Sheldonian Theatre sequence; A01 elevated establishing view retained as context. Exact action and geometry of A02 pending independent verification.",
+      "characters": [
+        "Charles Xavier (James McAvoy), associated sequence",
+        "Moira MacTaggert (Rose Byrne), associated sequence"
+      ],
+      "location": {
+        "address": "Sheldonian Theatre, Broad Street, Oxford",
+        "coordinates": [
+          51.754444,
+          -1.254722
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+        "mapsUrl": "https://www.google.com/maps?q=51.754444,-1.254722",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254722",
+          "verified": false
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "orientation": "Toward theatre facade from Broad Street",
+        "pose": null,
+        "photoCameraPositions": [
+          {
+            "id": "B01",
+            "coordinates": [
+              51.754444,
+              -1.254722
+            ]
+          }
+        ]
+      },
+      "distance": {
+        "origin": "Bridge of Sighs Oxford",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json#d4-1",
+        "straightLineMeters": 70,
+        "walkingMeters": null,
+        "method": "Haversine to approved B photographer reference",
+        "historicalMarkerDistance": {
+          "meters": 76,
+          "method": "MovieMaps marker distance, not pedestrian or camera distance"
+        }
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "start": "00:20:50",
+        "end": "00:22:04",
+        "meaning": "historical estimated search window; exact A02 not verified"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT-R2-1",
+          "seconds": 1305.721,
+          "originalValue": "00:21:45.721",
+          "meaning": "Academic announcement anchor; not verified A02 time",
+          "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+          "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT-R2-2",
+          "seconds": 1312.728,
+          "originalValue": "00:21:52.728",
+          "meaning": "Conversation about professorship; not verified A02 time",
+          "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+          "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT-R2-3",
+          "seconds": 1323.738,
+          "originalValue": "00:22:03.738",
+          "meaning": "End of dialogue before cut; not verified A02 time",
+          "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+          "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT-R3-01",
+          "seconds": 1259,
+          "originalValue": "00:20:59",
+          "meaning": "Movieloci Graduation scene reference at Broad Street; exact A02 frame not established",
+          "edition": null,
+          "sourceUrl": "https://movieloci.com/1845-X-Men-First-Class",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A02",
+        "url": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+        "source": "https://moviemaps.org/locations/tb",
+        "opened": null,
+        "role": "primary_replication",
+        "selectionEvidence": "Director supplied and selected exact URL"
+      },
+      "contextFilmStills": [
+        {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
+          "source": "https://moviemaps.org/images/1rva",
+          "opened": true,
+          "role": "context_only"
+        }
+      ],
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Sheldonian_from_across_Broad_Street.jpg/960px-The_Sheldonian_from_across_Broad_Street.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+          "author": "Ozeye",
+          "license": "CC BY-SA 3.0",
+          "cameraCoordinates": [
+            51.754444,
+            -1.254722
+          ],
+          "opened": true,
+          "match": "partial_non_equivalent"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=s6vxYQRPH54",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "alternative",
+          "frameMatches": [
+            {
+              "frameId": "A02",
+              "status": "pending"
+            },
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=s6vxYQRPH54",
+              "finding": "Indexed title identifies Xavier meeting Moira; playback, uploader, exterior and A02 not verified."
+            }
+          ],
+          "directorApproval": {
+            "status": "rejected",
+            "date": "2026-12-08",
+            "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+            "scope": "V01 and V02 audiovisual links only"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame-by-frame verification; source metadata only."
+            ]
+          },
+          "limitations": [
+            "No exact frame or video timestamp confirmed; playback not verified.",
+            "No affirmative provider authorization; no public portal integration.",
+            "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
+          ]
+        },
+        {
+          "videoId": "V02",
+          "role": "complementary",
+          "videoUrl": "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": 51,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "reported",
+          "matchStatus": "alternative",
+          "frameMatches": [
+            {
+              "frameId": "A02",
+              "status": "pending"
+            },
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
+              "finding": "Related clip index lists 51 seconds and congratulations dialogue; direct page failed to open. URL recovered from related link path; access pending."
+            },
+            {
+              "sourceUrl": "https://clip.cafe/termsandconditions",
+              "finding": "Personal-use terms do not establish title-specific studio authorization."
+            }
+          ],
+          "directorApproval": {
+            "status": "rejected",
+            "date": "2026-12-08",
+            "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+            "scope": "V01 and V02 audiovisual links only"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame-by-frame verification; source metadata only."
+            ]
+          },
+          "limitations": [
+            "No exact frame or video timestamp confirmed; playback not verified.",
+            "No affirmative provider authorization; no public portal integration.",
+            "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
+          ]
+        }
+      ],
+      "activeVideoIds": [],
+      "videoClosure": {
+        "status": "authorized",
+        "date": "2026-12-08",
+        "evidence": "Cerrar la búsqueda sin video independiente.",
+        "scope": "Closure of search only; not approval of rejected links or full-film fallback; no technical certification"
+      },
+      "fullFilmReference": {
+        "url": "https://www.disneyplus.com/es-gt/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+        "provider": "Disney+",
+        "durationSeconds": 7920,
+        "durationAccuracy": "reported",
+        "providerAuthorization": "verified_authorized",
+        "authorizationEvidence": "Official Disney+ Guatemala title listing; authorized streaming service, not permission to embed footage.",
+        "accessStatus": "pending",
+        "accessNote": "Catalog page indexed; subscription and actual playback not verified.",
+        "suggestedSearchStartSeconds": 1250,
+        "suggestedSearchEndSeconds": 1324,
+        "accuracy": "estimated",
+        "directorApproval": "pending",
+        "frameMatch": "pending"
+      },
+      "access": {
+        "description": "Sheldonian Theatre; exterior público; interior sujeto a horario/entrada.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified",
+        "historicalDateSpecificEvidence": {
+          "access": "Closed to visitors 2026-12-21 through 2027-01-18 inclusive per official announcement; exterior public viewpoints only on 2026-12-23",
+          "source": "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours"
+        },
+        "visitDate": "2026-12-23",
+        "recommendation": "exterior only"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/locations/tb",
+        "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
+        "https://moviemaps.org/images/1rva",
+        "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+        "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+        "https://www.subtitlecat.com/subs/909/X-Men.First.Class.2011.1080p.BluRay.H264.AAC-RARBG.html",
+        "https://clip.cafe/x-men-first-class-2011/who-what-are-you/",
+        "https://www.youtube.com/watch?v=s6vxYQRPH54",
+        "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
+        "https://clip.cafe/termsandconditions",
+        "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+        "https://moviemaps.org/images/1rvb",
+        "https://movie-locations.com/movies/x/X-Men-First-Class.php",
+        "https://www.disneyplus.com/es-gt/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+        "https://movieloci.com/1845-X-Men-First-Class",
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x-men-first-class",
+        "https://gizmodo.com/your-first-proper-look-at-young-charles-xavier-and-myst-5654794",
+        "https://filmingmap.com/movie/x-men-first-class",
+        "https://comicbookmovie.com/x_men/x_men-first-class/x-men-first-class-set-vid-a23456",
+        "https://danq.me/2011/06/29/first-class-film/",
+        "https://www.oxfordstudent.com/2010/10/07/when-the-x-men-met-the-ox-men/",
+        "https://thatscene.app/movie/1270798/",
+        "https://www.imdb.com/title/tt1270798/videogallery/",
+        "https://www.dailymotion.com/video/xiwv7g",
+        "https://clip.cafe/x-men-first-class-2011/",
+        "https://www.subtitlecat.com/subs/74/X-Men.First.Class.2011.720p.BrRip.264-%40TheMovieShare.html"
+      ],
+      "userApproval": {
+        "status": "approved_with_primary_frame_correction",
+        "date": "2026-12-08",
+        "A02": "approved_primary",
+        "A01": "context_only",
+        "B01": "approved",
+        "photoGPS": "approved",
+        "maps": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Exterior accesible; interior cerrado; A/B históricos"
+      },
+      "componentReview": {
+        "gps": "approved B photographer coordinates, exact film position unknown",
+        "maps": "historical approved reference",
+        "streetView": "navigation link not panorama verified",
+        "distance": "calculated straight-line separation; historical marker distance retained separately",
+        "time": "historical estimated search window, exact frame pending",
+        "A": "approved A02 primary; A01 context only",
+        "B": "approved B01 retained",
+        "video": "authorized closure without independent clip; two rejected videos retained only as history",
+        "access": "historical official closure Dec 21 to Jan 18; exterior only",
+        "replication": "approved exterior reference; exact pose unknown",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "A01 aerial establishing view is context only",
+        "A02 visual match and original film camera/subject coordinates pending independent certification",
+        "B01 approved but exact A02/B01 equivalence not certified",
+        "Film-location source corroborates Sheldonian exterior and Moira following Xavier. Dialogue corroborated by subtitles but no timestamp visible. Later Moira/Xavier dialogue clip excluded as different sequence.",
+        "No playback or individual frame match certified; access and authorization pending.",
+        "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+        "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded.",
+        "Round 3: Movieloci reports graduation at 20:59; edition unknown. Suggested 20:50–22:04 search window is not exact A02 timing. Official Disney+ full film listing found; no standalone clip verified. Full film fallback not counted as a scene clip; subscription playback unverified.",
+        "Round 4: expanded search to Dailymotion, IMDb, ThatScene, Clip.Cafe, historical production reporting and FilmingMap; no new standalone clip sufficiently supported. Historic set video article has no recovered playable video. No exact A02 match or timing.",
+        "Director authorized closing search without independent video after four rounds. Existing rejected candidates, official full-film reference and all reported times preserved; exact A02 and A01 matches remain pending.",
+        "Protected scene; no new external research or reopening of authorized video closure. Historical access notice not freshly verified. Actual location Sheldonian Theatre, not Bridge of Sighs; itinerary association preserved."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-03.json",
+          "sha": "208b0df871be33e3b156fbe287473ed154f2f1a4"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D04-V4-BS-03.json",
+          "sha": "495f6e57e1dd4edb946af1ed41a36625773e5b44"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D04-V4-BS-03",
+        "day": 4,
+        "production": "X-Men: First Class",
+        "title": "Secuencia del Sheldonian Theatre",
+        "proposedDisposition": "U",
+        "reason": "Exterior accesible; interior cerrado; A/B históricos",
+        "historicalApproval": "approved",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+          "B": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Sheldonian_from_across_Broad_Street.jpg/960px-The_Sheldonian_from_across_Broad_Street.jpg"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.754444,
+            -1.254722
+          ],
+          "precision": "historical_photo_B_reference",
+          "source": "historical master CIN-D04-V4-BS-03.json",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254722",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Sheldonian Theatre; exterior público; interior sujeto a horario/entrada.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254722",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D04-V4-BS-03",
+              "day": 4,
+              "production": "X-Men: First Class",
+              "priorPin": {
+                "coordinates": [
+                  51.754444,
+                  -1.254722
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-BS-03.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254722",
+                "exactSceneCertified": false
+              },
+              "update": {
+                "access": "Closed to visitors 2026-12-21 through 2027-01-18 inclusive per official announcement; exterior public viewpoints only on 2026-12-23",
+                "source": "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours"
+              },
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "new_source_review",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D04-V4-BS-03",
+              "day": 4,
+              "production": "X-Men: First Class",
+              "geographyReference": {
+                "coordinates": [
+                  51.754444,
+                  -1.254722
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-BS-03.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254722",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Sheldonian Theatre; exterior público; interior sujeto a horario/entrada.",
+                "source": null
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254722",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D04-V4-BS-03",
+        "day": 4,
+        "production": "X-Men: First Class",
+        "title": "Secuencia del Sheldonian Theatre",
+        "priorDisposition": "U",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Exterior accesible; interior cerrado; A/B históricos"
+        },
+        "unresolved": "Exterior accesible; interior cerrado; A/B históricos",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.1",
+        "day": 4,
+        "sceneId": "CIN-D04-V4-BS-03",
+        "pointId": "d4-1",
+        "production": "X-Men: First Class",
+        "year": 2011,
+        "sceneDescription": "Director-selected second MovieMaps frame A02 associated with Oxford Sheldonian Theatre sequence; A01 elevated establishing view retained as context. Exact action and geometry of A02 pending independent verification.",
+        "location": "Sheldonian Theatre, Broad Street, Oxford",
+        "sourceUrls": [
+          "https://moviemaps.org/locations/tb",
+          "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
+          "https://moviemaps.org/images/1rva",
+          "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+          "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+        ],
+        "primaryFilmStill": {
+          "id": "A02",
+          "url": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+          "source": "https://moviemaps.org/locations/tb",
+          "opened": null,
+          "role": "primary_replication",
+          "selectionEvidence": "Director supplied and selected exact URL"
+        },
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Sheldonian_from_across_Broad_Street.jpg/960px-The_Sheldonian_from_across_Broad_Street.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+            "author": "Ozeye",
+            "license": "CC BY-SA 3.0",
+            "cameraCoordinates": [
+              51.754444,
+              -1.254722
+            ],
+            "opened": true,
+            "match": "partial_non_equivalent"
+          }
+        ],
+        "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": 76,
+        "distanceMethod": "MovieMaps marker distance, not pedestrian or camera distance",
+        "accessStatus": "Exterior only; visitor closure Dec 21–Jan 18",
+        "orientation": "Toward theatre facade from Broad Street",
+        "subjectPose": null,
+        "status": "user_approved_partial_replication",
+        "limitations": [
+          "A01 aerial establishing view is context only",
+          "A02 visual match and original film camera/subject coordinates pending independent certification",
+          "B01 approved but exact A02/B01 equivalence not certified"
+        ],
+        "userApproval": {
+          "status": "approved_with_primary_frame_correction",
+          "date": "2026-12-08",
+          "A02": "approved_primary",
+          "A01": "context_only",
+          "B01": "approved",
+          "photoGPS": "approved",
+          "maps": "approved"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_coordinator_audit",
+          "primaryImage": "A02",
+          "realPhotos": [
+            "B01"
+          ],
+          "displayDirectLinks": true,
+          "showMapPins": [
+            {
+              "label": "Photographer B01",
+              "coordinates": [
+                51.754444,
+                -1.254722
+              ],
+              "accuracy": "published photo GPS, not film camera"
+            }
+          ],
+          "videoStatus": "pending Alfred Cine Videos",
+          "replicationNote": "A01 aerial establishing view is context only; A02 visual match and original film camera/subject coordinates pending independent certification; B01 approved but exact A02/B01 equivalence not certified",
+          "portalStatus": "pending_coordinator_audit"
+        },
+        "videoSearchHints": {
+          "characters": [
+            "Charles Xavier (James McAvoy), associated sequence",
+            "Moira MacTaggert (Rose Byrne), associated sequence"
+          ],
+          "narrativeContext": "Find director-selected A02 in Oxford Sheldonian sequence; A01 establishing shot is contextual. Character identities in A02 and exact action pending verification.",
+          "keywords": [
+            "X-Men First Class Oxford professor Xavier Moira",
+            "X-Men First Class New Cavendish Lab Sheldonian Theatre"
+          ],
+          "filmTimeStatus": "pending",
+          "dialogue": null,
+          "frameId": "A02",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+          "sourceUrl": "https://moviemaps.org/locations/tb",
+          "contextFrameId": "A01"
+        },
+        "contextFilmStills": [
+          {
+            "id": "A01",
+            "url": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg",
+            "source": "https://moviemaps.org/images/1rva",
+            "opened": true,
+            "role": "context_only"
+          }
+        ]
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D04-V4-BS-03",
+        "day": 4,
+        "pointId": "d4-1",
+        "production": "X-Men: First Class",
+        "year": 2011,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-03.json",
+          "blobSha": "208b0df871be33e3b156fbe287473ed154f2f1a4",
+          "commitSha": "fbe4cbe6fda59aa94cef5050ce58a59bed41c7ca"
+        },
+        "sceneDescription": "Director-selected second MovieMaps frame A02 associated with Oxford Sheldonian Theatre sequence; A01 elevated establishing view retained as context. Exact action and geometry of A02 pending independent verification.",
+        "frameReferences": [
+          {
+            "frameId": "A02",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg"
+          },
+          {
+            "frameId": "A01",
+            "role": "context",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rva.ah6wjk.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=s6vxYQRPH54",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "alternative",
+            "frameMatches": [
+              {
+                "frameId": "A02",
+                "status": "pending"
+              },
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=s6vxYQRPH54",
+                "finding": "Indexed title identifies Xavier meeting Moira; playback, uploader, exterior and A02 not verified."
+              }
+            ],
+            "directorApproval": {
+              "status": "rejected",
+              "date": "2026-12-08",
+              "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+              "scope": "V01 and V02 audiovisual links only"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame-by-frame verification; source metadata only."
+              ]
+            },
+            "limitations": [
+              "No exact frame or video timestamp confirmed; playback not verified.",
+              "No affirmative provider authorization; no public portal integration.",
+              "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
+            ]
+          },
+          {
+            "videoId": "V02",
+            "role": "complementary",
+            "videoUrl": "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": 51,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "reported",
+            "matchStatus": "alternative",
+            "frameMatches": [
+              {
+                "frameId": "A02",
+                "status": "pending"
+              },
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
+                "finding": "Related clip index lists 51 seconds and congratulations dialogue; direct page failed to open. URL recovered from related link path; access pending."
+              },
+              {
+                "sourceUrl": "https://clip.cafe/termsandconditions",
+                "finding": "Personal-use terms do not establish title-specific studio authorization."
+              }
+            ],
+            "directorApproval": {
+              "status": "rejected",
+              "date": "2026-12-08",
+              "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+              "scope": "V01 and V02 audiovisual links only"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame-by-frame verification; source metadata only."
+              ]
+            },
+            "limitations": [
+              "No exact frame or video timestamp confirmed; playback not verified.",
+              "No affirmative provider authorization; no public portal integration.",
+              "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT-R2-1",
+            "seconds": 1305.721,
+            "originalValue": "00:21:45.721",
+            "meaning": "Academic announcement anchor; not verified A02 time",
+            "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+            "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT-R2-2",
+            "seconds": 1312.728,
+            "originalValue": "00:21:52.728",
+            "meaning": "Conversation about professorship; not verified A02 time",
+            "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+            "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT-R2-3",
+            "seconds": 1323.738,
+            "originalValue": "00:22:03.738",
+            "meaning": "End of dialogue before cut; not verified A02 time",
+            "edition": "720p BRRip XviD AC3 RARBG (subtitle label only)",
+            "sourceUrl": "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT-R3-01",
+            "seconds": 1259,
+            "originalValue": "00:20:59",
+            "meaning": "Movieloci Graduation scene reference at Broad Street; exact A02 frame not established",
+            "edition": null,
+            "sourceUrl": "https://movieloci.com/1845-X-Men-First-Class",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://moviemaps.org/locations/tb",
+          "https://www.sheldonian.ox.ac.uk/upcoming-closures-alternative-hours",
+          "https://moviemaps.org/images/1rva",
+          "https://commons.wikimedia.org/wiki/File:The_Sheldonian_from_across_Broad_Street.jpg",
+          "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+          "https://www.subtitlecat.com/subs/909/X-Men.First.Class.2011.1080p.BluRay.H264.AAC-RARBG.html",
+          "https://clip.cafe/x-men-first-class-2011/who-what-are-you/",
+          "https://www.youtube.com/watch?v=s6vxYQRPH54",
+          "https://clip.cafe/x-men-first-class-2011/congratulations-professor-s1/",
+          "https://clip.cafe/termsandconditions",
+          "https://subtitlecat.com/subs/24/X-Men.First.Class.2011.720p.BRRip.XviD.AC3-RARBG.html",
+          "https://moviemaps.org/images/1rvb",
+          "https://movie-locations.com/movies/x/X-Men-First-Class.php",
+          "https://www.disneyplus.com/es-gt/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+          "https://movieloci.com/1845-X-Men-First-Class",
+          "https://www.20thcenturystudios.com/movies/x-men-first-class",
+          "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x-men-first-class",
+          "https://gizmodo.com/your-first-proper-look-at-young-charles-xavier-and-myst-5654794",
+          "https://filmingmap.com/movie/x-men-first-class",
+          "https://comicbookmovie.com/x_men/x_men-first-class/x-men-first-class-set-vid-a23456",
+          "https://danq.me/2011/06/29/first-class-film/",
+          "https://www.oxfordstudent.com/2010/10/07/when-the-x-men-met-the-ox-men/",
+          "https://thatscene.app/movie/1270798/",
+          "https://www.imdb.com/title/tt1270798/videogallery/",
+          "https://www.dailymotion.com/video/xiwv7g",
+          "https://clip.cafe/x-men-first-class-2011/",
+          "https://www.subtitlecat.com/subs/74/X-Men.First.Class.2011.720p.BrRip.264-%40TheMovieShare.html"
+        ],
+        "directorApproval": {
+          "status": "rejected",
+          "date": "2026-12-08",
+          "evidence": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+          "scope": "V01 and V02 audiovisual links only"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame-by-frame verification; source metadata only."
+          ]
+        },
+        "limitations": [
+          "Film-location source corroborates Sheldonian exterior and Moira following Xavier. Dialogue corroborated by subtitles but no timestamp visible. Later Moira/Xavier dialogue clip excluded as different sequence.",
+          "No playback or individual frame match certified; access and authorization pending.",
+          "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+          "Round 2: no new standalone clip verified or sufficiently supported. Search film at 21:45–22:04 (estimated window based on academic dialogue; before rejected pub sequence in this subtitle edition, conflicting with director's recollection). A02 frame timing pending. Pub dialogue at 25:51–27:10 is excluded.",
+          "Round 3: Movieloci reports graduation at 20:59; edition unknown. Suggested 20:50–22:04 search window is not exact A02 timing. Official Disney+ full film listing found; no standalone clip verified. Full film fallback not counted as a scene clip; subscription playback unverified.",
+          "Round 4: expanded search to Dailymotion, IMDb, ThatScene, Clip.Cafe, historical production reporting and FilmingMap; no new standalone clip sufficiently supported. Historic set video article has no recovered playable video. No exact A02 match or timing.",
+          "Director authorized closing search without independent video after four rounds. Existing rejected candidates, official full-film reference and all reported times preserved; exact A02 and A01 matches remain pending."
+        ],
+        "coordinatorHandoff": {
+          "status": "closed_not_located",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "No independent clip located; rejected candidates retained as history only. Official full-film reference and reported timestamps are documentary context, not approved video or certified frame."
+          ]
+        },
+        "researchStatus": "closed_not_located",
+        "updatedAt": "2026-12-08",
+        "videoSearchHints": {
+          "characters": [
+            "Charles Xavier (James McAvoy), associated sequence",
+            "Moira MacTaggert (Rose Byrne), associated sequence"
+          ],
+          "narrativeContext": "Find director-selected A02 in Oxford Sheldonian sequence; A01 establishing shot is contextual. Character identities in A02 and exact action pending verification.",
+          "keywords": [
+            "X-Men First Class Oxford professor Xavier Moira",
+            "X-Men First Class New Cavendish Lab Sheldonian Theatre"
+          ],
+          "filmTimeStatus": "pending",
+          "dialogue": null,
+          "frameId": "A02",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rvb.dfautx.940.jpg",
+          "sourceUrl": "https://moviemaps.org/locations/tb",
+          "contextFrameId": "A01"
+        },
+        "extensions": {
+          "relatedContextScenes": [],
+          "contextFrameMatches": [],
+          "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed.",
+          "directorFeedback": "Director rejected V01 and V02: videos show pub interiors; target exterior scene occurs later.",
+          "rejectedVideoIds": [
+            "V01",
+            "V02"
+          ],
+          "round2": "2026-12-08 directed search; rejected links preserved",
+          "round3": {
+            "date": "2026-12-08",
+            "result": "No new standalone clip found with sufficient evidence; official full-film fallback, not a standalone video candidate.",
+            "officialFullFilmReference": {
+              "url": "https://www.disneyplus.com/es-gt/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+              "provider": "Disney+",
+              "durationSeconds": 7920,
+              "durationAccuracy": "reported",
+              "providerAuthorization": "verified_authorized",
+              "authorizationEvidence": "Official Disney+ Guatemala title listing; authorized streaming service, not permission to embed footage.",
+              "accessStatus": "pending",
+              "accessNote": "Catalog page indexed; subscription and actual playback not verified.",
+              "suggestedSearchStartSeconds": 1250,
+              "suggestedSearchEndSeconds": 1324,
+              "accuracy": "estimated",
+              "directorApproval": "pending",
+              "frameMatch": "pending"
+            },
+            "excludedSearchResults": [
+              "Previously rejected pub clips remain excluded.",
+              "Behind-the-scenes footage cited in Gizmodo (YouTube A4h1YQtVSPw) not accessible in lookup; not theatrical scene.",
+              "Deleted scenes compilations not supported as target theatrical exterior."
+            ]
+          },
+          "round4": {
+            "date": "2026-12-08",
+            "result": "No new independent clip found; research remains open; no changes to approval or technical certification.",
+            "sources": [
+              {
+                "url": "https://filmingmap.com/movie/x-men-first-class",
+                "finding": "Sheldonian Theatre scene described as Charles leaving lecture followed by Moira; independent location corroboration, not frame certification."
+              },
+              {
+                "url": "https://comicbookmovie.com/x_men/x_men-first-class/x-men-first-class-set-vid-a23456",
+                "finding": "2010-10-04 article refers to Oxford set video; playable direct video not recovered; behind-the-scenes, not theatrical frame."
+              },
+              {
+                "url": "https://danq.me/2011/06/29/first-class-film/",
+                "finding": "2011-06-29 eyewitness of film screening recognized Xavier and CIA agent walking through Bodleian Library; contextual corroboration only."
+              },
+              {
+                "url": "https://www.oxfordstudent.com/2010/10/07/when-the-x-men-met-the-ox-men/",
+                "finding": "Contemporary reporting confirms Oxford filming, not final cut."
+              },
+              {
+                "url": "https://thatscene.app/movie/1270798/",
+                "finding": "Indexed but direct access failed."
+              },
+              {
+                "url": "https://www.imdb.com/title/tt1270798/videogallery/",
+                "finding": "No target clip established in indexed results."
+              },
+              {
+                "url": "https://www.dailymotion.com/video/xiwv7g",
+                "finding": "Generic film video listing; target exterior not established; excluded as candidate."
+              },
+              {
+                "url": "https://clip.cafe/x-men-first-class-2011/",
+                "finding": "Index and quote results corroborate previously rejected congratulations/pub dialogue; no new target clip established."
+              },
+              {
+                "url": "https://www.subtitlecat.com/subs/74/X-Men.First.Class.2011.720p.BrRip.264-%40TheMovieShare.html",
+                "finding": "Transcript places congratulations dialogue in pub sequence; no exact exterior frame offset."
+              }
+            ],
+            "providerAuthorization": "No new playable candidate to assess.",
+            "recommendedSearch": "Official full film at reported graduation reference 20:59; exact A02 pending."
+          },
+          "directorClosure": {
+            "status": "authorized",
+            "date": "2026-12-08",
+            "evidence": "Cerrar la búsqueda sin video independiente.",
+            "scope": "Closure of search only; not approval of rejected links or full-film fallback; no technical certification"
+          }
+        }
+      }
+    }
+  ]
+}
