@@ -15,13 +15,19 @@
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
-  "videoEvidence": null,
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=jM5rIlULr7k",
+    "publisher": "Warner Bros UK & Ireland",
+    "status": "Official event listing found; playback not verified"
+  },
   "distance": {
     "straightLineMeters": null,
     "walkingMeters": null
   },
   "sourceUrls": [
-    "https://royist.com/global-calendar/superman-fan-premiere-2025/"
+    "https://royist.com/global-calendar/superman-fan-premiere-2025/",
+    "https://www.gettyimages.co.uk/detail/news-photo/david-corenswet-attends-the-superman-fan-event-at-cineworld-news-photo/2223272559",
+    "https://www.youtube.com/watch?v=jM5rIlULr7k"
   ],
   "access": {
     "public": "visit conditions not verified; no restricted access"
@@ -30,11 +36,17 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "closed_homage_not_filming",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene."
-  ]
+    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+    "No new exact timestamp or image playback certified. Walking and panorama unverified."
+  ],
+  "filmTimestampStatus": "not applicable: premiere, not film scene",
+  "strategicReview": {
+    "classification": "homage only",
+    "note": "Retain historical opportunity, not a filming location."
+  }
 }
