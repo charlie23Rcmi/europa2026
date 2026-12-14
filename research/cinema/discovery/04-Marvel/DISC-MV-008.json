@@ -8,13 +8,30 @@
   "sceneDescription": "Ancient One falls to street",
   "location": {
     "address": "CityPoint, Ropemaker Street, London",
-    "coordinates": null,
+    "coordinates": [
+      51.519348,
+      -0.089631
+    ],
     "source": "https://moviemaps.org/movies/39o",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CityPoint%2C%20Ropemaker%20Street%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.519348,-0.089631",
+    "coordinateSource": "https://www.ukpostcodecheck.com/address/97154240/legal-response-initiative_c%2Fo-simmons-%26-simmons_citypoint_one-ropemaker-street_london_ec2y-9ss",
+    "precision": "postal building vicinity, not fall camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.519348,-0.089631",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 830,
+    "walkingMeters": null,
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "method": "Haversine approximate itinerary and location pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.519348,-0.089631&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
@@ -22,7 +39,8 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://moviemaps.org/movies/39o",
-    "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+    "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29",
+    "https://www.ukpostcodecheck.com/address/97154240/legal-response-initiative_c%2Fo-simmons-%26-simmons_citypoint_one-ropemaker-street_london_ec2y-9ss"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
@@ -35,11 +53,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+    "Walking route, panorama, media and historical dedup not certified. Exact cinematic timestamp unresolved."
   ]
 }
