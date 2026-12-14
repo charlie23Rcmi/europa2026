@@ -4,7 +4,7 @@
   "production": "Batman Begins",
   "year": 2005,
   "day": 3,
-  "pointId": null,
+  "pointId": "pp-royal",
   "sceneDescription": "Industrial exterior; exact frame and surviving structure not established",
   "location": {
     "address": "Former Guinness factory, Park Royal, London",
@@ -18,14 +18,20 @@
   "videoEvidence": null,
   "distance": {
     "straightLineMeters": null,
-    "walkingMeters": null
+    "walkingMeters": null,
+    "origin": "Park Plaza London Park Royal",
+    "originPointId": "pp-royal",
+    "originSource": "data/hoteles.json#pp-royal",
+    "method": "Not computed: exact surviving filming structure and destination pin not established"
   },
   "sourceUrls": [
-    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/"
+    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/",
+    "https://academic.oup.com/book/34962/chapter-abstract/298597245"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
-    "status": "web search result read; exact frame not verified"
+    "status": "Published filming location listing and Oxford University Press chapter abstract read",
+    "finding": "Former brewery buildings demolished after closure; exact film frame and surviving structure not established"
   },
   "userApproval": {
     "scene": "pending"
@@ -36,6 +42,7 @@
     "status": "pending"
   },
   "limitations": [
-    "No confirmed GPS, time, visual match or public access. Do not add detour."
+    "No confirmed GPS, time, visual match or public access. Do not add detour.",
+    "Historical opportunity only: former brewery buildings demolished; do not recommend detour. Mandatory film timestamp unresolved. No destination GPS or distance invented."
   ]
 }
