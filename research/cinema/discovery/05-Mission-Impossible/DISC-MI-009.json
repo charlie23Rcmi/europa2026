@@ -8,25 +8,44 @@
   "sceneDescription": "London protest",
   "location": {
     "address": "Trafalgar Square, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.50806,
+      -0.12806
+    ],
     "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trafalgar%20Square%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.50806,-0.12806",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Trafalgar_Square",
+    "precision": "published landmark/building reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50806,-0.12806",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:06:03",
     "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "verification": "Published timestamp and named scene directly read on 2026-12-13; edition and independent playback unverified"
+    "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 8,
+    "walkingMeters": null,
+    "origin": "Trafalgar Square",
+    "originPointId": "d3-11",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "method": "Haversine approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.50806,-0.12806&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london"
+    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london",
+    "https://en.wikipedia.org/wiki/Trafalgar_Square"
   ],
   "access": {
     "public": "Exterior proposed; exact position, temporary props and public access unverified"
@@ -35,12 +54,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
   },
   "limitations": [
-    "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check."
+    "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
   ]
 }
