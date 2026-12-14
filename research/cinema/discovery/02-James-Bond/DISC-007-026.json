@@ -55,7 +55,8 @@
     "straightLineMeters": 328,
     "method": "haversine; station reference, not confirmed coach stop or walking distance",
     "walkingMeters": null,
-    "originInventoryId": "extra-d10-proposal-2"
+    "originInventoryId": "extra-d10-proposal-2",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.863301,2.287061&destination=48.8651,2.2835&travelmode=walking"
   },
   "access": {
     "public": "Retrato masculino desde acera mirando hacia torre; edificio privado.",
@@ -70,7 +71,7 @@
   "filmTimestamp": {
     "value": "00:08:02",
     "source": "https://extstreet.com/Thunderball.html",
-    "verification": "published frame anchor source re-read 2026-12-13; edition and playback not verified"
+    "verification": "Published Ext.Street scene entry checked 2026-12-13; no independent playback"
   },
   "videoSearchHints": {
     "sceneDescription": "Largo llega a sede de SPECTRE, con torre al fondo.",
@@ -93,11 +94,12 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
     "Proposed itinerary point without coordinate; no distance fabricated.",
-    "Lot 028: origin estimated using metro station reference; historical note about absent inventory coordinates remains valid."
+    "Lot 028: origin estimated using metro station reference; historical note about absent inventory coordinates remains valid.",
+    "Published timestamp checked; walking route, panorama and historical media not recertified. Exact camera and duplicate review pending."
   ],
   "duplicateControl": {
     "status": "pending"
@@ -106,5 +108,8 @@
     "classification": "opcional",
     "conditional": true,
     "note": "Requires confirmed free time at Trocadéro; no guaranteed stop."
+  },
+  "mediaRecheck": {
+    "status": "Historical images retained; not reopened in this intervention; no new certification"
   }
 }
