@@ -8,13 +8,30 @@
   "sceneDescription": "Kaleidoscopic church scene",
   "location": {
     "address": "Exeter College Chapel, Oxford",
-    "coordinates": null,
+    "coordinates": [
+      51.7539,
+      -1.2561
+    ],
     "source": "https://moviemaps.org/movies/39o",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Exeter%20College%20Chapel%2C%20Oxford"
+    "mapsUrl": "https://www.google.com/maps?q=51.7539,-1.2561",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101046721-exeter-college-chapel-on-north-side-of-quadrangle-main-quadrangle-oxford-carfax-ward",
+    "precision": "published landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.7539,-1.2561",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 145,
+    "walkingMeters": null,
+    "origin": "Bridge of Sighs Oxford",
+    "originCoordinates": [
+      51.754,
+      -1.254
+    ],
+    "originSource": "research/inventory.json#d4-1",
+    "method": "Haversine approximate itinerary and location pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.7539,-1.2561&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
@@ -22,7 +39,8 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://moviemaps.org/movies/39o",
-    "https://www.exeter.ox.ac.uk/hollywood-comes-to-exeter/"
+    "https://www.exeter.ox.ac.uk/hollywood-comes-to-exeter/",
+    "https://gb.britishlistedbuildings.co.uk/101046721-exeter-college-chapel-on-north-side-of-quadrangle-main-quadrangle-oxford-carfax-ward"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
@@ -35,11 +53,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+    "Walking route, panorama, media and historical dedup not certified. Exact cinematic timestamp unresolved."
   ]
 }
