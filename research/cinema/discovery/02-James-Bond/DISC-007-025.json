@@ -60,7 +60,8 @@
     "originSource": "research/inventory.json#d3-11",
     "straightLineMeters": 352,
     "method": "haversine; approximate inventory anchor and published location reference; not walking",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.50546,-0.13104&travelmode=walking"
   },
   "access": {
     "public": "Exterior; homenaje individual masculino posible, no recrear cruce fuera de paso seguro.",
@@ -71,7 +72,7 @@
   "filmTimestamp": {
     "value": "01:13:13",
     "source": "https://extstreet.com/No_Time_To_Die.html",
-    "verification": "published source, not independent playback"
+    "verification": "Published Ext.Street scene entry checked 2026-12-13; no independent playback"
   },
   "videoSearchHints": {
     "sceneDescription": "Madeleine cruza The Mall hacia Carlton House Terrace.",
@@ -95,10 +96,11 @@
     "technical": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
-    "Video clip pending."
+    "Video clip pending.",
+    "Published timestamp checked; walking route, panorama and historical media not recertified. Exact camera and duplicate review pending."
   ],
   "duplicateControl": {
     "status": "partial",
@@ -111,5 +113,8 @@
   "photoOpportunity": {
     "instructions": "Desde memorial mirar hacia Duke of York Column; retrato masculino contextual desde acera, cruce únicamente autorizado.",
     "exactMatch": false
+  },
+  "mediaRecheck": {
+    "status": "Historical images retained; not reopened in this intervention; no new certification"
   }
 }
