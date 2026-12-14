@@ -5,23 +5,44 @@
   "year": 2022,
   "day": 3,
   "pointId": "opt-3-6",
-  "sceneDescription": "Coruscant; specific episode and scene unresolved",
+  "sceneDescription": "Kleya meets Vel on Coruscant (Announcement)",
   "location": {
     "address": "Barbican Centre, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5202,
+      -0.095
+    ],
     "source": "https://www.barbican.org.uk/hire/venue-hire/filming-and-photography-at-the-barbican-centre",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barbican%20Centre%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.5202,-0.095",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Barbican_Centre",
+    "precision": "published building reference, not exact camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5202,-0.095",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "St Paul's Cathedral",
+    "originPointId": "opt-3-6",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "straightLineMeters": 720,
+    "walkingMeters": null,
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.5202,-0.095&travelmode=walking"
   },
   "sourceUrls": [
-    "https://www.barbican.org.uk/hire/venue-hire/filming-and-photography-at-the-barbican-centre"
+    "https://www.barbican.org.uk/hire/venue-hire/filming-and-photography-at-the-barbican-centre",
+    "https://en.wikipedia.org/wiki/Barbican_Centre",
+    "https://www.moviemaps.org/episodes/9c8",
+    "https://bespinbulletin.com/second-season-of-star-wars-series-andor-filming-at-the-barbican-in-london/"
   ],
   "strategicReview": {
     "classification": "conditional_scene_pending"
@@ -30,11 +51,21 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
-  ]
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+    "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Season 1 episode 7 Announcement, Kleya meets Vel on Coruscant. MovieMaps identifies Barbican Centre; complex pin not exact walkway. Exact time unresolved."
+  },
+  "access": {
+    "classification": "conditional",
+    "note": "Season 1 episode 7 Announcement, Kleya meets Vel on Coruscant. MovieMaps identifies Barbican Centre; complex pin not exact walkway. Exact time unresolved."
+  },
+  "seasonEpisode": "S01E07"
 }
