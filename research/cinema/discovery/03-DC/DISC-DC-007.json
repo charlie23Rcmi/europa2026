@@ -12,14 +12,18 @@
   },
   "location": {
     "address": "Eiffel Tower, Paris, France",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      48.858222,
+      2.2945
+    ],
+    "precision": "tower landmark, not press camera",
     "source": "https://www.extstreet.com/Superman_II.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eiffel%20Tower%2C%20Paris%2C%20France",
+    "mapsUrl": "https://www.google.com/maps?q=48.858222,2.2945",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.858222,2.2945",
       "verified": false
-    }
+    },
+    "coordinateSource": "https://en.wikipedia.org/wiki/Eiffel_Tower"
   },
   "primaryFilmStill": {
     "url": "https://www.extstreet.com/stills/65774080433408928886095.jpg",
@@ -57,7 +61,8 @@
   "sourceUrls": [
     "https://www.extstreet.com/Superman_II.html",
     "https://catalog.afi.com/Film/56701-SUPERMAN-II?cxt=filmography",
-    "https://mapsofmovies.com/f/superman-ii/"
+    "https://mapsofmovies.com/f/superman-ii/",
+    "https://en.wikipedia.org/wiki/Eiffel_Tower"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
@@ -74,11 +79,17 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
-  ]
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending.",
+    "Geographic reference updated from published coordinates; historical temporal evidence retained without new playback or timestamp verification. Media not recertified. Walking and panorama unverified."
+  ],
+  "geographicCorrection": {
+    "date": "2026-12-13",
+    "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "precision": "tower landmark, not press camera"
+  }
 }
