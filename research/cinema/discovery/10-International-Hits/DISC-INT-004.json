@@ -8,9 +8,18 @@
   "sceneDescription": "Ray and Ken discuss climbing the tower",
   "location": {
     "address": "Markt / Belfry, Bruges, Belgium",
-    "coordinates": null,
+    "coordinates": [
+      51.20833,
+      3.22444
+    ],
     "source": "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Markt%20%2F%20Belfry%2C%20Bruges"
+    "mapsUrl": "https://www.google.com/maps?q=51.20833,3.22444",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Markt,_Bruges",
+    "precision": "published street or landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.20833,3.22444",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:05:02",
@@ -26,13 +35,23 @@
     "status": "indexed clip page, not opened or played"
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 81,
+    "walkingMeters": null,
+    "origin": "Brujas Markt",
+    "originPointId": "d5-3",
+    "originCoordinates": [
+      51.209,
+      3.224
+    ],
+    "originSource": "research/inventory.json#d5-3",
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.209,3.224&destination=51.20833,3.22444&travelmode=walking"
   },
   "sourceUrls": [
     "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
     "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
-    "https://subtitlecat.com/subs/641/In.Bruges.2008.1080p.BluRay.x264.AC3-ETRG.English.html"
+    "https://subtitlecat.com/subs/641/In.Bruges.2008.1080p.BluRay.x264.AC3-ETRG.English.html",
+    "https://en.wikipedia.org/wiki/Markt,_Bruges"
   ],
   "strategicReview": {
     "classification": "conditional high priority at itinerary landmark",
@@ -42,11 +61,19 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending full historical review"
   },
   "limitations": [
-    "No camera GPS, verified walking distance, new inspected image or playback."
-  ]
+    "No camera GPS, verified walking distance, new inspected image or playback.",
+    "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "City Film Office confirms Markt. Mapped Chronicles confirms tower discussion; subtitle cue historical, not rechecked."
+  },
+  "access": {
+    "public": "Public exterior; visit-time access not verified."
+  }
 }
