@@ -1,0 +1,291 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P02-02-E02",
+      "origin": "Cine original",
+      "production": "Skyfall",
+      "year": 2012,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-1",
+      "sceneDescription": "Pose individual durante estreno mundial",
+      "referenceType": "premiere_event",
+      "location": {
+        "address": "Royal Albert Hall, London",
+        "coordinates": [
+          51.501032,
+          -0.17743413
+        ],
+        "precision": "venue_reference",
+        "source": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+        "mapsUrl": "https://www.google.com/maps?q=51.501032,-0.17743413",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.501032,-0.17743413",
+          "verified": false
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "vertical",
+        "pose": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Albert%20Hall%2C%20London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "distance": {
+        "origin": "Royal Albert Hall",
+        "originCoordinates": [
+          51.501,
+          -0.178
+        ],
+        "originSource": "research/inventory.json#d3-1",
+        "straightLineMeters": 39,
+        "walkingMeters": null,
+        "method": "Haversine between contextual itinerary and venue reference pins; same building, not actual red carpet or walking distance"
+      },
+      "filmTimestamp": null,
+      "temporalDisposition": "not_applicable_premiere_event",
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+        "source": null,
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [],
+      "videoEvidence": [],
+      "access": {
+        "description": "Exterior Royal Albert Hall; alfombra roja histórica no disponible; interior sujeto a entrada/evento.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "sourceUrls": [
+        "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+        "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg"
+      ],
+      "userApproval": "Original A approved; B01/B02 rejected",
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Estreno histórico, no alfombra roja actual; B rechazadas"
+      },
+      "componentReview": {
+        "gps": "historical venue reference, not red carpet camera",
+        "maps": "coordinate link",
+        "streetView": "historical link, panorama not verified",
+        "distance": "calculated contextual pin separation",
+        "time": "not applicable, premiere event not theatrical scene",
+        "A": "original approved event photograph preserved",
+        "B": "two historical rejections preserved; no new B required",
+        "video": "not applicable to theatrical scene",
+        "access": "public exterior only; original red carpet absent; visit-day access not checked",
+        "replication": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown.",
+        "Standardization only per historical protected decision. No new external investigation; no movie timestamp assigned to event. Distance refers to venue pins only."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P02-02-E02.json",
+          "sha": "f2f9fcdb7ad4a0a95af44cdba9d3be989e10c783"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P02-02-E02",
+        "day": 3,
+        "production": "Skyfall",
+        "title": "Pose individual durante estreno mundial",
+        "proposedDisposition": "H",
+        "reason": "Estreno histórico, no alfombra roja actual; B rechazadas",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "standardize_only",
+        "baselinePhotos": {
+          "A": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P02-02-E02.json",
+          "sha": "f2f9fcdb7ad4a0a95af44cdba9d3be989e10c783"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.501032,
+            -0.17743413
+          ],
+          "precision": "venue_reference",
+          "source": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.501032,-0.17743413",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Exterior Royal Albert Hall; alfombra roja histórica no disponible; interior sujeto a entrada/evento.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.501032,-0.17743413",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P02-02-E02",
+              "day": 3,
+              "production": "Skyfall",
+              "priorPin": {
+                "coordinates": [
+                  51.501032,
+                  -0.17743413
+                ],
+                "precision": "venue_reference",
+                "source": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.501032,-0.17743413",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P02-02-E02",
+              "day": 3,
+              "production": "Skyfall",
+              "geographyReference": {
+                "coordinates": [
+                  51.501032,
+                  -0.17743413
+                ],
+                "precision": "venue_reference",
+                "source": "https://gazetteer.org.uk/place/Royal_Albert_Hall%2C_Middlesex_319712",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.501032,-0.17743413",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Exterior Royal Albert Hall; alfombra roja histórica no disponible; interior sujeto a entrada/evento.",
+                "source": null
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.501032,-0.17743413",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P02-02-E02",
+        "day": 3,
+        "production": "Skyfall",
+        "title": "Pose individual durante estreno mundial",
+        "priorDisposition": "H",
+        "practicalDecision": {
+          "status": "historical_exception",
+          "instruction": "Estreno histórico, no alfombra roja actual; B rechazadas"
+        },
+        "unresolved": "Estreno histórico, no alfombra roja actual; B rechazadas",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P02-02-E02",
+        "day": 3,
+        "pointId": "d3-1",
+        "production": "Skyfall",
+        "year": 2012,
+        "location": "Royal Albert Hall, London",
+        "sceneDescription": "Pose individual durante estreno mundial",
+        "referenceType": "premiere_event",
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+          "source": null,
+          "verification": "direct_image_reopened_2026-12-09"
+        },
+        "realPhotos": [],
+        "historicalReference": {
+          "path": "research/cinema/points/D03/d3-1.json",
+          "blobSha": "68dcb515e4cd8d1b79ddee9c447d3bb9da4f7ec2",
+          "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+        },
+        "independentReview": "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown.",
+        "approval": "Original A approved; B01/B02 rejected",
+        "technicalCertification": "pending",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "orientation": "vertical",
+          "pose": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Albert%20Hall%2C%20London",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "access": "Public exterior only; exact access on visit pending"
+        },
+        "videoSearchHints": null,
+        "status": "individual_v42_event",
+        "limitations": [
+          "Approved original A reopened: full-length formal pose on red carpet. Event not theatrical scene; two B references historically rejected; no new B required. Exact red-carpet camera point unknown."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+          "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+        },
+        "order": "05",
+        "assignmentDisposition": "event_no_film_video",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      }
+    }
+  ]
+}
