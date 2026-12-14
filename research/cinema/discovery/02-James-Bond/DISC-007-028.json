@@ -102,7 +102,8 @@
     "originStatus": "propuesto",
     "straightLineMeters": 582,
     "method": "haversine, approximate inventory origin and landmark pin",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=52.365,4.904&destination=52.363724,4.895685&travelmode=walking"
   },
   "access": {
     "public": "Retrato desde vía pública frente a fachada; no ingresar vivienda privada.",
@@ -126,7 +127,8 @@
     "verification": "source captions independently read 2026-12-10, not playback",
     "additionalFrame": {
       "value": "00:17:13",
-      "source": "https://extstreet.com/Diamonds_Are_Forever.html"
+      "source": "https://extstreet.com/Diamonds_Are_Forever.html",
+      "verification": "Source entry directly read 2026-12-13; contextual shot, not exact actor frame"
     },
     "independentMinuteCorroboration": {
       "minute": 17,
@@ -168,9 +170,10 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "No new media playback, standalone image access, walking or panorama certification in this intervention."
   ],
   "duplicateControl": {
     "status": "pending"
