@@ -1,0 +1,381 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-03-S01",
+      "origin": "Cine original",
+      "production": "The Mummy",
+      "year": 2017,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-3",
+      "sceneDescription": "Galería de minerales",
+      "referenceType": "behind_the_scenes",
+      "location": {
+        "address": "Minerals Gallery, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "streetView": {
+          "url": null,
+          "verified": false,
+          "reason": "interior scene"
+        },
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "landmark": "Minerals Gallery first floor, near Vault, per historical museum guide"
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "distance": {
+        "origin": "Natural History Museum",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json#d3-3",
+        "straightLineMeters": 30,
+        "walkingMeters": null,
+        "method": "Haversine between contextual museum pins; not indoor route"
+      },
+      "filmTimestamp": null,
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-03-S01-A",
+        "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+        "status": "visually_inspected_behind_the_scenes",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-03-S01-B",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "date": "2026-12-22",
+        "hours": "10:00–17:50; last entry 17:30",
+        "cost": "free general admission",
+        "interior": "Minerals Gallery, first floor central building",
+        "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+        "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      },
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "https://www.nhm.ac.uk/visit/exhibits-impact-adults-self-guided-tour.html"
+      ],
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Minerals Gallery planta 1; vitrinas históricas; A detrás de cámaras, no fotograma teatral."
+      },
+      "componentReview": {
+        "gps": "historical building reference and gallery identified",
+        "maps": "coordinate link and interior guide",
+        "streetView": "indoor exception",
+        "distance": "contextual pin separation",
+        "time": "theatrical time unresolved; behind-the-scenes image is not a film frame",
+        "A": "historical behind-the-scenes reference retained, not theatrical still",
+        "B": "historical unapproved candidate retained",
+        "video": "no theatrical clip established in retrieved records",
+        "access": "historical free admission and photography policy; visit-day access not rechecked",
+        "replication": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified.",
+        "This pass consolidates existing repository evidence only; no new external verification. Exact theatrical timestamp, A, video and camera remain unresolved. Behind-the-scenes reference explicitly classified."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-03-S01.json",
+          "sha": "3c5b2b6570165a8b43de4a1ae14ca5c1766afc23"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P04-03-S01",
+        "day": 3,
+        "production": "The Mummy",
+        "title": "Galería de minerales",
+        "proposedDisposition": "C",
+        "reason": "Galería minerales identificada; A solo detrás de cámaras",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": null,
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-03-S01.json",
+          "sha": "3c5b2b6570165a8b43de4a1ae14ca5c1766afc23"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.49611,
+            -0.17639
+          ],
+          "precision": "building_reference",
+          "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Galería de minerales; primera planta; entrada general gratuita; A de rodaje no teatral.",
+          "source": "https://www.nhm.ac.uk/visit.html",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-targeted-venue-landmark-addendum-v4.2.json",
+            "sha": "3c4375977dfc47160f956dd85a5115b9e945f4ea",
+            "record": {
+              "sceneId": "CIN-D03-P04-03-S01",
+              "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+              "finding": "Official gallery page confirms original oak cabinets, first floor, free access, closed Dec 24–26; no new exact theatrical frame."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P04-03-S01",
+              "day": 3,
+              "production": "The Mummy",
+              "priorPin": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneId": "CIN-D03-P04-03-S01",
+              "finding": "Official self-guided tour identifies Minerals Gallery entrance and index near Vault, complementing existing first floor reference.",
+              "sources": [
+                "https://www.nhm.ac.uk/visit/exhibits-impact-adults-self-guided-tour.html",
+                "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html"
+              ],
+              "status": "interior_gallery_identified_not_frame_matched"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P04-03-S01",
+              "day": 3,
+              "production": "The Mummy",
+              "geographyReference": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-22",
+                "hours": "10:00–17:50; last entry 17:30",
+                "cost": "free general admission",
+                "interior": "Minerals Gallery, first floor central building",
+                "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+                "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+                "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P04-03-S01",
+        "day": 3,
+        "production": "The Mummy",
+        "title": "Galería de minerales",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Minerals Gallery planta 1; vitrinas históricas; A detrás de cámaras, no fotograma teatral."
+        },
+        "unresolved": "Galería minerales identificada; A solo detrás de cámaras",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P04-03-S01",
+        "day": 3,
+        "pointId": "d3-3",
+        "production": "The Mummy",
+        "year": 2017,
+        "sceneDescription": "Galería de minerales",
+        "location": "Minerals Gallery, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "primaryFilmStill": {
+          "id": "CIN-D03-P04-03-S01-A",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "status": "visually_inspected_behind_the_scenes",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "verification": "historical_preserved_not_reopened_this_round"
+        },
+        "realPhotos": [
+          {
+            "id": "CIN-D03-P04-03-S01-B",
+            "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+            "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+            "status": "visually_inspected_candidate_not_approved",
+            "approvalStatus": "candidate_not_approved",
+            "verification": "historical_candidate_not_reopened_this_round"
+          }
+        ],
+        "contextFilmStills": [],
+        "sourceUrls": [
+          "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+          "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
+          "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+          "https://www.nhm.ac.uk/visit/visual-guide.html"
+        ],
+        "independentReview": "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "suggested horizontal; exact match pending",
+          "pose": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D03-P04-03-S01-A",
+          "frameUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "sourcePage": null,
+          "narrativeContext": "Galería de minerales",
+          "keywords": [
+            "The Mummy Galería de minerales Natural History Museum London"
+          ],
+          "reportedTime": null,
+          "limitations": "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+          "visualElements": "Minerals Gallery scene, distinguish BTS and theatrical footage",
+          "exactFrameCertification": "pending"
+        },
+        "userApproval": {
+          "status": "approved"
+        },
+        "technicalCertification": "pending",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Museum confirms Minerals Gallery filming and temporary closure during production. Current gallery on first floor, free permanent exhibition; historical A is behind-the-scenes, not theatrical still.",
+          "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D03/d3-3.json",
+          "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+          "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "videoAssignment": "pending coordinator",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+          "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      }
+    }
+  ]
+}
