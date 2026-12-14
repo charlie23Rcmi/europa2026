@@ -35,8 +35,22 @@
     "originSource": "research/inventory.json#d3-13",
     "straightLineMeters": 183,
     "walkingMeters": null,
-    "method": "haversine; approximate itinerary reference; no guaranteed stop",
-    "originStatus": "proposed"
+    "method": "Haversine approximate pins; not walking",
+    "originStatus": "proposed",
+    "historicalDistance": {
+      "origin": "Westminster Abbey",
+      "originCoordinates": [
+        51.499,
+        -0.128
+      ],
+      "originSource": "research/inventory.json#d3-13",
+      "straightLineMeters": 183,
+      "walkingMeters": null,
+      "method": "haversine; approximate itinerary reference; no guaranteed stop",
+      "originStatus": "proposed"
+    },
+    "originPointId": "d3-13",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.499,-0.128&destination=51.5,-0.1301&travelmode=walking"
   },
   "filmTimestamp": null,
   "filmTimestampStatus": "not applicable before release",
@@ -53,7 +67,8 @@
       "https://en.wikipedia.org/wiki/The_Batman%3A_Part_II",
       "https://www.c-h-w.com/find-us/"
     ],
-    "finalSceneVerified": false
+    "finalSceneVerified": false,
+    "review": "2026-12-14: Bleeding Cool and MovieWalks corroborate scheduled Oct 24–25 filming, not independent proof of execution; Film London lists production in October. No final scene evidence before release."
   },
   "primaryFilmStill": {
     "url": null,
@@ -84,7 +99,8 @@
     "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
     "https://en.wikipedia.org/wiki/The_Batman%3A_Part_II",
     "https://www.c-h-w.com/find-us/",
-    "https://britishlistedbuildings.co.uk/101264457-methodist-central-hall-westminster-st-jamess-ward"
+    "https://britishlistedbuildings.co.uk/101264457-methodist-central-hall-westminster-st-jamess-ward",
+    "https://filmlondon.org.uk/latest/whats-on-screen-and-filming-october-2026"
   ],
   "duplicateControl": {
     "status": "partial",
@@ -104,11 +120,16 @@
   },
   "autonomousPreselection": "pending_evidence",
   "technicalCertification": "pending",
-  "status": "essential_evidence_pending",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
     "No final film frame or timestamp available before release.",
     "Direct image retrieval and playback not certified; sources retained.",
     "No future filming attendance guaranteed.",
-    "Consolidated duplicate audit pending."
-  ]
+    "Consolidated duplicate audit pending.",
+    "2026-12-14: geographic and source review saved; walking, panorama, direct media and full dedup not certified."
+  ],
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical media retained; no new direct inspection or playback"
+  }
 }
