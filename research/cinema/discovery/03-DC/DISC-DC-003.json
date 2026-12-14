@@ -12,14 +12,18 @@
   },
   "location": {
     "address": "British Museum, Great Russell Street, London, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5194,
+      -0.127
+    ],
+    "precision": "approximate museum reference, room unknown",
     "source": "https://filmlondon.org.uk/resource/british-museum",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=British%20Museum%2C%20Great%20Russell%20Street%2C%20London%2C%20UK",
+    "mapsUrl": "https://www.google.com/maps?q=51.5194,-0.127",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5194,-0.127",
       "verified": false
-    }
+    },
+    "coordinateSource": "approximate museum landmark reference; independent coordinate verification pending"
   },
   "primaryFilmStill": {
     "url": null,
@@ -39,8 +43,10 @@
     ],
     "originSource": "research/inventory.json#opt-3-0",
     "originStatus": "alternativo",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 44,
+    "walkingMeters": null,
+    "method": "Haversine from approximate inventory pin to landmark; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.519,-0.127&destination=51.5194,-0.127&travelmode=walking"
   },
   "access": {
     "public": null,
@@ -73,11 +79,12 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending.",
+    "Current intervention: media not reopened; walking and panorama not certified; exact film timestamp unresolved"
   ]
 }
