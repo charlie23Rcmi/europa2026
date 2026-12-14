@@ -8,13 +8,30 @@
   "sceneDescription": "VE Day celebration",
   "location": {
     "address": "Trafalgar Square, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.50806,
+      -0.12806
+    ],
     "source": "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trafalgar%20Square%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.50806,-0.12806",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Trafalgar_Square",
+    "precision": "published landmark/street reference; not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50806,-0.12806",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": 8,
+    "walkingMeters": null,
+    "method": "Haversine approximate pins; Wharf vicinity only for MV-002",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.50806,-0.12806&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
@@ -26,7 +43,9 @@
   "realPhotos": [],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square"
+    "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square",
+    "https://en.wikipedia.org/wiki/Trafalgar_Square",
+    "https://moviemaps.org/movies/ke"
   ],
   "access": {
     "public": "visit access and safe photo position not verified; no roadway posing"
@@ -35,12 +54,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending",
     "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
   },
   "limitations": [
-    "GPS, distance, exact film time and historical deduplication pending."
+    "GPS, distance, exact film time and historical deduplication pending.",
+    "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
   ]
 }
