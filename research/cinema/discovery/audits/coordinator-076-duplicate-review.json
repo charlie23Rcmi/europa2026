@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-13",
+  "sourceCommit": "77693354143a532d204f52275b610162c6e2ac01",
+  "scope": {
+    "indexed": 157,
+    "uniqueIds": 157,
+    "exactNormalizedProductionLocationPairs": 0,
+    "individualFiles": 156,
+    "excluded": "DISC-BAT-010",
+    "historicalPortalReferences": 36,
+    "legacySeedReferences": 6
+  },
+  "status": "catalog_crosscheck_complete_scene_certification_pending",
+  "findings": [
+    {
+      "ids": [
+        "DISC-DC-001",
+        "DISC-DC-002"
+      ],
+      "disposition": "operational_merge_keep_both_cuts",
+      "reason": "Same courthouse rescue sequence in theatrical and Snyder cuts; frame differences unresolved."
+    },
+    {
+      "ids": [
+        "DISC-NH-010",
+        "DISC-NH-014"
+      ],
+      "disposition": "possible_overlap",
+      "reason": "Seasonal montage and tattoo shop; specific frames pending."
+    },
+    {
+      "ids": [
+        "DISC-NH-004",
+        "DISC-NH-014"
+      ],
+      "disposition": "distinct_sequence_provisional",
+      "reason": "Initial market walk versus seasonal montage."
+    },
+    {
+      "ids": [
+        "DISC-HP-008"
+      ],
+      "disposition": "historical_title_match_only",
+      "reason": "D03-lote-01 production interest; no equivalent scene in 36 portal records or six legacy seed references."
+    },
+    {
+      "ids": [
+        "DISC-BAT-002",
+        "DISC-BAT-003"
+      ],
+      "disposition": "distinct_scenes"
+    },
+    {
+      "ids": [
+        "DISC-BAT-014",
+        "DISC-BAT-018"
+      ],
+      "disposition": "distinct_scenes"
+    },
+    {
+      "ids": [
+        "DISC-DC-004",
+        "DISC-DC-010"
+      ],
+      "disposition": "distinct_scenes"
+    },
+    {
+      "ids": [
+        "DISC-DC-004",
+        "DISC-DC-022"
+      ],
+      "disposition": "related_exterior_interior"
+    },
+    {
+      "ids": [
+        "DISC-007-007",
+        "DISC-007-014"
+      ],
+      "disposition": "related_distinct_moments"
+    },
+    {
+      "ids": [
+        "DISC-MV-001",
+        "DISC-MV-002"
+      ],
+      "disposition": "conditional_distinction"
+    },
+    {
+      "ids": [
+        "DISC-NH-002",
+        "DISC-NH-003"
+      ],
+      "disposition": "filming_vs_inspiration"
+    }
+  ],
+  "limitations": [
+    "Comparison based on existing dossier descriptions and catalog metadata, not independent film playback.",
+    "Historical individual recovery and video files not exhaustively compared; local browser edits inaccessible.",
+    "No deletions or publication; historical approvals unchanged."
+  ],
+  "next": "GPS and itinerary crosswalk; resolve remaining historical scene matches before consolidated certification."
+}
