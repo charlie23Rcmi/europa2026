@@ -1,0 +1,402 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P01-09-S01",
+      "origin": "Cine original",
+      "production": "You",
+      "year": 2023,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-0",
+      "sceneDescription": "Joe caminando",
+      "characters": [
+        "Joe Goldberg"
+      ],
+      "location": {
+        "address": "Cornwall Gardens, London SW7; no. 21 historical candidate",
+        "coordinates": [
+          51.497257,
+          -0.185681
+        ],
+        "precision": "postcode reference only; disputed frame location",
+        "source": "https://www.getthedata.com/postcode/SW7-4AW",
+        "mapsUrl": "https://www.google.com/maps?q=51.497257,-0.185681",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.497257,-0.185681",
+          "verified": false
+        },
+        "navigationStatus": "hold_exact_location"
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "horizontal suggested",
+        "pose": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cornwall%20Gardens%2C%20London%20SW7%3B%20no.%2021%20historical%20candidate",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "distance": {
+        "origin": "South Kensington",
+        "originCoordinates": [
+          51.494,
+          -0.174
+        ],
+        "originSource": "research/inventory.json#d3-0",
+        "straightLineMeters": 886,
+        "walkingMeters": null,
+        "method": "Haversine to historical postcode candidate only; not verified scene distance"
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "season": 4,
+        "episodeCandidate": 1,
+        "description": "Time Out identifies episode 1 walk home; no evidence linking exact A frame to that episode or timestamp",
+        "source": "https://www.timeout.com/london/news/you-season-4-filming-locations-how-netflixs-hit-serial-killer-show-took-over-london-020923"
+      },
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+        "source": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [],
+      "additionalRealPhotoCandidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Gardens_-_geograph.org.uk_-_8002335.jpg",
+          "coordinates": [
+            51.496973,
+            -0.185261
+          ],
+          "author": "Mr Ignavy",
+          "license": "CC BY-SA 2.0",
+          "status": "metadata reviewed only; no image match certified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Gardens_-_Kensington_-_geograph.org.uk_-_7189631.jpg",
+          "coordinates": [
+            51.496655,
+            -0.18801
+          ],
+          "author": "James Emmans",
+          "license": "CC BY-SA 2.0",
+          "status": "metadata reviewed only; no image match certified"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=LwJ7LSNQ9tU",
+          "role": "contextual location tour only",
+          "referenceSecond": 409,
+          "approval": "pending",
+          "verification": "indexed chapter Kynance Mews; not theatrical scene"
+        }
+      ],
+      "access": {
+        "description": "Cornwall Gardens SW7 4AW; número 21 candidato histórico, no exacto; exterior público.",
+        "source": "https://www.ukpostcodecheck.com/address/6eb14282/flat-2_21-cornwall-gardens_london_sw7-4aw",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+        "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+        "https://www.designmynight.com/london/blog/you-season-four-filming-london",
+        "https://www.timeout.com/london/news/you-season-4-filming-locations-how-netflixs-hit-serial-killer-show-took-over-london-020923",
+        "https://www.capitalfm.com/news/tv-film/you/season-4-where-joe-apartment-filming-location-london/",
+        "https://www.youtube.com/watch?v=LwJ7LSNQ9tU",
+        "https://www.getthedata.com/postcode/SW7-4AW",
+        "https://www.designmynight.com/london/blog/you-season-4-filming-london"
+      ],
+      "userApproval": "Scene approved; A historical identity not independently certified",
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "hold_exact_location",
+        "instruction": "No dirigir al número 21 como confirmado; conservar escena y conflicto documental."
+      },
+      "componentReview": {
+        "gps": "historical postcode reference only; hold exact navigation",
+        "maps": "candidate link only",
+        "streetView": "postcode link not panorama verified",
+        "distance": "candidate distance only",
+        "time": "episode 1 contextual lead; exact episode and minute unresolved",
+        "A": "historical approved scene retained; conflicting caption",
+        "B": "historic metadata candidates only; no visual match",
+        "video": "contextual tour chapter indexed, not theatrical clip or approved",
+        "access": "public pavement only",
+        "replication": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+        "2026-12-14 web review: Netflix confirms Cornwall Gardens for Kate's exterior; Country & Town House identifies Joe's approach walks there; DesignMyNight captions A as Kynance Mews. Time Out identifies episode 1 walk home but does not identify A. Tour video chapter 06:49 is Kynance Mews, not series footage. Exact frame, GPS, B and minute unresolved; hold navigation."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P01-09-S01.json",
+          "sha": "27dfed0fc4d5e1308352f4414b864e8b61e00865"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P01-09-S01",
+        "day": 3,
+        "production": "You",
+        "title": "Joe caminando por Cornwall Gardens",
+        "proposedDisposition": "C",
+        "reason": "Conflicto Kynance Mews/Cornwall Gardens; no afirmar número exacto",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": null,
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P01-09-S01.json",
+          "sha": "27dfed0fc4d5e1308352f4414b864e8b61e00865"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.497257,
+            -0.185681
+          ],
+          "precision": "postcode_reference",
+          "source": "https://www.getthedata.com/postcode/SW7-4AW",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.497257,-0.185681",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Cornwall Gardens SW7 4AW; número 21 candidato histórico, no exacto; exterior público.",
+          "source": "https://www.ukpostcodecheck.com/address/6eb14282/flat-2_21-cornwall-gardens_london_sw7-4aw",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.497257,-0.185681",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-targeted-venue-landmark-addendum-v4.2.json",
+            "sha": "3c4375977dfc47160f956dd85a5115b9e945f4ea",
+            "record": {
+              "sceneId": "CIN-D03-P01-09-S01",
+              "sources": [
+                "https://www.designmynight.com/london/blog/you-season-four-filming-london",
+                "https://www.countryandtownhouse.com/travel/you-filming-locations/",
+                "https://www.netflix.com/tudum/articles/you-season-4-filming-locations"
+              ],
+              "finding": "Distinguish Joe flat at Kynance Mews from Kate facade and approach walking shots at Cornwall Gardens. A caption says Kynance Mews, exact A location remains unverified. Do not publish historic postcode as exact scene."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P01-09-S01",
+              "day": 3,
+              "production": "You",
+              "priorPin": {
+                "coordinates": [
+                  51.497257,
+                  -0.185681
+                ],
+                "precision": "postcode_reference",
+                "source": "https://www.getthedata.com/postcode/SW7-4AW",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.497257,-0.185681",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-visual-correction-pass-v4.2.json",
+            "sha": "0bcab6cf4cb50c12e3adc43e53f56ae4fdac8913",
+            "record": {
+              "sceneId": "CIN-D03-P01-09-S01",
+              "status": "hold_frame_location_match",
+              "A": {
+                "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+                "source": "https://www.designmynight.com/london/blog/you-season-four-filming-london",
+                "directImageObserved": true,
+                "description": "Man walking along pavement, white columns right, parked cars and trees left",
+                "sourceCaption": "Kynance Mews"
+              },
+              "sources": [
+                "https://www.netflix.com/tudum/articles/you-season-4-filming-locations",
+                "https://www.countryandtownhouse.com/travel/you-filming-locations/"
+              ],
+              "finding": "Netflix confirms Cornwall Gardens exterior of Kate flat, Country & Town House confirms Joe walks along street, but actual A source captions image Kynance Mews. Caption is not conclusive geographic proof. Historic number 21 and postcode pin are not certified for exact image.",
+              "BResearch": [
+                {
+                  "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Gardens_-_geograph.org.uk_-_8002335.jpg",
+                  "coordinates": [
+                    51.496973,
+                    -0.185261
+                  ],
+                  "author": "Mr Ignavy",
+                  "license": "CC BY-SA 2.0",
+                  "status": "metadata reviewed only; no image match certified"
+                },
+                {
+                  "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Gardens_-_Kensington_-_geograph.org.uk_-_7189631.jpg",
+                  "coordinates": [
+                    51.496655,
+                    -0.18801
+                  ],
+                  "author": "James Emmans",
+                  "license": "CC BY-SA 2.0",
+                  "status": "metadata reviewed only; no image match certified"
+                }
+              ],
+              "action": "Preserve approval, do not publish postcode as exact scene; no new scene."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P01-09-S01",
+              "day": 3,
+              "production": "You",
+              "geographyReference": {
+                "coordinates": [
+                  51.497257,
+                  -0.185681
+                ],
+                "precision": "postcode_reference",
+                "source": "https://www.getthedata.com/postcode/SW7-4AW",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.497257,-0.185681",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Cornwall Gardens SW7 4AW; número 21 candidato histórico, no exacto; exterior público.",
+                "source": "https://www.ukpostcodecheck.com/address/6eb14282/flat-2_21-cornwall-gardens_london_sw7-4aw"
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.497257,-0.185681",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P01-09-S01",
+        "day": 3,
+        "production": "You",
+        "title": "Joe caminando por Cornwall Gardens",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "hold_exact_location",
+          "instruction": "No dirigir al número 21 como confirmado; conservar escena y conflicto documental."
+        },
+        "unresolved": "Conflicto Kynance Mews/Cornwall Gardens; no afirmar número exacto",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P01-09-S01",
+        "day": 3,
+        "pointId": "d3-0",
+        "production": "You",
+        "year": 2023,
+        "location": "Cornwall Gardens, London SW7; no. 21 historical candidate",
+        "sceneDescription": "Joe caminando",
+        "referenceType": "film_still",
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+          "source": "https://www.designmynight.com/london/blog/you-season-4-filming-london",
+          "verification": "direct_image_reopened_2026-12-09"
+        },
+        "realPhotos": [],
+        "historicalReference": {
+          "path": "research/cinema/points/D03/d3-0.json",
+          "blobSha": "34b4bdb01ae329a19e70e733dc720f3f4b4eef8e",
+          "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+        },
+        "independentReview": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+        "approval": "Scene approved; A historical identity not independently certified",
+        "technicalCertification": "pending",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "orientation": "horizontal suggested",
+          "pose": "Walk toward photographer on public pavement, bag in hand, columns behind; do not obstruct or enter private property.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Cornwall%20Gardens%2C%20London%20SW7%3B%20no.%2021%20historical%20candidate",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "access": "Public exterior only; exact access on visit pending"
+        },
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://static.designmynight.com/uploads/2023/03/you-season-4-filming-location-1-optimised.jpg",
+          "narrativeContext": "Joe caminando",
+          "keywords": [
+            "You Joe caminando Cornwall Gardens, London SW7; no. 21 historical candidate"
+          ],
+          "reportedTime": null,
+          "limitations": "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending.",
+          "visualElements": "Joe walking past white columns with bag",
+          "exactFrameCertification": "pending"
+        },
+        "status": "individual_v42_partial",
+        "limitations": [
+          "A reopened: character walking with bag, columns on right, cars and trees on left. Exact no. 21 camera match and B remain pending."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+          "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      }
+    }
+  ]
+}
