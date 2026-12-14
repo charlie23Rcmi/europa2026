@@ -13,7 +13,10 @@
       "country": "United Kingdom",
       "pointId": "lhr",
       "sceneDescription": "Martini de Bond",
-      "characters": [],
+      "characters": [
+        "James Bond",
+        "Air hostess (Deborah Moore)"
+      ],
       "location": {
         "address": "Cabina Boeing 747 de British Airways, hangar Heathrow",
         "coordinates": null,
@@ -45,7 +48,12 @@
         "historicalMeters": null,
         "method": null
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:50:11.133–00:50:12.383",
+        "source": "https://subtitlecat.com/subs/30/Die.Another.Day.BluRay.1080p.x264.5.1.Judas.html",
+        "edition": "BluRay 1080p Judas subtitle label",
+        "precision": "dialogue interval, exact visual frame not independently verified"
+      },
       "filmTimeReferences": [],
       "primaryFilmStill": {
         "id": "CIN-D02-P01-01-S01-A",
@@ -126,7 +134,8 @@
       },
       "sourceUrls": [
         "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/",
-        "https://clip.cafe/die-another-day-2002/your-drink-sir/"
+        "https://clip.cafe/die-another-day-2002/your-drink-sir/",
+        "https://subtitlecat.com/subs/30/Die.Another.Day.BluRay.1080p.x264.5.1.Judas.html"
       ],
       "userApproval": {
         "status": "approved",
@@ -134,7 +143,7 @@
         "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Hangar restringido; recreación alternativa durante vuelo, no lugar original."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_complete_with_historical_exception_pending_coordinator",
       "practicalDecision": {
         "status": "historical_exception",
         "instruction": "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar"
@@ -148,7 +157,8 @@
         "No independent original A/B recovery; alternative seated with drink during flight if permitted; no access to hangar.",
         "Behind-the-scenes source confirms BA first-class cabin; not a theatrical still. Other ice martini clip excluded as different context.",
         "No portal publication or navigation permission.",
-        "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar"
+        "Hangar no accesible; homenaje en vuelo; A/B exactos sin recuperar",
+        "2026-12-14: British Airways production interview reopened; confirms engineering hangar and modified first-class cabin. Subtitle timing recovered; clip page could not be reopened. No exact A/B image or camera location claimed."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -548,6 +558,50 @@
               "reason": "Different context; not selected"
             }
           ]
+        }
+      },
+      "componentReview": {
+        "gps": {
+          "status": "historical_exception",
+          "reason": "BA engineering hangar and aircraft interior; exact hangar unidentified, no visitor route; GPS not applicable to approved in-flight homage"
+        },
+        "maps": {
+          "status": "historical_context_only",
+          "reason": "Generic search retained for traceability, not navigation"
+        },
+        "streetView": {
+          "status": "not_applicable",
+          "reason": "Restricted aircraft interior"
+        },
+        "distance": {
+          "status": "not_applicable",
+          "reason": "Approved alternative aboard own flight, no ground detour"
+        },
+        "time": {
+          "status": "sourced_dialogue_interval"
+        },
+        "A": {
+          "status": "exception",
+          "reason": "No verified exact still; clip lead and timestamp retained"
+        },
+        "B": {
+          "status": "exception",
+          "reason": "Original cabin inaccessible; historical approval for homage"
+        },
+        "video": {
+          "status": "candidate_not_reopened",
+          "reason": "Clip indexed, page could not be opened; no playback or rights certification"
+        },
+        "access": {
+          "status": "historical_exception_corroborated",
+          "source": "https://londonairtravel.com/2019/08/02/british-airways-100-james-bond-die-another-day/"
+        },
+        "replication": {
+          "status": "documented",
+          "instruction": "During own flight, seated, hold permitted drink, horizontal framing, avoid photographing other passengers; homage not original location"
+        },
+        "duplicates": {
+          "status": "pending_cross_inventory"
         }
       }
     },
