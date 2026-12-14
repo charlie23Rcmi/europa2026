@@ -2,7 +2,7 @@
   "version": "4.2",
   "methodology": "V3.0",
   "day": 3,
-  "pointId": "d3-1",
+  "pointId": "pp-royal",
   "sceneId": "DISC-NH-011",
   "production": "Notting Hill",
   "year": 1999,
@@ -50,7 +50,8 @@
       "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
       "historicalLancasterRoadReferenceMeters": 592,
       "historicalReferenceNotConfirmedStop": true
-    }
+    },
+    "originPointId": "pp-royal"
   },
   "filmTimestamp": {
     "value": "00:45:18",
@@ -185,5 +186,6 @@
     "matchingNote": "Same frontage visible, exact pose/camera unverified.",
     "exactPairCertified": false,
     "publication": "pending coordinator audit and visual review; external source URLs only"
-  }
+  },
+  "historicalPointId": "d3-1"
 }
