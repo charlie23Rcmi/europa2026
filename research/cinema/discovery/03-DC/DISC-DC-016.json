@@ -21,7 +21,8 @@
     "walkingMeters": null
   },
   "sourceUrls": [
-    "https://www.wbsl.com/studios/2023/12/21/aquaman-the-lost-kingdom-made-at-wbsl/"
+    "https://www.wbsl.com/studios/2023/12/21/aquaman-the-lost-kingdom-made-at-wbsl/",
+    "https://mapsofmovies.com/f/aquaman-and-the-lost-kingdom/"
   ],
   "access": {
     "public": "visit conditions not verified; no restricted access"
@@ -30,11 +31,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene."
-  ]
+    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+    "No new exact timestamp or image playback certified. Walking and panorama unverified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Warner Bros studio confirms location lighting work in Piccadilly; final scene not established."
+  }
 }
