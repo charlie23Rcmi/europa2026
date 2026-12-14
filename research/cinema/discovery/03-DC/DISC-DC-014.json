@@ -18,14 +18,18 @@
   },
   "location": {
     "address": "British Museum, Great Russell Street, London WC1B 3DG, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.518997,
+      -0.124179
+    ],
+    "precision": "published landmark/street reference, not camera",
     "source": "https://moviemaps.org/locations/8e1",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=British%20Museum%2C%20Great%20Russell%20Street%2C%20London%20WC1B%203DG%2C%20UK",
+    "mapsUrl": "https://www.google.com/maps?q=51.518997,-0.124179",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.518997,-0.124179",
       "verified": false
-    }
+    },
+    "coordinateSource": "https://tfl.gov.uk/maps?Input=British+Museum&InputGeolocation=51.518997%2C-0.124179"
   },
   "primaryFilmStill": {
     "url": null,
@@ -45,8 +49,10 @@
     ],
     "originSource": "research/inventory.json#opt-3-0",
     "originStatus": "alternativo",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 195,
+    "walkingMeters": null,
+    "method": "Haversine, approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.519,-0.127&destination=51.518997,-0.124179&travelmode=walking"
   },
   "access": {
     "public": null,
@@ -70,7 +76,9 @@
     "https://moviemaps.org/locations/8e1",
     "https://moviemaps.org/movies/22b",
     "https://www.britishmuseum.org/commercial/filming",
-    "https://clip.cafe/wonder-woman-2017/i-dont-fight/"
+    "https://clip.cafe/wonder-woman-2017/i-dont-fight/",
+    "https://tfl.gov.uk/maps?Input=British+Museum&InputGeolocation=51.518997%2C-0.124179",
+    "https://www.movie-locations.com/movies/w/Wonder-Woman.php"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
@@ -86,11 +94,12 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified."
+    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified.",
+    "Geographic reference is not camera GPS; walking and panorama not verified. Opening narration only; exact interior frame time unresolved."
   ]
 }
