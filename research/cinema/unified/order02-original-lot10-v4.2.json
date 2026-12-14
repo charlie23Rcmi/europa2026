@@ -1,0 +1,981 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-V4-PIC-01",
+      "origin": "Cine original",
+      "production": "The Dark Knight",
+      "year": 2008,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-10",
+      "sceneDescription": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+      "characters": [
+        "Bruce Wayne",
+        "Rachel Dawes",
+        "Harvey Dent"
+      ],
+      "location": {
+        "address": "Criterion Restaurant, 224 Piccadilly, London",
+        "coordinates": [
+          51.51,
+          -0.13417
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+        "mapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
+        "streetView": {
+          "url": null,
+          "verified": false,
+          "reason": "interior dining scene"
+        },
+        "currentVenueHistorical": "Masala Zone Piccadilly Circus"
+      },
+      "geometry": {
+        "itineraryPointId": "d3-10",
+        "filmingLocationAddress": "Criterion Restaurant, 224 Piccadilly, London",
+        "filmingLocationCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "cameraPositionCoordinates": null,
+        "cameraBearing": null,
+        "cameraDirectionDescription": null,
+        "framing": null,
+        "subjectPose": null,
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Criterion%20Restaurant%2C%20224%20Piccadilly%2C%20London",
+        "mapsSubjectUrl": null,
+        "mapsCameraUrl": null,
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "current access not checked; public pavement only where applicable",
+        "accuracyStatus": "pending"
+      },
+      "distance": {
+        "origin": "Piccadilly Circus",
+        "originCoordinates": [
+          51.51,
+          -0.134
+        ],
+        "originSource": "research/inventory.json#d3-10",
+        "straightLineMeters": 12,
+        "walkingMeters": null,
+        "method": "Haversine between contextual inventory pin and building reference; not actual table or walking distance"
+      },
+      "filmTimestamp": {
+        "value": "00:19:56",
+        "source": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+        "precision": "historical reported start of dialogue fragment, not exact approach frame"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 1196,
+          "originalValue": "00:19:56",
+          "meaning": "Reported start of restaurant dialogue fragment V03",
+          "edition": null,
+          "sourceUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+        "source": "https://moviemaps.org/images/3mx",
+        "verification": "observed_current_review",
+        "role": "primary_candidate"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg",
+          "source": "https://movie-locations.com/movies/d/Dark-Knight.php",
+          "match": "exterior_not_equivalent",
+          "cameraCoordinates": null
+        }
+      ],
+      "contextFilmStills": [
+        {
+          "id": "A02",
+          "url": "https://storage.googleapis.com/moviemaps/img/3my.6wvlee.940.jpg",
+          "source": "https://moviemaps.org/images/3my",
+          "role": "context_only"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "partial",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            },
+            {
+              "frameId": "A02",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+              "finding": "Quartz Pictures description identifies Bruce meeting Rachel and Harvey in restaurant; playback failed; rights unknown."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+            "scope": "V01 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Search metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+          ]
+        },
+        {
+          "videoId": "V02",
+          "role": "complementary",
+          "videoUrl": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": 7,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "partial",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            },
+            {
+              "frameId": "A02",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+              "finding": "Dinner dialogue corroborated; later than approach frame; direct opening failed."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+            "scope": "V02 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Search metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+          ]
+        },
+        {
+          "videoId": "V03",
+          "role": "complementary",
+          "videoUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": 9,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": 1,
+          "temporalAccuracy": "reported",
+          "matchStatus": "partial",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            },
+            {
+              "frameId": "A02",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+              "finding": "Page opened; English transcript begins 1.000 seconds with Bruce proposing joining tables, and provider reports film timestamp 00:19:56 and duration 9 seconds. No playback or frame match verified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+            "scope": "V03 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Search metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "Dialogue offset is not exact A01/A02 frame offset; provider authorization unknown; no portal navigation authorization."
+          ]
+        },
+        {
+          "videoId": "V04",
+          "role": "complementary",
+          "videoUrl": "https://www.youtube.com/watch?v=LqALEp2Q46M",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            },
+            {
+              "frameId": "A02",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=LqALEp2Q46M",
+              "finding": "Description explicitly identifies Bruce encountering Rachel and Harvey in restaurant; playback and uploader rights unverified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+            "scope": "V04 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Indexed metadata only"
+            ]
+          },
+          "limitations": [
+            "No playback, frame match or rights verification; no portal integration."
+          ]
+        }
+      ],
+      "access": {
+        "sceneId": "CIN-D03-V4-PIC-01",
+        "currentVenue": "Masala Zone Piccadilly Circus",
+        "address": "224 Piccadilly Circus, London W1J 9HP",
+        "sources": [
+          "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+          "https://www.masalazone.com/locations/piccadilly-circus/",
+          "https://www.masalazone.com/locations/piccadilly-circus/menu/lunch/"
+        ],
+        "hours": "Tuesday published 12:00–22:00; special visit-day changes unconfirmed",
+        "costExamples": "Lunch biryani £20.50–23.00; small plates from £7.50; menu subject to change",
+        "access": "customer access; photography permission and table equivalence unconfirmed",
+        "finding": "Owner confirms Masala Zone tenant since 2023 and preservation of historic interior. No exact B added."
+      },
+      "sourceUrls": [
+        "https://movie-locations.com/movies/d/Dark-Knight.php",
+        "https://moviemaps.org/images/3mx",
+        "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+        "https://moviemaps.org/images/3my",
+        "https://www.sceen-it.com/sceen/1923/The-Dark-Knight/Criterion",
+        "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+        "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+        "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/",
+        "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+        "https://clip.cafe/the-dark-knight-2008/harvey-may-not-know-you-well-enough-to-understand-youre-making-fun-of-him/",
+        "https://www.youtube.com/watch?v=LqALEp2Q46M",
+        "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+        "https://www.masalazone.com/locations/piccadilly-circus/",
+        "https://www.masalazone.com/locations/piccadilly-circus/menu/lunch/"
+      ],
+      "userApproval": {
+        "status": "pending",
+        "scope": "autonomous preselection only"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Masala Zone; solo como cliente y con permiso; mesa exacta desconocida."
+      },
+      "componentReview": {
+        "gps": "historical building reference, not table",
+        "maps": "coordinate link retained",
+        "streetView": "indoor exception; exterior is not equivalent",
+        "distance": "calculated straight-line contextual distance",
+        "time": "historical reported dialogue anchor",
+        "A": "two historically inspected candidates retained",
+        "B": "historical exterior image not equivalent to interior; exact B unresolved",
+        "video": "four historically approved links retained; no independent playback",
+        "access": "historical venue operator and conditional customer access; permission and visit-day hours unconfirmed",
+        "replication": "with staff permission, compare historic dining room and sit at a permitted table; exact table and angle unknown",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Additional restaurant dialogue indexed, not added as redundant later fragment.",
+        "Protected historical record: no new external research; all authorized original files identify The Dark Knight, not Kingsman. Historical video approvals apply to these four links; coordinator must reconcile conversation attribution discrepancy. No exact interior B or table; no current date verification."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-PIC-01.json",
+          "sha": "cf3247acda9232a3f787bd311054b0a2da286eeb"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D03-V4-PIC-01.json",
+          "sha": "b3036d40a96997ebc7758d02a8bbb8f9a3c0a2ed"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-V4-PIC-01",
+        "day": 3,
+        "production": "The Dark Knight",
+        "title": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+        "proposedDisposition": "C",
+        "reason": "Masala Zone; interior y permiso condicionados",
+        "historicalApproval": "pending",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+          "B": [
+            "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.51,
+            -0.13417
+          ],
+          "precision": "building_reference",
+          "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Criterion Restaurant, 224 Piccadilly; interior sujeto a operador y permiso, no garantía de acceso.",
+          "source": "https://historicengland.org.uk/listing/the-list/list-entry/1265753",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-targeted-venue-landmark-addendum-v4.2.json",
+            "sha": "3c4375977dfc47160f956dd85a5115b9e945f4ea",
+            "record": {
+              "sceneId": "CIN-D03-V4-PIC-01",
+              "currentVenue": "Masala Zone Piccadilly Circus",
+              "address": "224 Piccadilly Circus, London W1J 9HP",
+              "sources": [
+                "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+                "https://www.masalazone.com/locations/piccadilly-circus/",
+                "https://www.masalazone.com/locations/piccadilly-circus/menu/lunch/"
+              ],
+              "hours": "Tuesday published 12:00–22:00; special visit-day changes unconfirmed",
+              "costExamples": "Lunch biryani £20.50–23.00; small plates from £7.50; menu subject to change",
+              "access": "customer access; photography permission and table equivalence unconfirmed",
+              "finding": "Owner confirms Masala Zone tenant since 2023 and preservation of historic interior. No exact B added."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-V4-PIC-01",
+              "day": 3,
+              "production": "The Dark Knight",
+              "priorPin": {
+                "coordinates": [
+                  51.51,
+                  -0.13417
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-V4-PIC-01",
+              "day": 3,
+              "production": "The Dark Knight",
+              "geographyReference": {
+                "coordinates": [
+                  51.51,
+                  -0.13417
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Criterion Restaurant, 224 Piccadilly; interior sujeto a operador y permiso, no garantía de acceso.",
+                "source": "https://historicengland.org.uk/listing/the-list/list-entry/1265753"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-V4-PIC-01",
+        "day": 3,
+        "production": "The Dark Knight",
+        "title": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Masala Zone; solo como cliente y con permiso; mesa exacta desconocida."
+        },
+        "unresolved": "Masala Zone; interior y permiso condicionados",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "pending",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-V4-PIC-01",
+        "day": 3,
+        "pointId": "d3-10",
+        "production": "The Dark Knight",
+        "year": 2008,
+        "seasonEpisode": null,
+        "sceneDescription": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+        "location": "Criterion Restaurant, 224 Piccadilly, London",
+        "sourceUrls": [
+          "https://movie-locations.com/movies/d/Dark-Knight.php",
+          "https://moviemaps.org/images/3mx",
+          "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+          "https://moviemaps.org/images/3my"
+        ],
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+          "source": "https://moviemaps.org/images/3mx",
+          "verification": "observed_current_review",
+          "role": "primary_candidate"
+        },
+        "contextFilmStills": [
+          {
+            "id": "A02",
+            "url": "https://storage.googleapis.com/moviemaps/img/3my.6wvlee.940.jpg",
+            "source": "https://moviemaps.org/images/3my",
+            "role": "context_only"
+          }
+        ],
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg",
+            "source": "https://movie-locations.com/movies/d/Dark-Knight.php",
+            "match": "exterior_not_equivalent",
+            "cameraCoordinates": null
+          }
+        ],
+        "geometry": {
+          "itineraryPointId": "d3-10",
+          "filmingLocationAddress": "Criterion Restaurant, 224 Piccadilly, London",
+          "filmingLocationCoordinates": null,
+          "subjectPositionCoordinates": null,
+          "cameraPositionCoordinates": null,
+          "cameraBearing": null,
+          "cameraDirectionDescription": null,
+          "framing": null,
+          "subjectPose": null,
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Criterion%20Restaurant%2C%20224%20Piccadilly%2C%20London",
+          "mapsSubjectUrl": null,
+          "mapsCameraUrl": null,
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "current access not checked; public pavement only where applicable",
+          "accuracyStatus": "pending"
+        },
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "accessStatus": "current access not checked; public pavement only where applicable",
+        "userApproval": {
+          "status": "pending",
+          "scope": "autonomous preselection only"
+        },
+        "technicalCertification": "pending",
+        "status": "video_search_ready_partial",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+          "characters": [
+            "Bruce Wayne",
+            "Rachel Dawes",
+            "Harvey Dent"
+          ],
+          "narrativeContext": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+          "keywords": [
+            "The Dark Knight Criterion Restaurant, 224 Piccadilly, London Bruce Wayne meets Rachel Dawes and Harvey Dent dining"
+          ],
+          "reportedTime": null,
+          "accuracy": "pending",
+          "limitations": "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed."
+        },
+        "limitations": [
+          "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "historicalReference": {
+          "batch": "CIN-D03-V4-PIC-01",
+          "originalFilmStillUrl": null,
+          "originalRealPhotoUrl": "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg",
+          "originalStatus": "preselected_not_user_approved"
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D03-V4-PIC-01",
+        "day": 3,
+        "pointId": "d3-10",
+        "production": "The Dark Knight",
+        "year": 2008,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-PIC-01.json",
+          "blobSha": "cf3247acda9232a3f787bd311054b0a2da286eeb",
+          "commitSha": null
+        },
+        "sceneDescription": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg"
+          },
+          {
+            "frameId": "A02",
+            "role": "context",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/3my.6wvlee.940.jpg"
+          }
+        ],
+        "primaryVideoId": "V01",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "partial",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              },
+              {
+                "frameId": "A02",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+                "finding": "Quartz Pictures description identifies Bruce meeting Rachel and Harvey in restaurant; playback failed; rights unknown."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+              "scope": "V01 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Search metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+            ]
+          },
+          {
+            "videoId": "V02",
+            "role": "complementary",
+            "videoUrl": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": 7,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "partial",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              },
+              {
+                "frameId": "A02",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+                "finding": "Dinner dialogue corroborated; later than approach frame; direct opening failed."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+              "scope": "V02 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Search metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+            ]
+          },
+          {
+            "videoId": "V03",
+            "role": "complementary",
+            "videoUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": 9,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": 1,
+            "temporalAccuracy": "reported",
+            "matchStatus": "partial",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              },
+              {
+                "frameId": "A02",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+                "finding": "Page opened; English transcript begins 1.000 seconds with Bruce proposing joining tables, and provider reports film timestamp 00:19:56 and duration 9 seconds. No playback or frame match verified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+              "scope": "V03 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Search metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "Dialogue offset is not exact A01/A02 frame offset; provider authorization unknown; no portal navigation authorization."
+            ]
+          },
+          {
+            "videoId": "V04",
+            "role": "complementary",
+            "videoUrl": "https://www.youtube.com/watch?v=LqALEp2Q46M",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              },
+              {
+                "frameId": "A02",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=LqALEp2Q46M",
+                "finding": "Description explicitly identifies Bruce encountering Rachel and Harvey in restaurant; playback and uploader rights unverified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+              "scope": "V04 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Indexed metadata only"
+              ]
+            },
+            "limitations": [
+              "No playback, frame match or rights verification; no portal integration."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 1196,
+            "originalValue": "00:19:56",
+            "meaning": "Reported start of restaurant dialogue fragment V03",
+            "edition": null,
+            "sourceUrl": "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://movie-locations.com/movies/d/Dark-Knight.php",
+          "https://moviemaps.org/images/3mx",
+          "https://www.criterioncapital.co.uk/portfolio/criterion-restaurant/",
+          "https://moviemaps.org/images/3my",
+          "https://www.sceen-it.com/sceen/1923/The-Dark-Knight/Criterion",
+          "https://www.youtube.com/watch?v=3iYw7uiPtAM",
+          "https://clip.cafe/the-dark-knight-2008/you-either-die-a-hero-or-you-live-long-enough-to-see-yourself-become-the-villain/",
+          "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/",
+          "https://clip.cafe/the-dark-knight-2008/so-lets-put-a-couple-tables-together/",
+          "https://clip.cafe/the-dark-knight-2008/harvey-may-not-know-you-well-enough-to-understand-youre-making-fun-of-him/",
+          "https://www.youtube.com/watch?v=LqALEp2Q46M"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-09",
+          "evidence": "Director validation order 04 explicitly approved V01, V02, V03, V04; observations: Excelente trabajo.",
+          "scope": "Audiovisual links only; no exact frame, temporal, provider rights or external navigation authorization implied."
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "Search metadata and textual corroboration only; no playback or frame comparison."
+          ]
+        },
+        "limitations": [
+          "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+          "No independent playback or exact frame verification; all clip offsets pending.",
+          "No streaming fallback and no inherited navigation permission.",
+          "Additional restaurant dialogue indexed, not added as redundant later fragment."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V01",
+          "displayOrder": [
+            "V01",
+            "V02",
+            "V03",
+            "V04"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Research review only; no public portal integration or external navigation authorization.",
+            "Director approval of links does not grant external navigation or portal publication permission. Existing Oxford permission not inherited."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/3mx.ad0a3p.940.jpg",
+          "characters": [
+            "Bruce Wayne",
+            "Rachel Dawes",
+            "Harvey Dent"
+          ],
+          "narrativeContext": "Bruce Wayne meets Rachel Dawes and Harvey Dent dining",
+          "keywords": [
+            "The Dark Knight Criterion Restaurant, 224 Piccadilly, London Bruce Wayne meets Rachel Dawes and Harvey Dent dining"
+          ],
+          "reportedTime": null,
+          "accuracy": "pending",
+          "limitations": "Both A images observed; B exterior not equivalent. Current tenant Masala Zone since 2023 per owner; interior access conditional. No interior permission confirmed."
+        },
+        "extensions": {
+          "order": "04",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [
+            "V01",
+            "V02",
+            "V03",
+            "V04"
+          ],
+          "relatedContextScenes": [],
+          "sharedCandidateWith": [],
+          "researchExcluded": [
+            {
+              "url": "https://clip.cafe/the-dark-knight-2008/im-sorry-that-im-lateim-glad-to-see-that-you-all-got-started-without-menow-where-is-harvey/",
+              "reason": "Different party scene",
+              "decisionBy": "researcher"
+            }
+          ],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted scene and location search",
+              "candidatesAdded": 2,
+              "exact": 0
+            },
+            {
+              "round": 2,
+              "focus": "Dialogue, alternative sources and reported timestamps",
+              "timeReferences": 0,
+              "exact": 0
+            },
+            {
+              "round": 3,
+              "focus": "Independent recheck of existing order; restaurant dialogue source",
+              "candidatesAdded": 1,
+              "exact": 0,
+              "timeReferences": 1
+            },
+            {
+              "round": 4,
+              "focus": "Targeted improvement",
+              "candidatesAdded": 1,
+              "exact": 0,
+              "result": "Additional restaurant dialogue indexed, not added as redundant later fragment."
+            }
+          ],
+          "directorValidation": {
+            "date": "2026-12-09",
+            "approvedVideoIds": [
+              "V01",
+              "V02",
+              "V03",
+              "V04"
+            ],
+            "rejectedVideoIds": [],
+            "observations": "Excelente trabajo"
+          }
+        }
+      }
+    }
+  ]
+}
