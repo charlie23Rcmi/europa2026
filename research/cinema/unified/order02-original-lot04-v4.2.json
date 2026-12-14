@@ -1647,7 +1647,7 @@
       "pointId": "hi-west",
       "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
       "characters": [
-        "Mickey Pearson"
+        "Mickey Pearson (Matthew McConaughey)"
       ],
       "location": {
         "address": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
@@ -1681,12 +1681,23 @@
         "access": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
       },
       "distance": {
-        "origin": "hi-west",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Holiday Inn London West (alternative hotel, contextual itinerary pin)",
+        "originCoordinates": [
+          51.523,
+          -0.26
+        ],
+        "originSource": "research/inventory.json#hi-west",
+        "straightLineMeters": 2266,
+        "walkingMeters": null,
+        "method": "Haversine; itinerary contextual pin, not measured walking route",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+London+West&destination=The+Princess+Victoria+217+Uxbridge+Road+London&travelmode=walking"
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:01:11.560",
+        "source": "https://www.azsubtitles.com/the-gentlemen/english-1278085",
+        "precision": "reported order dialogue anchor; entrance precedes it, exact second not verified",
+        "edition": null
+      },
       "filmTimeReferences": [
         {
           "referenceId": "FT01",
@@ -1805,7 +1816,8 @@
         "https://www.filmcomment.com/film-of-the-week-the-gentlemen/",
         "https://themoviespoiler.com/movies/the-gentlemen/",
         "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
-        "https://www.azsubtitles.com/the-gentlemen/english-1278085"
+        "https://www.azsubtitles.com/the-gentlemen/english-1278085",
+        "https://www.hilondonwest.co.uk/contact-location.php"
       ],
       "userApproval": {
         "status": "approved",
@@ -1813,7 +1825,7 @@
         "comments": "Director aprueba exclusivamente The Gentlemen y las tres imágenes aportadas; no sustituir."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_complete_with_exception_pending_coordinator",
       "practicalDecision": {
         "status": "optional_on_site",
         "instruction": "Pub identificado; consultar permiso; conservar adjuntos originales sin sustitución."
@@ -1829,7 +1841,8 @@
         "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
         "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing.",
         "No portal publication or navigation permission.",
-        "Pub identificado; A originales sin URL; permiso interior"
+        "Pub identificado; A originales sin URL; permiso interior",
+        "2026-12-14: venue official website and plot summary reopened, corroborate pub and opening sequence. Historical dialogue anchor retained, exact entrance second and original A URLs unresolved. Distance calculated from contextual alternative hotel pin, not walking route. No photo substitution."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -2363,6 +2376,19 @@
             }
           ]
         }
+      },
+      "componentReview": {
+        "gps": "historical venue reference, corroborated venue address; camera not certified",
+        "maps": "coordinate link",
+        "streetView": "historical exterior panorama link, not verified",
+        "distance": "straight line from contextual alternative hotel pin; walking route link provided, not measured",
+        "time": "historical dialogue anchor; entrance precedes, no exact frame timestamp",
+        "A": "two approved original attachments retained by fingerprints; no public URL; no substitution",
+        "B": "historically verified approved direct image, not reopened",
+        "video": "historical complementary dialogue candidate, no playback or entrance match certification",
+        "access": "venue confirms filming; ask staff before interior photography; date-specific access unverified",
+        "replication": "match approved glass-door and curved-bar composition, horizontal; staff permission",
+        "duplicates": "pending global reconciliation"
       }
     }
   ]
