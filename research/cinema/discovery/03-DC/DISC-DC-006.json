@@ -18,14 +18,18 @@
   },
   "location": {
     "address": "Musée du Louvre, Paris, France",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      48.861,
+      2.335861
+    ],
+    "precision": "pyramid landmark, not Diana camera",
     "source": "https://moviemaps.org/movies/22b",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20du%20Louvre%2C%20Paris%2C%20France",
+    "mapsUrl": "https://www.google.com/maps?q=48.861,2.335861",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.861,2.335861",
       "verified": false
-    }
+    },
+    "coordinateSource": "https://en.wikipedia.org/wiki/Louvre_Pyramid"
   },
   "primaryFilmStill": {
     "url": null,
@@ -66,7 +70,8 @@
   "sourceUrls": [
     "https://moviemaps.org/movies/22b",
     "https://findthatlocation.com/film-title/wonder-woman",
-    "https://clip.cafe/wonder-woman-2017/i-dont-fight/"
+    "https://clip.cafe/wonder-woman-2017/i-dont-fight/",
+    "https://en.wikipedia.org/wiki/Louvre_Pyramid"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
@@ -82,11 +87,17 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified."
-  ]
+    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified.",
+    "Geographic reference updated from published coordinates; historical temporal evidence retained without new playback or timestamp verification. Media not recertified. Walking and panorama unverified."
+  ],
+  "geographicCorrection": {
+    "date": "2026-12-13",
+    "source": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+    "precision": "pyramid landmark, not Diana camera"
+  }
 }
