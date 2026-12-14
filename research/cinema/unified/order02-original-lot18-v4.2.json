@@ -1,0 +1,402 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-02-S01",
+      "origin": "Cine original",
+      "production": "Eternals",
+      "year": 2021,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-3",
+      "sceneDescription": "Sersi y la estatua de Darwin",
+      "characters": [
+        "Sersi"
+      ],
+      "location": {
+        "address": "Hintze Hall, Charles Darwin statue, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "streetView": {
+          "url": null,
+          "verified": false,
+          "reason": "interior scene"
+        },
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "landmark": "Darwin statue, staircase toward middle balcony of Hintze Hall, floor 1, per historical museum guide"
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "distance": {
+        "origin": "Natural History Museum",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json#d3-3",
+        "straightLineMeters": 30,
+        "walkingMeters": null,
+        "method": "Haversine between contextual museum pins; not indoor route"
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "description": "Search immediately before classroom introduction at 00:08:30.911, reported by IMAX WEB-DL subtitle index. Statue greeting precedes late arrival to class per CineTrotter; exact frame time not verified.",
+        "anchor": "00:08:30.911",
+        "sources": [
+          "https://subtitlecat.com/subs/629/Eternals.%5B2021%5D.en.html",
+          "https://big5.lwltv.com/subtitles/1701017054317932544",
+          "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+        ]
+      },
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-02-S01-A",
+        "directUrl": null,
+        "status": "missing_still",
+        "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "url": null,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-02-S01-B",
+          "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+          "url": "https://londondrum.com/i/att/hintze-hall.webp",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "date": "2026-12-22",
+        "hours": "10:00–17:50; last entry 17:30",
+        "cost": "free general admission",
+        "interior": "Hintze Hall, Cromwell Road entrance; exact scene position pending",
+        "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      },
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://moviemaps.org/movies/437",
+        "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "https://subtitlecat.com/subs/629/Eternals.%5B2021%5D.en.html",
+        "https://big5.lwltv.com/subtitles/1701017054317932544"
+      ],
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Estatua Darwin, Hintze Hall; homenaje reconocible; A exacta ausente, no réplica certificada."
+      },
+      "componentReview": {
+        "gps": "historical building reference and specific interior statue",
+        "maps": "coordinate link and interior guide",
+        "streetView": "indoor exception",
+        "distance": "contextual pin separation",
+        "time": "new numerical dialogue anchor after target scene; exact timestamp unresolved",
+        "A": "exact still absent",
+        "B": "historical unapproved candidate retained",
+        "video": "no matching theatrical clip found; deleted museum scene excluded",
+        "access": "historical admission and photography policy; visit-day access not rechecked",
+        "replication": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+        "duplicates": "global reconciliation pending"
+      },
+      "limitations": [
+        "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified.",
+        "2026-12-14: CineTrotter and subtitle sources reviewed; classroom introduction at 00:08:30.911 is a search anchor, not statue frame. Deleted scene Small Talk is not target and excluded. Exact A, video, camera and timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-02-S01.json",
+          "sha": "a88b4a0b313854be542895665d3966fdf84edb0d"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P04-02-S01",
+        "day": 3,
+        "production": "Eternals",
+        "title": "Sersi y la estatua de Darwin",
+        "proposedDisposition": "C",
+        "reason": "Estatua Darwin identificada; A ausente",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": null,
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-02-S01.json",
+          "sha": "a88b4a0b313854be542895665d3966fdf84edb0d"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.49611,
+            -0.17639
+          ],
+          "precision": "building_reference",
+          "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Hintze Hall, estatua de Darwin; entrada gratuita; ubicación interior por señalización.",
+          "source": "https://www.nhm.ac.uk/visit.html",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P04-02-S01",
+              "day": 3,
+              "production": "Eternals",
+              "priorPin": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneId": "CIN-D03-P04-02-S01",
+              "finding": "Official museum visual guide explicitly identifies Charles Darwin statue on staircase leading toward middle balcony of Hintze Hall on floor 1.",
+              "sources": [
+                "https://www.nhm.ac.uk/visit/galleries-and-museum-map/nature-and-us/visual-guide-for-nature-and-us-gallery.html",
+                "https://www.nhm.ac.uk/visit/visual-guide.html"
+              ],
+              "status": "interior_landmark_identified_not_frame_matched"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-visual-correction-pass-v4.2.json",
+            "sha": "0bcab6cf4cb50c12e3adc43e53f56ae4fdac8913",
+            "record": {
+              "sceneId": "CIN-D03-P04-02-S01",
+              "status": "scene_location_confirmed_still_missing",
+              "sources": [
+                "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+                "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+              ],
+              "finding": "Museum explicitly confirms walk through Hintze Hall past Darwin statue; no exact direct A recovered."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P04-02-S01",
+              "day": 3,
+              "production": "Eternals",
+              "geographyReference": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-22",
+                "hours": "10:00–17:50; last entry 17:30",
+                "cost": "free general admission",
+                "interior": "Hintze Hall, Cromwell Road entrance; exact scene position pending",
+                "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+                "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+                "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P04-02-S01",
+        "day": 3,
+        "production": "Eternals",
+        "title": "Sersi y la estatua de Darwin",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Estatua Darwin, Hintze Hall; homenaje reconocible; A exacta ausente, no réplica certificada."
+        },
+        "unresolved": "Estatua Darwin identificada; A ausente",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P04-02-S01",
+        "day": 3,
+        "pointId": "d3-3",
+        "production": "Eternals",
+        "year": 2021,
+        "sceneDescription": "Sersi y la estatua de Darwin",
+        "location": "Hintze Hall, Charles Darwin statue, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "primaryFilmStill": {
+          "id": "CIN-D03-P04-02-S01-A",
+          "directUrl": null,
+          "status": "missing_still",
+          "source": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "url": null,
+          "verification": "historical_preserved_not_reopened_this_round"
+        },
+        "realPhotos": [
+          {
+            "id": "CIN-D03-P04-02-S01-B",
+            "directUrl": "https://londondrum.com/i/att/hintze-hall.webp",
+            "url": "https://londondrum.com/i/att/hintze-hall.webp",
+            "status": "visually_inspected_candidate_not_approved",
+            "approvalStatus": "candidate_not_approved",
+            "verification": "historical_candidate_not_reopened_this_round"
+          }
+        ],
+        "contextFilmStills": [],
+        "sourceUrls": [
+          "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+          "https://moviemaps.org/movies/437",
+          "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+          "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+          "https://www.nhm.ac.uk/visit/visual-guide.html"
+        ],
+        "independentReview": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "suggested horizontal; exact match pending",
+          "pose": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D03-P04-02-S01-A",
+          "frameUrl": null,
+          "sourcePage": "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+          "narrativeContext": "Sersi y la estatua de Darwin",
+          "keywords": [
+            "Eternals Sersi y la estatua de Darwin Natural History Museum London"
+          ],
+          "reportedTime": null,
+          "limitations": "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+          "visualElements": "Sersi walks past Darwin statue",
+          "exactFrameCertification": "pending"
+        },
+        "userApproval": {
+          "status": "approved"
+        },
+        "technicalCertification": "pending",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Museum official film page explicitly corroborates Sersi passing Darwin statue in Hintze Hall; MovieMaps and CineTrotter support museum sequence. No direct cinematic A recovered.",
+          "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D03/d3-3.json",
+          "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+          "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "videoAssignment": "pending coordinator",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+          "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      }
+    }
+  ]
+}
