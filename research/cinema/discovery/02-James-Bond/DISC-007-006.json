@@ -24,7 +24,9 @@
     "url": "https://www.extstreet.com/stills/2203460084213950933.jpg",
     "source": "https://www.extstreet.com/Spectre.html",
     "status": "source image opened and visually inspected; match to source caption, not independent playback",
-    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
+    "id": "A01",
+    "verification": "Direct image URL returned pixels; visually inspected 2026-12-13"
   },
   "contextFilmStills": [],
   "realPhotos": [
@@ -34,7 +36,10 @@
       "credit": "Ewan-M, CC BY-SA 2.0",
       "match": "facade context",
       "verified": "image opened and visually inspected 2026-12-10",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B01",
+      "verification": "Direct image URL returned pixels; visually inspected 2026-12-13",
+      "frameId": "A01"
     },
     {
       "url": "https://www.007travelers.com/wp-content/uploads/2019/02/COPY2IMG_20171111_154236-576x1024.jpg.webp",
@@ -42,7 +47,9 @@
       "credit": "007 Travelers, rights reserved",
       "match": "male portrait outside window, contextual",
       "verified": "image opened and visually inspected 2026-12-10",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B02",
+      "verification": "Historical candidate; not retested"
     }
   ],
   "geometry": {
@@ -60,7 +67,8 @@
     "originSource": "research/inventory.json#opt-3-1",
     "straightLineMeters": 147,
     "method": "haversine; approximate inventory anchor and published location reference; not walking",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent+Garden+London&destination=35%20Maiden%20Lane%2C%20London%2C%20UK&travelmode=walking"
   },
   "access": {
     "public": "Exterior desde acera; mesa interior requiere acceso comercial. No confundir foto exterior con encuadre de mesa.",
@@ -71,14 +79,16 @@
   "filmTimestamp": {
     "value": "01:30:47",
     "source": "https://www.extstreet.com/Spectre.html",
-    "verification": "published source, not independent playback"
+    "verification": "Ext.Street source entry and associated image opened 2026-12-13; published timestamp, not independent playback",
+    "seconds": 5447,
+    "precision": "published window shot A01"
   },
   "videoSearchHints": {
     "sceneDescription": "M, Q y Moneypenny se reúnen en Rules; el fotograma publicado mira hacia el interior a través de la ventana con el nombre del restaurante.",
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "No functional exact scene video certified; authorized exception; historical leads retained",
     "url": null,
     "duration": null,
     "sceneOffset": null
@@ -96,10 +106,11 @@
     "technical": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
-    "Video clip pending."
+    "Video clip pending.",
+    "Direct recheck confirmed primary A and first B; other historical assets not certified this turn. Walking distance and panorama remain unverified."
   ],
   "duplicateControl": {
     "status": "partial",
@@ -107,7 +118,8 @@
       "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
       "research/cinema/video/index.json"
     ],
-    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending",
+    "note": "Internal image URL duplicates removed where present; distinct productions at shared location; exhaustive historical scene comparison pending"
   },
   "photoOpportunity": {
     "instructions": "Pose individual frente al ventanal desde acera, sin bloquear entrada; no equivale a mesa interior.",
