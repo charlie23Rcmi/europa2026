@@ -9,21 +9,40 @@
   "sceneDescription": "Rhodey attends international security meeting",
   "location": {
     "address": "Senate House, London, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.521,
+      -0.1287
+    ],
+    "precision": "published building/street reference, not camera",
     "source": "https://thedirect.com/article/secret-invasion-episode-2-flash-movie-location",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senate%20House%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.521,-0.1287",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Senate_House,_London",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.521,-0.1287",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 252,
+    "walkingMeters": null,
+    "origin": "British Museum",
+    "originCoordinates": [
+      51.519,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#opt-3-0",
+    "method": "Haversine; approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.519,-0.127&destination=51.521,-0.1287&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://thedirect.com/article/secret-invasion-episode-2-flash-movie-location"
+    "https://thedirect.com/article/secret-invasion-episode-2-flash-movie-location",
+    "https://www.atlasofwonders.com/2023/06/where-was-secret-invasion-filmed.html",
+    "https://www.subtitlecat.com/subs/535/Secret.Invasion.S01E02.1080p.HEVC.x265-MeGusta.en.html",
+    "https://en.wikipedia.org/wiki/Senate_House,_London"
   ],
   "access": {
     "public": "visit access not verified"
@@ -32,11 +51,21 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
-  ]
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+    "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+  ],
+  "episode": {
+    "season": 1,
+    "episode": 2,
+    "title": "Promises"
+  },
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Episode 2 Promises: summit corroborated by location article and untimed transcript."
+  }
 }
