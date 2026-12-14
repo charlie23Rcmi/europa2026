@@ -1144,10 +1144,15 @@
         "access": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
       },
       "distance": {
-        "origin": "lhr",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Heathrow itinerary contextual pin lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
+        "straightLineMeters": 2345,
+        "walkingMeters": null,
+        "method": "Haversine; contextual venue, not camera or walking distance"
       },
       "filmTimestamp": null,
       "filmTimeReferences": [],
@@ -1240,7 +1245,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_closed_director_withdrawal_pending_coordinator",
       "practicalDecision": {
         "status": "optional_on_site",
         "instruction": "Solo si ya está en T5; no buscar en T2 por ficción."
@@ -1254,7 +1259,8 @@
         "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
         "T5 represents T2; candidate contextual only; no exact escalator match.",
         "No portal publication or navigation permission.",
-        "T5 representa T2; escalera y B pendientes"
+        "T5 representa T2; escalera y B pendientes",
+        "Order 02: explicit audiovisual dossier withdrawal of 2026-12-09 retained; no new external research, no active audiovisual presentation, no deletion. Coordinator to reconcile scope; temporal and visual gaps remain."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -1701,6 +1707,25 @@
             "V01"
           ]
         }
+      },
+      "directorDisposition": {
+        "date": "2026-12-09",
+        "status": "withdrawn_from_further_research",
+        "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+        "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+      },
+      "componentReview": {
+        "gps": "historical contextual reference; exact camera unknown",
+        "maps": "historical coordinate link",
+        "streetView": "not recovered; stop rule per director withdrawal",
+        "distance": "contextual straight-line distance calculated",
+        "time": "missing; stop rule per director withdrawal, no invented minute",
+        "A": "historical direct image retained; not newly reopened",
+        "B": "historical evidence retained; no further recovery per withdrawal",
+        "video": "historical candidates retained only; not active audiovisual presentation",
+        "access": "Solo si ya está en T5; no buscar en T2 por ficción.",
+        "replication": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+        "duplicates": "pending global reconciliation"
       }
     }
   ]
