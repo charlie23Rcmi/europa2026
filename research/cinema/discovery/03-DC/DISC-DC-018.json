@@ -79,12 +79,14 @@
     "https://moviemaps.org/movies/22b",
     "https://findthatlocation.com/film-title/wonder-woman",
     "https://clip.cafe/wonder-woman-2017/you-come-with-me-first-to-deliver-this-and-then-well-get-you-a-ticket-uh/",
-    "https://globalfilmlocations.net/tag/old-square/"
+    "https://globalfilmlocations.net/tag/old-square/",
+    "https://filmlondon.org.uk/resource/lincolns-inn",
+    "https://www.lincolnsinn.org.uk/the-estate/filming-photography/",
+    "https://findthatlocation.com/film-title/wonder-woman/location/1127"
   ],
   "sourceVerification": {
-    "date": "2026-12-11",
-    "status": "source text inspected",
-    "match": "Specific scene supported; MovieMaps reports 82 m to Stone Buildings"
+    "date": "2026-12-13",
+    "finding": "Location and production corroborated; historical dialogue time not independently rechecked."
   },
   "photoOpportunity": {
     "instructions": "Potential male portrait inspired by Steve Trevor; exact pose pending image retrieval.",
@@ -95,11 +97,12 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified."
+    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified.",
+    "No new exact timestamp or image playback certified. Walking and panorama unverified."
   ]
 }
