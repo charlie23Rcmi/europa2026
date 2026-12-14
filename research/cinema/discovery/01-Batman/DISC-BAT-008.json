@@ -8,47 +8,70 @@
   "sceneDescription": "Bruce llega al restaurante; interior filmado en Canary Wharf.",
   "location": {
     "address": "CityPoint, Ropemaker Street",
-    "coordinates": null,
+    "coordinates": [
+      51.5197,
+      -0.0897
+    ],
     "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CityPoint%2C%20Ropemaker%20Street%2C%20London",
+    "mapsUrl": "https://www.google.com/maps?q=51.5197,-0.0897",
     "streetView": {
-      "url": null,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5197,-0.0897",
       "verified": false
-    }
+    },
+    "precision": "published building reference, not camera",
+    "coordinateSource": "https://www.framepin.co/en/location/citypoint"
   },
   "primaryFilmStill": {
-    "url": null,
-    "status": "not retrieved"
+    "id": "A01",
+    "url": "https://storage.googleapis.com/moviemaps/img/2mq.6k2c41.940.jpg",
+    "source": "https://moviemaps.org/images/2mq",
+    "verification": "source image link returned pixels and visually inspected 2026-12-13",
+    "status": "candidate",
+    "credit": "Warner Bros. Pictures"
   },
   "realPhotos": [
     {
       "url": "https://www.movie-locations.com/movies/0/28-Weeks-Later-CityPoint.jpg",
       "source": "https://www.movie-locations.com/movies/b/Batman-Begins.php",
-      "match": "CityPoint entrance; contextual B",
-      "verified": "direct image visually inspected 2026-12-13"
+      "match": "same entrance, different framing; no exact camera match",
+      "verified": "direct image visually inspected 2026-12-13",
+      "id": "B01",
+      "frameId": "A01",
+      "verification": "direct URL and source image link both returned pixels 2026-12-13"
     }
   ],
   "contextFilmStills": [],
   "galleryLeads": [],
   "distance": {
     "origin": "St Paul's Cathedral",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "straightLineMeters": 855,
+    "walkingMeters": null,
+    "method": "Haversine from approximate itinerary pin to published building pin; route source unavailable",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=St+Pauls+Cathedral+London&destination=CityPoint+Ropemaker+Street+London&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "01:09:54",
     "source": "https://thesource4ym.com/batman-begins/",
-    "verification": "published chapter 21 discussion clip start; exact CityPoint facade frame not verified"
+    "verification": "source read 2026-12-13; chapter 21 interval 01:09:54–01:11:22 is subsequent Rachel conversation after restaurant visit, not exact arrival frame",
+    "precision": "related sequence only; exact arrival time unresolved"
   },
   "videoEvidence": {
     "url": "https://www.youtube.com/watch?v=k1qRUItgGf4",
-    "status": "indexed hotel sequence; playback and exterior shot unverified"
+    "status": "historical lead, not reverified; not accepted as functional exact scene clip; authorized video exception"
   },
   "sourceUrls": [
     "https://www.movie-locations.com/movies/b/Batman-Begins.php",
     "https://thesource4ym.com/batman-begins/",
     "https://www.youtube.com/watch?v=k1qRUItgGf4",
-    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/"
+    "https://wheredidtheyfilmthat.co.uk/films/batman-begins-2005/",
+    "https://moviemaps.org/images/2mq",
+    "https://www.framepin.co/en/location/citypoint",
+    "https://moviemaps.org/locations/1qj"
   ],
   "access": {
     "public": "exterior only; access not confirmed"
@@ -57,11 +80,30 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Distinct production and scene at shared CityPoint location; exhaustive historical comparison pending"
   },
   "limitations": [
-    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
-  ]
+    "Exact arrival frame minute unresolved; published related sequence retained without claiming exact timing.",
+    "Street View and walking distance unavailable; access to forecourt not confirmed.",
+    "A01 and B01 different angles; no exact camera certification.",
+    "Historical duplicate comparison incomplete; video lead not reverified."
+  ],
+  "poster": {
+    "url": "https://storage.googleapis.com/moviemaps/img/19f3.3k28ek.100.jpg",
+    "source": "https://moviemaps.org/locations/1qj",
+    "verification": "source link returned poster pixels 2026-12-13"
+  },
+  "characters": [
+    "Bruce Wayne",
+    "Rachel Dawes"
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "framing": "horizontal wide shot",
+    "cameraDirectionDescription": "A01 looks toward vehicle in covered entrance; B01 faces entrance from outside, reverse/different angle; exact camera not established",
+    "subjectPose": "portrait from permitted forecourt facing entrance; avoid vehicle access"
+  }
 }
