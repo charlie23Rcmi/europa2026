@@ -1,0 +1,2283 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 4,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S03",
+      "origin": "Cine original",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "lhr",
+      "sceneDescription": "Panorámica aérea",
+      "characters": [],
+      "location": {
+        "address": "Terminal 5 Short Stay Car Park",
+        "coordinates": [
+          51.47173,
+          -0.49013
+        ],
+        "precision": "building_reference_not_aerial_camera",
+        "source": "https://mapcarta.com/W23479811",
+        "mapsUrl": "https://www.google.com/maps?q=51.47173,-0.49013",
+        "streetView": {
+          "url": null,
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20Short%20Stay%20Car%20Park%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+      },
+      "distance": {
+        "origin": "lhr",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S03-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+        "source": "https://moviemaps.org/images/1r4s",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S03-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+          "match": "missing_direct_url"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "description": "Aparcamiento como referencia, no cámara aérea; no sugerir subir para recrear; parking de pago si se usa con vehículo.",
+        "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r4s",
+        "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+        "https://railwaymoviedatabase.com/spooks-the-greater-good/"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Toma aérea no replicable a pie"
+      },
+      "limitations": [
+        "Perspectiva aérea no certificada; alternativa desde avión.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+        "Perspectiva aérea no certificada; alternativa desde avión.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+        "MovieMaps confirms aerial/parking context. No exact standalone aerial clip found.",
+        "No portal publication or navigation permission.",
+        "Toma aérea no replicable a pie"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S03.json",
+          "sha": "dab630cc8203197bd6ba5678a6b3dba8e0795d76"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P01-05-S03.json",
+          "sha": "ce6227d171082cc180cdb82fafde7ee8c5546297"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P01-05-S03",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Panorámica aérea",
+        "proposedDisposition": "H",
+        "reason": "Toma aérea no replicable a pie",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S03.json",
+          "sha": "dab630cc8203197bd6ba5678a6b3dba8e0795d76"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.47173,
+            -0.49013
+          ],
+          "precision": "building_reference_not_aerial_camera",
+          "source": "https://mapcarta.com/W23479811",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.47173,-0.49013",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Aparcamiento como referencia, no cámara aérea; no sugerir subir para recrear; parking de pago si se usa con vehículo.",
+          "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S03",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "priorPin": {
+                "coordinates": [
+                  51.47173,
+                  -0.49013
+                ],
+                "precision": "building_reference_not_aerial_camera",
+                "source": "https://mapcarta.com/W23479811",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47173,-0.49013",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneIds": [
+                "CIN-D02-P01-05-S01",
+                "CIN-D02-P01-05-S02",
+                "CIN-D02-P01-05-S03"
+              ],
+              "finding": "MovieMaps corroborates T5 and short stay car park; no new precise scene points.",
+              "sources": [
+                "https://moviemaps.org/movies/462"
+              ],
+              "status": "terminal_or_building_only"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S03",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "geographyReference": {
+                "coordinates": [
+                  51.47173,
+                  -0.49013
+                ],
+                "precision": "building_reference_not_aerial_camera",
+                "source": "https://mapcarta.com/W23479811",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47173,-0.49013",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Aparcamiento como referencia, no cámara aérea; no sugerir subir para recrear; parking de pago si se usa con vehículo.",
+                "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P01-05-S03",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Panorámica aérea",
+        "priorDisposition": "H",
+        "practicalDecision": {
+          "status": "historical_exception",
+          "instruction": "Toma aérea no replicable a pie"
+        },
+        "unresolved": "Toma aérea no replicable a pie",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P01-05-S03",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "sceneDescription": "Panorámica aérea",
+        "location": "Terminal 5 Short Stay Car Park",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P01-05-S03-A",
+          "url": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+          "source": "https://moviemaps.org/images/1r4s",
+          "verification": "direct_image_observed_current_review",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P01-05-S03-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false,
+            "url": null,
+            "source": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+            "match": "missing_direct_url"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": null,
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal suggested",
+          "pose": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20Short%20Stay%20Car%20Park%20London%20Heathrow%20UK",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S03-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+          "characters": [],
+          "narrativeContext": "Panorámica aérea",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Panorámica aérea Terminal 5 Short Stay Car Park"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r4s",
+          "limitations": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+          "visualElements": "aerial terminal and aircraft",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r4s",
+          "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+        ],
+        "independentReview": {
+          "finding": "MovieMaps entry and direct image reopened; aerial terminal image, T5 short stay car park location label.",
+          "source": "https://moviemaps.org/images/1r4s",
+          "visualReopened": true
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "commemorative_only",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Perspectiva aérea no certificada; alternativa desde avión.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/lhr.json",
+          "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S03-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r4s",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S03-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Perspectiva aérea no certificada; alternativa desde avión."
+            ],
+            "hotelDependency": null
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P01-05-S03",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S03.json",
+          "blobSha": "dab630cc8203197bd6ba5678a6b3dba8e0795d76",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Panorámica aérea",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P01-05-S03-A",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [],
+        "filmTimeReferences": [],
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r4s",
+          "https://railwaymoviedatabase.com/spooks-the-greater-good/",
+          "https://www.heathrow.com/transport-and-directions/heathrow-parking/heathrow-short-stay-parking/terminal-5"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "Perspectiva aérea no certificada; alternativa desde avión.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+          "MovieMaps confirms aerial/parking context. No exact standalone aerial clip found.",
+          "No portal publication or navigation permission."
+        ],
+        "coordinatorHandoff": {
+          "status": "closed_exception_approved",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication.",
+            "Director withdrew interest; historical candidates retained, not approved for display."
+          ]
+        },
+        "researchStatus": "closed_exception_approved",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S03-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4s.mszv6.940.jpg",
+          "characters": [],
+          "narrativeContext": "Panorámica aérea",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Panorámica aérea Terminal 5 Short Stay Car Park"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r4s",
+          "limitations": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+          "visualElements": "aerial terminal and aircraft",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "MovieMaps confirms aerial/parking context. No exact standalone aerial clip found."
+            }
+          ],
+          "researchExcluded": [],
+          "directorDisposition": {
+            "date": "2026-12-09",
+            "status": "withdrawn_from_further_research",
+            "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+            "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+          },
+          "historicalVideoIds": []
+        }
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S04",
+      "origin": "Cine original",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "lhr",
+      "sceneDescription": "Carretera perimetral",
+      "characters": [],
+      "location": {
+        "address": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+        "coordinates": null,
+        "precision": "historical reference; not camera certified",
+        "source": null,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Western%20Perimeter%20Road%20entre%20Woodcock%20y%20Southern%20Perimeter%20London%20Heathrow%20UK",
+        "streetView": {
+          "url": null,
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Western%20Perimeter%20Road%20entre%20Woodcock%20y%20Southern%20Perimeter%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+      },
+      "distance": {
+        "origin": "lhr",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S04-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+        "source": "https://moviemaps.org/images/1r5a",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S04-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byn",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byn",
+          "match": "missing_direct_url"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "description": "Carretera perimetral; no proponer parada ni recreación en vía; solo observación desde transporte autorizado.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r5a",
+        "https://moviemaps.org/locations/byn",
+        "https://clip.cafe/spooks-the-greater-good-2015/"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Vía perimetral; no parada ni réplica"
+      },
+      "limitations": [
+        "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+        "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+        "Location source confirms shot; no standalone clip located.",
+        "No portal publication or navigation permission.",
+        "Vía perimetral; no parada ni réplica"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S04.json",
+          "sha": "afaeaab7740c35b9064ad03ce1ba07f0adb086ac"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P01-05-S04.json",
+          "sha": "1aeefdb7c86980094db841b8cbae0f21a83e6185"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P01-05-S04",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Carretera perimetral",
+        "proposedDisposition": "H",
+        "reason": "Vía perimetral; no parada ni réplica",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S04.json",
+          "sha": "afaeaab7740c35b9064ad03ce1ba07f0adb086ac"
+        },
+        "baselineGeo": null,
+        "baselineAccess": {
+          "description": "Carretera perimetral; no proponer parada ni recreación en vía; solo observación desde transporte autorizado.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S04",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "priorPin": null,
+              "update": null,
+              "geographyDisposition": "documented_exception",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S04",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "geographyReference": null,
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Carretera perimetral; no proponer parada ni recreación en vía; solo observación desde transporte autorizado.",
+                "source": null
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P01-05-S04",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Carretera perimetral",
+        "priorDisposition": "H",
+        "practicalDecision": {
+          "status": "historical_exception",
+          "instruction": "Vía perimetral; no parada ni réplica"
+        },
+        "unresolved": "Vía perimetral; no parada ni réplica",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P01-05-S04",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "sceneDescription": "Carretera perimetral",
+        "location": "Western Perimeter Road entre Woodcock y Southern Perimeter",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P01-05-S04-A",
+          "url": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+          "source": "https://moviemaps.org/images/1r5a",
+          "verification": "direct_image_observed_current_review",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P01-05-S04-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byn",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false,
+            "url": null,
+            "source": "https://moviemaps.org/locations/byn",
+            "match": "missing_direct_url"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": null,
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal suggested",
+          "pose": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Western%20Perimeter%20Road%20entre%20Woodcock%20y%20Southern%20Perimeter%20London%20Heathrow%20UK",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S04-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+          "characters": [],
+          "narrativeContext": "Carretera perimetral",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Carretera perimetral Western Perimeter Road entre Woodcock y Southern Perimeter"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r5a",
+          "limitations": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+          "visualElements": "woman seen from vehicle window, aircraft behind",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r5a",
+          "https://moviemaps.org/locations/byn"
+        ],
+        "independentReview": {
+          "finding": "MovieMaps entry and direct image reopened; passenger seen through vehicle window with aircraft background.",
+          "source": "https://moviemaps.org/images/1r5a",
+          "visualReopened": true
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "commemorative_only",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/lhr.json",
+          "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S04-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r5a",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S04-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byn",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
+            ],
+            "hotelDependency": null
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P01-05-S04",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S04.json",
+          "blobSha": "afaeaab7740c35b9064ad03ce1ba07f0adb086ac",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Carretera perimetral",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P01-05-S04-A",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [],
+        "filmTimeReferences": [],
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r5a",
+          "https://clip.cafe/spooks-the-greater-good-2015/",
+          "https://moviemaps.org/locations/byn"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+          "Location source confirms shot; no standalone clip located.",
+          "No portal publication or navigation permission."
+        ],
+        "coordinatorHandoff": {
+          "status": "closed_exception_approved",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication.",
+            "Director withdrew interest; historical candidates retained, not approved for display."
+          ]
+        },
+        "researchStatus": "closed_exception_approved",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S04-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r5a.9dt7yv.940.jpg",
+          "characters": [],
+          "narrativeContext": "Carretera perimetral",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Carretera perimetral Western Perimeter Road entre Woodcock y Southern Perimeter"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r5a",
+          "limitations": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+          "visualElements": "woman seen from vehicle window, aircraft behind",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Location source confirms shot; no standalone clip located."
+            }
+          ],
+          "researchExcluded": [],
+          "directorDisposition": {
+            "date": "2026-12-09",
+            "status": "withdrawn_from_further_research",
+            "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+            "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+          },
+          "historicalVideoIds": []
+        }
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-40-S01",
+      "origin": "Cine original",
+      "production": "Ted Lasso",
+      "year": 2020,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "lhr",
+      "sceneDescription": "Llegada a Londres",
+      "characters": [
+        "Ted Lasso",
+        "Coach Beard"
+      ],
+      "location": {
+        "address": "Terminal 2",
+        "coordinates": [
+          51.47029,
+          -0.45205
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+        "mapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
+        "streetView": {
+          "url": null,
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%202%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+      },
+      "distance": {
+        "origin": "lhr",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 375,
+          "originalValue": "00:06:15",
+          "meaning": "S01E01 airport arrival reported by Ext.Street",
+          "edition": null,
+          "sourceUrl": "https://extstreet.com/Ted_Lasso.html",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-40-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+        "source": "https://moviemaps.org/images/1sa9",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-40-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "match": "missing_direct_url"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "description": "T2; confirmar Avianca en fecha; pasillo y acceso exactos pendientes; prioridad alta.",
+        "source": "https://moviemaps.org/locations/c27",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1sa9",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+        "https://extstreet.com/Ted_Lasso.html",
+        "https://www.heathrow.com/airline-contact-info/avianca",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide",
+        "https://lassoism.com/Ted-Lasso-Script.php?id=S01E01",
+        "https://www.subtitlecat.com/subs/905/Ted%20Lasso%20-%201x01%20-%20Pilot.WEB.en.html",
+        "https://lassoism.com/Ted-Lasso-S01E01-Pilot.php",
+        "https://www.youtube.com/watch?v=RqczvafX3hc"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "priority_on_site",
+        "instruction": "T2 llegadas; usar fotograma aprobado y guía oficial durante tránsito normal; no desvíos a zonas restringidas."
+      },
+      "limitations": [
+        "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+        "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+        "Ext.Street confirms S01E01 06:15; Clip.Cafe airport announcement is S03E01 and excluded.",
+        "No portal publication or navigation permission.",
+        "Pilot transcript corroborates luggage walk before meeting Ollie; historical 06:15 anchor retained. Episode analysis video not certified as containing target; no standalone clip located.",
+        "T2 pasillo exacto y B pendientes; prioridad por llegada"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-40-S01.json",
+          "sha": "4e76b682f011407dc51207c847ed047e974165c0"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P01-40-S01.json",
+          "sha": "fab515d80dc9056e4fba21a79362aad3338db109"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P01-40-S01",
+        "day": 2,
+        "production": "Ted Lasso",
+        "title": "Llegada a Londres",
+        "proposedDisposition": "C",
+        "reason": "T2 pasillo exacto y B pendientes; prioridad por llegada",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-40-S01.json",
+          "sha": "4e76b682f011407dc51207c847ed047e974165c0"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.47029,
+            -0.45205
+          ],
+          "precision": "terminal_reference",
+          "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "T2; confirmar Avianca en fecha; pasillo y acceso exactos pendientes; prioridad alta.",
+          "source": "https://moviemaps.org/locations/c27",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P01-40-S01",
+              "day": 2,
+              "production": "Ted Lasso",
+              "priorPin": {
+                "coordinates": [
+                  51.47029,
+                  -0.45205
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneId": "CIN-D02-P01-40-S01",
+              "finding": "MovieMaps pilot and Ext.Street corroborate Terminal 2, independent fan site also corroborates airport terminal; no exact corridor evidence.",
+              "sources": [
+                "https://moviemaps.org/episodes/7mc",
+                "https://extstreet.com/Ted_Lasso.html",
+                "https://lassoism.com/Ted-Lasso-filming-locations.php"
+              ],
+              "status": "terminal_only_exact_corridor_pending"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-visual-correction-pass-v4.2.json",
+            "sha": "0bcab6cf4cb50c12e3adc43e53f56ae4fdac8913",
+            "record": {
+              "sceneId": "CIN-D02-P01-40-S01",
+              "status": "terminal_confirmed_exact_corridor_unresolved",
+              "A": {
+                "source": "https://moviemaps.org/images/1sa9",
+                "sourcePageReopened": true
+              },
+              "BContext": {
+                "url": "https://filming.heathrow.com/assets/uploads/static_content/media_samples/media_samples-14.jpg",
+                "source": "https://filming.heathrow.com/Static_content/view/47",
+                "directImageObserved": true,
+                "match": "T2A atrium walkways, not exact corridor; contextual only",
+                "rights": "personal/noncommercial terms; do not republish without authorization"
+              },
+              "action": "Do not infer exact corridor or security access from atrium photograph."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P01-40-S01",
+              "day": 2,
+              "production": "Ted Lasso",
+              "geographyReference": {
+                "coordinates": [
+                  51.47029,
+                  -0.45205
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_2",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-21",
+                "interior": "Terminal 2; exact corridor not established",
+                "virtualTour": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+                "source": "https://moviemaps.org/images/1sa9",
+                "access": "passenger route only; no detour into restricted areas"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P01-40-S01",
+        "day": 2,
+        "production": "Ted Lasso",
+        "title": "Llegada a Londres",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "priority_on_site",
+          "instruction": "T2 llegadas; usar fotograma aprobado y guía oficial durante tránsito normal; no desvíos a zonas restringidas."
+        },
+        "unresolved": "T2 pasillo exacto y B pendientes; prioridad por llegada",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P01-40-S01",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Ted Lasso",
+        "year": 2020,
+        "sceneDescription": "Llegada a Londres",
+        "location": "Terminal 2",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P01-40-S01-A",
+          "url": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+          "source": "https://moviemaps.org/images/1sa9",
+          "verification": "direct_image_observed_current_review",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P01-40-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false,
+            "url": null,
+            "source": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+            "match": "missing_direct_url"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": null,
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal suggested",
+          "pose": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%202%20London%20Heathrow%20UK",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-40-S01-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+          "characters": [
+            "Ted Lasso",
+            "Coach Beard"
+          ],
+          "narrativeContext": "Llegada a Londres",
+          "keywords": [
+            "Ted Lasso Llegada a Londres Terminal 2"
+          ],
+          "reportedTime": "00:06:15",
+          "sourcePage": "https://moviemaps.org/images/1sa9",
+          "limitations": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+          "visualElements": "Ted and Beard walking with luggage, pilot",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://moviemaps.org/images/1sa9",
+          "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "https://extstreet.com/Ted_Lasso.html",
+          "https://www.heathrow.com/airline-contact-info/avianca",
+          "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide"
+        ],
+        "independentReview": {
+          "finding": "MovieMaps entry and direct image reopened; Ted and Beard walking with luggage, T2 pilot episode; airport confirms Avianca T2.",
+          "source": "https://moviemaps.org/images/1sa9",
+          "visualReopened": true
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "conditional_priority",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/lhr.json",
+          "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-40-S01-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1sa9",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-40-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado."
+            ],
+            "hotelDependency": null
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P01-40-S01",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Ted Lasso",
+        "year": 2020,
+        "seasonEpisode": {
+          "season": 1,
+          "episode": 1,
+          "title": "Pilot"
+        },
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-40-S01.json",
+          "blobSha": "4e76b682f011407dc51207c847ed047e974165c0",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Llegada a Londres",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P01-40-S01-A",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 375,
+            "originalValue": "00:06:15",
+            "meaning": "S01E01 airport arrival reported by Ext.Street",
+            "edition": null,
+            "sourceUrl": "https://extstreet.com/Ted_Lasso.html",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://extstreet.com/Ted_Lasso.html",
+          "https://lassoism.com/Ted-Lasso-Script.php?id=S01E01",
+          "https://moviemaps.org/images/1sa9",
+          "https://www.heathrow.com/at-the-airport/terminal-guides/virtual-tour?step=0&tour=terminal-2-arrivals",
+          "https://www.heathrow.com/airline-contact-info/avianca",
+          "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide",
+          "https://www.subtitlecat.com/subs/905/Ted%20Lasso%20-%201x01%20-%20Pilot.WEB.en.html",
+          "https://lassoism.com/Ted-Lasso-S01E01-Pilot.php",
+          "https://www.youtube.com/watch?v=RqczvafX3hc"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "Prioridad logística alta; pasillo y acceso exactos pendientes. T1E1, minuto reportado 00:06:15 no revalidado.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+          "Ext.Street confirms S01E01 06:15; Clip.Cafe airport announcement is S03E01 and excluded.",
+          "No portal publication or navigation permission.",
+          "Pilot transcript corroborates luggage walk before meeting Ollie; historical 06:15 anchor retained. Episode analysis video not certified as containing target; no standalone clip located."
+        ],
+        "coordinatorHandoff": {
+          "status": "in_progress",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication."
+          ]
+        },
+        "researchStatus": "in_progress",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-40-S01-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sa9.12pvnc.940.jpg",
+          "characters": [
+            "Ted Lasso",
+            "Coach Beard"
+          ],
+          "narrativeContext": "Llegada a Londres",
+          "keywords": [
+            "Ted Lasso Llegada a Londres Terminal 2"
+          ],
+          "reportedTime": "00:06:15",
+          "sourcePage": "https://moviemaps.org/images/1sa9",
+          "limitations": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B.",
+          "visualElements": "Ted and Beard walking with luggage, pilot",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Ext.Street confirms S01E01 06:15; Clip.Cafe airport announcement is S03E01 and excluded."
+            },
+            {
+              "round": 2,
+              "focus": "Priority targeted search, independent web sources",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Pilot transcript corroborates luggage walk before meeting Ollie; historical 06:15 anchor retained. Episode analysis video not certified as containing target; no standalone clip located."
+            }
+          ],
+          "researchExcluded": [
+            {
+              "url": "https://clip.cafe/ted-lasso-2020/welcome-london-heathrow/",
+              "reason": "S03E01; wrong episode"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=RqczvafX3hc",
+              "reason": "Episode analysis, not confirmed target scene; contextual reference only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P02-01-S01",
+      "origin": "Cine original",
+      "production": "The Gentlemen",
+      "year": 2019,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "hi-west",
+      "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+      "characters": [
+        "Mickey Pearson"
+      ],
+      "location": {
+        "address": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+        "coordinates": [
+          51.5064,
+          -0.241
+        ],
+        "precision": "venue_reference",
+        "source": "https://www.scenefound.com/locations/places/429",
+        "mapsUrl": "https://www.google.com/maps?q=51.5064,-0.241",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5064,-0.241",
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": [
+          51.5064,
+          -0.241
+        ],
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal",
+        "pose": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=The+Princess+Victoria+217+Uxbridge+Road+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+      },
+      "distance": {
+        "origin": "hi-west",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 71.56,
+          "originalValue": "00:01:11.560",
+          "meaning": "Order dialogue, not entrance frame",
+          "edition": null,
+          "sourceUrl": "https://www.azsubtitles.com/the-gentlemen/english-1278085",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P02-01-S01-A01",
+        "url": null,
+        "source": null,
+        "verification": "historical_reference_preserved",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P02-01-S01-B01",
+          "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+          "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+          "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+          "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "repositoryFile": null,
+          "author": "Movie-Locations (crédito visible)",
+          "license": null,
+          "retrievalStatus": "exact_visual_match_verified",
+          "approvalStatus": "approved",
+          "redistributionAuthorized": false,
+          "noSubstitution": true,
+          "url": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+          "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "match": "historically_verified_not_reopened"
+        }
+      ],
+      "contextFilmStills": [
+        {
+          "id": "CIN-D02-P02-01-S01-A02",
+          "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+          "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+          "directUrl": null,
+          "sourcePageUrl": null,
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "exact_attachment_identified_public_url_pending",
+          "approvalStatus": "approved",
+          "redistributionAuthorized": false,
+          "noSubstitution": true
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "complementary",
+          "videoUrl": "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "CIN-D02-P02-01-S01-A01",
+              "status": "pending"
+            },
+            {
+              "frameId": "CIN-D02-P02-01-S01-A02",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+              "finding": "Indexed dialogue of Mickey ordering a pint and pickled egg; opening pub sequence corroborated by Film Comment; entrance frame not verified."
+            }
+          ],
+          "directorApproval": {
+            "status": "pending",
+            "date": null,
+            "evidence": "Director authorized research, not individual video approval.",
+            "scope": "candidate links"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame comparison."
+            ]
+          },
+          "limitations": [
+            "No playback; entrance before order may not be included."
+          ]
+        }
+      ],
+      "access": {
+        "description": "Pub, acceso como cliente y permiso para fotografía interior; consumo según carta; confirmar horario 21 diciembre.",
+        "source": "https://princessvictoria.co.uk/contact-us/",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://www.movie-locations.com/movies/g/Gentlemen.php",
+        "https://princessvictoria.co.uk/the-gentleman/",
+        "https://www.scenefound.com/locations/places/429",
+        "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
+        "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria",
+        "https://www.filmcomment.com/film-of-the-week-the-gentlemen/",
+        "https://themoviespoiler.com/movies/the-gentlemen/",
+        "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+        "https://www.azsubtitles.com/the-gentlemen/english-1278085"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Director aprueba exclusivamente The Gentlemen y las tres imágenes aportadas; no sustituir."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Pub identificado; consultar permiso; conservar adjuntos originales sin sustitución."
+      },
+      "limitations": [
+        "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+        "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+        "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+        "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+        "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+        "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+        "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+        "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+        "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing.",
+        "No portal publication or navigation permission.",
+        "Pub identificado; A originales sin URL; permiso interior"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P02-01-S01.json",
+          "sha": "1b4badd6c4e24f62f8d85219febdd75ab2ba82ec"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P02-01-S01.json",
+          "sha": "ff9724ac67eca403d566273b6c51221fb5debc2f"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P02-01-S01",
+        "day": 2,
+        "production": "The Gentlemen",
+        "title": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+        "proposedDisposition": "C",
+        "reason": "Pub identificado; A originales sin URL; permiso interior",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": null,
+          "B": [
+            "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg"
+          ]
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P02-01-S01.json",
+          "sha": "1b4badd6c4e24f62f8d85219febdd75ab2ba82ec"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.5064,
+            -0.241
+          ],
+          "precision": "venue_reference",
+          "source": "https://www.scenefound.com/locations/places/429",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.5064,-0.241",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Pub, acceso como cliente y permiso para fotografía interior; consumo según carta; confirmar horario 21 diciembre.",
+          "source": "https://princessvictoria.co.uk/contact-us/",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5064,-0.241",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-targeted-venue-landmark-addendum-v4.2.json",
+            "sha": "3c4375977dfc47160f956dd85a5115b9e945f4ea",
+            "record": {
+              "sceneId": "CIN-D02-P02-01-S01",
+              "sources": [
+                "https://www.movie-locations.com/movies/g/Gentlemen.php",
+                "https://princessvictoria.co.uk/the-gentleman/"
+              ],
+              "finding": "Pub and rear dining room confirmed; film jukebox absent per Movie Locations. Original approved A attachments still lack public direct links; do not replace."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P02-01-S01",
+              "day": 2,
+              "production": "The Gentlemen",
+              "priorPin": {
+                "coordinates": [
+                  51.5064,
+                  -0.241
+                ],
+                "precision": "venue_reference",
+                "source": "https://www.scenefound.com/locations/places/429",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.5064,-0.241",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P02-01-S01",
+              "day": 2,
+              "production": "The Gentlemen",
+              "geographyReference": {
+                "coordinates": [
+                  51.5064,
+                  -0.241
+                ],
+                "precision": "venue_reference",
+                "source": "https://www.scenefound.com/locations/places/429",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.5064,-0.241",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-21",
+                "hours": "12:00–23:00; kitchen 18:00–21:00",
+                "cost": "consumption per menu; photography permission not confirmed",
+                "source": "https://princessvictoria.co.uk/contact-us/"
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5064,-0.241",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P02-01-S01",
+        "day": 2,
+        "production": "The Gentlemen",
+        "title": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Pub identificado; consultar permiso; conservar adjuntos originales sin sustitución."
+        },
+        "unresolved": "Pub identificado; A originales sin URL; permiso interior",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P02-01-S01",
+        "day": 2,
+        "pointId": "hi-west",
+        "production": "The Gentlemen",
+        "year": 2019,
+        "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+        "location": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P02-01-S01-A01",
+          "url": null,
+          "source": null,
+          "verification": "historical_reference_preserved",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [
+          {
+            "id": "CIN-D02-P02-01-S01-A02",
+            "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+            "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+            "directUrl": null,
+            "sourcePageUrl": null,
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "exact_attachment_identified_public_url_pending",
+            "approvalStatus": "approved",
+            "redistributionAuthorized": false,
+            "noSubstitution": true
+          }
+        ],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P02-01-S01-B01",
+            "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+            "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+            "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+            "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+            "repositoryFile": null,
+            "author": "Movie-Locations (crédito visible)",
+            "license": null,
+            "retrievalStatus": "exact_visual_match_verified",
+            "approvalStatus": "approved",
+            "redistributionAuthorized": false,
+            "noSubstitution": true,
+            "url": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+            "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+            "match": "historically_verified_not_reopened"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": [
+            51.5064,
+            -0.241
+          ],
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal",
+          "pose": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=The+Princess+Victoria+217+Uxbridge+Road+London",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P02-01-S01-A01",
+          "frameUrl": null,
+          "characters": [
+            "Mickey Pearson"
+          ],
+          "narrativeContext": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+          "keywords": [
+            "The Gentlemen Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom"
+          ],
+          "reportedTime": null,
+          "sourcePage": null,
+          "limitations": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+          "visualElements": "Mickey enters glass door, curved bar right, windows left",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "https://princessvictoria.co.uk/the-gentleman/",
+          "https://www.scenefound.com/locations/places/429",
+          "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
+          "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria"
+        ],
+        "independentReview": {
+          "finding": "Movie Locations and pub official site corroborate location; SceneFound indexes opening scene; Sceen It gallery describes different Dry Eye offer sequence, not approved entrance frames.",
+          "source": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "visualReopened": false
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Director aprueba exclusivamente The Gentlemen y las tres imágenes aportadas; no sustituir."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "conditional_priority",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+          "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+          "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+          "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/hi-west.json",
+          "blobSha": "403be3ebb36ba8e6dbd551c9d059470072d6da2e",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P02-01-S01-A01",
+              "description": "Fotograma aportado por director: personaje entrando por puerta acristalada; barra curva derecha, ventanales izquierda.",
+              "sha256OfUserAttachment": "3b6a111d3bc9225a1328fbda19bc87564ab3b91a339ca5344f1532adff7a47b6",
+              "directUrl": null,
+              "sourcePageUrl": null,
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "exact_attachment_identified_public_url_pending",
+              "approvalStatus": "approved",
+              "redistributionAuthorized": false,
+              "noSubstitution": true
+            },
+            "realLocation": {
+              "id": "CIN-D02-P02-01-S01-B01",
+              "description": "Fotografía real de barra curva, puerta, pizarra y ventanales; marca Movie-Locations.",
+              "sha256OfUserAttachment": "42dca93bb0100f194c46df5313bc88cff6e8aa5f837ae5c58187f28dca2f5fd3",
+              "directUrl": "https://www.movie-locations.com/movies/g/Gentlemen-Princess-Victoria-bar.jpg",
+              "sourcePageUrl": "https://www.movie-locations.com/movies/g/Gentlemen.php",
+              "repositoryFile": null,
+              "author": "Movie-Locations (crédito visible)",
+              "license": null,
+              "retrievalStatus": "exact_visual_match_verified",
+              "approvalStatus": "approved",
+              "redistributionAuthorized": false,
+              "noSubstitution": true
+            },
+            "additionalOriginalScenes": [
+              {
+                "id": "CIN-D02-P02-01-S01-A02",
+                "description": "Fotograma aportado por director: personaje junto a barra ajustando chaqueta; icono azul de reproducción superpuesto.",
+                "sha256OfUserAttachment": "6ced88cc9b71ea766859f402931a493b167ff5ccfd2e33392f27822aa87e06aa",
+                "directUrl": null,
+                "sourcePageUrl": null,
+                "repositoryFile": null,
+                "author": null,
+                "license": null,
+                "retrievalStatus": "exact_attachment_identified_public_url_pending",
+                "approvalStatus": "approved",
+                "redistributionAuthorized": false,
+                "noSubstitution": true
+              }
+            ]
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "straightLineDistanceMetersEstimate": 2200,
+            "walkingMinutes": null,
+            "walkingMinutesEstimate": [
+              30,
+              35
+            ],
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": "Pub abierto a clientes; acceso y permiso de fotografía en fecha de visita pendientes",
+            "restrictions": [
+              "Respetar clientes y personal"
+            ],
+            "hotelDependency": "hi-west",
+            "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+London+West&destination=The+Princess+Victoria+London&travelmode=walking"
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "displaySuppression": {
+          "contextA": "A02 historical approval retained; no second display unless distinct composition demonstrated"
+        },
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P02-01-S01",
+        "day": 2,
+        "pointId": "hi-west",
+        "production": "The Gentlemen",
+        "year": 2019,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P02-01-S01.json",
+          "blobSha": "1b4badd6c4e24f62f8d85219febdd75ab2ba82ec",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P02-01-S01-A01",
+            "role": "primary",
+            "sourceUrl": null
+          },
+          {
+            "frameId": "CIN-D02-P02-01-S01-A02",
+            "role": "context",
+            "sourceUrl": null
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "complementary",
+            "videoUrl": "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "CIN-D02-P02-01-S01-A01",
+                "status": "pending"
+              },
+              {
+                "frameId": "CIN-D02-P02-01-S01-A02",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+                "finding": "Indexed dialogue of Mickey ordering a pint and pickled egg; opening pub sequence corroborated by Film Comment; entrance frame not verified."
+              }
+            ],
+            "directorApproval": {
+              "status": "pending",
+              "date": null,
+              "evidence": "Director authorized research, not individual video approval.",
+              "scope": "candidate links"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame comparison."
+              ]
+            },
+            "limitations": [
+              "No playback; entrance before order may not be included."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 71.56,
+            "originalValue": "00:01:11.560",
+            "meaning": "Order dialogue, not entrance frame",
+            "edition": null,
+            "sourceUrl": "https://www.azsubtitles.com/the-gentlemen/english-1278085",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://princessvictoria.co.uk/the-gentleman/",
+          "https://www.filmcomment.com/film-of-the-week-the-gentlemen/",
+          "https://themoviespoiler.com/movies/the-gentlemen/",
+          "https://www.movie-locations.com/movies/g/Gentlemen.php",
+          "https://www.scenefound.com/locations/places/429",
+          "https://www.scenefound.com/locations/movies/the-gentlemen/opening-scene",
+          "https://www.sceen-it.com/sceen/3852/The-Gentlemen/Princess-Victoria",
+          "https://clip.cafe/the-gentlemen-2020/bobby-boss/",
+          "https://www.azsubtitles.com/the-gentlemen/english-1278085"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "URL pública exacta de A01 y A02 pendiente; huellas identifican adjuntos pero no permiten recuperarlos por sí solas.",
+          "Coordenadas GPS de cámara y sujeto, orientación en grados, minuto exacto, distancia de ruta medida y acceso el 21/12 pendientes.",
+          "No redistribuir imágenes protegidas; solo enlaces y metadatos. No sustituir imágenes aprobadas.",
+          "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+          "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing.",
+          "No portal publication or navigation permission."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": null,
+          "displayOrder": [
+            "V01"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P02-01-S01-A01",
+          "frameUrl": null,
+          "characters": [
+            "Mickey Pearson"
+          ],
+          "narrativeContext": "Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados",
+          "keywords": [
+            "The Gentlemen Entrada de Mickey Pearson a The Princess Victoria; dos momentos del mismo encuadre aprobados The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom"
+          ],
+          "reportedTime": null,
+          "sourcePage": null,
+          "limitations": "Preserve original two attachment fingerprints and B. No substitute with Dry Eye scene. Public A URLs not recovered. Ask staff before posing; location coordinate 51.5064,-0.2410 from SceneFound, not camera.",
+          "visualElements": "Mickey enters glass door, curved bar right, windows left",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [
+            "V01"
+          ],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Venue and reviews confirm opening pub entrance. No target clip verified; original attachment URLs missing."
+            },
+            {
+              "round": 2,
+              "focus": "Dialogue search",
+              "candidatesAdded": 1,
+              "exact": 0,
+              "result": "Pub dialogue located; entrance frame unverified."
+            }
+          ],
+          "researchExcluded": [
+            {
+              "url": "https://clip.cafe/the-gentlemen-2019/youll-have-do-elegantly/",
+              "reason": "Later telephone conversation, entrance not demonstrated"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
