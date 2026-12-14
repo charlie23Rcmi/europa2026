@@ -24,10 +24,108 @@
     "url": "https://www.extstreet.com/stills/2203460084214007750.jpg",
     "source": "https://www.extstreet.com/Spectre.html",
     "status": "source image opened and visually inspected; match to source caption, not independent playback",
-    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
+    "id": "A01",
+    "verification": "Source-page image link returned pixels, inspected 2026-12-13"
   },
-  "contextFilmStills": [],
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://www.reelstreets.com/wp-content/uploads/2018/08/spectre27a.jpg",
+      "source": "https://www.reelstreets.com/films/spectre/",
+      "captureNumber": 41,
+      "verification": "Source-page image link returned pixels, inspected 2026-12-13"
+    }
+  ],
   "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.reelstreets.com/wp-content/uploads/2018/08/spectre27an.jpg",
+      "source": "https://www.reelstreets.com/films/spectre/",
+      "frameId": "A02",
+      "credit": "Nick, ReelStreets",
+      "match": "Matching gates and street orientation; exact camera not measured",
+      "verification": "Source-page image link returned pixels, inspected 2026-12-13"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "camera": null,
+    "subject": null,
+    "orientation": null,
+    "comparison": "A02/B01 match gate and street axis toward Trafalgar Square; shoot from permitted pavement"
+  },
+  "distance": {
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": 167,
+    "method": "haversine; approximate inventory anchor and published location reference; not walking",
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Trafalgar%20Square%20London&destination=35%20Spring%20Gardens%2C%20London%2C%20UK&travelmode=walking"
+  },
+  "access": {
+    "public": "Exterior desde la calle; encuadre nocturno, acceso al refugio no supuesto.",
+    "hours": null,
+    "cost": null,
+    "limitations": "specific travel-date conditions not verified"
+  },
+  "filmTimestamp": {
+    "value": "01:59:41",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "verification": "Published Ext.Street scene label and time read 2026-12-13; no independent playback",
+    "seconds": 7181
+  },
+  "videoSearchHints": {
+    "sceneDescription": "Bond y compañeros salen del refugio hacia Spring Gardens.",
+    "delegated": false
+  },
+  "videoEvidence": {
+    "status": "No functional exact scene clip established; authorized exception",
+    "url": null,
+    "duration": null,
+    "sceneOffset": null
+  },
+  "sourceUrls": [
+    "https://www.extstreet.com/Spectre.html",
+    "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
+    "https://www.sceen-it.com/sceen/877/Spectre/35-Spring-Gardens-house",
+    "https://ventureapp.world/film-locations/spectre/spring-gardens/",
+    "https://www.reelstreets.com/films/spectre/"
+  ],
+  "userApproval": {
+    "production": "candidate_approved",
+    "scene": "candidate_approved",
+    "technical": "pending"
+  },
+  "technicalCertification": "pending",
+  "status": "recovery_saved_conditioned_pending_coordinator",
+  "limitations": [
+    "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
+    "Video clip pending.",
+    "Farewell comparison belongs to related sequence; avoid duplication with DISC-007-014.",
+    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified."
+  ],
+  "duplicateControl": {
+    "status": "partial",
+    "checked": [
+      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+      "research/cinema/video/index.json"
+    ],
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending",
+    "note": "Audit 076 distinguishes related 007-014 farewell; historical comparisons moved out of primary B list; exhaustive crosscheck pending"
+  },
+  "photoOpportunity": {
+    "instructions": "Orientar hacia National Gallery desde Spring Gardens, usar acera; referencias de despedida vinculadas a 007-014, no asumir mismo fotograma.",
+    "exactMatch": false
+  },
+  "relatedDiscoveryIds": [
+    "DISC-007-014"
+  ],
+  "historicalFarewellComparisons": [
     {
       "url": "https://www.007travelers.com/wp-content/uploads/2023/03/SPECTRE-Madeleine-leaves-Bond-movie-shot-scaled.jpg.webp",
       "source": "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
@@ -44,76 +142,5 @@
       "verified": "image opened and visually inspected 2026-12-10",
       "approval": "candidate only"
     }
-  ],
-  "geometry": {
-    "exactMatch": false,
-    "camera": null,
-    "subject": null,
-    "orientation": null
-  },
-  "distance": {
-    "origin": "Trafalgar Square",
-    "originCoordinates": [
-      51.508,
-      -0.128
-    ],
-    "originSource": "research/inventory.json#d3-11",
-    "straightLineMeters": 167,
-    "method": "haversine; approximate inventory anchor and published location reference; not walking",
-    "walkingMeters": null
-  },
-  "access": {
-    "public": "Exterior desde la calle; encuadre nocturno, acceso al refugio no supuesto.",
-    "hours": null,
-    "cost": null,
-    "limitations": "specific travel-date conditions not verified"
-  },
-  "filmTimestamp": {
-    "value": "01:59:41",
-    "source": "https://www.extstreet.com/Spectre.html",
-    "verification": "published source, not independent playback"
-  },
-  "videoSearchHints": {
-    "sceneDescription": "Bond y compañeros salen del refugio hacia Spring Gardens.",
-    "delegated": false
-  },
-  "videoEvidence": {
-    "status": "pending",
-    "url": null,
-    "duration": null,
-    "sceneOffset": null
-  },
-  "sourceUrls": [
-    "https://www.extstreet.com/Spectre.html",
-    "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
-    "https://www.sceen-it.com/sceen/877/Spectre/35-Spring-Gardens-house",
-    "https://ventureapp.world/film-locations/spectre/spring-gardens/"
-  ],
-  "userApproval": {
-    "production": "candidate_approved",
-    "scene": "candidate_approved",
-    "technical": "pending"
-  },
-  "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
-  "limitations": [
-    "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
-    "Video clip pending.",
-    "Farewell comparison belongs to related sequence; avoid duplication with DISC-007-014."
-  ],
-  "duplicateControl": {
-    "status": "partial",
-    "checked": [
-      "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
-      "research/cinema/video/index.json"
-    ],
-    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
-  },
-  "photoOpportunity": {
-    "instructions": "Orientar hacia National Gallery desde Spring Gardens, usar acera; referencias de despedida vinculadas a 007-014, no asumir mismo fotograma.",
-    "exactMatch": false
-  },
-  "relatedDiscoveryIds": [
-    "DISC-007-014"
   ]
 }
