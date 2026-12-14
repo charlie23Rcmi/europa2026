@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue autonomous recovery until 110/156; no portal edits",
+  "next": "Stop at authorized 110/156 checkpoint; coordinator audit required before further recovery. No portal edits.",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -585,18 +585,18 @@
     "publicationAuthorized": false
   },
   "correction01": {
-    "status": "authorized_autonomous_recovery",
+    "status": "checkpoint_reached_pending_coordinator_audit",
     "baseline": 156,
     "checkpoints": [
       39,
       110,
       156
     ],
-    "intervened": 107,
+    "intervened": 110,
     "complete": 0,
     "exceptionsComplete": 0,
-    "incomplete": 107,
-    "pending": 49,
+    "incomplete": 110,
+    "pending": 46,
     "newGPS": 2,
     "newPublishedTimes": 0,
     "newAContext": 2,
@@ -626,10 +626,10 @@
       "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
       "newVideoReferences": 1
     },
-    "percentage": 68.59,
+    "percentage": 70.51,
     "nextCheckpoint": 110,
     "nextCheckpointPercentage": 70.51,
-    "remainingToCheckpoint": 3,
+    "remainingToCheckpoint": 0,
     "coordinatorValidatedIntervened": 39,
     "priorityGpsCorrections": [
       "DISC-007-011",
@@ -638,11 +638,9 @@
     "metricNote": "39 unique interventions accepted by coordinator; not technical completeness. Historical batch counters preserved; not recalculated.",
     "portalChanged": false,
     "lastBatch": [
-      "DISC-MI-006",
-      "DISC-MI-007",
-      "DISC-MI-008",
-      "DISC-MI-009",
-      "DISC-MI-010"
+      "DISC-HP-001",
+      "DISC-HP-002",
+      "DISC-HP-003"
     ]
   }
 }
