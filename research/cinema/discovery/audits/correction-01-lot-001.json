@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "order": "coordinator correction 01",
+  "records": [
+    {
+      "id": "DISC-MI-007",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-007.json",
+      "status": "incomplete_with_documented_limits",
+      "sourcesConsulted": [
+        {
+          "url": "https://moviemaps.org/locations/3lw",
+          "result": "scene and street corroborated"
+        },
+        {
+          "url": "https://www.sceen-it.com/sceen/148/Mission-Impossible-Rogue-Nation/17-Great-Windmill-Street",
+          "result": "scene confirmed; GPS login restricted"
+        },
+        {
+          "url": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
+          "result": "GPS, time, A and B pixels retrieved"
+        },
+        {
+          "url": "https://extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+          "result": "timestamp corroborated"
+        },
+        {
+          "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Rogue-Nation.php",
+          "result": "street and booth corroborated"
+        },
+        {
+          "url": "https://clip.cafe/s/mission-impossible-rogue-nation",
+          "result": "matching transcript listing, no playback"
+        }
+      ],
+      "remaining": [
+        "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending."
+      ]
+    }
+  ],
+  "counts": {
+    "intervened": 1,
+    "complete": 0,
+    "exceptionsComplete": 0,
+    "incomplete": 1,
+    "pending": 155,
+    "newGPS": 1,
+    "newPublishedTimes": 0,
+    "newAContext": 1,
+    "newB": 1,
+    "newVerifiedVideos": 0
+  }
+}

@@ -86,3 +86,5 @@
 - 2026-12-13: lote 067, un expediente navideño preliminar en Bruselas; dos expedientes históricos de Brujas no duplicados; exclusiones geográficas documentadas.
 
 - 2026-12-13: lote 075, entrega formal para auditoría independiente del coordinador; 157 registros, publicación no autorizada.
+
+- 2026-12-13: devolución 01, lote 001; DISC-MI-007 intervenido integralmente, GPS y A/B contextuales recuperados, limitaciones explícitas; no certificado.

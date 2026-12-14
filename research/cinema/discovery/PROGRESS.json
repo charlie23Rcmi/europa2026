@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Alfred Coordinador independent audit; resolve evidence gaps before publishing",
+  "next": "Continue integral correction of remaining existing dossiers, no additions",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -583,5 +583,26 @@
     "totalIndexed": 157,
     "priorityReview": 9,
     "publicationAuthorized": false
+  },
+  "correction01": {
+    "status": "in_progress_nonconforming",
+    "baseline": 156,
+    "checkpoints": [
+      39,
+      78,
+      117,
+      156
+    ],
+    "intervened": 1,
+    "complete": 0,
+    "exceptionsComplete": 0,
+    "incomplete": 1,
+    "pending": 155,
+    "newGPS": 1,
+    "newPublishedTimes": 0,
+    "newAContext": 1,
+    "newB": 1,
+    "newVerifiedVideos": 0,
+    "auditPath": "research/cinema/discovery/audits/correction-01-lot-001.json"
   }
 }

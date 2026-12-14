@@ -7,29 +7,72 @@
   "pointId": "d3-10",
   "sceneDescription": "Hunt in phone box",
   "location": {
-    "address": "Great Windmill Street, London, UK",
-    "coordinates": null,
-    "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Great%20Windmill%20Street%2C%20London%2C%20UK"
+    "address": "17 Great Windmill Street, London, UK",
+    "coordinates": [
+      51.51105,
+      -0.134
+    ],
+    "source": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
+    "mapsUrl": "https://www.google.com/maps?q=51.51105,-0.134",
+    "precision": "published functional scene pin, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51105,-0.134",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:19:11",
-    "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "verification": "Published timestamp and named scene directly read on 2026-12-13; edition and independent playback unverified"
+    "source": "https://extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+    "corroboration": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
+    "verification": "two published references read; edition and playback unverified"
   },
-  "primaryFilmStill": null,
-  "realPhotos": [],
-  "videoEvidence": null,
+  "primaryFilmStill": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2138-Mission--Impossible---Rogue-Nation/45819-Phone-Booth@thumb.webp",
+    "source": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
+    "status": "pixels inspected 2026-12-13",
+    "match": "night exterior, red booth and theatre; actor not clearly identifiable",
+    "portalEmbedding": "untested"
+  },
+  "realPhotos": [
+    {
+      "url": "https://storage.filmovamista.cz/filmovamista-images/img/2138-Mission--Impossible---Rogue-Nation/1494704229-2196@thumb.webp",
+      "source": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
+      "credit": "Kocourvbotach",
+      "match": "same street, booths and theatre; daylight, changed signage",
+      "verified": "pixels inspected 2026-12-13",
+      "portalEmbedding": "untested"
+    }
+  ],
+  "videoEvidence": {
+    "url": "https://clip.cafe/s/mission-impossible-rogue-nation",
+    "status": "search listing contains matching phone conversation; individual clip URL and playback not established",
+    "sceneOffset": null
+  },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Piccadilly Circus",
+    "originPointId": "d3-10",
+    "originCoordinates": [
+      51.51,
+      -0.134
+    ],
+    "straightLineMeters": 117,
+    "walkingMeters": null,
+    "method": "haversine from approximate inventory pin",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.134&destination=51.51105,-0.134&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london"
+    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london",
+    "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
+    "https://moviemaps.org/locations/3lw",
+    "https://www.sceen-it.com/sceen/148/Mission-Impossible-Rogue-Nation/17-Great-Windmill-Street",
+    "https://extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+    "https://www.movie-locations.com/movies/m/Mission-Impossible-Rogue-Nation.php",
+    "https://clip.cafe/s/mission-impossible-rogue-nation"
   ],
   "access": {
-    "public": "Exterior proposed; exact position, temporary props and public access unverified"
+    "public": "street exterior; current booth availability not confirmed",
+    "source": "https://www.movie-locations.com/movies/m/Mission-Impossible-Rogue-Nation.php"
   },
   "userApproval": {
     "scene": "pending"
@@ -41,6 +84,20 @@
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
   },
   "limitations": [
-    "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check."
-  ]
+    "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending."
+  ],
+  "characters": [
+    {
+      "character": "Ethan Hunt",
+      "actor": "Tom Cruise"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "comparison": "recognizable booth and theatre alignment; no camera certification"
+  },
+  "photoOpportunity": {
+    "instructions": "Use public pavement beside red booths facing theatre; compare night frame with daylight reference; avoid obstructing pedestrians.",
+    "exactMatch": false
+  }
 }
