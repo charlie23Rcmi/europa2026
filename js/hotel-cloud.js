@@ -90,6 +90,7 @@ refresh();
       appId:'1:624539945749:web:217cfc5673e41ac62af71c'
     });
     const auth=authSdk.getAuth(firebaseApp),db=dbSdk.getDatabase(firebaseApp);
+    window.europaCinePreferences?.connect({auth,db,authSdk,dbSdk});
     const hotels=dbSdk.ref(db,'hotels');
     const provider=new authSdk.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
     authSdk.onAuthStateChanged(auth,(u)=>{user=u;refresh()},()=>reject('No se pudo comprobar la sesión.'));
