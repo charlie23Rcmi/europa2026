@@ -36,10 +36,11 @@
     "straightLineMeters": 41,
     "walkingMeters": null,
     "method": "haversine; approximate itinerary reference; no guaranteed stop",
-    "originStatus": "alternative"
+    "originStatus": "alternative",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=St%20Paul's%20Cathedral%20London&destination=St%20Pauls%20Cathedral%20London&travelmode=walking"
   },
   "filmTimestamp": null,
-  "filmTimestampStatus": "not applicable before release",
+  "filmTimestampStatus": "not applicable: unreleased production; no final scene time can be verified",
   "productionEvidence": {
     "status": "corroborated",
     "dates": [
@@ -51,18 +52,45 @@
       "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
       "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
       "https://www.shortlist.com/entertainment/new-batman-movie-spotted-filming-at-st-pauls-cathedral-and-fans-have-seen-a-big-story-spoiler",
-      "https://www.youtube.com/watch?v=jqoLuQXrE2M"
+      "https://www.youtube.com/watch?v=jqoLuQXrE2M",
+      "https://batmannews.com/2026/09/12/bruce-wayne-corvette-set-batman-part-2-st-pauls-cathedral/"
     ],
-    "finalSceneVerified": false
+    "finalSceneVerified": false,
+    "recheck": {
+      "date": "2026-12-13",
+      "source": "https://batmannews.com/2026/09/12/bruce-wayne-corvette-set-batman-part-2-st-pauls-cathedral/",
+      "finding": "Published report corroborates filming at named location; final cut unavailable"
+    }
   },
   "primaryFilmStill": {
     "url": null,
     "status": "not applicable before release"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/West_Front%2C_St._Paul%27s_Cathedral_-_geograph.org.uk_-_2474783.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:West_Front,_St._Paul's_Cathedral_-_geograph.org.uk_-_2474783.jpg",
+      "verification": "Original file link opened and image pixels inspected 2026-12-13; future standalone access not guaranteed",
+      "match": "west facade and steps; contextual not final film frame",
+      "author": "nick macneill",
+      "license": "CC BY-SA 2.0",
+      "cameraCoordinates": [
+        51.5137,
+        -0.100285
+      ],
+      "cameraBearing": 90
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "cameraDirectionDescription": "west facade and steps; contextual not final film frame",
+    "referencePhotoCameraCoordinates": [
+      51.5137,
+      -0.100285
+    ],
+    "referencePhotoBearing": 90
   },
   "access": {
     "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
@@ -84,7 +112,9 @@
     "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
     "https://www.shortlist.com/entertainment/new-batman-movie-spotted-filming-at-st-pauls-cathedral-and-fans-have-seen-a-big-story-spoiler",
     "https://www.youtube.com/watch?v=jqoLuQXrE2M",
-    "https://gb.britishlistedbuildings.co.uk/101079157-cathedral-church-of-st-paul-castle-baynard-ward"
+    "https://gb.britishlistedbuildings.co.uk/101079157-cathedral-church-of-st-paul-castle-baynard-ward",
+    "https://commons.wikimedia.org/wiki/File:West_Front,_St._Paul's_Cathedral_-_geograph.org.uk_-_2474783.jpg",
+    "https://batmannews.com/2026/09/12/bruce-wayne-corvette-set-batman-part-2-st-pauls-cathedral/"
   ],
   "duplicateControl": {
     "status": "partial",
@@ -104,11 +134,12 @@
   },
   "autonomousPreselection": "candidate",
   "technicalCertification": "pending",
-  "status": "research_complete_pending_consolidated_audit",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "No final film frame or timestamp available before release.",
     "Direct image retrieval and playback not certified; sources retained.",
     "No future filming attendance guaranteed.",
-    "Consolidated duplicate audit pending."
+    "Consolidated duplicate audit pending.",
+    "B01 original image retrieved from source page; contextual only. Walking distance and panorama not verified. No final film timestamp possible."
   ]
 }
