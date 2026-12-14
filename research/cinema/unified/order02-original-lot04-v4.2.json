@@ -43,10 +43,15 @@
         "access": "No aerial camera position certified; only ordinary passenger window view if available. No exact B."
       },
       "distance": {
-        "origin": "lhr",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Heathrow itinerary contextual pin lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
+        "straightLineMeters": 2510,
+        "walkingMeters": null,
+        "method": "Haversine; contextual venue, not camera or walking distance"
       },
       "filmTimestamp": null,
       "filmTimeReferences": [],
@@ -93,7 +98,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_closed_director_withdrawal_pending_coordinator",
       "practicalDecision": {
         "status": "historical_exception",
         "instruction": "Toma aérea no replicable a pie"
@@ -107,7 +112,8 @@
         "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
         "MovieMaps confirms aerial/parking context. No exact standalone aerial clip found.",
         "No portal publication or navigation permission.",
-        "Toma aérea no replicable a pie"
+        "Toma aérea no replicable a pie",
+        "Order 02: explicit audiovisual dossier withdrawal of 2026-12-09 retained; no new external research, no active audiovisual presentation, no deletion. Coordinator to reconcile scope; temporal and visual gaps remain."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -506,6 +512,25 @@
           },
           "historicalVideoIds": []
         }
+      },
+      "directorDisposition": {
+        "date": "2026-12-09",
+        "status": "withdrawn_from_further_research",
+        "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+        "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+      },
+      "componentReview": {
+        "gps": "historical contextual reference; exact camera unknown",
+        "maps": "historical coordinate link",
+        "streetView": "not recovered; stop rule per director withdrawal",
+        "distance": "contextual straight-line distance calculated",
+        "time": "missing; stop rule per director withdrawal, no invented minute",
+        "A": "historical direct image retained; not newly reopened",
+        "B": "historical evidence retained; no further recovery per withdrawal",
+        "video": "historical candidates retained only; not active audiovisual presentation",
+        "access": "Toma aérea no replicable a pie",
+        "replication": "No aerial camera position certified; only ordinary passenger window view if available. No exact B.",
+        "duplicates": "pending global reconciliation"
       }
     },
     {
@@ -545,10 +570,15 @@
         "access": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing."
       },
       "distance": {
-        "origin": "lhr",
+        "origin": "Heathrow itinerary contextual pin lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
         "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "walkingMeters": null,
+        "method": "not applicable to retained non-replicable historical opportunity; no verified destination pin"
       },
       "filmTimestamp": null,
       "filmTimeReferences": [],
@@ -595,7 +625,7 @@
         "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Excepción expresa al criterio de interiores; no detenerse en zonas no habilitadas."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_closed_director_withdrawal_pending_coordinator",
       "practicalDecision": {
         "status": "historical_exception",
         "instruction": "Vía perimetral; no parada ni réplica"
@@ -609,7 +639,8 @@
         "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
         "Location source confirms shot; no standalone clip located.",
         "No portal publication or navigation permission.",
-        "Vía perimetral; no parada ni réplica"
+        "Vía perimetral; no parada ni réplica",
+        "Order 02: explicit audiovisual dossier withdrawal of 2026-12-09 retained; no new external research, no active audiovisual presentation, no deletion. Coordinator to reconcile scope; temporal and visual gaps remain."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -965,6 +996,25 @@
           },
           "historicalVideoIds": []
         }
+      },
+      "directorDisposition": {
+        "date": "2026-12-09",
+        "status": "withdrawn_from_further_research",
+        "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+        "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+      },
+      "componentReview": {
+        "gps": "no pin; historical withdrawal and non-replicable location",
+        "maps": "generic historical search retained, not navigational",
+        "streetView": "not recovered; stop rule per director withdrawal",
+        "distance": "not applicable, no stop or detour",
+        "time": "missing; stop rule per director withdrawal, no invented minute",
+        "A": "historical direct image retained; not newly reopened",
+        "B": "historical evidence retained; no further recovery per withdrawal",
+        "video": "historical candidates retained only; not active audiovisual presentation",
+        "access": "Vía perimetral; no parada ni réplica",
+        "replication": "No roadside recreation or stopping in restricted areas; ordinary passenger view only. B missing.",
+        "duplicates": "pending global reconciliation"
       }
     },
     {
