@@ -2,7 +2,7 @@
   "version": "4.2",
   "methodology": "V3.0",
   "day": 3,
-  "pointId": "d3-2",
+  "pointId": "pp-royal",
   "sceneId": "DISC-NH-004",
   "production": "Notting Hill",
   "year": 1999,
@@ -26,22 +26,37 @@
     }
   },
   "distance": {
-    "origin": "Albert Memorial",
+    "origin": "Park Plaza London Park Royal",
     "originCoordinates": [
-      51.502,
-      -0.177
+      51.527,
+      -0.284
     ],
-    "originSource": "research/inventory.json",
-    "straightLineMeters": 2397,
+    "originSource": "data/rutas.json#pp-royal; data/hoteles.json#pp-royal; same approved origin as DISC-NH-011",
+    "straightLineMeters": 5656,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine approximate hotel and destination pins; not actual walking distance",
     "historicalLancasterRoadReferenceMeters": 295,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "historicalDistance": {
+      "origin": "Albert Memorial",
+      "originCoordinates": [
+        51.502,
+        -0.177
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 2397,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 295,
+      "historicalReferenceNotConfirmedStop": true
+    },
+    "originPointId": "pp-royal",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Park+Plaza+London+Park+Royal+628+Western+Avenue&destination=Portobello%20Road%20Market%2C%20London%2C%20United%20Kingdom&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "00:02:35",
     "source": "https://www.extstreet.com/Notting_Hill.html",
-    "verification": "published reference; not independent playback",
+    "verification": "Ext.Street full named entry read 2026-12-14; independent playback and edition not verified",
     "precision": "published second"
   },
   "primaryFilmStill": {
@@ -89,11 +104,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "essential_evidence_present_pending_final_dedup",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
-    "Final duplicate audit pending."
+    "Final duplicate audit pending.",
+    "2026-12-14: hotel anchor updated; exact camera, walking route, panorama, media recheck and full historical dedup pending."
   ],
   "photographicRecovery": {
     "date": "2026-12-11",
@@ -130,5 +146,10 @@
     "matchingNote": "B is contextual, not exact viewpoint.",
     "exactPairCertified": false,
     "publication": "not authorized yet; external source URLs only"
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical candidate A/B retained in photographicRecovery; direct URLs not rechecked this batch, no new certification",
+    "strategy": "Optional visit after return to designated hotel; no guaranteed tour stop"
   }
 }
