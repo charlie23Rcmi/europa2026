@@ -1,0 +1,780 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-V4-BP-01",
+      "origin": "Cine original",
+      "production": "Die Another Day",
+      "year": 2002,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-15",
+      "sceneDescription": "Gustav Graves parachute arrival",
+      "characters": [
+        "Gustav Graves"
+      ],
+      "location": {
+        "address": "Buckingham Palace, London",
+        "coordinates": [
+          51.50094,
+          -0.14289
+        ],
+        "precision": "palace_reference",
+        "source": "https://www.geonames.org/2654409",
+        "mapsUrl": "https://www.google.com/maps?q=51.50094,-0.14289",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50094,-0.14289",
+          "verified": false
+        }
+      },
+      "geometry": {
+        "itineraryPointId": "d3-15",
+        "filmingLocationAddress": "Buckingham Palace, London",
+        "filmingLocationCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "cameraPositionCoordinates": null,
+        "cameraBearing": null,
+        "cameraDirectionDescription": null,
+        "framing": null,
+        "subjectPose": null,
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Buckingham%20Palace%2C%20London",
+        "mapsSubjectUrl": null,
+        "mapsCameraUrl": null,
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "current access not checked; public pavement only where applicable",
+        "accuracyStatus": "pending"
+      },
+      "distance": {
+        "origin": "Buckingham Palace",
+        "originCoordinates": [
+          51.501,
+          -0.142
+        ],
+        "originSource": "research/inventory.json#d3-15",
+        "straightLineMeters": 62,
+        "walkingMeters": null,
+        "method": "Haversine between contextual palace pins, not camera or walking distance"
+      },
+      "filmTimestamp": {
+        "value": "00:51:26",
+        "source": "https://extstreet.com/Die_Another_Day.html",
+        "precision": "historically reported ground frame; not independently certified"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 3086,
+          "originalValue": "00:51:26",
+          "meaning": "Ext.Street ground frame reported",
+          "edition": null,
+          "sourceUrl": "https://extstreet.com/Die_Another_Day.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 3094,
+          "originalValue": "00:51:34",
+          "meaning": "Interview clip reported start",
+          "edition": null,
+          "sourceUrl": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+        "source": "https://extstreet.com/Die_Another_Day.html",
+        "verification": "observed_current_review",
+        "role": "primary_candidate"
+      },
+      "realPhotos": [],
+      "contextFilmStills": [],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": 9,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "partial",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+              "finding": "Graves interview after landing at palace; exact ground frame unverified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+            "scope": "V01 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+          ]
+        },
+        {
+          "videoId": "V02",
+          "role": "complementary",
+          "videoUrl": "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "alternative",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+              "finding": "GnC Films soundtrack reconstruction; altered soundtrack, ground shot unverified; rights claim not proof."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+            "scope": "V02 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+          ]
+        },
+        {
+          "videoId": "V03",
+          "role": "complementary",
+          "videoUrl": "https://www.youtube.com/watch?v=ufSlBNGJkek",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=ufSlBNGJkek",
+              "finding": "Indexed description identifies Graves parachuting into Buckingham Palace; ground frame and rights unverified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+            "scope": "V03 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Indexed metadata only"
+            ]
+          },
+          "limitations": [
+            "No playback, frame match or rights verification; no portal integration."
+          ]
+        }
+      ],
+      "access": {
+        "description": "Buckingham Palace; exterior público únicamente; no reproducir salto.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "sourceUrls": [
+        "https://www.007travelers.com/filming-location/007-location-buckinham-palace-die/",
+        "https://extstreet.com/Die_Another_Day.html",
+        "https://bondlocations.com/2023/03/05/die-another-day-locations-gallery/",
+        "https://www.jamesbondlocations.co.uk/location/buckingham-palace-james-bond/",
+        "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+        "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+        "https://www.youtube.com/watch?v=ufSlBNGJkek",
+        "https://www.geonames.org/2654409"
+      ],
+      "userApproval": {
+        "status": "pending",
+        "scope": "autonomous preselection only"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Llegada en paracaídas no replicable; homenaje exterior"
+      },
+      "componentReview": {
+        "gps": "historical palace reference; not camera",
+        "maps": "coordinate link retained",
+        "streetView": "historical link not panorama verified",
+        "distance": "contextual palace pin separation only",
+        "time": "historical ground frame and interview anchors preserved",
+        "A": "historical ground frame candidate retained",
+        "B": "absent, not substituted",
+        "video": "three historically approved links retained; no independent playback",
+        "access": "public exterior only subject to restrictions",
+        "replication": "ground-level homage only; no parachute recreation",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "New candidate covers arrival by description; ground frame must be checked separately.",
+        "Protected record; no new external investigation. All four authorized records identify Die Another Day rather than Paddington as associated in earlier conversation; coordinator reconciliation required. Exact B and camera unavailable."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-BP-01.json",
+          "sha": "0f2bb7cf15c177bd26c0fa8fd5efdaa3dac359db"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D03-V4-BP-01.json",
+          "sha": "baae4cf3dd64480882fc4f6ce0455a46e436a553"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-V4-BP-01",
+        "day": 3,
+        "production": "Die Another Day",
+        "title": "Gustav Graves parachute arrival",
+        "proposedDisposition": "H",
+        "reason": "Llegada en paracaídas no replicable; homenaje exterior",
+        "historicalApproval": "pending",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+          "B": []
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.50094,
+            -0.14289
+          ],
+          "precision": "palace_reference",
+          "source": "https://www.geonames.org/2654409",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.50094,-0.14289",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Buckingham Palace; exterior público únicamente; no reproducir salto.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50094,-0.14289",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-V4-BP-01",
+              "day": 3,
+              "production": "Die Another Day",
+              "priorPin": {
+                "coordinates": [
+                  51.50094,
+                  -0.14289
+                ],
+                "precision": "palace_reference",
+                "source": "https://www.geonames.org/2654409",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.50094,-0.14289",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-V4-BP-01",
+              "day": 3,
+              "production": "Die Another Day",
+              "geographyReference": {
+                "coordinates": [
+                  51.50094,
+                  -0.14289
+                ],
+                "precision": "palace_reference",
+                "source": "https://www.geonames.org/2654409",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.50094,-0.14289",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Buckingham Palace; exterior público únicamente; no reproducir salto.",
+                "source": null
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50094,-0.14289",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-V4-BP-01",
+        "day": 3,
+        "production": "Die Another Day",
+        "title": "Gustav Graves parachute arrival",
+        "priorDisposition": "H",
+        "practicalDecision": {
+          "status": "historical_exception",
+          "instruction": "Llegada en paracaídas no replicable; homenaje exterior"
+        },
+        "unresolved": "Llegada en paracaídas no replicable; homenaje exterior",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "pending",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-V4-BP-01",
+        "day": 3,
+        "pointId": "d3-15",
+        "production": "Die Another Day",
+        "year": 2002,
+        "seasonEpisode": null,
+        "sceneDescription": "Gustav Graves parachute arrival",
+        "location": "Buckingham Palace, London",
+        "sourceUrls": [
+          "https://www.007travelers.com/filming-location/007-location-buckinham-palace-die/",
+          "https://extstreet.com/Die_Another_Day.html",
+          "https://bondlocations.com/2023/03/05/die-another-day-locations-gallery/"
+        ],
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+          "source": "https://extstreet.com/Die_Another_Day.html",
+          "verification": "observed_current_review",
+          "role": "primary_candidate"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [],
+        "geometry": {
+          "itineraryPointId": "d3-15",
+          "filmingLocationAddress": "Buckingham Palace, London",
+          "filmingLocationCoordinates": null,
+          "subjectPositionCoordinates": null,
+          "cameraPositionCoordinates": null,
+          "cameraBearing": null,
+          "cameraDirectionDescription": null,
+          "framing": null,
+          "subjectPose": null,
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Buckingham%20Palace%2C%20London",
+          "mapsSubjectUrl": null,
+          "mapsCameraUrl": null,
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "current access not checked; public pavement only where applicable",
+          "accuracyStatus": "pending"
+        },
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "accessStatus": "current access not checked; public pavement only where applicable",
+        "userApproval": {
+          "status": "pending",
+          "scope": "autonomous preselection only"
+        },
+        "technicalCertification": "pending",
+        "status": "video_search_ready_partial",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+          "characters": [
+            "Gustav Graves"
+          ],
+          "narrativeContext": "Gustav Graves parachute arrival",
+          "keywords": [
+            "Die Another Day Buckingham Palace, London Gustav Graves parachute arrival"
+          ],
+          "reportedTime": "00:51:26",
+          "accuracy": "reported_not_verified",
+          "limitations": "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only."
+        },
+        "limitations": [
+          "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "historicalReference": {
+          "batch": "CIN-D03-V4-BP-01",
+          "originalFilmStillUrl": null,
+          "originalRealPhotoUrl": null,
+          "originalStatus": "preselected_not_user_approved"
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D03-V4-BP-01",
+        "day": 3,
+        "pointId": "d3-15",
+        "production": "Die Another Day",
+        "year": 2002,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-BP-01.json",
+          "blobSha": "0f2bb7cf15c177bd26c0fa8fd5efdaa3dac359db",
+          "commitSha": null
+        },
+        "sceneDescription": "Gustav Graves parachute arrival",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://extstreet.com/stills/1549308111702280190828875134299.jpg"
+          }
+        ],
+        "primaryVideoId": "V01",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": 9,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "partial",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+                "finding": "Graves interview after landing at palace; exact ground frame unverified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+              "scope": "V01 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+            ]
+          },
+          {
+            "videoId": "V02",
+            "role": "complementary",
+            "videoUrl": "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "alternative",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+                "finding": "GnC Films soundtrack reconstruction; altered soundtrack, ground shot unverified; rights claim not proof."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+              "scope": "V02 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+            ]
+          },
+          {
+            "videoId": "V03",
+            "role": "complementary",
+            "videoUrl": "https://www.youtube.com/watch?v=ufSlBNGJkek",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=ufSlBNGJkek",
+                "finding": "Indexed description identifies Graves parachuting into Buckingham Palace; ground frame and rights unverified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+              "scope": "V03 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Indexed metadata only"
+              ]
+            },
+            "limitations": [
+              "No playback, frame match or rights verification; no portal integration."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 3086,
+            "originalValue": "00:51:26",
+            "meaning": "Ext.Street ground frame reported",
+            "edition": null,
+            "sourceUrl": "https://extstreet.com/Die_Another_Day.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT02",
+            "seconds": 3094,
+            "originalValue": "00:51:34",
+            "meaning": "Interview clip reported start",
+            "edition": null,
+            "sourceUrl": "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://www.007travelers.com/filming-location/007-location-buckinham-palace-die/",
+          "https://extstreet.com/Die_Another_Day.html",
+          "https://bondlocations.com/2023/03/05/die-another-day-locations-gallery/",
+          "https://www.jamesbondlocations.co.uk/location/buckingham-palace-james-bond/",
+          "https://clip.cafe/die-another-day-2002/after-entrance-cant-be-surprised/",
+          "https://www.youtube.com/watch?v=Z3O3KKQGmnI",
+          "https://www.youtube.com/watch?v=ufSlBNGJkek"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-09",
+          "evidence": "Director validation order 04 explicitly approved V01, V02, V03; observations: Excelente trabajo.",
+          "scope": "Audiovisual links only; no exact frame, temporal, provider rights or external navigation authorization implied."
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "Metadata and textual corroboration only; no playback or frame comparison."
+          ]
+        },
+        "limitations": [
+          "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+          "No independent playback or exact frame verification; all clip offsets pending.",
+          "No streaming fallback and no inherited navigation permission.",
+          "New candidate covers arrival by description; ground frame must be checked separately."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V01",
+          "displayOrder": [
+            "V01",
+            "V02",
+            "V03"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Research review only; no public portal integration or external navigation authorization.",
+            "Director approval of links does not grant external navigation or portal publication permission. Existing Oxford permission not inherited."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://extstreet.com/stills/1549308111702280190828875134299.jpg",
+          "characters": [
+            "Gustav Graves"
+          ],
+          "narrativeContext": "Gustav Graves parachute arrival",
+          "keywords": [
+            "Die Another Day Buckingham Palace, London Gustav Graves parachute arrival"
+          ],
+          "reportedTime": "00:51:26",
+          "accuracy": "reported_not_verified",
+          "limitations": "Observed frame shows Graves on ground with crowd and palace; not airborne shot. Ext.Street reported time, image use needs validation; B exact not recovered. Ground-level safe pose only."
+        },
+        "extensions": {
+          "order": "04",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [
+            "V01",
+            "V02",
+            "V03"
+          ],
+          "relatedContextScenes": [],
+          "sharedCandidateWith": [],
+          "researchExcluded": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted scene and location search",
+              "candidatesAdded": 2,
+              "exact": 0
+            },
+            {
+              "round": 2,
+              "focus": "Dialogue and reported timestamps",
+              "timeReferences": 2,
+              "exact": 0
+            },
+            {
+              "round": 4,
+              "focus": "Targeted improvement",
+              "candidatesAdded": 1,
+              "exact": 0,
+              "result": "New candidate covers arrival by description; ground frame must be checked separately."
+            }
+          ],
+          "directorValidation": {
+            "date": "2026-12-09",
+            "approvedVideoIds": [
+              "V01",
+              "V02",
+              "V03"
+            ],
+            "rejectedVideoIds": [],
+            "observations": "Excelente trabajo"
+          }
+        }
+      }
+    }
+  ]
+}
