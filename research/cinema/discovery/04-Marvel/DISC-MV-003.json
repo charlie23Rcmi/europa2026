@@ -8,21 +8,44 @@
   "sceneDescription": "Thor's vision of Asgard",
   "location": {
     "address": "St Bartholomew-the-Great, West Smithfield, London",
-    "coordinates": null,
+    "coordinates": [
+      51.5189,
+      -0.0995
+    ],
     "source": "https://moviemaps.org/movies/r9",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Bartholomew-the-Great%2C%20West%20Smithfield%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5189,-0.0995",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101180873-church-of-st-bartholomew-the-great-farringdon-within-ward/maps",
+    "precision": "published landmark/street reference; not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5189,-0.0995",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "straightLineMeters": 555,
+    "walkingMeters": null,
+    "method": "Haversine approximate pins; Wharf vicinity only for MV-002",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.5189,-0.0995&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
-  "videoEvidence": null,
+  "videoEvidence": {
+    "url": "https://clip.cafe/avengers-age-of-ultron-2015/youre-a-destroyer-odinson/",
+    "status": "Indexed dialogue matches vision; direct page inaccessible; timestamp and playback unverified"
+  },
   "sourceUrls": [
     "https://moviemaps.org/movies/r9",
-    "https://www.gamesradar.com/avengers-age-ultron-uk-locations-guide/"
+    "https://www.gamesradar.com/avengers-age-ultron-uk-locations-guide/",
+    "https://gb.britishlistedbuildings.co.uk/101180873-church-of-st-bartholomew-the-great-farringdon-within-ward/maps",
+    "https://movieloci.com/3400-Avengers-Age-of-Ultron",
+    "https://clip.cafe/avengers-age-of-ultron-2015/youre-a-destroyer-odinson/"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
@@ -35,11 +58,17 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
-  ]
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+    "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
+  ],
+  "rejectedTemporalLead": {
+    "value": "01:11:15",
+    "source": "https://movieloci.com/3400-Avengers-Age-of-Ultron",
+    "reason": "Full source identifies Royal Holloway conversation, not church vision"
+  }
 }
