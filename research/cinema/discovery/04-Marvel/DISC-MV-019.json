@@ -9,21 +9,38 @@
   "sceneDescription": "Kremlin war room, Exhibition Hall; not Swiss bank",
   "location": {
     "address": "Australia House, Strand, London, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5129,
+      -0.1157
+    ],
+    "precision": "published building/street reference, not camera",
     "source": "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Australia%20House%2C%20Strand%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5129,-0.1157",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101357166-australia-house-and-government-of-victoria-offices-st-jamess-ward",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5129,-0.1157",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 583,
+    "walkingMeters": null,
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "originSource": "research/inventory.json#opt-3-1",
+    "method": "Haversine; approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.512,-0.124&destination=51.5129,-0.1157&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+    "https://gb.britishlistedbuildings.co.uk/101357166-australia-house-and-government-of-victoria-offices-st-jamess-ward"
   ],
   "access": {
     "public": "Exhibition Hall not open to general public according to source"
@@ -32,11 +49,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
-  ]
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+    "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Building coordinates directly read; historical filming attribution retained, not newly verified."
+  }
 }
