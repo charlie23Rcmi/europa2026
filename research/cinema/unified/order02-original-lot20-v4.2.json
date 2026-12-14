@@ -1,0 +1,417 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-05-S01",
+      "origin": "Cine original",
+      "production": "Paddington",
+      "year": 2014,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-3",
+      "sceneDescription": "Bajo los arcos de Hintze Hall",
+      "location": {
+        "address": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "streetView": {
+          "url": null,
+          "verified": false,
+          "reason": "interior scene"
+        },
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "distance": {
+        "origin": "Natural History Museum",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json#d3-3",
+        "straightLineMeters": 30,
+        "walkingMeters": null,
+        "method": "Haversine between contextual museum pins; not indoor route"
+      },
+      "filmTimestamp": null,
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-05-S01-A",
+        "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+        "status": "visually_inspected_film_still",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-05-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "displaySuppression": {
+        "B": [
+          {
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+          }
+        ]
+      },
+      "contextFilmStills": [
+        {
+          "id": "A-candidate-02",
+          "url": "https://storage.googleapis.com/moviemaps/img/1pqm.euecb3.940.jpg",
+          "source": "https://moviemaps.org/images/1pqm",
+          "approval": "pending",
+          "role": "context_candidate",
+          "verification": "direct_image_inspected_2026-12-09",
+          "match": "exact_historical_scene_not_established"
+        }
+      ],
+      "videoEvidence": [],
+      "access": {
+        "date": "2026-12-22",
+        "hours": "10:00–17:50; last entry 17:30",
+        "cost": "free general admission",
+        "interior": "Hintze Hall, Cromwell Road entrance; exact scene position pending",
+        "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      },
+      "sourceUrls": [
+        "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+        "https://moviemaps.org/images/1pqm",
+        "https://www.movie-locations.com/movies/p/Paddington.php",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      ],
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Hintze Hall arcos; A histórica; usar orientación común sin duplicar B."
+      },
+      "componentReview": {
+        "gps": "historical building reference; interior arches identified",
+        "maps": "coordinate link and museum guide",
+        "streetView": "indoor exception",
+        "distance": "contextual pin separation only",
+        "time": "not recovered in retrieved evidence",
+        "A": "historical still retained; separate candidate not substituted",
+        "B": "shared contextual image retained with historical display suppression",
+        "video": "no audiovisual record retrieved in this pass; unresolved",
+        "access": "historical admission and photography policy; current conditions not checked",
+        "replication": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+        "duplicates": "shared B not duplicate scene; global reconciliation pending"
+      },
+      "limitations": [
+        "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified.",
+        "Standardization and reuse first per historical decision; no new external investigation in this pass. Exact frame time, individual video and camera position remain unresolved. No assertion that earlier approvals for BP-01 apply to this different ID."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory",
+        "relatedSceneIds": [
+          "CIN-D03-P04-01-S01",
+          "CIN-D03-P04-01-S02"
+        ],
+        "sharedMedia": "B contextual image; display suppressed here"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-05-S01.json",
+          "sha": "b7f260d1e92a7f1c5358dbb3bc44550d0e02c73d"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P04-05-S01",
+        "day": 3,
+        "production": "Paddington",
+        "title": "Bajo los arcos de Hintze Hall",
+        "proposedDisposition": "C",
+        "reason": "Arcos Hintze Hall; A histórica; B compartida suprimida",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "standardize_reuse_first",
+        "baselinePhotos": {
+          "A": null,
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-05-S01.json",
+          "sha": "b7f260d1e92a7f1c5358dbb3bc44550d0e02c73d"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.49611,
+            -0.17639
+          ],
+          "precision": "building_reference",
+          "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Hintze Hall, arcos; exposiciones han cambiado; entrada gratuita.",
+          "source": "https://www.nhm.ac.uk/visit.html",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P04-05-S01",
+              "day": 3,
+              "production": "Paddington",
+              "priorPin": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneIds": [
+                "CIN-D03-P04-01-S01",
+                "CIN-D03-P04-01-S02",
+                "CIN-D03-P04-05-S01"
+              ],
+              "finding": "Official central building guide and Hintze Hall page corroborate central entrance Cromwell Road and hall layout. No exact individual scene positions determined.",
+              "sources": [
+                "https://www.nhm.ac.uk/visit/visual-guide.html",
+                "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html"
+              ],
+              "status": "shared_hall_reference_no_duplicate_photo_proposed"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P04-05-S01",
+              "day": 3,
+              "production": "Paddington",
+              "geographyReference": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-22",
+                "hours": "10:00–17:50; last entry 17:30",
+                "cost": "free general admission",
+                "interior": "Hintze Hall, Cromwell Road entrance; exact scene position pending",
+                "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+                "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+                "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P04-05-S01",
+        "day": 3,
+        "production": "Paddington",
+        "title": "Bajo los arcos de Hintze Hall",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Hintze Hall arcos; A histórica; usar orientación común sin duplicar B."
+        },
+        "unresolved": "Arcos Hintze Hall; A histórica; B compartida suprimida",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P04-05-S01",
+        "day": 3,
+        "pointId": "d3-3",
+        "production": "Paddington",
+        "year": 2014,
+        "sceneDescription": "Bajo los arcos de Hintze Hall",
+        "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "primaryFilmStill": {
+          "id": "CIN-D03-P04-05-S01-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "status": "visually_inspected_film_still",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "verification": "historical_preserved_not_reopened_this_round"
+        },
+        "realPhotos": [
+          {
+            "id": "CIN-D03-P04-05-S01-B",
+            "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "status": "visually_inspected_candidate_not_approved",
+            "approvalStatus": "candidate_not_approved",
+            "verification": "historical_candidate_not_reopened_this_round"
+          }
+        ],
+        "contextFilmStills": [
+          {
+            "id": "A-candidate-02",
+            "url": "https://storage.googleapis.com/moviemaps/img/1pqm.euecb3.940.jpg",
+            "source": "https://moviemaps.org/images/1pqm",
+            "approval": "pending",
+            "role": "context_candidate",
+            "verification": "direct_image_inspected_2026-12-09",
+            "match": "exact_historical_scene_not_established"
+          }
+        ],
+        "sourceUrls": [
+          "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+          "https://moviemaps.org/images/1pqm",
+          "https://www.movie-locations.com/movies/p/Paddington.php",
+          "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+          "https://www.nhm.ac.uk/visit/visual-guide.html"
+        ],
+        "independentReview": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "suggested horizontal; exact match pending",
+          "pose": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D03-P04-05-S01-A",
+          "frameUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "sourcePage": null,
+          "narrativeContext": "Bajo los arcos de Hintze Hall",
+          "keywords": [
+            "Paddington Bajo los arcos de Hintze Hall Natural History Museum London"
+          ],
+          "reportedTime": null,
+          "limitations": "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+          "visualElements": "person under arches, exact historical scene not established",
+          "exactFrameCertification": "pending"
+        },
+        "userApproval": {
+          "status": "approved"
+        },
+        "technicalCertification": "pending",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Museum confirms Paddington filming; MovieMaps source and new direct still inspected 2026-12-09. New still shows backlit human figure from behind in Hintze Hall, low camera perspective; exact historical scene equivalence not established; preserve historical A.",
+          "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D03/d3-3.json",
+          "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+          "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "videoAssignment": "pending coordinator",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+          "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "displaySuppression": {
+          "B": [
+            {
+              "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+            }
+          ]
+        },
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      }
+    }
+  ]
+}
