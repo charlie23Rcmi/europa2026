@@ -8,21 +8,41 @@
   "sceneDescription": "Narrative setting; traffic sequence recreated at Tegel airport",
   "location": {
     "address": "Arc de Triomphe, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.873778,
+      2.295028
+    ],
     "source": "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arc%20de%20Triomphe%2C%20Paris"
+    "mapsUrl": "https://www.google.com/maps?q=48.873778,2.295028",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+    "precision": "published landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.873778,2.295028",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 25,
+    "walkingMeters": null,
+    "origin": "Arc de Triomphe",
+    "originPointId": "d10-3",
+    "originCoordinates": [
+      48.874,
+      2.295
+    ],
+    "originSource": "research/inventory.json#d10-3",
+    "method": "Haversine approximate itinerary and landmark pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.874,2.295&destination=48.873778,2.295028&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed"
+    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed",
+    "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+    "https://britishcinematographer.co.uk/dan-laustsen-asc-dff-john-wick-chapter-4/"
   ],
   "strategicReview": {
     "classification": "reserve_context_only",
@@ -32,11 +52,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification."
-  ]
+    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+    "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Director interview confirms Paris establishing/background shots, principal action recreated at Tegel airport. Contextual homage only, not exact action location."
+  }
 }
