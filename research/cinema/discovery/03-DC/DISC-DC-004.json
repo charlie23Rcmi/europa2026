@@ -54,7 +54,8 @@
     "originStatus": "alternativo",
     "straightLineMeters": 92,
     "walkingMeters": null,
-    "method": "haversine from approximate inventory point to published reference"
+    "method": "haversine from approximate inventory point to published reference",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.513344,-0.098818&travelmode=walking"
   },
   "access": {
     "public": null,
@@ -97,12 +98,13 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending.",
+    "Current intervention: media not reopened; walking and panorama not certified; historical published timestamp retained, not reverified"
   ],
   "characters": [
     {
