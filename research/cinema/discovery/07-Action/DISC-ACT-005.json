@@ -4,38 +4,62 @@
   "production": "The Bourne Ultimatum",
   "year": 2007,
   "day": 3,
-  "pointId": null,
+  "pointId": "d3-14",
   "sceneDescription": "Ross at station",
   "location": {
     "address": "Waterloo Station, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5031,
+      -0.1132
+    ],
     "source": "https://www.extstreet.com/The_Bourne_Ultimatum.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Waterloo%20Station%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.5031,-0.1132",
+    "coordinateSource": "https://en.wikipedia.org/wiki/London_Waterloo_station",
+    "precision": "station reference, not interior camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5031,-0.1132",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:21:17",
     "source": "https://www.extstreet.com/The_Bourne_Ultimatum.html",
-    "verification": "published indexed source text retrieved 2026-12-13; no playback, edition unknown"
+    "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Big Ben",
+    "originPointId": "d3-14",
+    "originCoordinates": [
+      51.501,
+      -0.124
+    ],
+    "originSource": "research/inventory.json#d3-14",
+    "straightLineMeters": 783,
+    "walkingMeters": null,
+    "method": "Haversine nearest coordinate-bearing same-day inventory point; approximate, not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5031,-0.1132&travelmode=walking"
   },
   "sourceUrls": [
-    "https://www.extstreet.com/The_Bourne_Ultimatum.html"
+    "https://www.extstreet.com/The_Bourne_Ultimatum.html",
+    "https://en.wikipedia.org/wiki/London_Waterloo_station",
+    "https://www.imdb.com/title/tt0440963/locations/"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "No verified GPS, proximity, image pixels, access or historical duplicate check."
-  ]
+    "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+    "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+  ],
+  "access": {
+    "public": "Public concourse only, subject to station rules."
+  }
 }
