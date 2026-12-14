@@ -28,12 +28,25 @@
     "url": "https://www.extstreet.com/stills/54261972425246020626153121153400272816.jpg",
     "source": "https://www.extstreet.com/The_Living_Daylights.html",
     "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
-    "credit": "film rights holders; linked via Ext.Street"
+    "credit": "film rights holders; linked via Ext.Street",
+    "id": "A01",
+    "verification": "Image pixels returned via source page link and visually inspected 2026-12-13; independent standalone repeat test pending"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://bondlocations.com/wp-content/uploads/2024/02/tld-trafalgar-square-4323-2.jpg",
+      "source": "https://bondlocations.com/2024/03/12/malaysia-house/",
+      "credit": "Piotr Zając",
+      "verification": "Image pixels returned via source page link and visually inspected 2026-12-13; independent standalone repeat test pending",
+      "match": "Entrance facade contextual; fictional sign absent",
+      "type": "real location"
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "comparison": "Entrance facade contextual; fictional sign absent"
   },
   "distance": {
     "origin": "Trafalgar Square",
@@ -44,7 +57,8 @@
     "originSource": "research/inventory.json#d3-11",
     "straightLineMeters": 49,
     "walkingMeters": null,
-    "method": "haversine; approximate itinerary origin and published location reference; not walking"
+    "method": "haversine; approximate itinerary origin and published location reference; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Trafalgar%20Square%20London&destination=Malaysia%20House%2C%20Trafalgar%20Square%2C%20London&travelmode=walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -54,10 +68,11 @@
   "filmTimestamp": {
     "value": "00:22:24",
     "source": "https://www.extstreet.com/The_Living_Daylights.html",
-    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
+    "verification": "Ext.Street page entry and linked film still opened 2026-12-13; published timestamp, not independent playback",
+    "seconds": 1344
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "No exact video certified; authorized exception",
     "url": null,
     "duration": null,
     "sceneOffset": null
@@ -74,13 +89,15 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
-    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable.",
+    "Source-page links returned pixels; standalone repeat test, exact camera, walking route, panorama and playback not certified."
   ],
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Exhaustive historical review pending"
   },
   "strategicReview": {
     "classification": "tiempo libre",
