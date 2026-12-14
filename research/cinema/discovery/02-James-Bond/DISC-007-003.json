@@ -30,26 +30,25 @@
     "status": "visible image returned and visually inspected 2026-12-11",
     "credit": "film rights holders; Reelstreets capture",
     "match": "Capture 30; Bond and Wade, facade and balustrade align approximately",
-    "portalEmbedding": "untested"
+    "portalEmbedding": "untested",
+    "id": "A01",
+    "verification": "Direct image URL returned pixels; visually inspected 2026-12-13"
   },
   "contextFilmStills": [
     {
       "url": "https://extstreet.com/stills/1823905200681228363387.jpg",
       "source": "https://extstreet.com/GoldenEye.html",
       "status": "visible image inspected",
-      "timestamp": "00:55:48"
+      "timestamp": "00:55:48",
+      "id": "A02",
+      "verification": "Direct URL returned image pixels 2026-12-13"
     },
     {
       "url": "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde029.jpg",
       "source": "https://www.reelstreets.com/films/goldeneye/",
-      "status": "visible image inspected"
-    },
-    {
-      "url": "https://extstreet.com/stills/1823905200681228363387.jpg",
-      "source": "https://extstreet.com/GoldenEye.html",
-      "status": "actual image pixels returned in web source click 2026-12-11",
-      "match": "Bond and Wade at smoking vehicle",
-      "portalEmbedding": "untested"
+      "status": "visible image inspected",
+      "id": "A03",
+      "verification": "Historical candidate; not retested"
     }
   ],
   "realPhotos": [
@@ -60,14 +59,19 @@
       "match": "Capture 30; Bond and Wade, facade and balustrade align approximately",
       "verified": "visible image returned and visually inspected 2026-12-11",
       "portalEmbedding": "untested",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B01",
+      "verification": "Direct image URL returned pixels; visually inspected 2026-12-13",
+      "frameId": "A01"
     },
     {
       "url": "https://www.reelstreets.com/wp-content/uploads/Films/goldeneye/Golde029n.jpg",
       "source": "https://www.reelstreets.com/films/goldeneye/",
       "credit": "Peter (Reelstreets)",
       "verified": "visible image inspected",
-      "match": "capture 29 wider courtyard comparison"
+      "match": "capture 29 wider courtyard comparison",
+      "id": "B02",
+      "verification": "Historical candidate; not retested"
     }
   ],
   "geometry": {
@@ -83,7 +87,8 @@
     "originSource": "research/inventory.json#opt-3-1",
     "straightLineMeters": 462,
     "walkingMeters": null,
-    "method": "haversine; approximate itinerary origin and building pin; not walking"
+    "method": "haversine; approximate itinerary origin and building pin; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent+Garden+London&destination=Somerset%20House%2C%20Strand%2C%20London&travelmode=walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -95,11 +100,13 @@
   "filmTimestamp": {
     "value": "00:55:48",
     "source": "https://extstreet.com/GoldenEye.html",
-    "verification": "published time for adjacent frame, not exact Reelstreets capture 30"
+    "verification": "Ext.Street source entry and associated image opened 2026-12-13; published timestamp, not independent playback",
+    "seconds": 3348,
+    "precision": "published time for smoking vehicle shot A02, adjacent to A01"
   },
   "videoEvidence": {
     "url": "https://www.youtube.com/watch?v=pIDRFxlLA5g",
-    "status": "search listing found for meeting Wade; opening failed; car repair scene and offset unverified",
+    "status": "No functional exact scene video certified; authorized exception; historical leads retained",
     "duration": null,
     "sceneOffset": null
   },
@@ -119,12 +126,14 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Portal embedding and Street View not tested; original video and offset unverified; exact B and full historical dedup pending; seasonal access uncertain."
+    "Portal embedding and Street View not tested; original video and offset unverified; exact B and full historical dedup pending; seasonal access uncertain.",
+    "Direct recheck confirmed primary A and first B; other historical assets not certified this turn. Walking distance and panorama remain unverified."
   ],
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Internal image URL duplicates removed where present; distinct productions at shared location; exhaustive historical scene comparison pending"
   },
   "visualRecovery": {
     "status": "actor_specific_A_and_comparative_B_retrieved",
