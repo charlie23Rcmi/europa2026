@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "sourceCommit": "4e3c345501214e6093b5f3af3ff583e143a482cc",
+  "master": "research/cinema/unified/ORDER02-MASTER-190-v4.2.json",
+  "integrity": {
+    "records": 190,
+    "unique": 190,
+    "missing": 0,
+    "extra": 0,
+    "original": 34,
+    "discovery": 156
+  },
+  "components": {
+    "gps": 183,
+    "maps": 190,
+    "streetView": 166,
+    "panoramaVerified": 0,
+    "distance": 174,
+    "walking": 0,
+    "time": 105,
+    "temporalLead": 23,
+    "A": 91,
+    "B": 81,
+    "video": 64,
+    "access": 175,
+    "source": 190
+  },
+  "statuses": {
+    "recovery_saved_conditioned_pending_coordinator": 82,
+    "reserve_unresolved_evidence": 72,
+    "closed_homage_not_filming": 2,
+    "documentary_complete_with_historical_exception_pending_coordinator": 3,
+    "documentary_complete_with_exception_pending_coordinator": 27,
+    "documentary_closed_director_withdrawal_pending_coordinator": 4
+  },
+  "countryCorrection": {
+    "id": "DISC-MV-020",
+    "reported": "France",
+    "correct": "United Kingdom",
+    "evidence": "Former Café de Paris, Coventry Street, London, UK; dossier day 3 and coordinates 51.5106,-0.132",
+    "correctedCounts": {
+      "United Kingdom": 155,
+      "France": 24,
+      "Netherlands": 7,
+      "Belgium": 4
+    }
+  },
+  "observations": [
+    "156 Discovery master rows have sourceUrls null; sources remain in referenced dossiers, so 190/190 source coverage is inherited, not inline.",
+    "Two master filenames coexist; designate uppercase ORDER02-MASTER-190-v4.2.json as operative, retain earlier version as historical.",
+    "5304 cross pairs reported screened; 38 flagged, 56 nearby different-production pairs, no confirmed duplicate. Earlier master flags CIN-D03-V4-TR-01 / DISC-007-012 for possible sequence overlap; latest criterion differs, preserve review note. No independent exhaustive visual dedup.",
+    "Technical certification pending all 190; no new link or playback checks; no verified walking or panorama."
+  ],
+  "decision": "Approve documentary unification, subject to administrative country correction and canonical master designation. Authorize preparation of private selection catalog only; no production publication authorization or technical promotion.",
+  "portalChanged": false
+}
