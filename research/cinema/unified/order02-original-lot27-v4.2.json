@@ -1,0 +1,806 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D04-V4-KR-01",
+      "origin": "Cine original",
+      "production": "King Ralph",
+      "year": 1991,
+      "day": 4,
+      "country": "United Kingdom",
+      "pointId": "d4-5",
+      "sceneDescription": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+      "characters": [],
+      "location": {
+        "address": "Castle Hill, Windsor, United Kingdom",
+        "coordinates": [
+          51.482586,
+          -0.607517
+        ],
+        "precision": "A02 identifiable statue landmark, not camera",
+        "source": "https://commons.wikimedia.org/wiki/Category:Statue_of_Queen_Victoria,_Windsor",
+        "mapsUrl": "https://www.google.com/maps?q=51.482586,-0.607517",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.482586,-0.607517",
+          "verified": false
+        },
+        "historicalBReference": {
+          "coordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "precision": "historical_photo_B_reference",
+          "source": "historical master CIN-D04-V4-KR-01.json",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+          "exactSceneCertified": false,
+          "streetView": {
+            "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071",
+            "status": "navigation_link_not_panorama_verified"
+          }
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "photoCameraCoordinates": [
+          [
+            51.483699,
+            -0.609071
+          ],
+          null
+        ],
+        "map": "https://www.google.com/maps?q=51.483699,-0.609071",
+        "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071&heading=135",
+        "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+      },
+      "distance": {
+        "origin": "Windsor Castle",
+        "originCoordinates": [
+          51.484,
+          -0.604
+        ],
+        "originSource": "research/inventory.json#d4-5",
+        "straightLineMeters": 290,
+        "walkingMeters": null,
+        "method": "Haversine to A02 statue landmark if itinerary pin available, not original camera"
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "start": "00:51:45",
+        "end": "00:51:54",
+        "meaning": "historical subtitle-based gap, not verified frame"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 3103.615,
+          "originalValue": "00:51:43.615",
+          "meaning": "Last preceding dialogue begins; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 3105.55,
+          "originalValue": "00:51:45.550",
+          "meaning": "Last preceding dialogue ends; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT03",
+          "seconds": 3114.293,
+          "originalValue": "00:51:54.293",
+          "meaning": "Welcome to Windsor dialogue begins; exact frame not observed",
+          "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+          "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "source": "https://moviemaps.org/images/1sp9",
+        "opened": true
+      },
+      "contextFilmStills": [
+        {
+          "id": "A02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "source": "https://www.reelstreets.com/films/king-ralph/",
+          "opened": true,
+          "role": "additional motorcade shot, Castle Hill"
+        }
+      ],
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+          "cameraCoordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "bearing": 135,
+          "match": "partial",
+          "opened": false
+        },
+        {
+          "id": "B04",
+          "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+          "source": "https://www.geograph.org.uk/photo/4725388",
+          "opened": true,
+          "match": "reverse perspective, contextual only",
+          "cameraGrid": "SU 9674 7703",
+          "bearing": 180,
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "additionalPhotoCandidates": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Castle_Hill_and_Queen_Victoria_Statue%2C_Windsor_-_geograph.org.uk_-_25684.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Castle_Hill_and_Queen_Victoria_Statue,_Windsor_-_geograph.org.uk_-_25684.jpg",
+          "author": "Darren Smith",
+          "license": "CC BY-SA 2.0",
+          "date": "2005-07-10",
+          "directImageObserved": true,
+          "match": "same statue and street but different viewing angle; not equivalent A02; contextual candidate only",
+          "approval": "pending"
+        }
+      ],
+      "videoEvidence": [],
+      "activeVideoIds": [],
+      "videoStatus": "unresolved_no_independent_clip",
+      "access": {
+        "description": "Windsor Castle exterior; pin de B, no confundir con A02 Castle Hill; no recrear caravana.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "sourceUrls": [
+        "https://www.reelstreets.com/films/king-ralph/",
+        "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+        "https://catalog.afi.com/Film/58923-KING-RALPH?cxt=filmography",
+        "https://www.universalpicturesathome.com/movies/king-ralph",
+        "https://londononlocation.co.uk/films/king-ralph/",
+        "https://clip.cafe/king-ralph-1991",
+        "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+        "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+        "https://www.youtube.com/watch?v=zdrnCSK9lP8",
+        "https://www.youtube.com/watch?v=2FEsismdGWY",
+        "https://www.dailymotion.com/video/x8hzst3",
+        "https://moviemaps.org/images/1sp9",
+        "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+        "https://commons.wikimedia.org/wiki/Category:Statue_of_Queen_Victoria,_Windsor",
+        "https://commons.wikimedia.org/wiki/File:Castle_Hill_and_Queen_Victoria_Statue,_Windsor_-_geograph.org.uk_-_25684.jpg"
+      ],
+      "userApproval": {
+        "status": "approved_by_scope_authorization",
+        "scope": "Director granted blanket approval to proposed Day 04 steps; no individual visual approval inferred"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Castle Hill estatua Victoria; foto exterior segura; B no equivalente; no recrear caravana."
+      },
+      "componentReview": {
+        "gps": "A02 statue landmark distinguished from historical B photographer pin; exact A01 camera unknown",
+        "maps": "both separate references preserved",
+        "streetView": "navigation link not panorama verified",
+        "distance": "contextual distance to A02 landmark only",
+        "time": "historical subtitle interval retained",
+        "A": "A01 preserved; A02 separate Castle Hill shot",
+        "B": "historical candidates and separate A02 contextual candidate; B01 link historically inaccessible",
+        "video": "no independent verified clip; historical rejected candidates retained",
+        "access": "public exterior historically documented; no current verification",
+        "replication": "safe pedestrian portrait only",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "MovieMaps location address inconsistent; exact A/B not certified",
+        "B01 direct URL could not be reopened today",
+        "B04 reverse viewpoint",
+        "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position.",
+        "ReelStreets confirms Castle Hill motorcade; AFI confirms Windsor visit. Suggested inspection 51:45–51:54 based on dialogue gap, not observed frame time. No independent clip verified. Tower Bridge convoy is a different location.",
+        "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration.",
+        "This pass consolidates historical evidence only; targeted external follow-up not completed. No individual visual approval inferred. No exact camera or clip certified."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+          "sha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e"
+        },
+        "recovery": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.order05.json",
+          "sha": "159902b45bccf0b43b6beffb01a4cf322f3cb7d6"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D04-V4-KR-01.json",
+          "sha": "95fa9acc016a81dd94d39472771092afec50fe4a"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D04-V4-KR-01",
+        "day": 4,
+        "production": "King Ralph",
+        "title": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+        "proposedDisposition": "C",
+        "reason": "Castle Hill y estatua identificados; B candidata no equivalente",
+        "historicalApproval": "approved_by_scope_authorization",
+        "protectedDecision": "targeted_existing_v42",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "B": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+            "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg"
+          ]
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.order05.json",
+          "sha": "159902b45bccf0b43b6beffb01a4cf322f3cb7d6"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.483699,
+            -0.609071
+          ],
+          "precision": "historical_photo_B_reference",
+          "source": "historical master CIN-D04-V4-KR-01.json",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Windsor Castle exterior; pin de B, no confundir con A02 Castle Hill; no recrear caravana.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-targeted-venue-landmark-addendum-v4.2.json",
+            "sha": "3c4375977dfc47160f956dd85a5115b9e945f4ea",
+            "record": {
+              "sceneId": "CIN-D04-V4-KR-01",
+              "frameId": "A02",
+              "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+              "frameSource": "https://www.reelstreets.com/films/king-ralph/",
+              "frameObserved": true,
+              "sceneLandmark": {
+                "name": "Queen Victoria statue, Castle Hill, Windsor",
+                "coordinates": [
+                  51.482586,
+                  -0.607517
+                ],
+                "source": "https://commons.wikimedia.org/wiki/Category:Statue_of_Queen_Victoria,_Windsor",
+                "precision": "statue location converted from 51°28′57.31″N 0°36′27.06″W",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.482586,-0.607517"
+              },
+              "newB": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Castle_Hill_and_Queen_Victoria_Statue%2C_Windsor_-_geograph.org.uk_-_25684.jpg",
+                "source": "https://commons.wikimedia.org/wiki/File:Castle_Hill_and_Queen_Victoria_Statue,_Windsor_-_geograph.org.uk_-_25684.jpg",
+                "author": "Darren Smith",
+                "license": "CC BY-SA 2.0",
+                "date": "2005-07-10",
+                "directImageObserved": true,
+                "match": "same statue and street but different viewing angle; not equivalent A02; contextual candidate only",
+                "approval": "pending"
+              },
+              "access": "public exterior; no road reenactment",
+              "preserveA01": true
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D04-V4-KR-01",
+              "day": 4,
+              "production": "King Ralph",
+              "priorPin": {
+                "coordinates": [
+                  51.483699,
+                  -0.609071
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-KR-01.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-oxford-landmark-verification-v4.2.json",
+            "sha": "19dc9b5a50862ac9f6aaf17fea76ef8cf183e641",
+            "record": {
+              "id": "CIN-D04-V4-KR-01",
+              "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+              "sha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+              "source": "https://www.reelstreets.com/films/king-ralph/",
+              "finding": "Capture 18 explicitly confirms Castle Hill turn and Queen Victoria statue; no contemporary comparison supplied by ReelStreets; prior landmark addendum retained.",
+              "disposition": "prior_landmark_corroborated",
+              "panoramaVerified": false
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D04-V4-KR-01",
+              "day": 4,
+              "production": "King Ralph",
+              "geographyReference": {
+                "coordinates": [
+                  51.483699,
+                  -0.609071
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-KR-01.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Windsor Castle exterior; pin de B, no confundir con A02 Castle Hill; no recrear caravana.",
+                "source": null
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D04-V4-KR-01",
+        "day": 4,
+        "production": "King Ralph",
+        "title": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Castle Hill estatua Victoria; foto exterior segura; B no equivalente; no recrear caravana."
+        },
+        "unresolved": "Castle Hill y estatua identificados; B candidata no equivalente",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "approved_by_scope_authorization",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "sceneId": "CIN-D04-V4-KR-01",
+        "day": 4,
+        "pointId": "d4-5",
+        "production": "King Ralph",
+        "year": 1991,
+        "sceneDescription": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "source": "https://moviemaps.org/images/1sp9",
+          "opened": true
+        },
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+            "cameraCoordinates": [
+              51.483699,
+              -0.609071
+            ],
+            "bearing": 135,
+            "match": "partial",
+            "opened": false
+          },
+          {
+            "id": "B04",
+            "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+            "source": "https://www.geograph.org.uk/photo/4725388",
+            "opened": true,
+            "match": "reverse perspective, contextual only",
+            "cameraGrid": "SU 9674 7703",
+            "bearing": 180,
+            "license": "CC BY-SA 2.0"
+          }
+        ],
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "distanceMeters": null,
+        "accessStatus": "exterior street; use pavement",
+        "mapsCameraUrl": "https://www.google.com/maps?q=51.483699,-0.609071",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071&heading=135",
+        "userApproval": {
+          "status": "approved_by_scope_authorization",
+          "scope": "Director granted blanket approval to proposed Day 04 steps; no individual visual approval inferred"
+        },
+        "technicalCertification": "pending",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "keywords": [
+            "King Ralph 1991 Windsor Castle royal motorcade",
+            "King Ralph Windsor Castle police motorcycles"
+          ],
+          "filmTime": null,
+          "narrativeContext": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+          "contextFrameId": "A02"
+        },
+        "limitations": [
+          "MovieMaps location address inconsistent; exact A/B not certified",
+          "B01 direct URL could not be reopened today",
+          "B04 reverse viewpoint",
+          "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position."
+        ],
+        "status": "video_search_ready_with_limitations",
+        "version": "4.2",
+        "directorAutonomy": {
+          "authorized": true,
+          "date": "2026-12-09",
+          "scope": "Day 04 recovery; no further intermediate approvals"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "contextFilmStills": [
+          {
+            "id": "A02",
+            "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+            "source": "https://www.reelstreets.com/films/king-ralph/",
+            "opened": true,
+            "role": "additional motorcade shot, Castle Hill"
+          }
+        ]
+      },
+      "recoveryRecord": {
+        "sceneId": "CIN-D04-V4-KR-01",
+        "masterPath": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+        "masterBlobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+        "videoPath": "research/cinema/video/CIN-D04-V4-KR-01.json",
+        "videoBlobSha": "95fa9acc016a81dd94d39472771092afec50fe4a",
+        "production": "King Ralph",
+        "version": "4.2",
+        "originalA": {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "source": "https://moviemaps.org/images/1sp9",
+          "opened": true
+        },
+        "contextA": [
+          {
+            "id": "A02",
+            "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+            "source": "https://www.reelstreets.com/films/king-ralph/",
+            "opened": true,
+            "role": "additional motorcade shot, Castle Hill"
+          }
+        ],
+        "originalB": [
+          {
+            "id": "B01",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Windsor_Castle_-_geograph.org.uk_-_3972293.jpg/960px-Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg",
+            "cameraCoordinates": [
+              51.483699,
+              -0.609071
+            ],
+            "bearing": 135,
+            "match": "partial",
+            "opened": false
+          },
+          {
+            "id": "B04",
+            "url": "https://s0.geograph.org.uk/geophotos/04/72/53/4725388_6ea55a45.jpg",
+            "source": "https://www.geograph.org.uk/photo/4725388",
+            "opened": true,
+            "match": "reverse perspective, contextual only",
+            "cameraGrid": "SU 9674 7703",
+            "bearing": 180,
+            "license": "CC BY-SA 2.0"
+          }
+        ],
+        "review": {
+          "date": "2026-12-09",
+          "primaryDirectImageReopened": true,
+          "contextA02Reopened": true,
+          "sourcePagesReopened": true,
+          "BDirectImageReopened": false,
+          "finding": "A01 and A02 direct images reopened. A01 shows castle walls and motorcade; A02 shows Queen Victoria statue and motorcade on Castle Hill, explicitly identified by ReelStreets capture 18. B01 source identifies Thames Street; not equivalent to A02, exact A01 geometry still pending.",
+          "sources": [
+            "https://moviemaps.org/images/1sp9",
+            "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+            "https://www.reelstreets.com/films/king-ralph/",
+            "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+            "https://commons.wikimedia.org/wiki/File:Windsor_Castle_-_geograph.org.uk_-_3972293.jpg"
+          ],
+          "proposal": "Keep both distinct frames; safe pavement portrait with castle as background; no exact convoy recreation. Recommend targeted video review."
+        },
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 3103.615,
+            "originalValue": "00:51:43.615",
+            "meaning": "Last preceding dialogue begins; exact frame not observed",
+            "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+            "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT02",
+            "seconds": 3105.55,
+            "originalValue": "00:51:45.550",
+            "meaning": "Last preceding dialogue ends; exact frame not observed",
+            "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+            "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT03",
+            "seconds": 3114.293,
+            "originalValue": "00:51:54.293",
+            "meaning": "Welcome to Windsor dialogue begins; exact frame not observed",
+            "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+            "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+            "accuracy": "reported"
+          }
+        ],
+        "videoStatus": "in_progress",
+        "approval": {
+          "status": "approved_by_scope_authorization",
+          "scope": "Director granted blanket approval to proposed Day 04 steps; no individual visual approval inferred"
+        },
+        "technicalCertification": "pending",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "distanceMeters": null,
+          "photoCameraCoordinates": [
+            [
+              51.483699,
+              -0.609071
+            ],
+            null
+          ],
+          "map": "https://www.google.com/maps?q=51.483699,-0.609071",
+          "streetView": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.483699,-0.609071&heading=135",
+          "pose": "Safe pedestrian area only; no vehicle or road reenactment"
+        },
+        "status": "individual_v42_partial",
+        "limitations": [
+          "MovieMaps location address inconsistent; exact A/B not certified",
+          "B01 direct URL could not be reopened today",
+          "B04 reverse viewpoint",
+          "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position."
+        ],
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "keywords": [
+            "King Ralph 1991 Windsor Castle royal motorcade",
+            "King Ralph Windsor Castle police motorcycles"
+          ],
+          "filmTime": null,
+          "narrativeContext": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+          "contextFrameId": "A02",
+          "visualElements": "motorcade outside castle, distinguish A01 from Castle Hill A02",
+          "exactFrameCertification": "pending"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot04-day04-v4.2.json",
+          "blobSha": "46e01656561ac8ece844a2b0c4334457e1013444"
+        },
+        "order": "05",
+        "assignmentDisposition": "existing_video_targeted_review",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending",
+        "masterPreserved": true,
+        "parentMaster": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+          "blobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e"
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D04-V4-KR-01",
+        "day": 4,
+        "pointId": "d4-5",
+        "production": "King Ralph",
+        "year": 1991,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-KR-01.json",
+          "blobSha": "64e1e454e84925a5df1e74469d6aa29cdbc0ff9e",
+          "commitSha": null
+        },
+        "sceneDescription": "Royal motorcade with black car and police motorcycles outside Windsor Castle",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg"
+          },
+          {
+            "frameId": "A02",
+            "role": "context",
+            "sourceUrl": "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 3103.615,
+            "originalValue": "00:51:43.615",
+            "meaning": "Last preceding dialogue begins; exact frame not observed",
+            "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+            "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT02",
+            "seconds": 3105.55,
+            "originalValue": "00:51:45.550",
+            "meaning": "Last preceding dialogue ends; exact frame not observed",
+            "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+            "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT03",
+            "seconds": 3114.293,
+            "originalValue": "00:51:54.293",
+            "meaning": "Welcome to Windsor dialogue begins; exact frame not observed",
+            "edition": "1080p BluRay x264 YTS.LT (subtitle label)",
+            "sourceUrl": "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://www.reelstreets.com/films/king-ralph/",
+          "https://www.subtitlecat.com/subs/154/King.Ralph.1991.1080p.BluRay.x264-%5BYTS.LT%5D.html",
+          "https://catalog.afi.com/Film/58923-KING-RALPH?cxt=filmography",
+          "https://www.universalpicturesathome.com/movies/king-ralph",
+          "https://londononlocation.co.uk/films/king-ralph/",
+          "https://clip.cafe/king-ralph-1991",
+          "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "https://www.reelstreets.com/wp-content/uploads/2022/11/AA1E030F-BC13-49ED-BB6A-A7A499A515FD.jpeg",
+          "https://www.youtube.com/watch?v=zdrnCSK9lP8",
+          "https://www.youtube.com/watch?v=2FEsismdGWY",
+          "https://www.dailymotion.com/video/x8hzst3"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Autonomous research authorized, no individual video approval.",
+          "scope": "audiovisual candidates only"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No audiovisual playback or exact frame observed."
+          ]
+        },
+        "limitations": [
+          "MovieMaps location address inconsistent; exact A/B not certified",
+          "B01 direct URL could not be reopened today",
+          "B04 reverse viewpoint",
+          "Original MovieMaps A01 inaccessible in current review; A02 additional frame not substitution. Castle Hill shot distinct from unverified Thames Street camera position.",
+          "ReelStreets confirms Castle Hill motorcade; AFI confirms Windsor visit. Suggested inspection 51:45–51:54 based on dialogue gap, not observed frame time. No independent clip verified. Tower Bridge convoy is a different location.",
+          "Exact frame, clip duration and offset unavailable; no streaming fallback proposed; no portal integration."
+        ],
+        "coordinatorHandoff": {
+          "status": "in_progress",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "No approved active primary clip; complementary candidate for review only where present. Do not publish in portal."
+          ]
+        },
+        "researchStatus": "in_progress",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1sp9.pba2a.940.jpg",
+          "keywords": [
+            "King Ralph 1991 Windsor Castle royal motorcade",
+            "King Ralph Windsor Castle police motorcycles"
+          ],
+          "filmTime": null,
+          "narrativeContext": "Royal visit to Windsor for schooling; convoy turns onto Castle Hill past Queen Victoria statue, followed by Long Walk carriage sequence.",
+          "contextFrameId": "A02"
+        },
+        "extensions": {
+          "order": "03",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Master hints, YouTube and clip indexes, location sources",
+              "result": "No exact standalone clip; no candidate",
+              "candidatesAdded": 0,
+              "exact": 0
+            },
+            {
+              "round": 2,
+              "focus": "Subtitle anchors, distributor and editorial provenance, targeted query",
+              "result": "ReelStreets confirms Castle Hill motorcade; AFI confirms Windsor visit. Suggested inspection 51:45–51:54 based on dialogue gap, not observed frame time. No independent clip verified. Tower Bridge convoy is a different location.",
+              "candidatesAdded": 0,
+              "exact": 0
+            }
+          ],
+          "researchRejected": [
+            {
+              "url": "https://www.youtube.com/watch?v=zdrnCSK9lP8",
+              "reason": "Generic trailer, target motorcade not established; uploader authorization unknown.",
+              "decisionBy": "researcher",
+              "directorApproval": "pending"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=2FEsismdGWY",
+              "reason": "Home video trailer, no Windsor evidence; uploader authorization unknown.",
+              "decisionBy": "researcher",
+              "directorApproval": "pending"
+            },
+            {
+              "url": "https://www.dailymotion.com/video/x8hzst3",
+              "reason": "Generic trailer, no target shot evidence; uploader authorization unknown.",
+              "decisionBy": "researcher",
+              "directorApproval": "pending"
+            }
+          ],
+          "finalCutInclusion": "scene corroborated by location source; exact frame pending",
+          "suggestedFilmWindow": {
+            "start": 3105,
+            "end": 3115,
+            "accuracy": "estimated"
+          }
+        }
+      }
+    }
+  ]
+}
