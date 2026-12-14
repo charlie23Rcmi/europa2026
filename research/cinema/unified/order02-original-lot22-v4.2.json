@@ -1,0 +1,726 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D04-V4-BS-02",
+      "origin": "Cine original",
+      "production": "The Saint",
+      "year": 1997,
+      "day": 4,
+      "country": "United Kingdom",
+      "pointId": "d4-1",
+      "sceneDescription": "Men running towards the iron gates with Bridge of Sighs behind",
+      "characters": [],
+      "location": {
+        "address": "Clarendon precinct facing Catte Street, Oxford",
+        "coordinates": [
+          51.754444,
+          -1.254444
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-02.json",
+        "mapsUrl": "https://www.google.com/maps?q=51.754444,-1.254444",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254444",
+          "verified": false,
+          "historicalDirectorApproval": true
+        },
+        "secondaryReference": {
+          "id": "CIN-D04-V4-BS-02",
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-02.json",
+          "sha": "81d0b4a168db449785a36894992a11192b1fd435",
+          "coordinates": [
+            51.7545,
+            -1.2542
+          ],
+          "source": "https://britishlistedbuildings.co.uk/101047148-the-screen-between-the-clarendon-building-and-the-bodleian-library-fronting-catte-street-oxford-holywell-ward",
+          "sourceType": "approximate listed iron gate and screen location",
+          "mapsUrl": "https://www.google.com/maps?q=51.754500,-1.254200",
+          "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754500,-1.254200",
+          "corroboration": [
+            "https://www.movie-locations.com/movies/s/Saint-1997.php",
+            "https://moviemaps.org/movies/489"
+          ],
+          "access": "public street only",
+          "panoramaVerified": false
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "orientation": "Toward Catte Street and bridge, approximately east",
+        "pose": "Walk away from camera toward gate on gravel path if public access permitted",
+        "photoCameraPositions": [
+          {
+            "id": "B01",
+            "coordinates": [
+              51.754444,
+              -1.254444
+            ]
+          }
+        ]
+      },
+      "distance": {
+        "origin": "Bridge of Sighs Oxford",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json#d4-1",
+        "straightLineMeters": 58,
+        "walkingMeters": null,
+        "method": "Haversine to approved B photographer reference; not measured walking route"
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "start": "01:50:18.813",
+        "end": "01:50:39.333",
+        "meaning": "historical finale subtitle search region, not verified frame interval",
+        "source": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "originalValue": "01:50:18.813",
+          "seconds": 6618.813,
+          "meaning": "Panting in finale subtitles; search anchor, not frame time",
+          "edition": null,
+          "sourceUrl": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "originalValue": "01:50:39.333",
+          "seconds": 6639.333,
+          "meaning": "End of relevant chase dialogue region; not frame time",
+          "edition": null,
+          "sourceUrl": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+        "source": "https://moviemaps.org/images/1rn0",
+        "opened": true
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg/960px-Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+          "author": "Ozeye",
+          "license": "CC BY-SA 3.0",
+          "cameraCoordinates": [
+            51.754444,
+            -1.254444
+          ],
+          "opened": true,
+          "match": "partial_non_equivalent"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=55WdHX8WokI",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=55WdHX8WokI",
+              "finding": "Indexed ending scene; uploader and playback not verified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+            "scope": "V01 and V02 audiovisual links only"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame-by-frame verification; source metadata only."
+            ]
+          },
+          "limitations": [
+            "No exact frame or video timestamp confirmed; playback not verified.",
+            "No affirmative provider authorization; no public portal integration."
+          ]
+        },
+        {
+          "videoId": "V02",
+          "role": "complementary",
+          "videoUrl": "https://www.youtube.com/watch?v=cK36DV3HrrI",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=cK36DV3HrrI",
+              "finding": "Indexed ending and credits; uploader and playback not verified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+            "scope": "V01 and V02 audiovisual links only"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame-by-frame verification; source metadata only."
+            ]
+          },
+          "limitations": [
+            "No exact frame or video timestamp confirmed; playback not verified.",
+            "No affirmative provider authorization; no public portal integration."
+          ]
+        }
+      ],
+      "access": {
+        "description": "Verjas Clarendon; exterior público, no entrar.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/locations/ta",
+        "https://moviemaps.org/images/1rn0",
+        "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+        "https://www.movie-locations.com/movies/s/Saint-1997.php",
+        "https://www.youtube.com/watch?v=55WdHX8WokI",
+        "https://www.youtube.com/watch?v=cK36DV3HrrI",
+        "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+        "https://clip.cafe/termsandconditions",
+        "https://britishlistedbuildings.co.uk/101047148-the-screen-between-the-clarendon-building-and-the-bodleian-library-fronting-catte-street-oxford-holywell-ward"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "date": "2026-12-08",
+        "A01": "approved",
+        "B01": "approved",
+        "maps": "approved",
+        "streetView": "approved",
+        "note": "Director reported 100% effectiveness of images, Google and Street View points; technical certification remains pending."
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Verjas identificadas y A/B históricos"
+      },
+      "componentReview": {
+        "gps": "approved B photo position, secondary gate reference retained; film camera unknown",
+        "maps": "historical approval retained",
+        "streetView": "historically approved, no new panorama verification",
+        "distance": "calculated contextual straight-line distance",
+        "time": "historical subtitle search region retained, frame timestamp unresolved",
+        "A": "approved A01 retained",
+        "B": "approved B01 retained, wider framing",
+        "video": "two historically approved links retained, no new playback",
+        "access": "public exterior only, precinct access not confirmed",
+        "replication": "Walk away from camera toward gate on gravel path if public access permitted",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Gate, pillars and bridge match; B wider and temporary construction in 2009",
+        "Exact film camera and subject coordinates pending",
+        "Oxford finale corroborated by film-location source. Excluded Moscow chase clips, including 7A1yfLsk_N8 (dialogue at 01:22:26 in subtitles), and generic chase 8rV0b-3EZ3g without Oxford evidence.",
+        "No playback or individual frame match certified; access and authorization pending.",
+        "Director approved V01 and V02; frame and temporal certification remain pending.",
+        "Protected historical scene; no new external research. Subtitle interval is a search lead only; original camera, actor identities and visit-day precinct access remain unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-02.json",
+          "sha": "81d0b4a168db449785a36894992a11192b1fd435"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D04-V4-BS-02.json",
+          "sha": "d630e08d2281feb2125ea12c53618eb2f8568f21"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D04-V4-BS-02",
+        "day": 4,
+        "production": "The Saint",
+        "title": "Persecución hacia las verjas de Clarendon",
+        "proposedDisposition": "U",
+        "reason": "Verjas identificadas y A/B históricos",
+        "historicalApproval": "approved",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+          "B": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg/960px-Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.754444,
+            -1.254444
+          ],
+          "precision": "historical_photo_B_reference",
+          "source": "historical master CIN-D04-V4-BS-02.json",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254444",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Verjas Clarendon; exterior público, no entrar.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254444",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D04-V4-BS-02",
+              "day": 4,
+              "production": "The Saint",
+              "priorPin": {
+                "coordinates": [
+                  51.754444,
+                  -1.254444
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-BS-02.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254444",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-oxford-landmark-verification-v4.2.json",
+            "sha": "19dc9b5a50862ac9f6aaf17fea76ef8cf183e641",
+            "record": {
+              "id": "CIN-D04-V4-BS-02",
+              "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-02.json",
+              "sha": "81d0b4a168db449785a36894992a11192b1fd435",
+              "coordinates": [
+                51.7545,
+                -1.2542
+              ],
+              "source": "https://britishlistedbuildings.co.uk/101047148-the-screen-between-the-clarendon-building-and-the-bodleian-library-fronting-catte-street-oxford-holywell-ward",
+              "sourceType": "approximate listed iron gate and screen location",
+              "mapsUrl": "https://www.google.com/maps?q=51.754500,-1.254200",
+              "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754500,-1.254200",
+              "corroboration": [
+                "https://www.movie-locations.com/movies/s/Saint-1997.php",
+                "https://moviemaps.org/movies/489"
+              ],
+              "access": "public street only",
+              "panoramaVerified": false
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D04-V4-BS-02",
+              "day": 4,
+              "production": "The Saint",
+              "geographyReference": {
+                "coordinates": [
+                  51.754444,
+                  -1.254444
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-BS-02.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.754444,-1.254444",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Verjas Clarendon; exterior público, no entrar.",
+                "source": null
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754444,-1.254444",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D04-V4-BS-02",
+        "day": 4,
+        "production": "The Saint",
+        "title": "Persecución hacia las verjas de Clarendon",
+        "priorDisposition": "U",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Verjas identificadas y A/B históricos"
+        },
+        "unresolved": "Verjas identificadas y A/B históricos",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.1",
+        "day": 4,
+        "sceneId": "CIN-D04-V4-BS-02",
+        "pointId": "d4-1",
+        "production": "The Saint",
+        "year": 1997,
+        "sceneDescription": "Men running towards the iron gates with Bridge of Sighs behind",
+        "location": "Clarendon precinct facing Catte Street, Oxford",
+        "sourceUrls": [
+          "https://moviemaps.org/locations/ta",
+          "https://moviemaps.org/images/1rn0",
+          "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg"
+        ],
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+          "source": "https://moviemaps.org/images/1rn0",
+          "opened": true
+        },
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg/960px-Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+            "author": "Ozeye",
+            "license": "CC BY-SA 3.0",
+            "cameraCoordinates": [
+              51.754444,
+              -1.254444
+            ],
+            "opened": true,
+            "match": "partial_non_equivalent"
+          }
+        ],
+        "photoSourceScope": "Wikimedia supplemental photographic evidence only",
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "accessStatus": "Precinct access on Dec 23 unverified",
+        "orientation": "Toward Catte Street and bridge, approximately east",
+        "subjectPose": "Walk away from camera toward gate on gravel path if public access permitted",
+        "status": "user_approved_partial_replication",
+        "limitations": [
+          "Gate, pillars and bridge match; B wider and temporary construction in 2009",
+          "Exact film camera and subject coordinates pending"
+        ],
+        "userApproval": {
+          "status": "approved",
+          "date": "2026-12-08",
+          "A01": "approved",
+          "B01": "approved",
+          "maps": "approved",
+          "streetView": "approved",
+          "note": "Director reported 100% effectiveness of images, Google and Street View points; technical certification remains pending."
+        },
+        "coordinatorHandoff": {
+          "status": "pending_coordinator_audit",
+          "primaryImage": "A01",
+          "realPhotos": [
+            "B01"
+          ],
+          "displayDirectLinks": true,
+          "showMapPins": [
+            {
+              "label": "Photographer B01",
+              "coordinates": [
+                51.754444,
+                -1.254444
+              ],
+              "accuracy": "published photo GPS, not film camera"
+            }
+          ],
+          "videoStatus": "pending Alfred Cine Videos",
+          "replicationNote": "Gate, pillars and bridge match; B wider and temporary construction in 2009; Exact film camera and subject coordinates pending",
+          "portalStatus": "pending_coordinator_audit"
+        },
+        "videoSearchHints": {
+          "characters": [],
+          "narrativeContext": "Men running toward iron gates in Clarendon precinct, bridge behind; identities and narrative context unverified.",
+          "keywords": [
+            "The Saint 1997 Oxford chase scene",
+            "The Saint 1997 Bridge of Sighs scene",
+            "The Saint Oxford Clarendon Building iron gates"
+          ],
+          "filmTimeStatus": "pending",
+          "dialogue": null,
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+          "sourceUrl": "https://moviemaps.org/images/1rn0",
+          "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D04-V4-BS-02",
+        "day": 4,
+        "pointId": "d4-1",
+        "production": "The Saint",
+        "year": 1997,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-02.json",
+          "blobSha": "81d0b4a168db449785a36894992a11192b1fd435",
+          "commitSha": null
+        },
+        "sceneDescription": "Men running towards the iron gates with Bridge of Sighs behind",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg"
+          }
+        ],
+        "primaryVideoId": "V01",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=55WdHX8WokI",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=55WdHX8WokI",
+                "finding": "Indexed ending scene; uploader and playback not verified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-08",
+              "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+              "scope": "V01 and V02 audiovisual links only"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame-by-frame verification; source metadata only."
+              ]
+            },
+            "limitations": [
+              "No exact frame or video timestamp confirmed; playback not verified.",
+              "No affirmative provider authorization; no public portal integration."
+            ]
+          },
+          {
+            "videoId": "V02",
+            "role": "complementary",
+            "videoUrl": "https://www.youtube.com/watch?v=cK36DV3HrrI",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=cK36DV3HrrI",
+                "finding": "Indexed ending and credits; uploader and playback not verified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-08",
+              "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+              "scope": "V01 and V02 audiovisual links only"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame-by-frame verification; source metadata only."
+              ]
+            },
+            "limitations": [
+              "No exact frame or video timestamp confirmed; playback not verified.",
+              "No affirmative provider authorization; no public portal integration."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "originalValue": "01:50:18.813",
+            "seconds": 6618.813,
+            "meaning": "Panting in finale subtitles; search anchor, not frame time",
+            "edition": null,
+            "sourceUrl": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT02",
+            "originalValue": "01:50:39.333",
+            "seconds": 6639.333,
+            "meaning": "End of relevant chase dialogue region; not frame time",
+            "edition": null,
+            "sourceUrl": "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://moviemaps.org/locations/ta",
+          "https://moviemaps.org/images/1rn0",
+          "https://commons.wikimedia.org/wiki/File:Looking_towards_Catte_Street_from_the_rear_of_the_Clarendon_Building.jpg",
+          "https://www.movie-locations.com/movies/s/Saint-1997.php",
+          "https://www.youtube.com/watch?v=55WdHX8WokI",
+          "https://www.youtube.com/watch?v=cK36DV3HrrI",
+          "https://www.subtitlecat.com/subs/187/The%20Saint%201997.html",
+          "https://clip.cafe/termsandconditions"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-08",
+          "evidence": "Director approved V01 and V02; frame and temporal certification remain pending.",
+          "scope": "V01 and V02 audiovisual links only"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame-by-frame verification; source metadata only."
+          ]
+        },
+        "limitations": [
+          "Oxford finale corroborated by film-location source. Excluded Moscow chase clips, including 7A1yfLsk_N8 (dialogue at 01:22:26 in subtitles), and generic chase 8rV0b-3EZ3g without Oxford evidence.",
+          "No playback or individual frame match certified; access and authorization pending.",
+          "Director approved V01 and V02; frame and temporal certification remain pending."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V01",
+          "displayOrder": [
+            "V01",
+            "V02"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Director review only; no public portal integration until permission confirmed."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-08",
+        "videoSearchHints": {
+          "characters": [],
+          "narrativeContext": "Men running toward iron gates in Clarendon precinct, bridge behind; identities and narrative context unverified.",
+          "keywords": [
+            "The Saint 1997 Oxford chase scene",
+            "The Saint 1997 Bridge of Sighs scene",
+            "The Saint Oxford Clarendon Building iron gates"
+          ],
+          "filmTimeStatus": "pending",
+          "dialogue": null,
+          "frameId": "A01",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1rn0.gj22j4.940.jpg",
+          "sourceUrl": "https://moviemaps.org/images/1rn0",
+          "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately."
+        },
+        "extensions": {
+          "relatedContextScenes": [],
+          "contextFrameMatches": [],
+          "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed.",
+          "directorFeedback": "Director approved V01 and V02; frame and temporal certification remain pending.",
+          "rejectedVideoIds": []
+        }
+      }
+    }
+  ]
+}
