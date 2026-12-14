@@ -1,0 +1,1015 @@
+{
+  "start": 80,
+  "rows": [
+    {
+      "id": "DISC-MV-011",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-011.json",
+      "sha": "168a7bfa98ee7919dcc80af8c635142a8ea80d8b",
+      "production": "Loki",
+      "scene": "Brad exits into alley; B-15 takes TemPad",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published map marker from DMS",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+            "status": "official clip indexed 2026-10-27; direct opening failed; playback and individual location offsets unverified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit access unverified; lower levels conditional; no restricted entry"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once.",
+        "Walking and panorama not certified; no new media verified; exact scene timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-012",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-012.json",
+      "sha": "24c93b2061c0c064ffe62699f20dbc1ea0caaa72",
+      "production": "Loki",
+      "scene": "Chase through steps and lane",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published map marker from DMS",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+            "status": "official clip indexed 2026-10-27; direct opening failed; playback and individual location offsets unverified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit access unverified; lower levels conditional; no restricted entry"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once.",
+        "Walking and panorama not certified; no new media verified; exact scene timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-013",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-013.json",
+      "sha": "c9b4c4ea596d29420d8bf3262e878860b105c0b9",
+      "production": "Loki",
+      "scene": "Arched alley during chase",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published Street View reference",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+            "status": "official clip indexed 2026-10-27; direct opening failed; playback and individual location offsets unverified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit access unverified; lower levels conditional; no restricted entry"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once.",
+        "Walking and panorama not certified; no new media verified; exact scene timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-014",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-014.json",
+      "sha": "16900123174b2cbb0fb8bf3e741868e4d0e86be4",
+      "production": "X-Men: First Class",
+      "scene": "Swiss bank exterior",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "community-published scene reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:13:23",
+          "source": "https://movieloci.com/1845-X-Men-First-Class",
+          "verification": "Movieloci search index associates 13:23 with Nazi's gold scene; exact exterior frame not independently verified."
+        },
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=D7Z7XLqz0U8",
+            "status": "indexed bank sequence; playback and exterior inclusion unverified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+        "Walking and panorama not certified; no new media verified; published scene-level time only"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-015",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-015.json",
+      "sha": "c2f685c436e14b37cb6de2853acabaf06572b8a8",
+      "production": "Eternals",
+      "scene": "Sersi photographs museum advertisement and heads toward Underground",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "tube station reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/74108.jpg/w/600/h/340/crop/true/nos/5664_eternals_piccadilly%20circus_0.jpg",
+            "source": "https://www.sceen-it.com/sceen/5664/Eternals/Piccadilly-Circus",
+            "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+        "Walking and panorama not certified; no new media verified; exact scene timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-016",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-016.json",
+      "sha": "1c116b20bffa657b1a94e1c241b6782e0290a994",
+      "production": "Secret Invasion",
+      "scene": "Rhodey attends international security meeting",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building/street reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+        "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-017",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-017.json",
+      "sha": "18ef08bb761183160aaa9f609afe32aa612c8be7",
+      "production": "Secret Invasion",
+      "scene": "Gravik approaches portrait gallery exterior; interior filmed at Pinewood",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "source embedded map center, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://mculocationscout.com/wp-content/uploads/2023/07/secretinvasion-s01e03-19-londonportraitgallery.jpg",
+            "source": "https://mculocationscout.com/2023/07/09/london-portrait-gallery-mcu-location-scout/",
+            "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "pointId": "opt-3-4",
+          "origin": "Tower of London",
+          "originCoordinates": [
+            51.508,
+            -0.076
+          ],
+          "originStatus": "alternativo",
+          "straightLineMeters": 269,
+          "walkingMeters": null,
+          "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+          "classification": "high proximity",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+        "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-018",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-018.json",
+      "sha": "6ccb20b4311a4c1e6bf5a8f2b5d7de54e563ba36",
+      "production": "Doctor Strange",
+      "scene": "Opening confrontation with Ancient One",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building/street reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=ycIFXaKMe5g",
+            "status": "search listing retrieved; playback and individual shot offsets not verified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit-date access unverified; interiors conditional"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+        "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-019",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-019.json",
+      "sha": "c23308a3fb1cef3e04aa9354b76db8ca3ac2f534",
+      "production": "X-Men: First Class",
+      "scene": "Kremlin war room, Exhibition Hall; not Swiss bank",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building/street reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Exhibition Hall not open to general public according to source"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+        "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-020",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-020.json",
+      "sha": "1de60a6e067598648038ec486f372bfd03d4b9d5",
+      "production": "X-Men: First Class",
+      "scene": "Hellfire Club interior; original club closed in 2020",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building/street reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "former club closed in 2020; current interior access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+        "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-021",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-021.json",
+      "sha": "f8aaad4bf2cd85e93b91abeddb3b6f516d612496",
+      "production": "Agents of S.H.I.E.L.D.",
+      "scene": "Agent by the Seine with radio",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published Street View DMS position",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://mculocationscout.com/wp-content/uploads/2023/07/shield-s01e01-13-parisseine.jpg",
+            "source": "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
+            "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "pointId": "opt-10-1",
+          "origin": "Barrio Latino París",
+          "originCoordinates": [
+            48.849,
+            2.346
+          ],
+          "originStatus": "alternativo",
+          "straightLineMeters": 518,
+          "walkingMeters": null,
+          "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+          "classification": "reasonable",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+        "2026-12-14: itinerary anchor and straight-line distance now documented; historical contrary note retained. Exact frame time, direct media recheck, walking route, panorama and deduplication pending."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-022",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-022.json",
+      "sha": "9d3a3fbf18997204325b4744f750f6bb89c81abe",
+      "production": "Agents of S.H.I.E.L.D.",
+      "scene": "Grant Ward on motorcycle",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published Street View DMS position",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.seeing-stars.com/Locations/SHIELD/Paris1.jpg",
+            "source": "https://www.seeing-stars.com/Locations/SHIELD/Paris.shtml",
+            "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "pointId": "d10-1",
+          "origin": "Opéra Garnier",
+          "originCoordinates": [
+            48.872,
+            2.331
+          ],
+          "originStatus": "propuesto",
+          "straightLineMeters": 597,
+          "walkingMeters": null,
+          "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+          "classification": "reasonable",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+        "2026-12-14: itinerary anchor and straight-line distance now documented; historical contrary note retained. Exact frame time, direct media recheck, walking route, panorama and deduplication pending."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-023",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-023.json",
+      "sha": "17b7a4d79fcc0226fad865e36af4c34e2446cbda",
+      "production": "Agents of S.H.I.E.L.D.",
+      "scene": "Restaurant alley exterior",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "embedded map center; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.seeing-stars.com/Locations/SHIELD/Paris2.jpg",
+            "source": "https://www.seeing-stars.com/Locations/SHIELD/Paris.shtml",
+            "status": "direct pixels inspected 2026-12-13; scene matches source; embedding untested"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "pointId": "d10-4",
+          "origin": "Saint Germain des Prés",
+          "originCoordinates": [
+            48.854,
+            2.334
+          ],
+          "originStatus": "propuesto",
+          "straightLineMeters": 299,
+          "walkingMeters": null,
+          "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+          "classification": "high proximity",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+        "2026-12-14: itinerary anchor and straight-line distance now documented; historical contrary note retained. Exact frame time, direct media recheck, walking route, panorama and deduplication pending."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-024",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-024.json",
+      "sha": "e640a356fc892b7805d25ce286883d5a7d1fdf7e",
+      "production": "Agents of S.H.I.E.L.D.",
+      "scene": "Rooftop sequence; public exterior contextual only",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "embedded map center; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "public sidewalk only; no rooftop entry"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "pointId": "d10-3",
+          "origin": "Arc de Triomphe",
+          "originCoordinates": [
+            48.874,
+            2.295
+          ],
+          "originStatus": "propuesto",
+          "straightLineMeters": 992,
+          "walkingMeters": null,
+          "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+          "classification": "conditional",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+        "2026-12-14: itinerary anchor and straight-line distance now documented; historical contrary note retained. Exact frame time, direct media recheck, walking route, panorama and deduplication pending."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-025",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-025.json",
+      "sha": "64d360bcf54f3ea3b30f68e3fc8a06dcfc53b1b8",
+      "production": "Ant-Man and the Wasp: Quantumania",
+      "scene": "Humanitarian awards red carpet; also foundation offices",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "embedded map center; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access not verified"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "pointId": "d3-1",
+          "origin": "Royal Albert Hall",
+          "originCoordinates": [
+            51.501,
+            -0.178
+          ],
+          "originStatus": "propuesto",
+          "straightLineMeters": 1553,
+          "walkingMeters": null,
+          "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
+          "classification": "reserve - no detour",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+        "Red carpet image inspected but excluded from proposed photo references because it depicts a romantic pair and temporary event staging.",
+        "2026-12-14: itinerary anchor and straight-line distance now documented; historical contrary note retained. Exact frame time, direct media recheck, walking route, panorama and deduplication pending."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MI-001",
+      "category": "05-Mission-Impossible",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-001.json",
+      "sha": "ba4d4a60baf3cfd6c334cbfa3005b23247d3475a",
+      "production": "Mission: Impossible – Fallout",
+      "scene": "Walker and Sloane in Paris",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "Esplanade general viewpoint; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:47:00",
+          "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+          "verification": "Ext.Street full entry read 2026-12-14; published scene time, independent playback not performed",
+          "alternative": {
+            "value": "00:47:02",
+            "source": "https://shotonlocation-eng.blogspot.com/2022/03/?m=1"
+          }
+        },
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://extstreet.com/stills/42601807959754427362303047950333714561126877922842.jpg",
+            "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+            "status": "direct image opened and visually inspected 2026-12-13",
+            "match": "Two distant silhouettes, Eiffel Tower; contextual pose",
+            "role": "contextual reference"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "relatedPointId": "extra-d10-proposal-2",
+          "classification": "conditional related landmark",
+          "note": "Esplanade general viewpoint; not camera"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback.",
+        "2026-12-14: published times rechecked; exact camera, independent playback, direct media recheck, walking and panorama unverified. "
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "checked": [
+          "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json"
+        ],
+        "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    }
+  ]
+}
