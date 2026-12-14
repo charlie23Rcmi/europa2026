@@ -19,12 +19,32 @@
     "walkingMeters": null,
     "method": null
   },
-  "filmTimestamp": null,
-  "primaryFilmStill": null,
-  "realPhotos": [],
+  "filmTimestamp": {
+    "value": "00:25:05",
+    "source": "https://www.extstreet.com/Skyfall.html",
+    "verification": "Published scene time read 2026-12-13; exact ReelStreets frame offset not independently timed"
+  },
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/D890A920-4BE0-431C-99CD-6F4476777579.jpeg",
+    "source": "https://www.reelstreets.com/films/skyfall/",
+    "verification": "Source-page link returned image pixels; visually inspected 2026-12-13; standalone repeat test pending"
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "frameId": "A01",
+      "url": "https://www.reelstreets.com/wp-content/uploads/2022/10/skyfall20n.jpg",
+      "source": "https://www.reelstreets.com/films/skyfall/",
+      "credit": "SJ / ReelStreets",
+      "verification": "Source-page link returned image pixels; visually inspected 2026-12-13; standalone repeat test pending",
+      "match": "Matching railings, street axis and facade; looking south"
+    }
+  ],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://www.reelstreets.com/films/skyfall/"
+    "https://www.reelstreets.com/films/skyfall/",
+    "https://www.extstreet.com/Skyfall.html"
   ],
   "relatedDiscoveryIds": [],
   "sourceVerification": {
@@ -38,11 +58,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
-  ]
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending.",
+    "GPS/distance not newly certified; source-page image retrieval only; walking and panorama unverified; no playback."
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "comparison": "Matching railings, street axis and facade; looking south"
+  }
 }
