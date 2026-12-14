@@ -16,12 +16,20 @@
     "mapsUrl": "https://www.google.com/maps?q=48.862,2.28873",
     "coordinateSource": "https://mapcarta.com/N1697202142",
     "sceneSource": "https://www.filmfrance.net/films/mission-impossible-fallout/",
-    "precision": "Esplanade general viewpoint; not camera"
+    "precision": "Esplanade general viewpoint; not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.862,2.28873",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:47:00",
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+    "verification": "Ext.Street full entry read 2026-12-14; published scene time, independent playback not performed",
+    "alternative": {
+      "value": "00:47:02",
+      "source": "https://shotonlocation-eng.blogspot.com/2022/03/?m=1"
+    }
   },
   "primaryFilmStill": {
     "url": "https://extstreet.com/stills/42601807959754427362303047950333714561126877922842.jpg",
@@ -33,18 +41,25 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "origin": "Trocadéro",
+    "origin": "Trocadéro metro reference",
     "originPointId": "extra-d10-proposal-2",
-    "straightLineMeters": null,
+    "straightLineMeters": 195,
     "walkingMeters": null,
-    "method": "Linked inventory point has no coordinates; alternate Bateaux Mouches distance retained separately."
+    "method": "Haversine approximate references, not walking",
+    "originCoordinates": [
+      48.86345,
+      2.28722
+    ],
+    "originSource": "https://metroparis.paris/metro-trocadero",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.86345,2.28722&destination=48.862,2.28873&travelmode=walking"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
     "https://moviemaps.org/movies/3m3",
     "https://www.filmfrance.net/films/mission-impossible-fallout/",
-    "https://mapcarta.com/N1697202142"
+    "https://mapcarta.com/N1697202142",
+    "https://shotonlocation-eng.blogspot.com/2022/03/?m=1"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -53,7 +68,7 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "checked": [
@@ -62,7 +77,8 @@
     "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
   },
   "limitations": [
-    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback.",
+    "2026-12-14: published times rechecked; exact camera, independent playback, direct media recheck, walking and panorama unverified. "
   ],
   "strategicReview": {
     "relatedPointId": "extra-d10-proposal-2",
