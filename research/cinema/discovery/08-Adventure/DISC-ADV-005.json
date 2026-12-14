@@ -4,24 +4,45 @@
   "production": "Jurassic World: Rebirth",
   "year": 2025,
   "day": 3,
-  "pointId": null,
-  "sceneDescription": "Museum interior",
+  "pointId": "opt-3-5",
+  "sceneDescription": "Early museum meeting of Zora Bennett, Henry Loomis and Martin Krebs",
   "location": {
     "address": "Painted Hall, Old Royal Naval College, Greenwich, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.4829,
+      -0.00611
+    ],
     "source": "https://www.cntraveler.com/story/jurassic-world-rebirth-filming-locations-thailand",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Painted%20Hall%2C%20Old%20Royal%20Naval%20College%2C%20Greenwich%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.4829,-0.00611",
+    "coordinateSource": "https://mapcarta.com/W1031150753",
+    "precision": "published building reference, not exact camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.4829,-0.00611",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Tower Bridge",
+    "originPointId": "opt-3-5",
+    "originCoordinates": [
+      51.505,
+      -0.075
+    ],
+    "originSource": "research/inventory.json#opt-3-5",
+    "straightLineMeters": 5365,
+    "walkingMeters": null,
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.505,-0.075&destination=51.4829,-0.00611&travelmode=walking"
   },
   "sourceUrls": [
-    "https://www.cntraveler.com/story/jurassic-world-rebirth-filming-locations-thailand"
+    "https://www.cntraveler.com/story/jurassic-world-rebirth-filming-locations-thailand",
+    "https://mapcarta.com/W1031150753",
+    "https://scenelocations.com/jurassic-world-rebirth-university-of-greenwich",
+    "https://www.visitgreenwich.org.uk/things-to-do/the-painted-hall-p1761921"
   ],
   "strategicReview": {
     "classification": "reserve_no_detour"
@@ -30,11 +51,20 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
-  ]
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+    "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Early museum meeting with Zora, Henry Loomis and Martin Krebs. Interior ticket required; no visit slot verified. No detour recommended."
+  },
+  "access": {
+    "classification": "conditional",
+    "note": "Early museum meeting with Zora, Henry Loomis and Martin Krebs. Interior ticket required; no visit slot verified. No detour recommended."
+  }
 }
