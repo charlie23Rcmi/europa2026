@@ -8,15 +8,23 @@
   "sceneDescription": "Boats enter dock",
   "location": {
     "address": "St Saviour's Dock, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5022,
+      -0.071
+    ],
     "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
-    "precision": null,
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=St%20Saviour's%20Dock%2C%20London%2C%20UK"
+    "precision": "dock reference, not camera",
+    "mapsUrl": "https://www.google.com/maps?q=51.5022,-0.071",
+    "coordinateSource": "https://en.wikipedia.org/wiki/St_Saviour%27s_Dock",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5022,-0.071",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:09:10",
     "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
-    "verification": "direct source page read; not independent playback"
+    "verification": "Published Ext.Street scene entry checked 2026-12-13; no independent playback"
   },
   "primaryFilmStill": {
     "url": "https://www.extstreet.com/stills/52145762724481433482460461675042079304583.jpg",
@@ -25,8 +33,16 @@
   },
   "realPhotos": [],
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Tower Bridge",
+    "originCoordinates": [
+      51.505,
+      -0.075
+    ],
+    "originSource": "research/inventory.json#opt-3-5",
+    "straightLineMeters": 417,
+    "walkingMeters": null,
+    "method": "Haversine; approximate inventory and destination pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.505,-0.075&destination=51.5022,-0.071&travelmode=walking"
   },
   "strategicReview": {
     "classification": "conditional exterior",
@@ -35,17 +51,23 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+    "https://www.sceen-it.com/sceen/1443/The-World-Is-Not-Enough/St-Saviors-Dock",
+    "https://en.wikipedia.org/wiki/St_Saviour%27s_Dock",
     "https://www.sceen-it.com/sceen/1443/The-World-Is-Not-Enough/St-Saviors-Dock"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
-  ]
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification.",
+    "Published timestamp checked; walking route, panorama and historical media not recertified. Exact camera and duplicate review pending."
+  ],
+  "mediaRecheck": {
+    "status": "Historical images retained; not reopened in this intervention; no new certification"
+  }
 }
