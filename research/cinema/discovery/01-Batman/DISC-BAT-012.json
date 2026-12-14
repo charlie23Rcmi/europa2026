@@ -8,10 +8,18 @@
   "sceneDescription": "Rodaje documentado; escena sin identificar",
   "location": {
     "address": "Somerset House, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5117,
+      -0.1176
+    ],
+    "precision": "published approximate place reference; not camera",
     "source": "https://en.wikipedia.org/wiki/Production_of_The_Batman_%28film%29",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Somerset%20House%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5117,-0.1176",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101237041-somerset-house-and-kings-college-old-building-st-jamess-ward/maps",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5117,-0.1176",
+      "verified": false
+    }
   },
   "distance": {
     "origin": "Covent Garden",
@@ -19,9 +27,11 @@
       51.512,
       -0.124
     ],
-    "straightLineMeters": null,
+    "straightLineMeters": 444,
     "walkingMeters": null,
-    "method": "approximate straight line, optional origin"
+    "method": "Haversine from approximate inventory pin to published place reference",
+    "originSource": "research/inventory.json#opt-3-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent%20Garden%20London&destination=Somerset%20House%2C%20London&travelmode=walking"
   },
   "primaryFilmStill": null,
   "comparisonEvidence": [],
@@ -29,7 +39,8 @@
   "filmTimestamp": null,
   "sourceUrls": [
     "https://en.wikipedia.org/wiki/Production_of_The_Batman_%28film%29",
-    "https://mapsofmovies.com/f/the-batman/"
+    "https://mapsofmovies.com/f/the-batman/",
+    "https://gb.britishlistedbuildings.co.uk/101237041-somerset-house-and-kings-college-old-building-st-jamess-ward/maps"
   ],
   "access": {
     "public": "access not established; no entry into restricted areas"
@@ -41,8 +52,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
-    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
-  ]
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification.",
+    "Production location listed; no final scene identified; do not recommend film-specific detour.",
+    "Walking distance and panorama not certified; mandatory scene timestamp missing."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "external source read",
+    "finding": "Production location listed; no final scene identified; do not recommend film-specific detour."
+  },
+  "filmTimestampStatus": "mandatory component unresolved; no inferred minute asserted"
 }
