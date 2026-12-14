@@ -4,25 +4,45 @@
   "production": "In Bruges",
   "year": 2008,
   "day": 5,
-  "pointId": null,
+  "pointId": "d5-3",
   "sceneDescription": "Ray and Ken sit beneath statue",
   "location": {
     "address": "Jan van Eyckplein, Bruges, Belgium",
-    "coordinates": null,
+    "coordinates": [
+      51.21158,
+      3.22583
+    ],
     "source": "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jan%20van%20Eyckplein%2C%20Bruges"
+    "mapsUrl": "https://www.google.com/maps?q=51.21158,3.22583",
+    "coordinateSource": "https://mapcarta.com/W126096386",
+    "precision": "published street or landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.21158,3.22583",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 314,
+    "walkingMeters": null,
+    "origin": "Brujas Markt",
+    "originPointId": "d5-3",
+    "originCoordinates": [
+      51.209,
+      3.224
+    ],
+    "originSource": "research/inventory.json#d5-3",
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.209,3.224&destination=51.21158,3.22583&travelmode=walking"
   },
   "sourceUrls": [
     "https://filmoffice.visitbruges.be/en/filmed/productions/in-bruges",
-    "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges"
+    "https://mappedchronicles.com/routes/in-bruges-a-hitmans-tour-of-bruges",
+    "https://mapcarta.com/W126096386",
+    "https://www.framepin.co/en/location/jan-van-eyckplein"
   ],
   "strategicReview": {
     "classification": "conditional exterior",
@@ -32,11 +52,19 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending full historical review"
   },
   "limitations": [
-    "No camera GPS, verified walking distance, new inspected image or playback."
-  ]
+    "No camera GPS, verified walking distance, new inspected image or playback.",
+    "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Framepin identifies both actors seated beneath statue; city film office corroborates plaza. Exact time unresolved."
+  },
+  "access": {
+    "public": "Public exterior; visit-time access not verified."
+  }
 }
