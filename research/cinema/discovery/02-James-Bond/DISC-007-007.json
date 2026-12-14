@@ -26,7 +26,7 @@
     "status": "source image opened and visually inspected; match to source caption, not independent playback",
     "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
     "id": "A01",
-    "verification": "Source-page image link returned pixels, inspected 2026-12-13"
+    "verification": "Source-page click returned image pixels, inspected 2026-12-13; standalone accessibility not certified"
   },
   "contextFilmStills": [
     {
@@ -45,7 +45,8 @@
       "frameId": "A02",
       "credit": "Nick, ReelStreets",
       "match": "Matching gates and street orientation; exact camera not measured",
-      "verification": "Source-page image link returned pixels, inspected 2026-12-13"
+      "verification": "Source-page image link returned pixels, inspected 2026-12-13",
+      "currentVerification": "Historical comparison only; belongs to related farewell, not target scene"
     }
   ],
   "geometry": {
@@ -76,7 +77,7 @@
   "filmTimestamp": {
     "value": "01:59:41",
     "source": "https://www.extstreet.com/Spectre.html",
-    "verification": "Published Ext.Street scene label and time read 2026-12-13; no independent playback",
+    "verification": "Ext.Street source page read 2026-12-13; published scene time confirmed; independent playback not performed",
     "seconds": 7181
   },
   "videoSearchHints": {
@@ -87,7 +88,8 @@
     "status": "No functional exact scene clip established; authorized exception",
     "url": null,
     "duration": null,
-    "sceneOffset": null
+    "sceneOffset": null,
+    "currentVerification": "No new clip verified"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Spectre.html",
@@ -107,7 +109,9 @@
     "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
     "Video clip pending.",
     "Farewell comparison belongs to related sequence; avoid duplication with DISC-007-014.",
-    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified."
+    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified.",
+    "Current check: published timestamp verified; B not recertified; walking route and panorama unverified.",
+    "A source-page image returned pixels; standalone access not certified."
   ],
   "duplicateControl": {
     "status": "partial",
