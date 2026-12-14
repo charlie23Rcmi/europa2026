@@ -8,23 +8,47 @@
   "sceneDescription": "M and Tanner in MI6 courtyard",
   "location": {
     "address": "Barbican Estate, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5202,
+      -0.0937
+    ],
+    "precision": "vicinity only; Frobisher Crescent scene, exact camera unresolved",
     "source": "https://www.thejamesbonddossier.com/films/quantum-of-solace/locations.htm",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barbican%20Estate%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5202,-0.0937",
+    "coordinateSource": "https://licencetolocate.com/locations/qos-barbican",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5202,-0.0937",
+      "verified": false
+    }
   },
   "distance": {
-    "originCoordinates": null,
-    "straightLineMeters": null,
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "straightLineMeters": 751,
     "walkingMeters": null,
-    "method": null
+    "method": "Haversine; approximate inventory and destination pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.5202,-0.0937&travelmode=walking"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:22:33",
+    "source": "https://extstreet.com/Quantum_of_Solace.html",
+    "verification": "Published scene entry read directly 2026-12-13; independent playback not performed",
+    "precision": "published scene reference"
+  },
   "primaryFilmStill": null,
   "realPhotos": [],
-  "videoEvidence": null,
+  "videoEvidence": {
+    "status": "not verified; authorized audiovisual exception"
+  },
   "sourceUrls": [
-    "https://www.thejamesbonddossier.com/films/quantum-of-solace/locations.htm"
+    "https://www.thejamesbonddossier.com/films/quantum-of-solace/locations.htm",
+    "https://extstreet.com/Quantum_of_Solace.html",
+    "https://licencetolocate.com/locations/qos-barbican",
+    "https://londonbondmap.co.uk/the-barbican-centre-get-bond-quantum-of-solace"
   ],
   "relatedDiscoveryIds": [],
   "sourceVerification": {
@@ -38,11 +62,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending.",
+    "Published time verified; no new photo or video certified. Walking route and panorama unverified; historical dedup pending."
   ]
 }
