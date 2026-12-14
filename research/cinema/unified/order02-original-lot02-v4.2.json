@@ -419,14 +419,18 @@
       "sceneDescription": "Torre de control",
       "characters": [],
       "location": {
-        "address": "Heathrow como referencia visual/VFX",
-        "coordinates": null,
-        "precision": "historical reference; not camera certified",
-        "source": null,
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heathrow%20como%20referencia%20visual%2FVFX%20London%20Heathrow%20UK",
+        "address": "Heathrow Airport, real aerial plate digitally modified",
+        "coordinates": [
+          51.47,
+          -0.454
+        ],
+        "precision": "contextual airport itinerary pin only; not tower or camera position",
+        "source": "research/inventory.json#lhr",
+        "mapsUrl": "https://www.google.com/maps?q=51.47,-0.454",
         "streetView": {
           "url": null,
-          "verified": false
+          "verified": false,
+          "reason": "aerial VFX shot; no corresponding pedestrian panorama"
         }
       },
       "geometry": {
@@ -444,12 +448,22 @@
         "access": "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas."
       },
       "distance": {
-        "origin": "lhr",
+        "origin": "Heathrow itinerary point lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
         "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "walkingMeters": null,
+        "method": "not applicable to aerial composite; contextual pin is not a destination"
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:10:27–00:10:37",
+        "source": "https://phorewarning.com/media/EdgeOfTomorrow.php",
+        "edition": null,
+        "precision": "published airport flyover interval; exact approved tower frame not verified"
+      },
       "filmTimeReferences": [],
       "primaryFilmStill": {
         "id": "CIN-D02-P01-03-S01-A",
@@ -474,17 +488,36 @@
           "url": null,
           "source": null,
           "match": "missing_direct_url"
+        },
+        {
+          "id": "B02",
+          "url": null,
+          "source": "https://commons.wikimedia.org/wiki/File:Heathrow_control_tower_from_plane_taxiing_to_T3_-_geograph.org.uk_-_4716473.jpg",
+          "status": "contextual photo source page located; direct file and pixels not independently verified",
+          "match": "tower from passenger aircraft; not original angle"
         }
       ],
       "contextFilmStills": [],
-      "videoEvidence": [],
+      "videoEvidence": [
+        {
+          "id": "V01",
+          "url": "https://www.youtube.com/watch?v=kBd7zK5D82U",
+          "provider": "YouTube",
+          "status": "indexed Rodeo FX breakdown; exact tower segment and playback unverified",
+          "approval": "candidate"
+        }
+      ],
       "access": {
         "description": "Composición VFX; no pin de escena certificable; conservar homenaje.",
         "source": "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
         "status": "source_review_partial"
       },
       "sourceUrls": [
-        "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/"
+        "https://www.slashfilm.com/1512955/edge-of-tomorrow-without-special-visual-effects/",
+        "https://phorewarning.com/media/EdgeOfTomorrow.php",
+        "https://www.artofvfx.com/edge-of-tomorrow-daniel-kramer-vfx-supervisor-sony-pictures-imageworks/",
+        "https://commons.wikimedia.org/wiki/File:Heathrow_control_tower_from_plane_taxiing_to_T3_-_geograph.org.uk_-_4716473.jpg",
+        "https://www.youtube.com/watch?v=kBd7zK5D82U"
       ],
       "userApproval": {
         "status": "approved",
@@ -492,7 +525,7 @@
         "comments": "Conservada por solicitud expresa del director pese a limitaciones de recreación. Composición digital/estudio; alternativa desde lugar permitido."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_complete_with_historical_exception_pending_coordinator",
       "practicalDecision": {
         "status": "historical_exception",
         "instruction": "Composición VFX; no escena replicable"
@@ -501,7 +534,8 @@
         "Composición digital/estudio; alternativa desde lugar permitido.",
         "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
         "Historical composite comparison not certified theatrical still; no exact B. Photograph only from normal passenger areas.",
-        "Composición VFX; no escena replicable"
+        "Composición VFX; no escena replicable",
+        "2026-12-14: real aerial plate and digital extension corroborated; time interval candidate only, exact frame unverified. B source page and VFX video indexed; direct image and playback not certified. No tower navigation or special detour."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -762,7 +796,20 @@
           "finding": "Production used real Heathrow plates and digital extensions; historical comparison includes before/after VFX. No exact theatrical frame verified. Retain commemorative exception, propose bounded VFX shot identification rather than exact photo recreation."
         }
       },
-      "audiovisualRecord": null
+      "audiovisualRecord": null,
+      "componentReview": {
+        "gps": "contextual airport pin; exact aerial camera not applicable for visitor",
+        "maps": "airport context only",
+        "streetView": "not applicable to aerial composite",
+        "distance": "no special detour; not applicable",
+        "time": "published candidate interval, frame match unverified",
+        "A": "historical approved VFX comparison retained",
+        "B": "contextual source page located; exact match not recoverable",
+        "video": "VFX breakdown indexed; no playback certification",
+        "access": "normal passenger areas only; no tower visit or special access",
+        "replication": "optional photo through passenger window if naturally visible; not exact replica",
+        "duplicates": "pending cross inventory"
+      }
     }
   ]
 }
