@@ -57,6 +57,8 @@ async function route(){
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69 · Desarrollo",bar);
+ el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
+ if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
  function select(label,values,value,change){const s=el("select",null,filters);s.setAttribute("aria-label",label);const a=el("option",label,s);a.value="";for(const [v,l] of values){const o=el("option",l,s);o.value=v}s.value=value;s.onchange=()=>{change(s.value);render()};return s}
  select("Todos los días",[...new Set(all.map(x=>x.day))].map(x=>[String(x),"Día "+x]),day,v=>day=v);
