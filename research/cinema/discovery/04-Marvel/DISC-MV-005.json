@@ -8,20 +8,39 @@
   "sceneDescription": "Newspapers sold above Allied bunker",
   "location": {
     "address": "King Charles Street, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.502221,
+      -0.127659
+    ],
     "source": "https://www.moviemaps.org/locations/5nu",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=King%20Charles%20Street%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.502221,-0.127659",
+    "coordinateSource": "https://en.wikipedia.org/wiki/King_Charles_Street",
+    "precision": "published landmark/street reference; not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.502221,-0.127659",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Downing Street",
+    "originCoordinates": [
+      51.503,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#d3-12",
+    "straightLineMeters": 98,
+    "walkingMeters": null,
+    "method": "Haversine approximate pins; Wharf vicinity only for MV-002",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.503,-0.127&destination=51.502221,-0.127659&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://www.moviemaps.org/locations/5nu"
+    "https://www.moviemaps.org/locations/5nu",
+    "https://en.wikipedia.org/wiki/King_Charles_Street",
+    "https://moviemaps.org/movies/ke"
   ],
   "access": {
     "public": "visit access and safe photo position not verified; no roadway posing"
@@ -30,12 +49,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending",
     "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
   },
   "limitations": [
-    "GPS, distance, exact film time and historical deduplication pending."
+    "GPS, distance, exact film time and historical deduplication pending.",
+    "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
   ]
 }
