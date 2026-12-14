@@ -8,17 +8,28 @@
   "sceneDescription": "Interior spiral staircase; CGI exterior elsewhere",
   "location": {
     "address": "Former City Hall, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5049,
+      -0.0787
+    ],
     "source": "https://www.thejamesbonddossier.com/films/spectre/locations/london.htm",
-    "precision": null,
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Former%20City%20Hall%2C%20London%2C%20UK"
+    "precision": "building, not interior camera",
+    "mapsUrl": "https://www.google.com/maps?q=51.5049,-0.0787",
+    "coordinateSource": "https://licencetolocate.com/locations/spectre-city-hall"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Tower Bridge",
+    "originCoordinates": [
+      51.505,
+      -0.075
+    ],
+    "originSource": "research/inventory.json#opt-3-5",
+    "straightLineMeters": 256,
+    "walkingMeters": null,
+    "method": "Haversine from approximate inventory pin"
   },
   "strategicReview": {
     "classification": "reserve",
@@ -27,17 +38,21 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://www.thejamesbonddossier.com/films/spectre/locations/london.htm",
-    "https://moviemaps.org/movies/18v"
+    "https://moviemaps.org/movies/18v",
+    "https://licencetolocate.com/locations/spectre-city-hall",
+    "https://www.sceen-it.com/sceen/787/Spectre/London-City-Hall-interior"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification.",
+    "Interior staircase confirmed by two location sources; exact timestamp and interior access unresolved.",
+    "No new media playback, standalone image access, walking or panorama certification in this intervention."
   ]
 }
