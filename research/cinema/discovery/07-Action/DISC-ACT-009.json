@@ -4,28 +4,48 @@
   "production": "John Wick: Chapter 4",
   "year": 2023,
   "day": 10,
-  "pointId": null,
+  "pointId": "d10-5",
   "sceneDescription": "Final duel",
   "location": {
     "address": "Sacré-Cœur, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.8868,
+      2.34303
+    ],
     "source": "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sacr%C3%A9-C%C5%93ur%2C%20Paris"
+    "mapsUrl": "https://www.google.com/maps?q=48.8868,2.34303",
+    "coordinateSource": "https://mapcarta.com/25251462",
+    "precision": "published landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8868,2.34303",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": {
     "url": "https://www.youtube.com/watch?v=Xw70HfHVfWQ",
-    "status": "reported in preceding interrupted research; not rechecked or played in recovery"
+    "status": "Movieclips search listing matches final duel; playback not verified"
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 1781,
+    "walkingMeters": null,
+    "origin": "Grands Boulevards París",
+    "originPointId": "d10-5",
+    "originCoordinates": [
+      48.871,
+      2.347
+    ],
+    "originSource": "research/inventory.json#d10-5",
+    "method": "Haversine approximate itinerary and landmark pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.871,2.347&destination=48.8868,2.34303&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed"
+    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed",
+    "https://mapcarta.com/25251462",
+    "https://www.youtube.com/watch?v=Xw70HfHVfWQ"
   ],
   "strategicReview": {
     "classification": "reserve_no_detour",
@@ -35,11 +55,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification."
-  ]
+    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+    "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Final duel setting confirmed by location source; basilica reference only, exact exterior camera and time unresolved. Movieclips listing identified, playback not tested."
+  }
 }
