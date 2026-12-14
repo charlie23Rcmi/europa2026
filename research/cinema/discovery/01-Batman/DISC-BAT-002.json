@@ -8,20 +8,46 @@
   "sceneDescription": "Bruce Wayne asiste a baile benéfico y conversa con Selina.",
   "location": {
     "address": "Senate House, Crush Hall",
-    "coordinates": null,
+    "coordinates": [
+      51.521,
+      -0.1287
+    ],
     "source": "https://moviemaps.org/locations/5q",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senate%20House%2C%20Crush%20Hall%2C%20London",
+    "mapsUrl": "https://www.google.com/maps?q=51.521,-0.1287",
     "streetView": {
-      "url": null,
-      "verified": false
-    }
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.521,-0.1287",
+      "verified": false,
+      "scope": "exterior only"
+    },
+    "precision": "building reference, interior camera unknown",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Senate_House%2C_London"
   },
   "primaryFilmStill": {
-    "url": null,
-    "status": "not retrieved"
+    "id": "A01",
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/36324.jpg/w/600/h/340/crop/true/nos/3057_the%20dark%20knight%20rises_senate%20house%20-%20the%20crush%20hall_0.png",
+    "source": "https://www.sceen-it.com/sceen/3057/The-Dark-Knight-Rises/Senate-House-The-Crush-Hall",
+    "verification": "image pixels opened and visually inspected 2026-12-13",
+    "status": "candidate"
   },
-  "realPhotos": [],
-  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.london.ac.uk/sites/default/files/styles/uncropped_medium/public/2026-08/Senate-House-2026-08102026_151657.jpg?itok=CuQO6W95",
+      "source": "https://www.london.ac.uk/about/services/conference-event-hire/event-spaces/senate-house",
+      "verification": "image pixels opened and visually inspected 2026-12-13",
+      "match": "same Crush Hall, staircase visible, exact camera not certified",
+      "frameId": "A01"
+    }
+  ],
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://storage.googleapis.com/moviemaps/img/3nc.8pmnzn.940.jpg",
+      "source": "https://moviemaps.org/images/3nc",
+      "verification": "image pixels opened and visually inspected 2026-12-13",
+      "note": "Bruce speaks with Miranda, same gala, different moment"
+    }
+  ],
   "galleryLeads": [
     {
       "url": "https://moviemaps.org/images/3nc",
@@ -30,37 +56,67 @@
   ],
   "distance": {
     "origin": "British Museum",
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "originCoordinates": [
+      51.519,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#opt-3-0",
+    "straightLineMeters": 252,
+    "walkingMeters": null,
+    "method": "Haversine approximate itinerary pin to building; routing unavailable",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=British+Museum+London&destination=Senate+House+London&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "00:33:40",
     "source": "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/",
-    "verification": "published clip start; independent playback not performed"
+    "verification": "historical published clip start retained; page opened but timestamp not independently recovered in current check",
+    "seconds": 2020
   },
   "videoEvidence": {
     "url": "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/",
     "duration": 109,
-    "status": "page and transcript accessible; playback untested"
+    "status": "page initially opened, subsequent read unavailable; playback not certified",
+    "videoId": "V01",
+    "provider": "Clip.Cafe"
   },
   "sourceUrls": [
     "https://moviemaps.org/locations/5q",
     "https://moviemaps.org/images/3nc",
     "https://clip.cafe/the-dark-knight-rises-2012/wayne-mind-i-cut-in/",
-    "https://www.london.ac.uk/about/services/conference-event-hire/filming-senate-house"
+    "https://www.london.ac.uk/about/services/conference-event-hire/filming-senate-house",
+    "https://www.sceen-it.com/sceen/3057/The-Dark-Knight-Rises/Senate-House-The-Crush-Hall",
+    "https://www.london.ac.uk/about/services/conference-event-hire/event-spaces/senate-house",
+    "https://en.wikipedia.org/wiki/Senate_House%2C_London",
+    "https://www.london.ac.uk/news-events/news/senate-house-was-transformed-gotham-city-during-weekend"
   ],
   "access": {
-    "public": "interior; public access not established"
+    "public": "Interior event venue; visit access not established",
+    "source": "https://www.london.ac.uk/about/services/conference-event-hire/event-spaces/senate-house"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Audit 076 distinguishes BAT-002 and BAT-003; historical full crosscheck pending"
   },
   "limitations": [
-    "GPS, distance, exact frame, historical deduplication and visit-date access pending."
-  ]
+    "Reported minute retained, not independently confirmed this turn.",
+    "Walking route and panorama unverified; interior access not guaranteed.",
+    "Photo links returned pixels through source-page links; standalone repeatability not certified.",
+    "Historical duplication check partial."
+  ],
+  "characters": [
+    "Bruce Wayne",
+    "Selina Kyle",
+    "Miranda Tate"
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "framing": "medium two-shot, staircase behind",
+    "cameraDirectionDescription": "interior facing staircase; exact camera position unknown",
+    "subjectPose": "stand near staircase if visitor access permitted"
+  }
 }
