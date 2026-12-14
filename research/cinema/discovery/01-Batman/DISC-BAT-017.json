@@ -8,24 +8,45 @@
   "sceneDescription": "Gotham News scene; exact room and time unknown",
   "location": {
     "address": "University of Westminster, 309 Regent Street, London",
-    "coordinates": null,
+    "coordinates": [
+      51.5169,
+      -0.1433
+    ],
     "source": "https://www.whereitwas.com/locations/university-of-westminster-city-of-westminster",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=University%20of%20Westminster%2C%20309%20Regent%20Street%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5169,-0.1433",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101265181-university-of-westminster-formerly-regent-street-polytechnic-west-end-ward/maps",
+    "precision": "published approximate place reference; not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5169,-0.1433",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 833,
+    "walkingMeters": null,
+    "origin": "Mayfair",
+    "originCoordinates": [
+      51.51,
+      -0.148
+    ],
+    "originSource": "research/inventory.json#d3-9",
+    "method": "Haversine from approximate inventory pin to published place reference",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Mayfair%20London&destination=University%20of%20Westminster%2C%20309%20Regent%20Street%2C%20London&travelmode=walking"
   },
   "sourceUrls": [
-    "https://www.whereitwas.com/locations/university-of-westminster-city-of-westminster"
+    "https://www.whereitwas.com/locations/university-of-westminster-city-of-westminster",
+    "https://gb.britishlistedbuildings.co.uk/101265181-university-of-westminster-formerly-regent-street-polytechnic-west-end-ward/maps",
+    "https://lacasadelaarquitectura.es/en/resource/the-dark-knight/bfed7df8-ddd2-425f-8d8e-65fc6d14b789",
+    "https://www.westminster.ac.uk/about-us/visit-us/regent-street"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
-    "status": "web search result read; exact frame not verified"
+    "status": "external source read",
+    "finding": "Gotham News filming reported, corroborated by La Casa de la Arquitectura; exact broadcast and room unestablished. Clip candidate not accessible; do not assign its time."
   },
   "userApproval": {
     "scene": "pending"
@@ -36,6 +57,13 @@
     "status": "pending"
   },
   "limitations": [
-    "No confirmed GPS, time, visual match or public access. Do not add detour."
-  ]
+    "No confirmed GPS, time, visual match or public access. Do not add detour.",
+    "Gotham News filming reported, corroborated by La Casa de la Arquitectura; exact broadcast and room unestablished. Clip candidate not accessible; do not assign its time.",
+    "Walking distance and panorama not certified; mandatory scene timestamp missing."
+  ],
+  "filmTimestampStatus": "mandatory component unresolved; no inferred minute asserted",
+  "videoLead": {
+    "url": "https://clip.cafe/the-dark-knight-2008/im-mike-engel-gotham-tonight/t/6",
+    "status": "not accessible in direct test; exact location match not established"
+  }
 }
