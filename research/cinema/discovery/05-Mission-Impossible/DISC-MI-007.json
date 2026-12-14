@@ -24,7 +24,7 @@
     "value": "00:19:11",
     "source": "https://extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
     "corroboration": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
-    "verification": "two published references read; edition and playback unverified"
+    "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
   },
   "primaryFilmStill": {
     "url": "https://storage.filmovamista.cz/filmovamista-images/img/2138-Mission--Impossible---Rogue-Nation/45819-Phone-Booth@thumb.webp",
@@ -57,8 +57,9 @@
     ],
     "straightLineMeters": 117,
     "walkingMeters": null,
-    "method": "haversine from approximate inventory pin",
-    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.134&destination=51.51105,-0.134&travelmode=walking"
+    "method": "Haversine approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.134&destination=51.51105,-0.134&travelmode=walking",
+    "originSource": "research/inventory.json#d3-10"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
@@ -78,13 +79,14 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
   },
   "limitations": [
-    "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending."
+    "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending.",
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
   ],
   "characters": [
     {
