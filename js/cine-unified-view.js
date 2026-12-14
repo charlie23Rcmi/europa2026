@@ -1,0 +1,60 @@
+/* V0.7.69 development — single scene template, no embedded scene data. */
+(()=>{
+"use strict";
+const routes=new Set(["#cine-gaming","#cine-accion","#cine","#cine-investigacion","#cine-oxford","#cine-historico","#cine-legado"]);
+let generation=0,selected=null,search="",day="",country="",origin="",tab="summary";
+const el=(tag,text,parent,cls)=>{const n=document.createElement(tag);if(text!==null&&text!==undefined)n.textContent=String(text);if(cls)n.className=cls;if(parent)parent.append(n);return n};
+const asText=v=>v===null||v===undefined||v===""?"Sin información":typeof v==="object"?JSON.stringify(v):String(v);
+const link=(p,label,value)=>{const u=europaCineModel.url(value);if(!u)return;const a=el("a",label,p,"cu-link");a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a};
+const btn=(p,label,fn)=>{const b=el("button",label,p,"cu-button");b.type="button";b.onclick=fn;return b};
+const metric=(p,label,value)=>{const x=el("div",null,p,"cu-metric");el("small",label,x);el("strong",asText(value),x)};
+const km=n=>Number.isFinite(n)?n<1000?n+" m":(n/1000).toLocaleString("es",{maximumFractionDigits:2})+" km":"No calculada";
+function details(p,title,value){const d=el("details",null,p,"cu-detail");el("summary",title,d);const pre=el("pre",null,d);pre.textContent=JSON.stringify(value,null,2)??"Sin información";return d}
+function section(p,title){const s=el("section",null,p,"cu-panel");el("h2",title,s);return s}
+function mediaAllowed(r,a){
+ if(r.withdrawn||r.exceptions?.displaySuppression||!a.url)return false;
+ const state=[a.status,a.approval,a.approvalStatus,a.match,a.verification,r.approval?.[a.id]].filter(v=>typeof v==="string").join(" ");
+ if(/reject|rejected|rechaz|suppress|withdraw|not proposed|not authorized|unrelated|contextual only|no display/i.test(state))return false;
+ // No automatic publication from mere URL presence. Explicit item approval and rights required.
+ return /^(approved|approved_primary_replication|approved_context)$/.test(r.approval?.[a.id]||a.approvalStatus||a.approval||"") && (a.redistributionAuthorized===true||/^CC (BY|0)\b/i.test(a.license||""));
+}
+function mediaTile(p,r,a,role){
+ const tile=el("div",null,p,"cu-media");el("strong",role+" · "+(a.id||a.videoId||"Referencia"),tile);
+ if(role!=="Video"&&mediaAllowed(r,a)){const frame=el("div",null,tile,"cu-photo");const im=el("img",null,frame);im.alt=role;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("span","Imagen no accesible",frame)};im.src=a.url}
+ else el("div",role==="Video"?"▶ Referencia externa":"▧ Vista previa pendiente de validación",tile,"cu-placeholder");
+ el("small",asText(a.match||a.description||a.status||a.verification),tile);
+ if(!r.withdrawn){link(tile,"Consultar fuente",a.source||a.sourcePageUrl);if(role==="Video"&&a.directorApproval?.status==="approved")link(tile,"Abrir referencia aprobada",a.url)}
+ if(a.author||a.license)el("small",[a.author,a.license].filter(Boolean).join(" · "),tile);
+}
+function drawScene(parent,r,rows,render){
+ parent.replaceChildren();
+ const header=el("div",null,parent,"cu-heading");const title=el("div",null,header);el("small",r.id+" · "+r.origin+" · Día "+String(r.day).padStart(2,"0")+" · "+r.countryLabel,title);el("h1",r.production+(r.year?" ("+r.year+")":""),title);el("span",r.statusLabel,title,"cu-status");
+ const nav=el("div",null,header,"cu-nav");const idx=rows.findIndex(x=>x.id===r.id);btn(nav,"‹",()=>{selected=rows[idx-1].id;tab="summary";render()}).disabled=idx<=0;el("span",(idx+1)+" de "+rows.length,nav);btn(nav,"›",()=>{selected=rows[idx+1].id;tab="summary";render()}).disabled=idx>=rows.length-1;
+ const chips=el("div",null,parent,"cu-chips");for(const [key,label] of [["gps","GPS"],["maps","Maps"],["streetView","Street View"],["time","Tiempo"],["A","Foto A"],["B","Foto B"],["video","Video"]]){const c=el("div",null,chips,"cu-chip");el("strong",label,c);el("small",r.components?.[key]?"Referencia registrada":"Sin referencia",c)}
+ const grid=el("div",null,parent,"cu-grid"),left=el("div",null,grid,"cu-column"),right=el("div",null,grid,"cu-column");
+ const main=section(left,"Escena cinematográfica");const tabs=el("div",null,main,"cu-tabs");for(const [id,label] of [["summary","Resumen"],["evidence","Evidencias"],["notes","Notas"]]){const b=btn(tabs,label,()=>{tab=id;render()});b.setAttribute("aria-pressed",String(tab===id))}
+ if(tab==="summary"){const hero=el("div",null,main,"cu-hero");const a=r.media.A.find(x=>mediaAllowed(r,x));if(a){const im=el("img",null,hero);im.alt="Fotograma aprobado";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("span","Fotograma no accesible",hero)};im.src=a.url}else{el("span","🎬",hero);el("small","Fotograma pendiente de autorización de visualización",hero)}el("h3","¿Qué vemos en la película?",main);el("p",r.scene||"Descripción pendiente",main);const strip=el("div",null,main,"cu-media-grid");for(const [role,label] of [["A","Fotograma A"],["B","Lugar real B"],["V","Video"]]){const tile=el("div",null,strip,"cu-media");el("strong",label,tile);el("p",r.media[role].filter(a=>a.url).length+" referencias registradas",tile);btn(tile,"Ver referencias",()=>{tab="evidence";render()})}}
+ if(tab==="evidence"){const t=r.timestamp;metric(main,"Minuto de referencia",t?.value||"No documentado");el("p",t?.precision||"El minuto exacto no está certificado.",main);link(main,"Fuente temporal",t?.source);for(const [role,label] of [["A","Fotograma A"],["B","Lugar real B"],["V","Video"]]){el("h3",label,main);const box=el("div",null,main,"cu-media-grid");if(!r.media[role].length)el("p","Sin referencia disponible",box);for(const a of r.media[role])mediaTile(box,r,a,role==="V"?"Video":label)}details(main,"Otras referencias temporales",r.time)}
+ if(tab==="notes"){for(const note of r.limitations||[])el("p",note,main);details(main,"Excepciones documentales",r.exceptions);details(main,"Control de duplicidad",r.priorDuplicateControl);details(main,"Aprobaciones históricas",r.approval)}
+ const location=section(right,"📍 Ubicación y ruta");const facts=el("div",null,location,"cu-facts");metric(facts,"Lugar real",r.location.address);metric(facts,"Punto de referencia",r.distance.origin);metric(facts,"Distancia en línea recta",km(r.distance.straightLineMeters));metric(facts,"Distancia a pie",km(r.distance.walkingMeters));metric(facts,"Coordenadas GPS",r.location.coordinates?.join(", "));el("small",r.location.precision||"Precisión no indicada",location);const actions=el("div",null,location,"cu-actions");link(actions,"Google Maps",r.location.mapsUrl);link(actions,"Street View",r.location.streetView?.url);link(actions,"Ruta a pie",r.distance.walkingRouteUrl);if(r.location.streetView?.url&&!r.location.streetView.verified)el("small","Panorama no comprobado.",location);
+ const v=section(right,"Viabilidad de la fotografía");el("p",r.access?.description||r.access?.public||"Acceso pendiente de confirmar",v);if(r.access?.hours)el("p",r.access.hours,v);if(r.access?.cost)el("p",r.access.cost,v);el("p",r.disposition?.instruction||r.exceptions?.practicalDecision?.instruction||"Consultar restricciones antes de decidir.",v);el("small","Certificación técnica: "+(r.certification==="pending"?"Pendiente":asText(r.certification)),v);
+ const sources=section(right,"Fuentes");for(const u of r.sourceLinks){link(sources,new URL(u).hostname,u)}if(r.sourcePath){const a=el("a","Expediente documental completo",sources,"cu-link");a.href=r.sourcePath;a.target="_blank";a.rel="noopener noreferrer"}
+ const personal=section(right,"Mi decisión");el("p","Selección individual: se habilitará tras conectar y comprobar Firebase.",personal);for(const x of ["Quiero","Tal vez","No quiero"])btn(personal,x,()=>{}).disabled=true;
+ details(parent,"Ficha técnica completa · todos los campos",r);
+}
+async function route(){
+ if(!routes.has(location.hash)){generation++;return}
+ const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
+ let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69 · Desarrollo",bar);
+ const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
+ function select(label,values,value,change){const s=el("select",null,filters);s.setAttribute("aria-label",label);const a=el("option",label,s);a.value="";for(const [v,l] of values){const o=el("option",l,s);o.value=v}s.value=value;s.onchange=()=>{change(s.value);render()};return s}
+ select("Todos los días",[...new Set(all.map(x=>x.day))].map(x=>[String(x),"Día "+x]),day,v=>day=v);
+ select("Todos los países",[...new Map(all.map(x=>[x.country,x.countryLabel]))],country,v=>country=v);
+ select("Todos los orígenes",[...new Set(all.map(x=>x.origin))].map(x=>[x,x]),origin,v=>origin=v);
+ const chooser=el("select",null,p,"cu-chooser");chooser.setAttribute("aria-label","Elegir escena");const body=el("div",null,p);
+ function render(){const term=search.trim().toLocaleLowerCase("es");const rows=all.filter(x=>(!day||String(x.day)===day)&&(!country||x.country===country)&&(!origin||x.origin===origin)&&(!term||[x.id,x.production,x.scene,x.location.address].join(" ").toLocaleLowerCase("es").includes(term)));chooser.replaceChildren();for(const x of rows){const o=el("option","D"+x.day+" · "+x.production+" · "+(x.location.address||x.id),chooser);o.value=x.id}if(!rows.length){body.replaceChildren();el("p","No hay escenas con estos filtros.",body);return}if(!rows.some(x=>x.id===selected))selected=rows[0].id;chooser.value=selected;drawScene(body,rows.find(x=>x.id===selected),rows,render)}
+ q.oninput=()=>{search=q.value;render()};chooser.onchange=()=>{selected=chooser.value;tab="summary";render()};render();
+}
+window.addEventListener("hashchange",route);
+})();
