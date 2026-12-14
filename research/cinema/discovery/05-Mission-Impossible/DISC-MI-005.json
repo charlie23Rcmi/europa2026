@@ -16,12 +16,16 @@
     "mapsUrl": "https://www.google.com/maps?q=48.864983,2.337749",
     "coordinateSource": "https://en.wikipedia.org/wiki/Palais-Royal_Garden",
     "sceneSource": "https://www.moviemaps.org/locations/a3y",
-    "precision": "Garden reference, not exact tree alley"
+    "precision": "Garden reference, not exact tree alley",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.864983,2.337749",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "01:13:42",
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+    "verification": "Ext.Street full entry read 2026-12-14; published scene time, independent playback not performed"
   },
   "primaryFilmStill": {
     "url": "https://extstreet.com/stills/42601807959754427362303047950333714561126877978582.jpg",
@@ -41,7 +45,9 @@
     ],
     "straightLineMeters": 923,
     "walkingMeters": null,
-    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
+    "method": "Haversine approximate references, not walking",
+    "originSource": "research/inventory.json#d10-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.872,2.331&destination=48.864983,2.337749&travelmode=walking"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
@@ -57,7 +63,7 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "checked": [
@@ -66,7 +72,8 @@
     "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
   },
   "limitations": [
-    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback.",
+    "2026-12-14: published times rechecked; exact camera, independent playback, direct media recheck, walking and panorama unverified. "
   ],
   "strategicReview": {
     "relatedPointId": null,
