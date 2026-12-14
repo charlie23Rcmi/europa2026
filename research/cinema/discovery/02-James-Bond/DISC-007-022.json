@@ -8,23 +8,47 @@
   "sceneDescription": "Mitchell apartment exterior",
   "location": {
     "address": "The Water Gardens, Burwood Place, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5172,
+      -0.1683
+    ],
+    "precision": "published building reference, not camera",
     "source": "https://extranet.transworldconsortium.co.uk/sites/the-water-gardens-united-kingdom/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Water%20Gardens%2C%20Burwood%20Place%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5172,-0.1683",
+    "coordinateSource": "https://licencetolocate.com/locations/qos-water-gardens",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5172,-0.1683",
+      "verified": false
+    }
   },
   "distance": {
-    "originCoordinates": null,
-    "straightLineMeters": null,
+    "origin": "Hyde Park",
+    "originCoordinates": [
+      51.507,
+      -0.165
+    ],
+    "originSource": "research/inventory.json#d3-6",
+    "straightLineMeters": 1157,
     "walkingMeters": null,
-    "method": null
+    "method": "Haversine; approximate inventory and destination pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.507,-0.165&destination=51.5172,-0.1683&travelmode=walking"
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:15:35",
+    "source": "https://extstreet.com/Quantum_of_Solace.html",
+    "verification": "Published scene entry read directly 2026-12-13; independent playback not performed",
+    "precision": "Apartment sequence reference, exterior entrance exact offset unresolved"
+  },
   "primaryFilmStill": null,
   "realPhotos": [],
-  "videoEvidence": null,
+  "videoEvidence": {
+    "status": "not verified; authorized audiovisual exception"
+  },
   "sourceUrls": [
-    "https://extranet.transworldconsortium.co.uk/sites/the-water-gardens-united-kingdom/"
+    "https://extranet.transworldconsortium.co.uk/sites/the-water-gardens-united-kingdom/",
+    "https://extstreet.com/Quantum_of_Solace.html",
+    "https://licencetolocate.com/locations/qos-water-gardens",
+    "https://www.reelstreets.com/films/quantum-of-solace/"
   ],
   "relatedDiscoveryIds": [],
   "sourceVerification": {
@@ -38,11 +62,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending.",
+    "Published time verified; no new photo or video certified. Walking route and panorama unverified; historical dedup pending."
   ]
 }
