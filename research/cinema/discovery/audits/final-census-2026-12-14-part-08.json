@@ -1,0 +1,958 @@
+{
+  "start": 112,
+  "rows": [
+    {
+      "id": "DISC-HP-007",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "sha": "606128b8720a04e50c664a2b1f02187666e0379f",
+      "production": "Harry Potter and the Order of the Phoenix",
+      "scene": "Harry and Arthur enter Ministry via temporary phone box",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published representative planning point, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:18:17",
+          "seconds": 1097,
+          "source": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+          "precision": "published clip start; edition unspecified",
+          "verification": "source page opened and timestamp read 2026-12-13; no independent playback"
+        },
+        "A": true,
+        "B": true,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "id": "A01",
+            "url": "https://storage.googleapis.com/moviemaps/img/oqr.5y39rs.940.jpg",
+            "source": "https://www.moviemaps.org/images/oqr",
+            "credit": "Warner Bros. Entertainment Inc.",
+            "verification": "direct image opened and inspected 2026-12-13",
+            "status": "candidate"
+          }
+        ],
+        "B": [
+          {
+            "id": "B01",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Scotland_Place_from_Whitehall_Place.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Scotland_Place_from_Whitehall_Place.jpg",
+            "author": "Philafrenzy",
+            "license": "CC BY-SA 4.0",
+            "verification": "direct original image opened and inspected 2026-12-13",
+            "match": "same street and overhead stone bridge, different angle",
+            "frameId": "A01"
+          }
+        ],
+        "V": [
+          {
+            "videoId": "V01",
+            "url": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+            "provider": "Clip.Cafe",
+            "duration": 6,
+            "sceneOffset": 0.838,
+            "status": "page and related thumbnail opened; playback not verified",
+            "frameMatches": [
+              {
+                "frameId": "A02",
+                "status": "thumbnail matches scene; playback unverified"
+              }
+            ],
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+                "finding": "Published clip duration 6 s, film timestamp 00:18:17; English transcript dialogue begins at 0.838 s."
+              }
+            ]
+          }
+        ]
+      },
+      "access": {
+        "public": "public exterior street; temporary restrictions possible; phone box removed",
+        "cost": "free exterior"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "A01, A02, B01 and poster direct image URLs opened and visually inspected 2026-12-13; future availability not guaranteed.",
+        "Clip page and thumbnail accessible; playback not independently verified. YouTube alternative could not be opened, excluded from accepted evidence.",
+        "GPS is existing approximate planning reference, not exact camera; Maps and Street View could not be opened by tool.",
+        "Walking route service unavailable; walking distance not measured.",
+        "Temporary booth absent; B01 different angle; exact geometric match not certified.",
+        "Historical deduplication remains partial."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "note": "Separate Order of Phoenix visitors entrance from Deathly Hallows disguise scene; exhaustive historical catalog comparison pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-HP-008",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-008.json",
+      "sha": "e381a9f58f94e7847420c54ef7bd145fa5b6e3d8",
+      "production": "Harry Potter and the Deathly Hallows: Part 1",
+      "scene": "Trio arrives after wedding escape",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published representative planning point, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
+            "status": "indexed dialogue matches sequence; direct opening failed; not recovered"
+          }
+        ]
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No exact time, image or video verified. No confirmed stop or walking route.",
+        "2026-12-14: exact cinematic frame time, camera, walking route and panorama unverified; no new image or video certification."
+      ],
+      "duplicateControl": {
+        "status": "possible overlap retained; full historical audit pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-HP-009",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-009.json",
+      "sha": "786d831c6cf5227444a6d675e57dc057b07195b1",
+      "production": "Harry Potter and the Half-Blood Prince",
+      "scene": "Opening bridge destruction, contextual exterior",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published representative planning point, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": true,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No exact time, image or video verified. No confirmed stop or walking route.",
+        "2026-12-14: exact cinematic frame time, camera, walking route and panorama unverified; no new image or video certification."
+      ],
+      "duplicateControl": {
+        "status": "pending full historical check; Piccadilly HP7.1 possible existing portal overlap"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-001",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-001.json",
+      "sha": "73c2dd26e1a41b05d28c899380fdebc790f83500",
+      "production": "The Bourne Identity",
+      "scene": "Bourne's apartment",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published apartment building, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:38:13",
+          "source": "https://extstreet.com/The_Bourne_Identity.html",
+          "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "104 Avenue Kléber at rue de Longchamp; private residence, public pavement only."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+        "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-002",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-002.json",
+      "sha": "8cdfaaeb576bcf81d176b176dc0ed2ddedfda1d5",
+      "production": "The Bourne Identity",
+      "scene": "Bourne in phone booth",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "Hotel Regina reference opposite Tuileries; phone booth exact pin unresolved",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "01:05:34",
+          "source": "https://extstreet.com/The_Bourne_Identity.html",
+          "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Film location sources identify hotel and gardens; temporary phone booth location not independently pinpointed."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+        "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-003",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-003.json",
+      "sha": "db030d268fefef356b680e27f91f3a440803f12c",
+      "production": "The Bourne Identity",
+      "scene": "Conklin crosses bridge",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published bridge reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "01:36:52",
+          "source": "https://extstreet.com/The_Bourne_Identity.html",
+          "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public pedestrian areas; exact position unresolved."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+        "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-004",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-004.json",
+      "sha": "d3a664df42f7bc97c87c2910a6bf712a49f0ee3f",
+      "production": "The Bourne Identity",
+      "scene": "Bourne leaves station",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published station reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:49:34",
+          "source": "https://extstreet.com/The_Bourne_Identity.html",
+          "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Station access subject to operator rules."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+        "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-005",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-005.json",
+      "sha": "4cd5a5e6e0ce4a242b9910eca563816695948b16",
+      "production": "The Bourne Ultimatum",
+      "scene": "Ross at station",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "station reference, not interior camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:21:17",
+          "source": "https://www.extstreet.com/The_Bourne_Ultimatum.html",
+          "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public concourse only, subject to station rules."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+        "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-006",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-006.json",
+      "sha": "adafec466ae536105704cdbe7d911856576c5c96",
+      "production": "John Wick: Chapter 4",
+      "scene": "Wick and Marquis negotiate",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://clip.cafe/john-wick-chapter-4-2023/under-the-old-laws/",
+            "status": "reported in preceding interrupted research; not rechecked or played in recovery"
+          }
+        ]
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "candidate_conditional",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+        "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-007",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-007.json",
+      "sha": "7664e6e37e508fa3163da3f050201810dbd9ffda",
+      "production": "John Wick: Chapter 4",
+      "scene": "Narrative setting; traffic sequence recreated at Tegel airport",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_context_only",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+        "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-008",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-008.json",
+      "sha": "767df78f97728d80dcb043d020eac42223451e8a",
+      "production": "John Wick: Chapter 4",
+      "scene": "Staircase sequence",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=hrq7sSV3dkA",
+            "publisher": "Movieclips",
+            "status": "search listing matches stairs sequence; playback not verified"
+          }
+        ]
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_no_detour",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+        "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-009",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-009.json",
+      "sha": "a0a50b021e13078d26614e3c9efe9597cad4b445",
+      "production": "John Wick: Chapter 4",
+      "scene": "Final duel",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=Xw70HfHVfWQ",
+            "status": "Movieclips search listing matches final duel; playback not verified"
+          }
+        ]
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_no_detour",
+          "conditional": true
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+        "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-010",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-010.json",
+      "sha": "3f1dd11e435bd9e280108f938efa28c619308dba",
+      "production": "Fast & Furious 6",
+      "scene": "Bridge establishing sequence",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "community source scene pin; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:04:30",
+          "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+          "verification": "Movieloci full entry read 2026-12-14; independent playback not performed"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": false,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": null,
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
+        "Exact camera, walking and panorama not certified; no new image inspection or video playback. Published time retained."
+      ],
+      "duplicateControl": {
+        "status": "pending historical check"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-011",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-011.json",
+      "sha": "dac6b95cc220d8366f64b275fc6a4d848869db21",
+      "production": "Fast & Furious 6",
+      "scene": "Tej buys cars; Hobbs present",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "community source scene pin; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:36:46",
+          "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+          "verification": "Movieloci full entry read 2026-12-14; community reference, no independent playback"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
+        "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; published time rechecked"
+      ],
+      "duplicateControl": {
+        "status": "pending historical check"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-012",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-012.json",
+      "sha": "e7bf97ff5efb2519263f90d7cf5eb930db7074a4",
+      "production": "Fast & Furious 6",
+      "scene": "Dom and Letty race",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "community source scene pin; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "01:07:46",
+          "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
+          "verification": "Movieloci full entry read 2026-12-14; community reference, no independent playback"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
+        "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; published time rechecked"
+      ],
+      "duplicateControl": {
+        "status": "pending historical check"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ACT-013",
+      "category": "07-Action",
+      "path": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
+      "sha": "7e4825b56a5e328830717e17fe38294f3f4112a1",
+      "production": "Kingsman: The Secret Service",
+      "scene": "Harry and Eggsy walking toward tailor shop",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
+        "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; exact timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending historical check"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    }
+  ]
+}
