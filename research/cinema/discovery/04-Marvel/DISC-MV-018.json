@@ -8,13 +8,30 @@
   "sceneDescription": "Opening confrontation with Ancient One",
   "location": {
     "address": "Northumberland Avenue / Great Scotland Yard, London",
-    "coordinates": null,
+    "coordinates": [
+      51.5064,
+      -0.1256
+    ],
     "source": "https://moviemaps.org/movies/39o",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Northumberland%20Avenue%20%2F%20Great%20Scotland%20Yard%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5064,-0.1256",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Great_Scotland_Yard",
+    "precision": "published building/street reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5064,-0.1256",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 243,
+    "walkingMeters": null,
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "method": "Haversine; approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.5064,-0.1256&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
@@ -27,11 +44,13 @@
     "https://moviemaps.org/movies/39o",
     "https://mapsofmovies.com/es/f/doctor-strange/",
     "https://www.youtube.com/watch?v=ycIFXaKMe5g",
-    "https://clip.cafe/doctor-strange-2016/master-kaecilius/"
+    "https://clip.cafe/doctor-strange-2016/master-kaecilius/",
+    "https://londonist.com/london/film/mcu",
+    "https://en.wikipedia.org/wiki/Great_Scotland_Yard"
   ],
   "sourceVerification": {
     "date": "2026-12-13",
-    "status": "web source text or search result read; location corroborated"
+    "finding": "Opening sequence corroborated; Clip.Cafe direct access failed; time unresolved."
   },
   "access": {
     "public": "visit-date access unverified; interiors conditional"
@@ -40,12 +59,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending."
+    "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+    "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
   ],
   "temporalLead": {
     "value": "00:02:26",
