@@ -8,20 +8,40 @@
   "sceneDescription": "Street sequence; exact frame unresolved",
   "location": {
     "address": "The Mall, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.50678,
+      -0.12869
+    ],
     "source": "https://www.sceen-it.com/sceen/3092/Transformers-The-Last-Knight/The-Mall",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Mall%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.50678,-0.12869",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Admiralty_Arch",
+    "precision": "adjacent Admiralty Arch contextual reference only",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50678,-0.12869",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 1123,
+    "walkingMeters": null,
+    "origin": "Buckingham Palace",
+    "originPointId": "d3-15",
+    "originCoordinates": [
+      51.501,
+      -0.142
+    ],
+    "originSource": "research/inventory.json#d3-15",
+    "method": "Haversine, approximate pins; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.142&destination=51.50678,-0.12869&travelmode=walking"
   },
   "sourceUrls": [
-    "https://www.sceen-it.com/sceen/3092/Transformers-The-Last-Knight/The-Mall"
+    "https://www.sceen-it.com/sceen/3092/Transformers-The-Last-Knight/The-Mall",
+    "https://en.wikipedia.org/wiki/Admiralty_Arch",
+    "https://www.sceen-it.com/sceen/3093/Transformers-The-Last-Knight/Admiralty-Arch"
   ],
   "strategicReview": {
     "classification": "conditional_priority"
@@ -30,11 +50,19 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
-  ]
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+    "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; exact timestamp unresolved"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Sceen-It full page confirms chase along The Mall; exact GPS login restricted. Admiralty Arch is adjacent chase landmark, not precise Mall camera."
+  },
+  "access": {
+    "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+  }
 }
