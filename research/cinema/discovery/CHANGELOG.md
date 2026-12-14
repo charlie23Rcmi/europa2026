@@ -88,3 +88,5 @@
 - 2026-12-13: lote 075, entrega formal para auditoría independiente del coordinador; 157 registros, publicación no autorizada.
 
 - 2026-12-13: devolución 01, lote 001; DISC-MI-007 intervenido integralmente, GPS y A/B contextuales recuperados, limitaciones explícitas; no certificado.
+
+- 2026-12-13: devolución 01 lote 002, MI-010: GPS funcional, imágenes abiertas, tiempo reconfirmado y referencia de tráiler recuperada; límites documentados, no certificado.

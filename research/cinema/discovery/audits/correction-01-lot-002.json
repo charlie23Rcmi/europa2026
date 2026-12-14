@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-13",
+  "order": "coordinator correction 01",
+  "records": [
+    {
+      "id": "DISC-MI-010",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-010.json",
+      "status": "incomplete_with_documented_limits",
+      "sourcesConsulted": [
+        "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+        "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london",
+        "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+        "https://www.sceen-it.com/sceen/7910/Mission-Impossible-The-Final-Reckoning/Westminster-Bridge",
+        "https://www.livetts.co.uk/news/livetts-mission-impossible-drone-filming-final-reckoning/",
+        "https://en.wikipedia.org/wiki/Westminster_Bridge",
+        "https://www.latlong.net/location/mission-impossible-the-final-reckoning-locations-1870",
+        "https://commons.wikimedia.org/wiki/File:Westminster_Bridge_%5E_Big_Ben_-_geograph.org.uk_-_8096386.jpg"
+      ],
+      "results": {
+        "newGPS": true,
+        "alternateStraightLineMeters": 147,
+        "filmTimestampReconfirmed": true,
+        "actorSceneReferenceOpened": true,
+        "contextBOpened": true,
+        "trailerReferenceRecovered": true,
+        "videoPlaybackVerified": false
+      },
+      "remaining": [
+        "GPS functional bridge midpoint, not camera; Sceen It exact GPS login restricted; alternate source LatLong pin differs, not adopted.",
+        "Image A visually inspected, figure blurred, source may be trailer rather than theatrical frame. B context only, not matched camera angle.",
+        "Trailer offset published by filming vendor; video playback unavailable. Street View and walking route not verified. Assigned itinerary extra lacks coordinates; alternate Big Ben distance only.",
+        "Historical duplicate comparison remains partial."
+      ]
+    }
+  ],
+  "counts": {
+    "intervened": 2,
+    "complete": 0,
+    "exceptionsComplete": 0,
+    "incomplete": 2,
+    "pending": 154,
+    "newGPS": 2,
+    "newPublishedTimes": 0,
+    "newAContext": 2,
+    "newB": 2,
+    "newVerifiedVideos": 0,
+    "newVideoReferences": 1
+  }
+}

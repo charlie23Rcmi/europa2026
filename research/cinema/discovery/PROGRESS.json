@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue integral correction of remaining existing dossiers, no additions",
+  "next": "Continue correction 01 existing dossiers only; MI-010 remaining exceptions not certified",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -593,16 +593,17 @@
       117,
       156
     ],
-    "intervened": 1,
+    "intervened": 2,
     "complete": 0,
     "exceptionsComplete": 0,
-    "incomplete": 1,
-    "pending": 155,
-    "newGPS": 1,
+    "incomplete": 2,
+    "pending": 154,
+    "newGPS": 2,
     "newPublishedTimes": 0,
-    "newAContext": 1,
-    "newB": 1,
+    "newAContext": 2,
+    "newB": 2,
     "newVerifiedVideos": 0,
-    "auditPath": "research/cinema/discovery/audits/correction-01-lot-001.json"
+    "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
+    "newVideoReferences": 1
   }
 }
