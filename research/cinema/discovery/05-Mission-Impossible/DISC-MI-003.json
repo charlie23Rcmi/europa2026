@@ -16,12 +16,16 @@
     "mapsUrl": "https://www.google.com/maps?q=48.858079,2.285907",
     "coordinateSource": "https://www.gauloise.com/region-ile-de-france/paris/paris-16e-arrondissement/square-alboni.html",
     "sceneSource": "https://cinevoyageuses.fr/les-lieux-de-tournage-de-mission-impossible-fallout-a-paris/",
-    "precision": "Street reference, not garage door; verify public access"
+    "precision": "Street reference, not garage door; verify public access",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.858079,2.285907",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "01:01:29",
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+    "verification": "Ext.Street full entry read 2026-12-14; published scene time, independent playback not performed"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
@@ -42,7 +46,8 @@
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
     "https://moviemaps.org/movies/3m3",
     "https://cinevoyageuses.fr/les-lieux-de-tournage-de-mission-impossible-fallout-a-paris/",
-    "https://www.gauloise.com/region-ile-de-france/paris/paris-16e-arrondissement/square-alboni.html"
+    "https://www.gauloise.com/region-ile-de-france/paris/paris-16e-arrondissement/square-alboni.html",
+    "https://www.atlasofwonders.com/2018/07/mission-impossible-fallout-where-filmed.html"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -51,7 +56,7 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "checked": [
@@ -60,7 +65,8 @@
     "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
   },
   "limitations": [
-    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback.",
+    "2026-12-14: published times rechecked; exact camera, independent playback, direct media recheck, walking and panorama unverified. Distance retained from alternative Bateaux Mouches origin; Bir-Hakeim origin unresolved."
   ],
   "strategicReview": {
     "relatedPointId": "extra-d10-proposal-6",
