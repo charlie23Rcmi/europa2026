@@ -12,13 +12,14 @@
       51.511616,
       -0.112355
     ],
-    "precision": "building reference from prior investigation; not independently reverified in this execution; not camera",
-    "source": "https://www.framepin.co/en/location/temple-place",
+    "precision": "building pin corroborated by coordinator audit 079; not camera position",
+    "source": "https://mapsofmovies.com/f/the-batman/",
     "mapsUrl": "https://www.google.com/maps?q=51.511616,-0.112355",
     "streetView": {
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.511616,-0.112355",
       "verified": false
-    }
+    },
+    "historicalSource": "https://www.framepin.co/en/location/temple-place"
   },
   "distance": {
     "origin": "Covent Garden",
@@ -65,7 +66,12 @@
     "note": "Coordinator audit 076 distinguishes DISC-BAT-014 from DISC-BAT-018; exhaustive historical match not certified"
   },
   "userApproval": {
-    "scene": "pending"
+    "scene": "pending",
+    "audiovisualException": {
+      "status": "authorized",
+      "date": "2026-12-13",
+      "scope": "director knows scene and can retrieve fragment personally; exact still/video and inferred opening time not independently certified"
+    }
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
