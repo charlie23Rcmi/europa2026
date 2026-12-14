@@ -4,38 +4,62 @@
   "production": "The Bourne Identity",
   "year": 2002,
   "day": 10,
-  "pointId": null,
+  "pointId": "d10-0",
   "sceneDescription": "Bourne in phone booth",
   "location": {
     "address": "Rue de Rivoli, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.863831,
+      2.332583
+    ],
     "source": "https://extstreet.com/The_Bourne_Identity.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rue%20de%20Rivoli%2C%20Paris%2C%20France"
+    "mapsUrl": "https://www.google.com/maps?q=48.863831,2.332583",
+    "coordinateSource": "https://www.latlong.net/location/the-bourne-identity-locations-986",
+    "precision": "Hotel Regina reference opposite Tuileries; phone booth exact pin unresolved",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.863831,2.332583",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "01:05:34",
     "source": "https://extstreet.com/The_Bourne_Identity.html",
-    "verification": "published indexed source text retrieved 2026-12-13; no playback, edition unknown"
+    "verification": "Ext.Street full named scene entry read 2026-12-14; independent playback and edition not verified"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Place de la Concorde",
+    "originPointId": "d10-0",
+    "originCoordinates": [
+      48.866,
+      2.321
+    ],
+    "originSource": "research/inventory.json#d10-0",
+    "straightLineMeters": 881,
+    "walkingMeters": null,
+    "method": "Haversine nearest coordinate-bearing same-day inventory point; approximate, not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.866,2.321&destination=48.863831,2.332583&travelmode=walking"
   },
   "sourceUrls": [
-    "https://extstreet.com/The_Bourne_Identity.html"
+    "https://extstreet.com/The_Bourne_Identity.html",
+    "https://www.latlong.net/location/the-bourne-identity-locations-986",
+    "https://www.movie-locations.com/movies/b/Bourne-Identity.php"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "No verified GPS, proximity, image pixels, access or historical duplicate check."
-  ]
+    "No verified GPS, proximity, image pixels, access or historical duplicate check.",
+    "2026-12-14: published time checked, geographic planning reference and distance documented; exact camera, walking, panorama, media and historical dedup unverified."
+  ],
+  "access": {
+    "public": "Film location sources identify hotel and gardens; temporary phone booth location not independently pinpointed."
+  }
 }
