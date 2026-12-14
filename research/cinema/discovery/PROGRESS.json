@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Stop at authorized 110/156 checkpoint; coordinator audit required before further recovery. No portal edits.",
+  "next": "Continue authorized recovery to 156/156, reconcile component indicators and technical dispositions; no portal edits.",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -585,18 +585,18 @@
     "publicationAuthorized": false
   },
   "correction01": {
-    "status": "checkpoint_reached_pending_coordinator_audit",
+    "status": "authorized_autonomous_recovery",
     "baseline": 156,
     "checkpoints": [
       39,
       110,
       156
     ],
-    "intervened": 110,
+    "intervened": 115,
     "complete": 0,
     "exceptionsComplete": 0,
-    "incomplete": 110,
-    "pending": 46,
+    "incomplete": 115,
+    "pending": 41,
     "newGPS": 2,
     "newPublishedTimes": 0,
     "newAContext": 2,
@@ -626,21 +626,23 @@
       "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
       "newVideoReferences": 1
     },
-    "percentage": 70.51,
-    "nextCheckpoint": 110,
-    "nextCheckpointPercentage": 70.51,
-    "remainingToCheckpoint": 0,
-    "coordinatorValidatedIntervened": 39,
+    "percentage": 73.72,
+    "nextCheckpoint": 156,
+    "nextCheckpointPercentage": 100,
+    "remainingToCheckpoint": 41,
+    "coordinatorValidatedIntervened": 110,
     "priorityGpsCorrections": [
       "DISC-007-011",
       "DISC-007-014"
     ],
-    "metricNote": "39 unique interventions accepted by coordinator; not technical completeness. Historical batch counters preserved; not recalculated.",
+    "metricNote": "110 interventions accepted by coordinator at 70% checkpoint; component counters historical, to be reconciled at final audit; not technical completeness.",
     "portalChanged": false,
     "lastBatch": [
-      "DISC-HP-001",
-      "DISC-HP-002",
-      "DISC-HP-003"
+      "DISC-HP-004",
+      "DISC-HP-005",
+      "DISC-HP-006",
+      "DISC-HP-008",
+      "DISC-HP-009"
     ]
   }
 }
