@@ -24,7 +24,9 @@
     "url": "https://extstreet.com/stills/57054576164825372243107386108.jpg",
     "source": "https://extstreet.com/No_Time_To_Die.html",
     "status": "source image opened and visually inspected; match to source caption, not independent playback",
-    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
+    "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
+    "id": "A01",
+    "verification": "Direct open failed, source-page image link returned pixels and inspected 2026-12-13"
   },
   "contextFilmStills": [],
   "realPhotos": [
@@ -32,9 +34,11 @@
       "url": "https://licencetolocate.com/photos/nttd-horse-guards-avenue-1.webp",
       "source": "https://licencetolocate.com/locations/nttd-horse-guards-avenue",
       "credit": "Robert Lamb, CC BY-SA 2.0",
-      "match": "architecture context, exact match not verified",
+      "match": "Whitehall Court architecture, contextual; opposite facade from ministry in A01",
       "verified": "image opened and visually inspected 2026-12-10",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B01",
+      "verification": "Direct open initially failed, source-page image link returned pixels and inspected 2026-12-13"
     }
   ],
   "geometry": {
@@ -52,7 +56,8 @@
     "originSource": "research/inventory.json#d3-12",
     "straightLineMeters": 329,
     "method": "haversine; approximate inventory anchor and published location reference; not walking",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Downing%20Street%20London&destination=Horse%20Guards%20Avenue%2C%20London%2C%20UK&travelmode=walking"
   },
   "access": {
     "public": "Exterior desde acera; no entrar a zonas restringidas ni posar en calzada.",
@@ -63,14 +68,15 @@
   "filmTimestamp": {
     "value": "01:05:06",
     "source": "https://extstreet.com/No_Time_To_Die.html",
-    "verification": "published source, not independent playback"
+    "verification": "Published Ext.Street scene label and time read 2026-12-13; no independent playback",
+    "seconds": 3906
   },
   "videoSearchHints": {
     "sceneDescription": "Bond cruza hacia el Ministerio de Defensa; fotograma muestra a Bond de espaldas y autobús rojo.",
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "No functional exact scene clip established; authorized exception",
     "url": null,
     "duration": null,
     "sceneOffset": null
@@ -86,10 +92,11 @@
     "technical": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
-    "Video clip pending."
+    "Video clip pending.",
+    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified."
   ],
   "duplicateControl": {
     "status": "partial",
@@ -97,7 +104,8 @@
       "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
       "research/cinema/video/index.json"
     ],
-    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending",
+    "note": "Historical full scene crosscheck pending"
   },
   "photoOpportunity": {
     "instructions": "Retrato de espaldas con abrigo mirando hacia ministerio desde acera; no posar en calzada.",
