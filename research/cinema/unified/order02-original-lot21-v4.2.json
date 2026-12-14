@@ -1,0 +1,930 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D04-V4-BS-01",
+      "origin": "Cine original",
+      "production": "X-Men: First Class",
+      "year": 2011,
+      "day": 4,
+      "country": "United Kingdom",
+      "pointId": "d4-1",
+      "sceneDescription": "Night exterior establishing shot of fictional Eagles Pub beside Hertford Bridge; primary A02: Charles Xavier and Raven in night medium two-shot.",
+      "characters": [
+        "Charles Xavier",
+        "Raven"
+      ],
+      "location": {
+        "address": "New College Lane and Catte Street, Oxford",
+        "coordinates": [
+          51.754397,
+          -1.254148
+        ],
+        "precision": "historical_photo_B_reference",
+        "source": "historical master CIN-D04-V4-BS-01.json",
+        "mapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+          "verified": false
+        },
+        "secondaryReference": {
+          "id": "CIN-D04-V4-BS-01",
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+          "sha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+          "coordinates": [
+            51.75445,
+            -1.25409
+          ],
+          "source": "https://movieloci.com/1845-X-Men-First-Class",
+          "sourceType": "supplementary community reported scene pin; not certified camera position",
+          "mapsUrl": "https://www.google.com/maps?q=51.754450,-1.254090",
+          "corroboration": [
+            "https://moviemaps.org/movies/86",
+            "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+          ],
+          "candidateA": {
+            "url": "https://storage.filmovamista.cz/filmovamista-images/img/1069-X-Men--First-Class/22015-Out-of-the-pub@thumb.webp",
+            "observed": true,
+            "description": "wide night exterior, bridge and temporary pub frontage",
+            "role": "context only; do not duplicate existing establishing shot or replace approved A02",
+            "approval": "not proposed for display"
+          },
+          "access": "public street; temporary facade removed",
+          "panoramaVerified": false
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "orientation": "roughly east from Catte Street toward New College Lane",
+        "framing": "medium two-person shot; B wider architecture",
+        "pose": "two brothers in conversational pose using bridge and railings as contextual background; temporary pub absent",
+        "photoCameraPositions": [
+          {
+            "id": "B01",
+            "coordinates": [
+              51.754397,
+              -1.254148
+            ]
+          },
+          {
+            "id": "B02",
+            "coordinates": [
+              51.754423,
+              -1.254173
+            ]
+          }
+        ]
+      },
+      "distance": {
+        "origin": "Bridge of Sighs Oxford",
+        "originCoordinates": [
+          51.754,
+          -1.254
+        ],
+        "originSource": "research/inventory.json#d4-1",
+        "straightLineMeters": 45,
+        "walkingMeters": null,
+        "method": "Haversine from contextual itinerary pin to approved B01 photo position; not original camera or measured walking route"
+      },
+      "filmTimestamp": {
+        "value": "00:11:43",
+        "source": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+        "precision": "historical reported clip timestamp; exterior dialogue estimated 00:11:54; conflicting 00:11:25 reference retained"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 703,
+          "originalValue": "00:11:43",
+          "meaning": "Reported film timestamp of V01",
+          "edition": null,
+          "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "seconds": 714,
+          "originalValue": "00:11:54",
+          "meaning": "Historical arithmetic estimate of exterior conversation; not independent film timestamp",
+          "edition": null,
+          "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+          "accuracy": "estimated"
+        },
+        {
+          "referenceId": "FT03",
+          "seconds": 685,
+          "originalValue": "00:11:25",
+          "meaning": "Previously reported Movieloci exterior reference; discrepancy unresolved, not independently reverified in this turn",
+          "edition": null,
+          "sourceUrl": "https://movieloci.com/1845-X-Men-First-Class",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A02",
+        "url": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg",
+        "source": "https://moviemaps.org/images/1rv8",
+        "opened": true,
+        "description": "Night medium two-shot of Charles Xavier and Raven, with railings and lit windows behind them."
+      },
+      "contextFilmStills": [
+        {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg",
+          "source": "https://moviemaps.org/images/1rv9",
+          "opened": true,
+          "role": "context_only"
+        }
+      ],
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+          "author": "Peter Trimming",
+          "license": "CC BY 2.0",
+          "cameraCoordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "opened": true,
+          "match": "similar architecture, different framing, temporary pub absent"
+        },
+        {
+          "id": "B02",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bridge_of_Sighs_Oxford_2018.jpg/960px-Bridge_of_Sighs_Oxford_2018.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs_Oxford_2018.jpg",
+          "author": "Julian Herzog",
+          "license": "CC BY 4.0",
+          "cameraCoordinates": [
+            51.754423,
+            -1.254173
+          ],
+          "opened": true,
+          "match": "centered alternative"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": 42,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": 11,
+          "temporalAccuracy": "reported",
+          "matchStatus": "partial",
+          "frameMatches": [
+            {
+              "frameId": "A02",
+              "status": "pending"
+            },
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+              "finding": "Indexed transcript starts relevant dialogue at 11.511 seconds; duration 42 and film time 11:43 reported."
+            },
+            {
+              "sourceUrl": "https://clip.cafe/termsandconditions",
+              "finding": "Terms restrict reuse; no specific studio authorization established."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+            "scope": "links only; no technical or rights certification"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending"
+          },
+          "limitations": [
+            "No frame-level playback verified",
+            "Authorization unknown; no public portal integration"
+          ]
+        },
+        {
+          "videoId": "V02",
+          "role": "complementary",
+          "videoUrl": "https://www.youtube.com/watch?v=oTMpl8_9684",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "alternative",
+          "frameMatches": [
+            {
+              "frameId": "A02",
+              "status": "pending"
+            },
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=oTMpl8_9684",
+              "finding": "Search index identifies uploader aletterofmarque, published 2013-06-16; description identifies preceding bar sequence. No rights-holder affiliation established."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+            "scope": "links only; no technical or rights certification"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending"
+          },
+          "limitations": [
+            "Exterior frames not verified; playback not independently confirmed"
+          ]
+        },
+        {
+          "videoId": "V03",
+          "role": "complementary",
+          "videoUrl": "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A02",
+              "status": "pending"
+            },
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+              "finding": "Direct lookup and exact-ID search did not establish uploader or rights; director approved link. Similar-title results with different ID excluded."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+            "scope": "links only; no technical or rights certification"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending"
+          },
+          "limitations": [
+            "Uploader and playback not independently verified"
+          ]
+        }
+      ],
+      "access": {
+        "description": "Bridge of Sighs; vía pública, referencia fotográfica no cámara original.",
+        "source": null,
+        "status": "historical_or_general_access_not_date_verified"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/locations/ta",
+        "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+        "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/",
+        "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+        "https://www.youtube.com/watch?v=oTMpl8_9684",
+        "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+        "https://movieloci.com/1845-X-Men-First-Class",
+        "https://clip.cafe/termsandconditions",
+        "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+        "https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs_Oxford_2018.jpg",
+        "https://moviemaps.org/images/1rv8"
+      ],
+      "userApproval": {
+        "date": "2026-12-08",
+        "status": "approved_with_primary_frame_correction",
+        "A01": "approved_context",
+        "A02": "approved_primary_replication",
+        "B01": "approved",
+        "B02": "approved",
+        "photoCameraGPS": "approved",
+        "presentation": "approved",
+        "note": "User explicitly approves all and chooses MovieMaps 1rv8 as primary replication image."
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Puente y A/B históricos; pub temporal desaparecido"
+      },
+      "componentReview": {
+        "gps": "approved B photographer coordinates; original film camera and subject unknown",
+        "maps": "historical B01 coordinate link retained",
+        "streetView": "historical link, panorama not verified",
+        "distance": "calculated contextual distance to approved photo position",
+        "time": "three historical references retained, discrepancy unresolved",
+        "A": "approved A02 primary and A01 context preserved",
+        "B": "both approved images and photographer GPS preserved",
+        "video": "three historically approved links retained, no new playback or rights verification",
+        "access": "public street historically documented, current conditions not checked",
+        "replication": "two-person pose with contextual architecture; temporary pub removed",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Temporary pub frontage absent",
+        "A02 is a two-person shot; B photos are wider architectural references",
+        "Published B camera GPS is not film camera GPS",
+        "Exact subject position, original film camera, distance and video pending",
+        "No exact pair certification",
+        "No verified frame match A01/A02; no exact clip bounds or edition.",
+        "Director approval is not technical certification.",
+        "Unknown authorization: links retained for research only; no portal publication or embedding until coordinator confirms permission.",
+        "Master photos and GPS unchanged.",
+        "Protected historical scene; no new external investigation. Preserve approved order and all three time references without inferring exact film camera or frame."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+          "sha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D04-V4-BS-01.json",
+          "sha": "60ea404529205a60875d092156390b9cfa5e2278"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D04-V4-BS-01",
+        "day": 4,
+        "production": "X-Men: First Class",
+        "title": "Conversación exterior junto al Bridge of Sighs",
+        "proposedDisposition": "U",
+        "reason": "Puente y A/B históricos; pub temporal desaparecido",
+        "historicalApproval": "approved",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg",
+          "B": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bridge_of_Sighs_Oxford_2018.jpg/960px-Bridge_of_Sighs_Oxford_2018.jpg"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.754397,
+            -1.254148
+          ],
+          "precision": "historical_photo_B_reference",
+          "source": "historical master CIN-D04-V4-BS-01.json",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Bridge of Sighs; vía pública, referencia fotográfica no cámara original.",
+          "source": null,
+          "status": "historical_or_general_access_not_date_verified"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D04-V4-BS-01",
+              "day": 4,
+              "production": "X-Men: First Class",
+              "priorPin": {
+                "coordinates": [
+                  51.754397,
+                  -1.254148
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-BS-01.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-oxford-landmark-verification-v4.2.json",
+            "sha": "19dc9b5a50862ac9f6aaf17fea76ef8cf183e641",
+            "record": {
+              "id": "CIN-D04-V4-BS-01",
+              "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+              "sha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+              "coordinates": [
+                51.75445,
+                -1.25409
+              ],
+              "source": "https://movieloci.com/1845-X-Men-First-Class",
+              "sourceType": "supplementary community reported scene pin; not certified camera position",
+              "mapsUrl": "https://www.google.com/maps?q=51.754450,-1.254090",
+              "corroboration": [
+                "https://moviemaps.org/movies/86",
+                "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+              ],
+              "candidateA": {
+                "url": "https://storage.filmovamista.cz/filmovamista-images/img/1069-X-Men--First-Class/22015-Out-of-the-pub@thumb.webp",
+                "observed": true,
+                "description": "wide night exterior, bridge and temporary pub frontage",
+                "role": "context only; do not duplicate existing establishing shot or replace approved A02",
+                "approval": "not proposed for display"
+              },
+              "access": "public street; temporary facade removed",
+              "panoramaVerified": false
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D04-V4-BS-01",
+              "day": 4,
+              "production": "X-Men: First Class",
+              "geographyReference": {
+                "coordinates": [
+                  51.754397,
+                  -1.254148
+                ],
+                "precision": "historical_photo_B_reference",
+                "source": "historical master CIN-D04-V4-BS-01.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.754397,-1.254148",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Bridge of Sighs; vía pública, referencia fotográfica no cámara original.",
+                "source": null
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754397,-1.254148",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D04-V4-BS-01",
+        "day": 4,
+        "production": "X-Men: First Class",
+        "title": "Conversación exterior junto al Bridge of Sighs",
+        "priorDisposition": "U",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Puente y A/B históricos; pub temporal desaparecido"
+        },
+        "unresolved": "Puente y A/B históricos; pub temporal desaparecido",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.1",
+        "sceneId": "CIN-D04-V4-BS-01",
+        "pointId": "d4-1",
+        "production": "X-Men: First Class",
+        "year": 2011,
+        "sceneDescription": "Night exterior establishing shot of fictional Eagles Pub beside Hertford Bridge",
+        "location": "New College Lane and Catte Street, Oxford",
+        "sourceUrls": [
+          "https://moviemaps.org/locations/ta",
+          "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+        ],
+        "filmStill": {
+          "url": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg",
+          "source": "https://moviemaps.org/images/1rv9",
+          "opened": true,
+          "role": "context_only"
+        },
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg/960px-Hertford_Bridge%2C_Oxford_%2832544126966%29.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Hertford_Bridge,_Oxford_(32544126966).jpg",
+            "author": "Peter Trimming",
+            "license": "CC BY 2.0",
+            "cameraCoordinates": [
+              51.754397,
+              -1.254148
+            ],
+            "opened": true,
+            "match": "similar architecture, different framing, temporary pub absent"
+          },
+          {
+            "id": "B02",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bridge_of_Sighs_Oxford_2018.jpg/960px-Bridge_of_Sighs_Oxford_2018.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs_Oxford_2018.jpg",
+            "author": "Julian Herzog",
+            "license": "CC BY 4.0",
+            "cameraCoordinates": [
+              51.754423,
+              -1.254173
+            ],
+            "opened": true,
+            "match": "centered alternative"
+          }
+        ],
+        "photoSourceScope": "Wikimedia proposed as supplemental geographic/photo evidence, not newly authorized film portal",
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "accessStatus": "not currently verified",
+        "orientation": "roughly east from Catte Street toward New College Lane",
+        "status": "user_approved_partial_replication",
+        "limitations": [
+          "Temporary pub frontage absent",
+          "A02 is a two-person shot; B photos are wider architectural references",
+          "Published B camera GPS is not film camera GPS",
+          "Exact subject position, original film camera, distance and video pending",
+          "No exact pair certification"
+        ],
+        "userApproval": {
+          "date": "2026-12-08",
+          "status": "approved_with_primary_frame_correction",
+          "A01": "approved_context",
+          "A02": "approved_primary_replication",
+          "B01": "approved",
+          "B02": "approved",
+          "photoCameraGPS": "approved",
+          "presentation": "approved",
+          "note": "User explicitly approves all and chooses MovieMaps 1rv8 as primary replication image."
+        },
+        "primaryFilmStill": {
+          "id": "A02",
+          "url": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg",
+          "source": "https://moviemaps.org/images/1rv8",
+          "opened": true,
+          "description": "Night medium two-shot of Charles Xavier and Raven, with railings and lit windows behind them."
+        },
+        "coordinatorHandoff": {
+          "status": "ready_for_documentary_review_not_exact_certification",
+          "displayOrder": [
+            "primaryFilmStill",
+            "realPhotos",
+            "filmStill"
+          ],
+          "primaryImage": "A02",
+          "contextImage": "A01",
+          "realPhotos": [
+            "B01",
+            "B02"
+          ],
+          "sourcePage": "https://moviemaps.org/locations/ta",
+          "displayDirectLinks": true,
+          "showMapPins": [
+            {
+              "label": "Photographer B01",
+              "coordinates": [
+                51.754397,
+                -1.254148
+              ],
+              "accuracy": "published photo position, not original film camera"
+            },
+            {
+              "label": "Photographer B02",
+              "coordinates": [
+                51.754423,
+                -1.254173
+              ],
+              "accuracy": "published photo position, not original film camera"
+            }
+          ],
+          "replicationNote": "A02 is a close two-person shot; B01/B02 are wider architectural references, not certified equivalent to A02. Do not infer subject or original camera GPS from B. User approved these as practical references.",
+          "videoStatus": "pending separate chat; search same scene ID, primary A02 frame and context A01",
+          "portalStatus": "coordinator review pending; do not mark technical certification complete"
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D04-V4-BS-01",
+        "day": 4,
+        "pointId": "d4-1",
+        "production": "X-Men: First Class",
+        "year": 2011,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-BS-01.json",
+          "blobSha": "edeca53e1d5a29528748e4dc8e22a713ff2a10e4",
+          "commitSha": "a45a524eb70937319be2e95d84c73684d0a45636"
+        },
+        "sceneDescription": "Night exterior establishing shot of fictional Eagles Pub beside Hertford Bridge; primary A02: Charles Xavier and Raven in night medium two-shot.",
+        "frameReferences": [
+          {
+            "frameId": "A02",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rv8.1phgwt.940.jpg"
+          },
+          {
+            "frameId": "A01",
+            "role": "context",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1rv9.8vejco.940.jpg"
+          }
+        ],
+        "primaryVideoId": "V01",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": 42,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": 11,
+            "temporalAccuracy": "reported",
+            "matchStatus": "partial",
+            "frameMatches": [
+              {
+                "frameId": "A02",
+                "status": "pending"
+              },
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+                "finding": "Indexed transcript starts relevant dialogue at 11.511 seconds; duration 42 and film time 11:43 reported."
+              },
+              {
+                "sourceUrl": "https://clip.cafe/termsandconditions",
+                "finding": "Terms restrict reuse; no specific studio authorization established."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-08",
+              "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+              "scope": "links only; no technical or rights certification"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending"
+            },
+            "limitations": [
+              "No frame-level playback verified",
+              "Authorization unknown; no public portal integration"
+            ]
+          },
+          {
+            "videoId": "V02",
+            "role": "complementary",
+            "videoUrl": "https://www.youtube.com/watch?v=oTMpl8_9684",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "alternative",
+            "frameMatches": [
+              {
+                "frameId": "A02",
+                "status": "pending"
+              },
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=oTMpl8_9684",
+                "finding": "Search index identifies uploader aletterofmarque, published 2013-06-16; description identifies preceding bar sequence. No rights-holder affiliation established."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-08",
+              "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+              "scope": "links only; no technical or rights certification"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending"
+            },
+            "limitations": [
+              "Exterior frames not verified; playback not independently confirmed"
+            ]
+          },
+          {
+            "videoId": "V03",
+            "role": "complementary",
+            "videoUrl": "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A02",
+                "status": "pending"
+              },
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+                "finding": "Direct lookup and exact-ID search did not establish uploader or rights; director approved link. Similar-title results with different ID excluded."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-08",
+              "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+              "scope": "links only; no technical or rights certification"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending"
+            },
+            "limitations": [
+              "Uploader and playback not independently verified"
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 703,
+            "originalValue": "00:11:43",
+            "meaning": "Reported film timestamp of V01",
+            "edition": null,
+            "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT02",
+            "seconds": 714,
+            "originalValue": "00:11:54",
+            "meaning": "Historical arithmetic estimate of exterior conversation; not independent film timestamp",
+            "edition": null,
+            "sourceUrl": "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+            "accuracy": "estimated"
+          },
+          {
+            "referenceId": "FT03",
+            "seconds": 685,
+            "originalValue": "00:11:25",
+            "meaning": "Previously reported Movieloci exterior reference; discrepancy unresolved, not independently reverified in this turn",
+            "edition": null,
+            "sourceUrl": "https://movieloci.com/1845-X-Men-First-Class",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/",
+          "https://clip.cafe/x-men-first-class-2011/oh-look-you-have-heterochromia-too/t/1",
+          "https://www.youtube.com/watch?v=oTMpl8_9684",
+          "https://www.youtube.com/watch?v=ffM3A4dF3_U",
+          "https://movieloci.com/1845-X-Men-First-Class",
+          "https://clip.cafe/termsandconditions",
+          "https://moviemaps.org/locations/ta",
+          "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-08",
+          "evidence": "Director confirmed all three links in conversation: 'todos los links son los correctos'.",
+          "scope": "links only; no technical or rights certification"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "Narrative transcript corroborates V01; no frame-by-frame verification or edition-specific film timing.",
+            "All three providers checked individually; no affirmative authorization evidence."
+          ]
+        },
+        "limitations": [
+          "No verified frame match A01/A02; no exact clip bounds or edition.",
+          "Director approval is not technical certification.",
+          "Unknown authorization: links retained for research only; no portal publication or embedding until coordinator confirms permission.",
+          "Master photos and GPS unchanged."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V01",
+          "displayOrder": [
+            "V01",
+            "V02",
+            "V03"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Do not integrate into public portal until rights confirmed; join by exact sceneId and master blob SHA."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-08",
+        "characters": [
+          "Charles Xavier",
+          "Raven"
+        ],
+        "extensions": {
+          "originalClipReferences": [
+            {
+              "originalValue": "00:42",
+              "seconds": 42,
+              "accuracy": "reported"
+            },
+            {
+              "originalValue": "00:11",
+              "seconds": 11,
+              "accuracy": "reported"
+            },
+            {
+              "originalValue": "00:11.511",
+              "seconds": 11.511,
+              "accuracy": "reported",
+              "meaning": "Transcript dialogue onset, not verified frame"
+            }
+          ],
+          "timeConflict": "Movieloci 11:25 vs Clip.Cafe 11:43 refer to potentially distinct points; editions unknown.",
+          "providerChecksDate": "2026-12-08"
+        }
+      }
+    }
+  ]
+}
