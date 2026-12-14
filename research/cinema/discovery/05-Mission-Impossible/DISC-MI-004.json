@@ -4,21 +4,33 @@
   "production": "Mission: Impossible – Fallout",
   "year": 2018,
   "day": 10,
-  "pointId": null,
+  "pointId": "opt-10-1",
   "sceneDescription": "Ethan meets White Widow by river",
   "location": {
     "address": "Quai Saint-Michel near Pont Saint-Michel, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.8534,
+      2.34561
+    ],
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Quai+Saint-Michel+Paris",
-    "coordinateSource": null,
+    "mapsUrl": "https://www.google.com/maps?q=48.8534,2.34561",
+    "coordinateSource": "https://aroundus.com/p/7415629-quai-saint-michel",
     "sceneSource": "https://mapsofmovies.com/es/f/mission-impossible-fallout/",
-    "precision": "Exact bank pin not established; MovieMaps lists opposite bank address, no GPS asserted"
+    "precision": "published quay reference, not exact lower-bank camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.8534,2.34561",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "01:10:27",
     "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
-    "verification": "published scene timestamp directly read 2026-12-13, not independent playback; edition unspecified"
+    "verification": "Ext.Street full entry read 2026-12-14; published scene time, independent playback not performed",
+    "alternative": {
+      "value": "01:10:38",
+      "source": "https://shotonlocation-eng.blogspot.com/2022/03/?m=1",
+      "verification": "published comparison caption, not playback"
+    }
   },
   "primaryFilmStill": {
     "url": "https://extstreet.com/stills/42601807959754427362303047950333714561126877976665.jpg",
@@ -30,18 +42,25 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "origin": null,
-    "originPointId": null,
-    "originCoordinates": null,
-    "straightLineMeters": null,
+    "origin": "Barrio Latino París",
+    "originPointId": "opt-10-1",
+    "originCoordinates": [
+      48.849,
+      2.346
+    ],
+    "straightLineMeters": 490,
     "walkingMeters": null,
-    "method": "Haversine to nearest coordinate-bearing inventory point; related itinerary landmarks may lack coordinates; not confirmed stops"
+    "method": "Haversine approximate references, not walking",
+    "originSource": "research/inventory.json#opt-10-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.849,2.346&destination=48.8534,2.34561&travelmode=walking"
   },
   "sourceUrls": [
     "https://extstreet.com/Mission_Impossible_-_Fallout.html",
     "https://www.filmfrance.net/en/once-upon-a-time/mission-impossible-6/",
     "https://moviemaps.org/movies/3m3",
-    "https://mapsofmovies.com/es/f/mission-impossible-fallout/"
+    "https://mapsofmovies.com/es/f/mission-impossible-fallout/",
+    "https://aroundus.com/p/7415629-quai-saint-michel",
+    "https://shotonlocation-eng.blogspot.com/2022/03/?m=1"
   ],
   "access": {
     "public": "exterior proposed, visit access not checked; portraits only from permitted pedestrian area"
@@ -50,7 +69,7 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "checked": [
@@ -59,11 +78,16 @@
     "note": "No matching Paris scene in inspected Mission records; full historical audit pending"
   },
   "limitations": [
-    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback."
+    "GPS, walking distance, exact photo position, access and full historical deduplication pending. No independent playback.",
+    "2026-12-14: published times rechecked; exact camera, independent playback, direct media recheck, walking and panorama unverified. "
   ],
   "strategicReview": {
     "relatedPointId": null,
     "classification": "pending exact pin",
     "note": "Exact bank pin not established; MovieMaps lists opposite bank address, no GPS asserted"
+  },
+  "photoOpportunity": {
+    "instructions": "From permitted lower riverbank look toward Petit-Pont and Notre-Dame; compare frame; individual portrait.",
+    "exactMatch": false
   }
 }
