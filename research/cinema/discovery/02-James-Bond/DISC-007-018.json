@@ -28,7 +28,9 @@
     "url": "https://www.extstreet.com/stills/2010006199448562915294.jpg",
     "source": "https://www.extstreet.com/Octopussy.html",
     "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
-    "credit": "film rights holders; linked via Ext.Street"
+    "credit": "Film rights holders",
+    "id": "A01",
+    "verification": "Image pixels returned through source-page click and visually inspected; independent direct repeat not tested"
   },
   "contextFilmStills": [],
   "realPhotos": [],
@@ -44,7 +46,8 @@
     "originSource": "research/inventory.json#d3-9",
     "straightLineMeters": 397,
     "walkingMeters": null,
-    "method": "haversine; approximate itinerary origin and published location reference; not walking"
+    "method": "haversine; approximate itinerary origin and published location reference; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Mayfair%20London&destination=34%E2%80%9335%20New%20Bond%20Street%2C%20London&travelmode=walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -54,10 +57,10 @@
   "filmTimestamp": {
     "value": "00:23:54",
     "source": "https://www.extstreet.com/Octopussy.html",
-    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
+    "verification": "Source entry read and associated still opened via numbered source link; independent playback not performed"
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "not verified; authorized video exception",
     "url": null,
     "duration": null,
     "sceneOffset": null
@@ -72,10 +75,11 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
-    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable.",
+    "Published time and source-page A verified; B not recovered; standalone image access, walking distance, panorama and historical dedup not certified."
   ],
   "duplicateControl": {
     "status": "pending"
