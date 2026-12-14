@@ -1,0 +1,649 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-V4-SP-01",
+      "origin": "Cine original",
+      "production": "Mission: Impossible — Fallout",
+      "year": 2018,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "opt-3-6",
+      "sceneDescription": "Ethan Hunt turns while escaping pursuers in alley",
+      "characters": [
+        "Ethan Hunt"
+      ],
+      "location": {
+        "address": "Canon Alley, St Paul's Cathedral, London",
+        "coordinates": [
+          51.5145,
+          -0.0984388889
+        ],
+        "precision": "published alley reference, not exact frame",
+        "source": "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+        "mapsUrl": "https://www.google.com/maps?q=51.514500,-0.098439",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5145,-0.0984388889",
+          "verified": false
+        }
+      },
+      "geometry": {
+        "itineraryPointId": "opt-3-6",
+        "filmingLocationAddress": "Canon Alley, St Paul's Cathedral, London",
+        "filmingLocationCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "cameraPositionCoordinates": null,
+        "cameraBearing": null,
+        "cameraDirectionDescription": "From pedestrian alley toward cathedral, facing subject",
+        "framing": "Horizontal medium shot",
+        "subjectPose": "Body turned slightly, looking toward photographer; cathedral behind",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Canon%20Alley%2C%20St%20Paul's%20Cathedral%2C%20London",
+        "mapsSubjectUrl": null,
+        "mapsCameraUrl": null,
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "pedestrian thoroughfare according to source; current access unverified",
+        "accuracyStatus": "approximate"
+      },
+      "distance": {
+        "origin": "St Paul's Cathedral",
+        "originCoordinates": [
+          51.514,
+          -0.098
+        ],
+        "originSource": "research/inventory.json#opt-3-6",
+        "straightLineMeters": 63,
+        "walkingMeters": null,
+        "method": "Haversine between contextual itinerary pin and published alley reference"
+      },
+      "filmTimestamp": {
+        "value": "01:31:53",
+        "source": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+        "precision": "historically reported sequence timestamp, exact frame not certified"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 5513,
+          "originalValue": "01:31:53",
+          "meaning": "Canon Alley chase reported",
+          "edition": null,
+          "sourceUrl": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+        "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+        "verification": "historical_record_not_reopened",
+        "role": "primary_candidate"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
+          "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=TN7YX9h6QxI",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=TN7YX9h6QxI",
+              "finding": "London Chase PART 1 metadata; playback inaccessible; Canon Alley frame not established."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01; observations: Excelente trabajo.",
+            "scope": "V01 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "Search metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+          ]
+        }
+      ],
+      "access": {
+        "date": "2026-12-22",
+        "cost": "free public exterior where accessible",
+        "source": "https://www.stpauls.co.uk/visit-us"
+      },
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+        "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php",
+        "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+        "https://moviemaps.org/movies/3m3",
+        "https://www.youtube.com/watch?v=TN7YX9h6QxI",
+        "https://www.youtube.com/watch?v=qS5ABPLQq2Y",
+        "https://www.extstreet.com/Mission_Impossible_-_Fallout.html",
+        "https://onecitylondon.com/article/mission-impossible-fallout-city-chase-self-guided-walk/",
+        "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+        "https://www.stpauls.co.uk/visit-us"
+      ],
+      "userApproval": {
+        "status": "pending",
+        "scope": "autonomous preselection only"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Canon Alley identificado; A/B históricos; perspectiva no certificada"
+      },
+      "componentReview": {
+        "gps": "published alley reference recovered from prior geography review; not exact camera",
+        "maps": "coordinate link retained",
+        "streetView": "generated panorama link; not reopened or certified",
+        "distance": "calculated straight-line distance from itinerary reference",
+        "time": "historical reported timestamp retained",
+        "A": "historical actor frame candidate retained",
+        "B": "historical image faces opposite direction; not exact replica",
+        "video": "approved historical V01 retained; no playback certified",
+        "access": "historical exterior access reference, current access not independently verified",
+        "replication": "horizontal medium shot, use historical actor frame to align alley on site; exact direction not established",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Ext.Street 1:31:53 independently reopened; municipal walking tour contextual, not theatrical clip.",
+        "Protected historical scene: no new external research; existing approval and evidence preserved. Exact camera, B perspective and panorama remain unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-SP-01.json",
+          "sha": "ad3bcf33ece3144be9a80b744f4c2ddc21f0cc78"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D03-V4-SP-01.json",
+          "sha": "cdef19775a8c551b6ba8951b1414e1199a689ce2"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-V4-SP-01",
+        "day": 3,
+        "production": "Mission: Impossible — Fallout",
+        "title": "Ethan Hunt turns while escaping pursuers in alley",
+        "proposedDisposition": "U",
+        "reason": "Canon Alley identificado; A/B históricos; perspectiva no certificada",
+        "historicalApproval": "pending",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+          "B": [
+            "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.514,
+            -0.098
+          ],
+          "precision": "inventory_reference_only",
+          "source": "research/inventory.json",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Canon Alley, lateral de catedral; pin aproximado del itinerario, no corroborado numéricamente; parada opcional.",
+          "source": "https://moviemaps.org/movies/3m3",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.514,-0.098",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-V4-SP-01",
+              "day": 3,
+              "production": "Mission: Impossible — Fallout",
+              "priorPin": {
+                "coordinates": [
+                  51.514,
+                  -0.098
+                ],
+                "precision": "inventory_reference_only",
+                "source": "research/inventory.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+                "exactSceneCertified": false
+              },
+              "update": {
+                "pin": [
+                  51.5145,
+                  -0.0984388889
+                ],
+                "precision": "published alley reference, not exact frame",
+                "source": "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+                "filmSources": [
+                  "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+                  "https://moviemaps.org/movies/3m3"
+                ],
+                "maps": "https://www.google.com/maps?q=51.514500,-0.098439"
+              },
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-exterior-landmark-review-v4.2.json",
+            "sha": "5f49adea4e351db44f049b4d80750eef33743bef",
+            "record": {
+              "sceneId": "CIN-D03-V4-SP-01",
+              "landmark": "Canon Alley",
+              "sources": [
+                "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+                "https://moviemaps.org/movies/3m3"
+              ],
+              "status": "alley corroborated, retain prior alley reference; exact position not independently verified",
+              "previous": {
+                "pin": [
+                  51.5145,
+                  -0.0984388889
+                ],
+                "precision": "published alley reference, not exact frame",
+                "source": "https://commons.wikimedia.org/wiki/Category:Canon_Alley",
+                "filmSources": [
+                  "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+                  "https://moviemaps.org/movies/3m3"
+                ],
+                "maps": "https://www.google.com/maps?q=51.514500,-0.098439"
+              }
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-V4-SP-01",
+              "day": 3,
+              "production": "Mission: Impossible — Fallout",
+              "geographyReference": {
+                "coordinates": [
+                  51.514,
+                  -0.098
+                ],
+                "precision": "inventory_reference_only",
+                "source": "research/inventory.json",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-22",
+                "cost": "free public exterior where accessible",
+                "source": "https://www.stpauls.co.uk/visit-us"
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.514,-0.098",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-V4-SP-01",
+        "day": 3,
+        "production": "Mission: Impossible — Fallout",
+        "title": "Ethan Hunt turns while escaping pursuers in alley",
+        "priorDisposition": "U",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Canon Alley identificado; A/B históricos; perspectiva no certificada"
+        },
+        "unresolved": "Canon Alley identificado; A/B históricos; perspectiva no certificada",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "pending",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-V4-SP-01",
+        "day": 3,
+        "pointId": "opt-3-6",
+        "production": "Mission: Impossible — Fallout",
+        "year": 2018,
+        "seasonEpisode": null,
+        "sceneDescription": "Ethan Hunt turns while escaping pursuers in alley",
+        "location": "Canon Alley, St Paul's Cathedral, London",
+        "sourceUrls": [
+          "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php"
+        ],
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+          "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "verification": "historical_record_not_reopened",
+          "role": "primary_candidate"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
+            "source": "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+            "match": "partial_or_unverified",
+            "cameraCoordinates": null,
+            "verification": "historical_record_not_reopened"
+          }
+        ],
+        "geometry": {
+          "itineraryPointId": "opt-3-6",
+          "filmingLocationAddress": "Canon Alley, St Paul's Cathedral, London",
+          "filmingLocationCoordinates": null,
+          "subjectPositionCoordinates": null,
+          "cameraPositionCoordinates": null,
+          "cameraBearing": null,
+          "cameraDirectionDescription": "From pedestrian alley toward cathedral, facing subject",
+          "framing": "Horizontal medium shot",
+          "subjectPose": "Body turned slightly, looking toward photographer; cathedral behind",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Canon%20Alley%2C%20St%20Paul's%20Cathedral%2C%20London",
+          "mapsSubjectUrl": null,
+          "mapsCameraUrl": null,
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "pedestrian thoroughfare according to source; current access unverified",
+          "accuracyStatus": "approximate"
+        },
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "accessStatus": "pedestrian thoroughfare according to source; current access unverified",
+        "userApproval": {
+          "status": "pending",
+          "scope": "autonomous preselection only"
+        },
+        "technicalCertification": "pending",
+        "status": "video_search_ready_partial",
+        "relatedParentScene": null,
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+          "characters": [
+            "Ethan Hunt"
+          ],
+          "narrativeContext": "Ethan Hunt turns while escaping pursuers in alley",
+          "keywords": [
+            "Mission: Impossible — Fallout Canon Alley, St Paul's Cathedral, London Ethan Hunt turns while escaping pursuers in alley"
+          ],
+          "reportedTime": null,
+          "accuracy": "pending",
+          "limitations": "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified."
+        },
+        "limitations": [
+          "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "historicalReference": {
+          "batch": "CIN-D03-V4-SP-01",
+          "originalFilmStillUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+          "originalRealPhotoUrl": null,
+          "originalStatus": "preselected_not_user_approved"
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D03-V4-SP-01",
+        "day": 3,
+        "pointId": "opt-3-6",
+        "production": "Mission: Impossible — Fallout",
+        "year": 2018,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-SP-01.json",
+          "blobSha": "ad3bcf33ece3144be9a80b744f4c2ddc21f0cc78",
+          "commitSha": null
+        },
+        "sceneDescription": "Ethan Hunt turns while escaping pursuers in alley",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png"
+          }
+        ],
+        "primaryVideoId": "V01",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=TN7YX9h6QxI",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=TN7YX9h6QxI",
+                "finding": "London Chase PART 1 metadata; playback inaccessible; Canon Alley frame not established."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01; observations: Excelente trabajo.",
+              "scope": "V01 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "Search metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 5513,
+            "originalValue": "01:31:53",
+            "meaning": "Canon Alley chase reported",
+            "edition": null,
+            "sourceUrl": "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://www.sceen-it.com/sceen/6761/Mission-Impossible-Fallout/Canon-Aly",
+          "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-2.php",
+          "https://extstreet.com/Mission_Impossible_-_Fallout.html",
+          "https://moviemaps.org/movies/3m3",
+          "https://www.youtube.com/watch?v=TN7YX9h6QxI",
+          "https://www.youtube.com/watch?v=qS5ABPLQq2Y",
+          "https://www.extstreet.com/Mission_Impossible_-_Fallout.html",
+          "https://onecitylondon.com/article/mission-impossible-fallout-city-chase-self-guided-walk/"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-09",
+          "evidence": "Director validation order 04 explicitly approved V01; observations: Excelente trabajo.",
+          "scope": "Audiovisual links only; no exact frame, temporal, provider rights or external navigation authorization implied."
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "Search metadata and textual corroboration only; no playback or frame comparison."
+          ]
+        },
+        "limitations": [
+          "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+          "No independent playback or exact frame verification; all clip offsets pending.",
+          "No streaming fallback and no inherited navigation permission.",
+          "Ext.Street 1:31:53 independently reopened; municipal walking tour contextual, not theatrical clip."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V01",
+          "displayOrder": [
+            "V01"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Research review only; no public portal integration or external navigation authorization.",
+            "Director approval of links does not grant external navigation or portal publication permission. Existing Oxford permission not inherited."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/89833.jpg/w/600/h/340/crop/true/nos/6761_mission_%20impossible%20-%20fallout_canon%20aly_1.png",
+          "characters": [
+            "Ethan Hunt"
+          ],
+          "narrativeContext": "Ethan Hunt turns while escaping pursuers in alley",
+          "keywords": [
+            "Mission: Impossible — Fallout Canon Alley, St Paul's Cathedral, London Ethan Hunt turns while escaping pursuers in alley"
+          ],
+          "reportedTime": null,
+          "accuracy": "pending",
+          "limitations": "Historical actor frame preserved; B faces opposite direction. Exact geometry and direct access not reverified."
+        },
+        "extensions": {
+          "order": "04",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [
+            "V01"
+          ],
+          "relatedContextScenes": [],
+          "sharedCandidateWith": [
+            "CIN-D03-V4-SP-02"
+          ],
+          "researchExcluded": [
+            {
+              "url": "https://www.youtube.com/watch?v=qS5ABPLQq2Y",
+              "reason": "Rooftop jump emphasis; alley not established",
+              "decisionBy": "researcher"
+            }
+          ],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted scene and location search",
+              "candidatesAdded": 1,
+              "exact": 0
+            },
+            {
+              "round": 2,
+              "focus": "Dialogue, alternative sources and reported timestamps",
+              "timeReferences": 1,
+              "exact": 0
+            },
+            {
+              "round": 4,
+              "focus": "Targeted improvement",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Ext.Street 1:31:53 independently reopened; municipal walking tour contextual, not theatrical clip."
+            }
+          ],
+          "directorValidation": {
+            "date": "2026-12-09",
+            "approvedVideoIds": [
+              "V01"
+            ],
+            "rejectedVideoIds": [],
+            "observations": "Excelente trabajo"
+          }
+        }
+      }
+    }
+  ]
+}
