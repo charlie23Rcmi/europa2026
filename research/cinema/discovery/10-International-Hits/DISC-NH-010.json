@@ -2,7 +2,7 @@
   "version": "4.2",
   "methodology": "V3.0",
   "day": 3,
-  "pointId": "d3-2",
+  "pointId": "pp-royal",
   "sceneId": "DISC-NH-010",
   "production": "Notting Hill",
   "year": 1999,
@@ -26,17 +26,32 @@
     }
   },
   "distance": {
-    "origin": "Albert Memorial",
+    "origin": "Park Plaza London Park Royal",
     "originCoordinates": [
-      51.502,
-      -0.177
+      51.527,
+      -0.284
     ],
-    "originSource": "research/inventory.json",
-    "straightLineMeters": 2496,
+    "originSource": "data/rutas.json#pp-royal; data/hoteles.json#pp-royal",
+    "straightLineMeters": 5588,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine approximate reference pins; not walking",
     "historicalLancasterRoadReferenceMeters": 191,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "historicalDistance": {
+      "origin": "Albert Memorial",
+      "originCoordinates": [
+        51.502,
+        -0.177
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 2496,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 191,
+      "historicalReferenceNotConfirmedStop": true
+    },
+    "originPointId": "pp-royal",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.527,-0.284&destination=51.515991,-0.205195&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "~00:02:00",
@@ -73,7 +88,8 @@
     "https://www.latlong.net/location/notting-hill-locations-81",
     "https://londononlocation.co.uk/films/notting-hill/",
     "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
-    "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/"
+    "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+    "https://filmingmap.com/movie/notting-hill"
   ],
   "duplicateControl": {
     "status": "reviewed_title_level",
@@ -100,11 +116,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "reserve_verified_research",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
-    "Final duplicate audit pending."
+    "Final duplicate audit pending.",
+    "2026-12-14: approximate distance updated; walking, panorama, exact camera, direct media and full dedup not certified."
   ],
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
@@ -136,5 +153,14 @@
     "matchingNote": "Opening scene is separate from seasonal montage capture 17. Do not reuse latter as primary A.",
     "exactPairCertified": false,
     "publication": "pending coordinator audit and visual review; external source URLs only"
+  },
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Tokyo Fox published minute 2 and confirms 201 Portobello Road tattoo shop opening montage; seconds unresolved."
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical candidates retained, direct image pixels not rechecked",
+    "strategy": "Optional western neighborhood visit after return to designated hotel"
   }
 }
