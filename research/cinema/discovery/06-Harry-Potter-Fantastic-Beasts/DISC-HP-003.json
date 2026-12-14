@@ -8,49 +8,70 @@
   "sceneDescription": "Moody transforms Draco into ferret",
   "location": {
     "address": "New College cloisters, Oxford, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.754184,
+      -1.252288
+    ],
+    "precision": "published tree map pin; panorama not inspected",
     "source": "https://scenelocations.com/harry-potter-and-the-goblet-of-fire-hogwarts-courtyard-tree",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New%20College%20cloisters%2C%20Oxford%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.754184,-1.252288",
+    "coordinateSource": "https://scenetrail.app/harry-potter/locations/new-college-malfoy-tree",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.754184,-1.252288",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:51:09",
     "source": "https://clip.cafe/harry-potter-the-goblet-of-fire-2005/is-that-a/",
-    "verification": "Published time reported in preceding interrupted research; not independently rechecked or played in this recovery."
+    "verification": "Clip.Cafe metadata directly read 2026-12-14; independent playback not performed"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": {
     "url": "https://clip.cafe/harry-potter-the-goblet-of-fire-2005/is-that-a/",
-    "status": "six-second clip reported; playback not verified"
+    "status": "Clip.Cafe page opened, matching dialogue and movie timestamp confirmed; actual playback not verified",
+    "duration": 6
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 120,
+    "walkingMeters": null,
+    "origin": "Bridge of Sighs Oxford",
+    "originPointId": "d4-1",
+    "originCoordinates": [
+      51.754,
+      -1.254
+    ],
+    "originSource": "research/inventory.json#d4-1",
+    "method": "Haversine approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.754184,-1.252288&travelmode=walking"
   },
   "sourceUrls": [
     "https://scenelocations.com/harry-potter-and-the-goblet-of-fire-hogwarts-courtyard-tree",
     "https://www.experienceoxfordshire.org/oxford-harry-potter/",
     "https://www.new.ox.ac.uk/planned-closures",
-    "https://clip.cafe/harry-potter-the-goblet-of-fire-2005/is-that-a/"
+    "https://clip.cafe/harry-potter-the-goblet-of-fire-2005/is-that-a/",
+    "https://scenetrail.app/harry-potter/locations/new-college-malfoy-tree",
+    "https://www.new.ox.ac.uk/our-buildings-gardens"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "partial",
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
     "Clip indexed but opening failed; college access unverified",
-    "No verified image or walking distance; no full duplicate audit."
+    "No verified image or walking distance; no full duplicate audit.",
+    "2026-12-14: published timing rechecked; walking, media playback, panorama, and exhaustive dedup not certified."
   ],
   "access": {
     "classification": "reserve_closed_on_trip_date",
     "visitDate": "2026-12-23",
     "source": "https://www.new.ox.ac.uk/planned-closures",
-    "note": "Christmas closure Dec 23–Jan 4 reported in preceding research; not independently rechecked in recovery."
+    "note": "Official 2026 closures page read 2026-12-14: closed 23 December 2026 through 4 January 2027; lawn also closed until spring 2027. No interior visit recommended."
   }
 }
