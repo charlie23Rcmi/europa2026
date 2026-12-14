@@ -8,41 +8,64 @@
   "sceneDescription": "Hogwarts infirmary",
   "location": {
     "address": "Divinity School, Oxford, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.7541,
+      -1.2546
+    ],
+    "precision": "listed Bodleian complex, not interior camera",
     "source": "https://visit.bodleian.ox.ac.uk/node/616486",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Divinity%20School%2C%20Oxford%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.7541,-1.2546",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101047185-bodleian-library-and-schools-quadrangle-including-the-divinity-school-and-the-convocation-house-oxford-holywell-ward/maps",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.7541,-1.2546",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 43,
+    "walkingMeters": null,
+    "origin": "Bridge of Sighs Oxford",
+    "originCoordinates": [
+      51.754,
+      -1.254
+    ],
+    "originSource": "research/inventory.json#d4-1",
+    "method": "Haversine approximate landmark reference",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.754,-1.254&destination=51.7541,-1.2546&travelmode=walking"
   },
   "sourceUrls": [
     "https://visit.bodleian.ox.ac.uk/node/616486",
     "https://www.experienceoxfordshire.org/oxford-harry-potter/",
-    "https://visit.bodleian.ox.ac.uk/christmas"
+    "https://visit.bodleian.ox.ac.uk/christmas",
+    "https://gb.britishlistedbuildings.co.uk/101047185-bodleian-library-and-schools-quadrangle-including-the-divinity-school-and-the-convocation-house-oxford-holywell-ward/maps",
+    "https://visit.bodleian.ox.ac.uk/plan-your-visit?a=114821",
+    "https://bodwhatson.web.ox.ac.uk/tours/faqs"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "partial",
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
     "Interior, visitor access conditional",
-    "No verified image or walking distance; no full duplicate audit."
+    "No verified image or walking distance; no full duplicate audit.",
+    "2026-12-14: exact cinematic frame time, camera, walking route and panorama unverified; no new image or video certification."
   ],
   "access": {
     "classification": "conditional_ticket_and_time",
     "visitDate": "2026-12-23",
     "source": "https://visit.bodleian.ox.ac.uk/christmas",
-    "note": "Specific tour slot, photography rules and access not independently confirmed in this recovery."
+    "note": "Official visitor calendar checked 2026-12-14: 23 December not listed as closure for Divinity School or library tours; Weston opens 09–16. General closure 24–26 December. Actual ticket/slot not checked.",
+    "photography": "Current official visitor FAQ permits personal photos without flash or photographing readers/staff, except Radcliffe Camera; filming prohibited without permission.",
+    "requirement": "Divinity School ticket or appropriate library tour; itinerary does not guarantee entry",
+    "policySource": "https://bodwhatson.web.ox.ac.uk/tours/faqs"
   }
 }
