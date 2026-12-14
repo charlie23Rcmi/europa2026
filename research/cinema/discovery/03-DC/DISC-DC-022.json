@@ -4,24 +4,44 @@
   "production": "The Flash",
   "year": 2023,
   "day": 3,
-  "pointId": null,
+  "pointId": "opt-3-0",
   "sceneDescription": "Interior appeal hearing",
   "location": {
     "address": "Goodenough College, Great Hall, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.52444444444444,
+      -0.11805555555555555
+    ],
     "source": "https://movie-locations.com/movies/f/Flash-2023.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goodenough%20College%2C%20Great%20Hall%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.52444444444444,-0.11805555555555555",
+    "coordinateSource": "https://trek.zone/en/united-kingdom/places/912881/goodenough-college-london",
+    "precision": "college reference, not Great Hall camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.52444444444444,-0.11805555555555555",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "British Museum",
+    "originCoordinates": [
+      51.519,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#opt-3-0",
+    "straightLineMeters": 866,
+    "walkingMeters": null,
+    "method": "Haversine; approximate reference pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.519,-0.127&destination=51.52444444444444,-0.11805555555555555&travelmode=walking"
   },
   "sourceUrls": [
-    "https://movie-locations.com/movies/f/Flash-2023.php"
+    "https://movie-locations.com/movies/f/Flash-2023.php",
+    "https://www.movie-locations.com/movies/f/Flash-2023.php",
+    "https://trek.zone/en/united-kingdom/places/912881/goodenough-college-london",
+    "https://www.goodenough.ac.uk/about-us/visiting-us/"
   ],
   "access": {
     "public": "visit conditions not verified; no restricted access"
@@ -30,11 +50,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene."
-  ]
+    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+    "No new exact timestamp or image playback certified. Walking and panorama unverified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Movie Locations identifies sequence and venue; coordinate precision limited as stated."
+  }
 }
