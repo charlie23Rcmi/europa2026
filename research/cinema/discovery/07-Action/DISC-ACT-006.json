@@ -8,9 +8,18 @@
   "sceneDescription": "Wick and Marquis negotiate",
   "location": {
     "address": "Parvis du Trocadéro, Paris, France",
-    "coordinates": null,
+    "coordinates": [
+      48.862,
+      2.28873
+    ],
     "source": "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parvis%20du%20Trocad%C3%A9ro%2C%20Paris"
+    "mapsUrl": "https://www.google.com/maps?q=48.862,2.28873",
+    "coordinateSource": "https://mapcarta.com/N1697202142",
+    "precision": "published landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.862,2.28873",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
@@ -20,12 +29,23 @@
     "status": "reported in preceding interrupted research; not rechecked or played in recovery"
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 1283,
+    "walkingMeters": null,
+    "origin": "Bateaux Mouches París",
+    "originPointId": "opt-10-0",
+    "originCoordinates": [
+      48.864,
+      2.306
+    ],
+    "originSource": "research/inventory.json#opt-10-0",
+    "method": "Haversine approximate itinerary and landmark pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.864,2.306&destination=48.862,2.28873&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.whereitwas.com/worlds/john-wick-chapter-4",
-    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed"
+    "https://www.cntraveler.com/story/where-was-john-wick-4-filmed",
+    "https://mapcarta.com/N1697202142",
+    "https://www.subtitlecat.com/subs/489/John.Wick.Chapter.4.html"
   ],
   "strategicReview": {
     "classification": "candidate_conditional",
@@ -35,11 +55,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification."
-  ]
+    "Recovery from previous report; sources not freshly rechecked. No exact timestamp, GPS, route, visual inspection or historical duplicate certification.",
+    "Exact camera, walking and panorama not certified; no new image inspection or video playback. Exact timestamp unresolved."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Trocadero terrace verified as negotiation location; landmark pin only. Clip.Cafe page inaccessible; subtitle search matches dialogue without usable timecodes."
+  }
 }
