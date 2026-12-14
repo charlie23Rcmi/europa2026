@@ -51,7 +51,8 @@
     "originStatus": "propuesto",
     "straightLineMeters": 16,
     "walkingMeters": null,
-    "method": "haversine from approximate inventory point to published reference"
+    "method": "haversine from approximate inventory point to published reference",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.507923,-0.128188&travelmode=walking"
   },
   "access": {
     "public": null,
@@ -86,11 +87,12 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified."
+    "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified.",
+    "Current intervention: media not reopened; walking and panorama not certified; exact film timestamp unresolved"
   ]
 }
