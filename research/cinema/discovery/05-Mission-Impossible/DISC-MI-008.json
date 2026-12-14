@@ -8,14 +8,23 @@
   "sceneDescription": "Hunt hobbles away",
   "location": {
     "address": "23 Austin Friars, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5156,
+      -0.0862
+    ],
     "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=23+Austin+Friars+London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5156,-0.0862",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101064741-23-austin-friars-ec2-broad-street-ward",
+    "precision": "published landmark/building reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5156,-0.0862",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "01:58:20",
     "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "verification": "Published timestamp and named scene directly read on 2026-12-13; edition and independent playback unverified"
+    "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
   },
   "primaryFilmStill": {
     "url": "https://www.extstreet.com/stills/1219653592952811423873905667530353468577499827158590568674.jpg",
@@ -26,12 +35,22 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 836,
+    "walkingMeters": null,
+    "origin": "St Paul's Cathedral",
+    "originPointId": "opt-3-6",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "method": "Haversine approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.5156,-0.0862&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london"
+    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london",
+    "https://gb.britishlistedbuildings.co.uk/101064741-23-austin-friars-ec2-broad-street-ward"
   ],
   "access": {
     "public": "Exterior proposed; exact position, temporary props and public access unverified"
@@ -40,12 +59,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
   },
   "limitations": [
-    "GPS, distance, playback and exhaustive duplicate check pending; image link recovered from preceding conversation, not rechecked in this batch."
+    "GPS, distance, playback and exhaustive duplicate check pending; image link recovered from preceding conversation, not rechecked in this batch.",
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
   ]
 }
