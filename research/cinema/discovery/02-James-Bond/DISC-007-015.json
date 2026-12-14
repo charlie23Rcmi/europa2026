@@ -8,23 +8,61 @@
   "sceneDescription": "Hotel exterior standing for St Petersburg",
   "location": {
     "address": "The Langham, Portland Place, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.517658,
+      -0.143566
+    ],
+    "precision": "published hotel pin, not camera",
     "source": "https://licencetolocate.com/cities/london",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Langham%2C%20Portland%20Place%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.517658,-0.143566",
+    "coordinateSource": "https://ventureapp.world/film-locations/goldeneye/langham-london/",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.517658,-0.143566",
+      "verified": false
+    }
   },
   "distance": {
-    "originCoordinates": null,
-    "straightLineMeters": null,
+    "origin": "Mayfair",
+    "originCoordinates": [
+      51.51,
+      -0.148
+    ],
+    "originSource": "research/inventory.json#d3-9",
+    "straightLineMeters": 905,
     "walkingMeters": null,
-    "method": null
+    "method": "Haversine from inventory point; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Mayfair%20London&destination=The+Langham+London&travelmode=walking"
   },
-  "filmTimestamp": null,
-  "primaryFilmStill": null,
-  "realPhotos": [],
-  "videoEvidence": null,
+  "filmTimestamp": {
+    "value": "01:03:43",
+    "source": "https://extstreet.com/GoldenEye.html",
+    "verification": "published exact entry; independent playback not performed"
+  },
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://extstreet.com/stills/1823905200681228368125.jpg",
+    "source": "https://extstreet.com/GoldenEye.html",
+    "verification": "source click and independent direct open returned pixels in this turn"
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://tokyofox.net/wp-content/uploads/2011/02/dec2010-jan2011-027.jpg?h=225&w=300",
+      "source": "https://tokyofox.net/2015/09/10/london-filming-locations-goldeneye-1995/",
+      "credit": "Tokyo Fox",
+      "match": "same entrance arches, contextual daylight angle",
+      "verification": "source click returned pixels; standalone repeat not tested"
+    }
+  ],
+  "videoEvidence": {
+    "status": "not verified; authorized exception",
+    "url": null
+  },
   "sourceUrls": [
-    "https://licencetolocate.com/cities/london"
+    "https://licencetolocate.com/cities/london",
+    "https://ventureapp.world/film-locations/goldeneye/langham-london/",
+    "https://extstreet.com/GoldenEye.html",
+    "https://tokyofox.net/2015/09/10/london-filming-locations-goldeneye-1995/"
   ],
   "relatedDiscoveryIds": [],
   "sourceVerification": {
@@ -38,11 +76,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending."
-  ]
+    "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending.",
+    "Walking and panorama not verified; historical dedup pending; B standalone repeat pending"
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "comparison": "Entrance arches recognizable in both images"
+  }
 }
