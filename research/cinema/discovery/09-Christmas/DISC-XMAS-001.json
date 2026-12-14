@@ -4,25 +4,45 @@
   "production": "The Claus Family 2",
   "year": 2021,
   "day": 6,
-  "pointId": null,
+  "pointId": "d6-7",
   "sceneDescription": "Reported filming at Belgian Comics Art Museum; specific scene and actor unidentified",
   "location": {
     "address": "Rue des Sables 20, Brussels, Belgium",
-    "coordinates": null,
+    "coordinates": [
+      50.85111,
+      4.36
+    ],
     "source": "https://thecinemaholic.com/where-was-the-claus-family-2-filmed/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Belgian+Comics+Art+Museum+Brussels"
+    "mapsUrl": "https://www.google.com/maps?q=50.85111,4.36",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Belgian_Comic_Strip_Center",
+    "precision": "published building reference, not exact camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=50.85111,4.36",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Plaza de España Bruselas",
+    "originPointId": "d6-7",
+    "originCoordinates": [
+      50.847,
+      4.355
+    ],
+    "originSource": "research/inventory.json#d6-7",
+    "straightLineMeters": 576,
+    "walkingMeters": null,
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=50.847,4.355&destination=50.85111,4.36&travelmode=walking"
   },
   "sourceUrls": [
     "https://thecinemaholic.com/where-was-the-claus-family-2-filmed/",
-    "https://about.netflix.com/en/news/christmas-cant-come-soon-enough-production-has-started-for-the-claus-family"
+    "https://about.netflix.com/en/news/christmas-cant-come-soon-enough-production-has-started-for-the-claus-family",
+    "https://en.wikipedia.org/wiki/Belgian_Comic_Strip_Center",
+    "https://comicstrip.be/en/museum/belgian-comic-strip-center/"
   ],
   "strategicReview": {
     "classification": "reserve_scene_unidentified",
@@ -32,12 +52,23 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "partial",
     "checked": [
       "research/cinema/v4/recovery/CIN-D05-V4-CF-01.json",
       "research/cinema/v4/recovery/CIN-D05-V4-CF-02.json"
     ]
-  }
+  },
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Secondary production-location report names museum; no independently identified shot or actor. Museum ticket and holiday hours require confirmation; do not detour."
+  },
+  "access": {
+    "classification": "conditional",
+    "note": "Secondary production-location report names museum; no independently identified shot or actor. Museum ticket and holiday hours require confirmation; do not detour."
+  },
+  "limitations": [
+    "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+  ]
 }
