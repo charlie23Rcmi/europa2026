@@ -4,30 +4,51 @@
   "production": "Ocean's Twelve",
   "year": 2004,
   "day": 7,
-  "pointId": null,
+  "pointId": "d7-10",
   "sceneDescription": "Danny, Rusty and Linus linger outside after meeting Matsui",
   "location": {
     "address": "Handboogstraat, Amsterdam, Netherlands",
-    "coordinates": null,
+    "coordinates": [
+      52.3678,
+      4.8905
+    ],
     "source": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Handboogstraat%2C%20Amsterdam"
+    "mapsUrl": "https://www.google.com/maps?q=52.3678,4.8905",
+    "coordinateSource": "https://cannabivo.com/nl/nederland/noordholland/amsterdam/original-dampkring",
+    "precision": "published street or landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=52.3678,4.8905",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "publishedMinute": 26,
-    "value": null,
-    "precision": "minute only; seconds unknown",
-    "source": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
-    "verification": "direct source page read; not independent playback"
+    "value": "00:26:53",
+    "precision": "published frame caption to second",
+    "source": "https://shotonlocation-eng.blogspot.com/2021/10/",
+    "verification": "Published comparison caption read 2026-12-14; independent playback and edition not confirmed",
+    "priorSource": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 713,
+    "walkingMeters": null,
+    "origin": "Waterlooplein",
+    "originPointId": "d7-10",
+    "originCoordinates": [
+      52.368,
+      4.901
+    ],
+    "originSource": "research/inventory.json#d7-10",
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=52.368,4.901&destination=52.3678,4.8905&travelmode=walking"
   },
   "sourceUrls": [
-    "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
+    "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
+    "https://cannabivo.com/nl/nederland/noordholland/amsterdam/original-dampkring",
+    "https://shotonlocation-eng.blogspot.com/2021/10/"
   ],
   "strategicReview": {
     "classification": "conditional exterior portrait with two or three male characters",
@@ -37,12 +58,20 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "No matching filename in recursive tree search; full historical scene content not yet checked"
   },
   "limitations": [
-    "GPS, seconds, image, access and walking distance unverified."
-  ]
+    "GPS, seconds, image, access and walking distance unverified.",
+    "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Number 29 building reference, not exact camera. Signs Beurs Café and hotel were film props."
+  },
+  "access": {
+    "public": "Public exterior; visit-time access not verified."
+  }
 }
