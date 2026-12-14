@@ -26,34 +26,83 @@
     }
   },
   "distance": {
-    "origin": "Royal Albert Hall",
+    "origin": "Park Plaza London Park Royal",
     "originCoordinates": [
-      51.501,
-      -0.178
+      51.527,
+      -0.284
     ],
-    "originSource": "research/inventory.json",
-    "straightLineMeters": 2485,
+    "originSource": "data/rutas.json#pp-royal; data/hoteles.json#pp-royal; director designated hotel",
+    "straightLineMeters": 5457,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine from approximate hotel and location pins; route service unavailable 2026-12-13",
     "historicalLancasterRoadReferenceMeters": 592,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Park+Plaza+London+Park+Royal+628+Western+Avenue&destination=91+Lansdowne+Road+London&travelmode=walking",
+    "historicalDistance": {
+      "origin": "Royal Albert Hall",
+      "originCoordinates": [
+        51.501,
+        -0.178
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 2485,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 592,
+      "historicalReferenceNotConfirmedStop": true
+    }
   },
   "filmTimestamp": {
     "value": "00:45:18",
     "source": "https://www.extstreet.com/Notting_Hill.html",
-    "verification": "published reference; not independent playback",
-    "precision": "published second"
+    "verification": "Ext.Street source page re-read 2026-12-13; independent playback not verified",
+    "precision": "published second",
+    "seconds": 2718
   },
   "primaryFilmStill": {
-    "url": null,
-    "source": "https://www.reelstreets.com/films/notting-hill/",
-    "status": "source page lists captures; direct pixels not inspected",
-    "captureNumbers": "8,13"
+    "url": "https://www.extstreet.com/stills/59434371094088260596165899.jpg",
+    "source": "https://www.extstreet.com/Notting_Hill.html",
+    "status": "candidate",
+    "retrieval": "image pixels returned and inspected 2026-12-11",
+    "note": "Outside friends house, published 00:45:18",
+    "author": null,
+    "license": null,
+    "id": "A01",
+    "verification": "Direct pixels returned via source page link on 2026-12-13; direct open initially failed; access may vary"
   },
-  "realPhotos": [],
-  "contextFilmStills": [],
+  "realPhotos": [
+    {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008n.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "Matching house frontage, alternate shot comparison",
+      "author": "SJ",
+      "license": null,
+      "id": "B01",
+      "frameId": "A02",
+      "verification": "Source-page image link returned pixels 2026-12-13; direct open initially failed; access may vary",
+      "match": "same frontage and balustrade, different angle"
+    }
+  ],
+  "contextFilmStills": [
+    {
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008.jpg",
+      "source": "https://www.reelstreets.com/films/notting-hill/",
+      "status": "candidate_pending_director_approval",
+      "retrieval": "image pixels returned and inspected 2026-12-11",
+      "note": "William and Anna by same balustrade",
+      "author": null,
+      "license": null,
+      "id": "A02",
+      "verification": "direct URL returned image pixels 2026-12-13"
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "cameraDirectionDescription": "Use public pavement facing house frontage and balustrade; exact camera angle unverified",
+    "framing": "horizontal medium two-shot",
+    "subjectPose": "stand on public pavement; do not enter private steps or garden"
   },
   "access": {
     "public": "Exterior from public pavement only; private homes and garden no entry; cinema/hotel interior access not assumed",
@@ -66,14 +115,16 @@
   },
   "videoEvidence": {
     "url": null,
-    "status": "pending"
+    "status": "exception authorized: no clip verified to contain exact exterior frame"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Notting_Hill.html",
     "https://www.reelstreets.com/films/notting-hill/",
     "https://www.latlong.net/location/notting-hill-locations-81",
     "https://londononlocation.co.uk/films/notting-hill/",
-    "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit"
+    "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
+    "https://britmovietours.com/movie-tv-news/notting-hill-film-locations/",
+    "https://tokyofoxbeyondthemovies.wordpress.com/2014/09/04/london-filming-locations-notting-hill-1999/"
   ],
   "duplicateControl": {
     "status": "partial",
@@ -89,11 +140,14 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "essential_evidence_present_pending_final_dedup",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
-    "Multimedia URLs not individually recovered; source capture references retained.",
-    "Final duplicate audit pending."
+    "Hotel-return excursion only; not a confirmed panoramic stop.",
+    "A01 and B01 retrieved via source-page image links; direct open initially failed, so standalone accessibility not certified. A02 direct URL returned pixels.",
+    "No verified exact scene video; authorized exception.",
+    "Published timestamp not independently played; GPS remains approximate, Street View panorama not inspected.",
+    "Walking route service unavailable; distance from designated hotel approximate.",
+    "Historical duplicate review remains partial; poster not recovered."
   ],
   "photographicRecovery": {
     "date": "2026-12-11",
