@@ -4,24 +4,45 @@
   "production": "Jurassic World: Dominion",
   "year": 2022,
   "day": 4,
-  "pointId": null,
+  "pointId": "d4-3",
   "sceneDescription": "Biosyn headquarters interior",
   "location": {
     "address": "Blavatnik School of Government, Oxford, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.75926,
+      -1.26438
+    ],
     "source": "https://www.movie-locations.com/movies/j/Jurassic-World-Dominion.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blavatnik%20School%20of%20Government%2C%20Oxford%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.75926,-1.26438",
+    "coordinateSource": "https://mapcarta.com/W362720347",
+    "precision": "published building reference, not exact camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.75926,-1.26438",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Cornmarket Street Oxford",
+    "originPointId": "d4-3",
+    "originCoordinates": [
+      51.752,
+      -1.258
+    ],
+    "originSource": "research/inventory.json#d4-3",
+    "straightLineMeters": 919,
+    "walkingMeters": null,
+    "method": "Haversine approximate planning pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.752,-1.258&destination=51.75926,-1.26438&travelmode=walking"
   },
   "sourceUrls": [
-    "https://www.movie-locations.com/movies/j/Jurassic-World-Dominion.php"
+    "https://www.movie-locations.com/movies/j/Jurassic-World-Dominion.php",
+    "https://mapcarta.com/W362720347",
+    "https://www.bsg.ox.ac.uk/contact-us-and-visitor-information",
+    "https://mapsofmovies.com/f/jurassic-world-dominion/"
   ],
   "strategicReview": {
     "classification": "reserve_interior"
@@ -30,11 +51,20 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
-  ]
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+    "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "White spiral atrium represents Biosyn headquarters; actual school at Walton Street, not Merton Street. Visitor entry to atrium not confirmed; exterior only unless authorised."
+  },
+  "access": {
+    "classification": "conditional",
+    "note": "White spiral atrium represents Biosyn headquarters; actual school at Walton Street, not Merton Street. Visitor entry to atrium not confirmed; exterior only unless authorised."
+  }
 }
