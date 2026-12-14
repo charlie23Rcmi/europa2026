@@ -592,11 +592,11 @@
       110,
       156
     ],
-    "intervened": 42,
+    "intervened": 46,
     "complete": 0,
     "exceptionsComplete": 0,
-    "incomplete": 42,
-    "pending": 114,
+    "incomplete": 46,
+    "pending": 110,
     "newGPS": 2,
     "newPublishedTimes": 0,
     "newAContext": 2,
@@ -626,10 +626,10 @@
       "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
       "newVideoReferences": 1
     },
-    "percentage": 26.92,
+    "percentage": 29.49,
     "nextCheckpoint": 110,
     "nextCheckpointPercentage": 70.51,
-    "remainingToCheckpoint": 68,
+    "remainingToCheckpoint": 64,
     "coordinatorValidatedIntervened": 39,
     "priorityGpsCorrections": [
       "DISC-007-011",
@@ -638,9 +638,10 @@
     "metricNote": "39 unique interventions accepted by coordinator; not technical completeness. Historical batch counters preserved; not recalculated.",
     "portalChanged": false,
     "lastBatch": [
-      "DISC-007-020",
-      "DISC-007-021",
-      "DISC-007-022"
+      "DISC-007-023",
+      "DISC-007-024",
+      "DISC-007-025",
+      "DISC-007-026"
     ]
   }
 }
