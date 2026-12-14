@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "baselineCommit": "77693354143a532d204f52275b610162c6e2ac01",
+  "scope": "Five recovery pilot dossiers read from main, compared to original baseline",
+  "directorException": "Still and video may be omitted when other essential evidence is sufficient; no invented data",
+  "counts": {
+    "reviewed": 5,
+    "usableForDirectorSelection": 4,
+    "correctionRequired": 1,
+    "fullyTechnicallyCertified": 0,
+    "gps": 5,
+    "reportedTemporalReference": 5,
+    "primaryStill": 3,
+    "realPhoto": 5,
+    "recalculatedStraightLine": 5,
+    "streetViewLinks": 5,
+    "streetViewPanoramasIndependentlyVerified": 0
+  },
+  "records": [
+    {
+      "id": "DISC-BAT-014",
+      "verdict": "correction_required",
+      "meters": 807,
+      "reason": "Opening scene independently corroborated but time 00:00–00:01 inferred; no exact A; Framepin coordinates differ from current pin; current building pin corroborated by Maps of Movies, correct source attribution.",
+      "sources": [
+        "https://www.framepin.co/en/location/temple-place",
+        "https://mapsofmovies.com/f/the-batman/",
+        "https://twotempleplace.org/venue-hire/filming-and-photography/"
+      ]
+    },
+    {
+      "id": "DISC-007-005",
+      "verdict": "usable_for_selection",
+      "meters": 623,
+      "reason": "ReelStreets captures 8/9 and both comparison images opened and visually matched; 26:00 related dialogue, not exterior frame.",
+      "source": "https://www.reelstreets.com/films/tomorrow-never-dies/"
+    },
+    {
+      "id": "DISC-MI-011",
+      "verdict": "usable_with_director_media_exception",
+      "meters": 98,
+      "reason": "Ext.Street independently confirms 00:39:02 and street; still retrieval failed independently; B is contextual only.",
+      "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+    },
+    {
+      "id": "DISC-HP-007",
+      "verdict": "usable_for_selection",
+      "meters": 252,
+      "reason": "MovieMaps still opened and matched; Clip.Cafe indexed 00:18:17, direct page inaccessible in coordinator check; playback unverified.",
+      "sources": [
+        "https://www.moviemaps.org/images/oqr",
+        "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/"
+      ]
+    },
+    {
+      "id": "DISC-NH-011",
+      "verdict": "usable_with_director_media_exception",
+      "meters": 5457,
+      "reason": "Ext.Street still opened and timestamp corroborated; ReelStreets corroborates address; designated hotel distance recomputed; pointId remains historic Royal Albert Hall and must be reconciled with hotel origin pp-royal.",
+      "sources": [
+        "https://www.extstreet.com/Notting_Hill.html",
+        "https://www.reelstreets.com/films/notting-hill/"
+      ]
+    }
+  ],
+  "commonPending": [
+    "All five walking distances null; route links supplied but not measured.",
+    "All five Street View panorama verified=false.",
+    "All five duplicate controls partial; coordinator historical audit 076 not exhaustive.",
+    "No independent film playback; reported times distinguished from exact verified frames.",
+    "Poster for MI uses Westminster Bridge scene thumbnail, not production poster; correct or label.",
+    "No production publication authorization."
+  ],
+  "decision": "Favorable for continued recovery in controlled batches, not full technical acceptance. Resolve Batman timing or unequivocal still and common metadata corrections without repeated fruitless media iteration. Preserve all inventory.",
+  "productionChanged": false
+}
