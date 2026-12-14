@@ -8,16 +8,30 @@
   "sceneDescription": "Residence of M",
   "location": {
     "address": "82 Cadogan Square, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.4941,
+      -0.1609
+    ],
+    "precision": "building reference, private residence; not camera",
     "source": "https://www.reelstreets.com/films/skyfall/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=82%20Cadogan%20Square%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.4941,-0.1609",
+    "coordinateSource": "https://www.scenefound.com/locations/places/164",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.4941,-0.1609",
+      "verified": false
+    }
   },
   "distance": {
-    "originCoordinates": null,
-    "straightLineMeters": null,
+    "origin": "Belgravia",
+    "originCoordinates": [
+      51.498,
+      -0.153
+    ],
+    "originSource": "research/inventory.json#d3-8",
+    "straightLineMeters": 698,
     "walkingMeters": null,
-    "method": null
+    "method": "Haversine from approximate itinerary pin; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.498,-0.153&destination=51.4941,-0.1609&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "00:25:05",
@@ -44,7 +58,9 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://www.reelstreets.com/films/skyfall/",
-    "https://www.extstreet.com/Skyfall.html"
+    "https://www.extstreet.com/Skyfall.html",
+    "https://www.scenefound.com/locations/places/164",
+    "https://www.latlong.net/location/skyfall-locations-1408"
   ],
   "relatedDiscoveryIds": [],
   "sourceVerification": {
@@ -64,10 +80,18 @@
   },
   "limitations": [
     "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending.",
-    "GPS/distance not newly certified; source-page image retrieval only; walking and panorama unverified; no playback."
+    "GPS/distance not newly certified; source-page image retrieval only; walking and panorama unverified; no playback.",
+    "Coordinator priority GPS corrected using published location reference; camera and walking route not certified."
   ],
   "geometry": {
     "exactMatch": false,
     "comparison": "Matching railings, street axis and facade; looking south"
+  },
+  "geographicCorrection": {
+    "date": "2026-12-13",
+    "source": "https://www.scenefound.com/locations/places/164",
+    "corroboration": "https://www.latlong.net/location/skyfall-locations-1408",
+    "precision": "building reference, private residence; not camera",
+    "walkingVerified": false
   }
 }
