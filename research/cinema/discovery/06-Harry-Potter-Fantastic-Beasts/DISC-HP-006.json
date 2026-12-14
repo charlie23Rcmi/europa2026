@@ -5,37 +5,56 @@
   "year": 2018,
   "day": 3,
   "pointId": "opt-3-6",
-  "sceneDescription": "Street filming; final specific shot unresolved",
+  "sceneDescription": "Newt Scamander crosses a London street at Lothbury, per Find That Location",
   "location": {
     "address": "Lothbury, London, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.51486,
+      -0.08881
+    ],
+    "precision": "St Margaret Lothbury street vicinity, not crossing camera",
     "source": "https://mapsofmovies.com/f/fantastic-beasts-the-crimes-of-grindelwald/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lothbury%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.51486,-0.08881",
+    "coordinateSource": "https://www.visit-a-church.info/sacred-buildings/church/detail/25214030092175804",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51486,-0.08881",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 643,
+    "walkingMeters": null,
+    "origin": "St Paul's Cathedral",
+    "originCoordinates": [
+      51.514,
+      -0.098
+    ],
+    "originSource": "research/inventory.json#opt-3-6",
+    "method": "Haversine approximate landmark reference",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.51486,-0.08881&travelmode=walking"
   },
   "sourceUrls": [
     "https://mapsofmovies.com/f/fantastic-beasts-the-crimes-of-grindelwald/",
-    "https://londonist.com/london/film/fantastic-beasts-crimes-of-grindelwald-london-filming-locations"
+    "https://londonist.com/london/film/fantastic-beasts-crimes-of-grindelwald-london-filming-locations",
+    "https://www.visit-a-church.info/sacred-buildings/church/detail/25214030092175804",
+    "https://findthatlocation.com/film-title/fantastic-beasts-the-crimes-of-grindelwald/location/1197"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "partial",
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
     "Reserve; roof scene green screen, Paris street sets in UK",
-    "No verified image or walking distance; no full duplicate audit."
+    "No verified image or walking distance; no full duplicate audit.",
+    "2026-12-14: exact cinematic frame time, camera, walking route and panorama unverified; no new image or video certification."
   ]
 }
