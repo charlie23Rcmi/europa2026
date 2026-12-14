@@ -8,10 +8,18 @@
   "sceneDescription": "Acceso ficticio Batcueva; interior de estudio",
   "location": {
     "address": "Kingsway Tram Tunnel, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.518621,
+      -0.12098
+    ],
+    "precision": "published approximate place reference; not camera",
     "source": "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kingsway%20Tram%20Tunnel%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.518621,-0.12098",
+    "coordinateSource": "https://commons.wikimedia.org/wiki/File:Kingsway_Subway_entrance_in_Southampton_Row_-_geograph.org.uk_-_6140509.jpg",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.518621,-0.12098",
+      "verified": false
+    }
   },
   "distance": {
     "origin": "Covent Garden",
@@ -19,9 +27,11 @@
       51.512,
       -0.124
     ],
-    "straightLineMeters": null,
+    "straightLineMeters": 765,
     "walkingMeters": null,
-    "method": "approximate straight line, optional origin"
+    "method": "Haversine from approximate inventory pin to published place reference",
+    "originSource": "research/inventory.json#opt-3-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent%20Garden%20London&destination=Kingsway%20Tram%20Tunnel%2C%20London&travelmode=walking"
   },
   "primaryFilmStill": null,
   "comparisonEvidence": [],
@@ -29,7 +39,9 @@
   "filmTimestamp": null,
   "sourceUrls": [
     "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
-    "https://mapsofmovies.com/f/the-batman/"
+    "https://mapsofmovies.com/f/the-batman/",
+    "https://commons.wikimedia.org/wiki/File:Kingsway_Subway_entrance_in_Southampton_Row_-_geograph.org.uk_-_6140509.jpg",
+    "https://britishlistedbuildings.co.uk/101378792-kingsway-tram-subway-northern-section-only-holborn-and-covent-garden-ward"
   ],
   "access": {
     "public": "access not established; no entry into restricted areas"
@@ -41,8 +53,36 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
-    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
-  ]
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification.",
+    "Source identifies tunnel entrance as Batcave access, filmed from inside looking out; source also flags reader disagreement. Exact film time unresolved.",
+    "Walking distance and panorama not certified; mandatory scene timestamp missing."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "status": "external source read",
+    "finding": "Source identifies tunnel entrance as Batcave access, filmed from inside looking out; source also flags reader disagreement. Exact film time unresolved."
+  },
+  "filmTimestampStatus": "mandatory component unresolved; no inferred minute asserted",
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kingsway_Subway_entrance_in_Southampton_Row_-_geograph.org.uk_-_6140509.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kingsway_Subway_entrance_in_Southampton_Row_-_geograph.org.uk_-_6140509.jpg",
+      "author": "Andrew Abbott",
+      "license": "CC BY-SA 2.0",
+      "cameraCoordinates": [
+        51.518983,
+        -0.121109
+      ],
+      "cameraBearing": 157,
+      "verification": "original file opened; pixels visually inspected 2026-12-13",
+      "match": "tunnel entrance; opposite direction from reported film view"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "B01 looks down entrance ramp; reported film view from inside toward outside"
+  }
 }
