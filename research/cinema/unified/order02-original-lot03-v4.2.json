@@ -1,0 +1,1632 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 3,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-04-S01",
+      "origin": "Cine original",
+      "production": "The Counselor",
+      "year": 2013,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "lhr",
+      "sceneDescription": "Escalera mecánica",
+      "characters": [],
+      "location": {
+        "address": "Terminal 5",
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "mapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "streetView": {
+          "url": null,
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
+      },
+      "distance": {
+        "origin": "lhr",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-04-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+        "source": "https://moviemaps.org/images/1s75",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-04-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byl",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byl",
+          "match": "missing_direct_url"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "description": "T5; escalera y lado de seguridad no determinados; traslado gratuito entre terminales; no garantizar acceso.",
+        "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1s75",
+        "https://moviemaps.org/locations/byl",
+        "https://clip.cafe/?p=4&s=escalator&ss=1",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-counselor"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si itinerario pasa por T5 y zona permitida; no búsqueda exclusiva."
+      },
+      "limitations": [
+        "Escalera y acceso airside/landside pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+        "Escalera y acceso airside/landside pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+        "Search index mentions escalator and Heathrow but no individual target clip URL confirmed.",
+        "No portal publication or navigation permission.",
+        "T5 escalera y acceso exactos desconocidos; B ausente"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-04-S01.json",
+          "sha": "f819470c3b126180b8861d8659c562c4b7f66960"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P01-04-S01.json",
+          "sha": "1f1120d233ad512928ac62bc9b45ee53406391ae"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P01-04-S01",
+        "day": 2,
+        "production": "The Counselor",
+        "title": "Escalera mecánica",
+        "proposedDisposition": "C",
+        "reason": "T5 escalera y acceso exactos desconocidos; B ausente",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-04-S01.json",
+          "sha": "f819470c3b126180b8861d8659c562c4b7f66960"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.47278,
+            -0.48756
+          ],
+          "precision": "terminal_reference",
+          "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "T5; escalera y lado de seguridad no determinados; traslado gratuito entre terminales; no garantizar acceso.",
+          "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P01-04-S01",
+              "day": 2,
+              "production": "The Counselor",
+              "priorPin": {
+                "coordinates": [
+                  51.47278,
+                  -0.48756
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneId": "CIN-D02-P01-04-S01",
+              "finding": "Filmaps and MovieMaps corroborate T5, exact escalator unresolved.",
+              "sources": [
+                "https://www.filmaps.com/films/the-counselor-filming-locations",
+                "https://moviemaps.org/movies/3yg"
+              ],
+              "status": "terminal_only"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P01-04-S01",
+              "day": 2,
+              "production": "The Counselor",
+              "geographyReference": {
+                "coordinates": [
+                  51.47278,
+                  -0.48756
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "T5; escalera y lado de seguridad no determinados; traslado gratuito entre terminales; no garantizar acceso.",
+                "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P01-04-S01",
+        "day": 2,
+        "production": "The Counselor",
+        "title": "Escalera mecánica",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Solo si itinerario pasa por T5 y zona permitida; no búsqueda exclusiva."
+        },
+        "unresolved": "T5 escalera y acceso exactos desconocidos; B ausente",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P01-04-S01",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "The Counselor",
+        "year": 2013,
+        "sceneDescription": "Escalera mecánica",
+        "location": "Terminal 5",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P01-04-S01-A",
+          "url": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+          "source": "https://moviemaps.org/images/1s75",
+          "verification": "direct_image_observed_current_review",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P01-04-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byl",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false,
+            "url": null,
+            "source": "https://moviemaps.org/locations/byl",
+            "match": "missing_direct_url"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": null,
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal suggested",
+          "pose": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-04-S01-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+          "characters": [],
+          "narrativeContext": "Escalera mecánica",
+          "keywords": [
+            "The Counselor Escalera mecánica Terminal 5"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1s75",
+          "limitations": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+          "visualElements": "man ascending escalator, yellow C sign",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://moviemaps.org/images/1s75",
+          "https://moviemaps.org/locations/byl"
+        ],
+        "independentReview": {
+          "finding": "MovieMaps entry and direct image reopened; man ascending escalator, yellow C sign, white steel supports.",
+          "source": "https://moviemaps.org/images/1s75",
+          "visualReopened": true
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "conditional",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Escalera y acceso airside/landside pendientes.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/lhr.json",
+          "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-04-S01-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1s75",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-04-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byl",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Escalera y acceso airside/landside pendientes."
+            ],
+            "hotelDependency": null
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P01-04-S01",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "The Counselor",
+        "year": 2013,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-04-S01.json",
+          "blobSha": "f819470c3b126180b8861d8659c562c4b7f66960",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Escalera mecánica",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P01-04-S01-A",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [],
+        "filmTimeReferences": [],
+        "sourceUrls": [
+          "https://clip.cafe/?p=4&s=escalator&ss=1",
+          "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-counselor",
+          "https://moviemaps.org/images/1s75",
+          "https://moviemaps.org/locations/byl"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "Escalera y acceso airside/landside pendientes.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+          "Search index mentions escalator and Heathrow but no individual target clip URL confirmed.",
+          "No portal publication or navigation permission."
+        ],
+        "coordinatorHandoff": {
+          "status": "in_progress",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication."
+          ]
+        },
+        "researchStatus": "in_progress",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-04-S01-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
+          "characters": [],
+          "narrativeContext": "Escalera mecánica",
+          "keywords": [
+            "The Counselor Escalera mecánica Terminal 5"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1s75",
+          "limitations": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
+          "visualElements": "man ascending escalator, yellow C sign",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Search index mentions escalator and Heathrow but no individual target clip URL confirmed."
+            }
+          ],
+          "researchExcluded": []
+        }
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S01",
+      "origin": "Cine original",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "lhr",
+      "sceneDescription": "Mostrador de información",
+      "characters": [],
+      "location": {
+        "address": "Terminal 5",
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "mapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "streetView": {
+          "url": null,
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
+      },
+      "distance": {
+        "origin": "lhr",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "seconds": 1792.082,
+          "originalValue": "00:29:52.082",
+          "meaning": "Information counter dialogue begins",
+          "edition": "Spooks 2015-eng subtitle label",
+          "sourceUrl": "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+          "accuracy": "reported"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S01-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+        "source": "https://moviemaps.org/images/1r4l",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S01-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byl",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byl",
+          "match": "missing_direct_url"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [],
+      "access": {
+        "description": "T5; mostrador exacto pendiente; acceso condicionado; traslado entre terminales.",
+        "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r4l",
+        "https://moviemaps.org/locations/byl",
+        "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/",
+        "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+        "https://clip.cafe/spooks-the-greater-good-2015/"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si ya está en T5; no garantizar mostrador actual."
+      },
+      "limitations": [
+        "Mostrador actual y acceso pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+        "Mostrador actual y acceso pendientes.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+        "Counter dialogue provides narrative anchor; no individual clip verified.",
+        "No portal publication or navigation permission.",
+        "T5 mostrador no identificado; B ausente"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S01.json",
+          "sha": "b843bb2819e5dddb7443516f56d79e4ed49681f0"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P01-05-S01.json",
+          "sha": "3de7bf4ae1b1a9566c84cb6445ef39b9147cbcf3"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P01-05-S01",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Mostrador de información",
+        "proposedDisposition": "C",
+        "reason": "T5 mostrador no identificado; B ausente",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S01.json",
+          "sha": "b843bb2819e5dddb7443516f56d79e4ed49681f0"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.47278,
+            -0.48756
+          ],
+          "precision": "terminal_reference",
+          "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "T5; mostrador exacto pendiente; acceso condicionado; traslado entre terminales.",
+          "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S01",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "priorPin": {
+                "coordinates": [
+                  51.47278,
+                  -0.48756
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneIds": [
+                "CIN-D02-P01-05-S01",
+                "CIN-D02-P01-05-S02",
+                "CIN-D02-P01-05-S03"
+              ],
+              "finding": "MovieMaps corroborates T5 and short stay car park; no new precise scene points.",
+              "sources": [
+                "https://moviemaps.org/movies/462"
+              ],
+              "status": "terminal_or_building_only"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S01",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "geographyReference": {
+                "coordinates": [
+                  51.47278,
+                  -0.48756
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "T5; mostrador exacto pendiente; acceso condicionado; traslado entre terminales.",
+                "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P01-05-S01",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Mostrador de información",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Solo si ya está en T5; no garantizar mostrador actual."
+        },
+        "unresolved": "T5 mostrador no identificado; B ausente",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P01-05-S01",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "sceneDescription": "Mostrador de información",
+        "location": "Terminal 5",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P01-05-S01-A",
+          "url": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+          "source": "https://moviemaps.org/images/1r4l",
+          "verification": "direct_image_observed_current_review",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P01-05-S01-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byl",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false,
+            "url": null,
+            "source": "https://moviemaps.org/locations/byl",
+            "match": "missing_direct_url"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": null,
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal suggested",
+          "pose": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20London%20Heathrow%20UK",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S01-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+          "characters": [],
+          "narrativeContext": "Mostrador de información",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Mostrador de información Terminal 5"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r4l",
+          "limitations": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+          "visualElements": "hooded man beside yellow counter",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r4l",
+          "https://moviemaps.org/locations/byl",
+          "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/"
+        ],
+        "independentReview": {
+          "finding": "MovieMaps entry and direct image reopened; hooded man beside yellow counter, T5 signage.",
+          "source": "https://moviemaps.org/images/1r4l",
+          "visualReopened": true
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "conditional",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Mostrador actual y acceso pendientes.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/lhr.json",
+          "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S01-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r4l",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S01-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byl",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "Mostrador actual y acceso pendientes."
+            ],
+            "hotelDependency": null
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P01-05-S01",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S01.json",
+          "blobSha": "b843bb2819e5dddb7443516f56d79e4ed49681f0",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Mostrador de información",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P01-05-S01-A",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "seconds": 1792.082,
+            "originalValue": "00:29:52.082",
+            "meaning": "Information counter dialogue begins",
+            "edition": "Spooks 2015-eng subtitle label",
+            "sourceUrl": "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+            "accuracy": "reported"
+          }
+        ],
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r4l",
+          "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+          "https://clip.cafe/spooks-the-greater-good-2015/",
+          "https://moviemaps.org/locations/byl",
+          "https://www.flickr.com/photos/22819720@N02/albums/72157604032177838/"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "Mostrador actual y acceso pendientes.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+          "Counter dialogue provides narrative anchor; no individual clip verified.",
+          "No portal publication or navigation permission."
+        ],
+        "coordinatorHandoff": {
+          "status": "closed_exception_approved",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication.",
+            "Director withdrew interest; historical candidates retained, not approved for display."
+          ]
+        },
+        "researchStatus": "closed_exception_approved",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S01-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r4l.ai476b.940.jpg",
+          "characters": [],
+          "narrativeContext": "Mostrador de información",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Mostrador de información Terminal 5"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r4l",
+          "limitations": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
+          "visualElements": "hooded man beside yellow counter",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Counter dialogue provides narrative anchor; no individual clip verified."
+            }
+          ],
+          "researchExcluded": [],
+          "directorDisposition": {
+            "date": "2026-12-09",
+            "status": "withdrawn_from_further_research",
+            "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+            "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+          },
+          "historicalVideoIds": []
+        }
+      }
+    },
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D02-P01-05-S02",
+      "origin": "Cine original",
+      "production": "Spooks: The Greater Good (MI-5)",
+      "year": 2015,
+      "day": 2,
+      "country": "United Kingdom",
+      "pointId": "lhr",
+      "sceneDescription": "Escaleras mecánicas",
+      "characters": [],
+      "location": {
+        "address": "Terminal 5 representa Terminal 2",
+        "coordinates": [
+          51.47278,
+          -0.48756
+        ],
+        "precision": "terminal_reference",
+        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+        "mapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "streetView": {
+          "url": null,
+          "verified": false
+        }
+      },
+      "geometry": {
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "horizontal suggested",
+        "pose": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20representa%20Terminal%202%20London%20Heathrow%20UK",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+      },
+      "distance": {
+        "origin": "lhr",
+        "straightLineMeters": null,
+        "historicalMeters": null,
+        "method": null
+      },
+      "filmTimestamp": null,
+      "filmTimeReferences": [],
+      "primaryFilmStill": {
+        "id": "CIN-D02-P01-05-S02-A",
+        "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+        "source": "https://moviemaps.org/images/1r53",
+        "verification": "direct_image_observed_current_review",
+        "approval": "approved",
+        "referenceType": "film_still"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D02-P01-05-S02-B",
+          "directUrl": null,
+          "sourcePageUrl": "https://moviemaps.org/locations/byl",
+          "repositoryFile": null,
+          "author": null,
+          "license": null,
+          "retrievalStatus": "pending_exact_image",
+          "approvalStatus": "approved",
+          "exactDisplayedImageIdentity": "pending",
+          "redistributionAuthorized": false,
+          "url": null,
+          "source": "https://moviemaps.org/locations/byl",
+          "match": "missing_direct_url"
+        }
+      ],
+      "contextFilmStills": [],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "complementary",
+          "videoUrl": "https://clip.cafe/mi-5-2015/holloway-s2/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "CIN-D02-P01-05-S02-A",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/mi-5-2015/holloway-s2/",
+              "finding": "Airport sequence dialogue about terminal transfer; escalator frame not confirmed."
+            }
+          ],
+          "directorApproval": {
+            "status": "pending",
+            "date": null,
+            "evidence": "Director authorized research, not individual video approval.",
+            "scope": "candidate links"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame comparison."
+            ]
+          },
+          "limitations": [
+            "Indexed metadata only; playback and rights not verified."
+          ]
+        }
+      ],
+      "access": {
+        "description": "T5 real representa T2; escalera y acceso pendientes.",
+        "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://moviemaps.org/images/1r53",
+        "https://moviemaps.org/locations/byl",
+        "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+        "https://clip.cafe/mi-5-2015/holloway-s2/"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-04",
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+      },
+      "technicalCertification": "pending",
+      "status": "homologated_documentary_pending_audit",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Solo si ya está en T5; no buscar en T2 por ficción."
+      },
+      "limitations": [
+        "No buscar en T2; escalera exacta pendiente.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+        "No buscar en T2; escalera exacta pendiente.",
+        "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+        "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+        "T5 represents T2; candidate contextual only; no exact escalator match.",
+        "No portal publication or navigation permission.",
+        "T5 representa T2; escalera y B pendientes"
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S02.json",
+          "sha": "b8d7c81bce84d40da0cfe6f84961568f88c3782b"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D02-P01-05-S02.json",
+          "sha": "3268fb7cfa910dba92616979cf213f5250e4ba3e"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D02-P01-05-S02",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Escaleras mecánicas",
+        "proposedDisposition": "C",
+        "reason": "T5 representa T2; escalera y B pendientes",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S02.json",
+          "sha": "b8d7c81bce84d40da0cfe6f84961568f88c3782b"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.47278,
+            -0.48756
+          ],
+          "precision": "terminal_reference",
+          "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "T5 real representa T2; escalera y acceso pendientes.",
+          "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S02",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "priorPin": {
+                "coordinates": [
+                  51.47278,
+                  -0.48756
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneIds": [
+                "CIN-D02-P01-05-S01",
+                "CIN-D02-P01-05-S02",
+                "CIN-D02-P01-05-S03"
+              ],
+              "finding": "MovieMaps corroborates T5 and short stay car park; no new precise scene points.",
+              "sources": [
+                "https://moviemaps.org/movies/462"
+              ],
+              "status": "terminal_or_building_only"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D02-P01-05-S02",
+              "day": 2,
+              "production": "Spooks: The Greater Good (MI-5)",
+              "geographyReference": {
+                "coordinates": [
+                  51.47278,
+                  -0.48756
+                ],
+                "precision": "terminal_reference",
+                "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "T5 real representa T2; escalera y acceso pendientes.",
+                "source": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D02-P01-05-S02",
+        "day": 2,
+        "production": "Spooks: The Greater Good (MI-5)",
+        "title": "Escaleras mecánicas",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Solo si ya está en T5; no buscar en T2 por ficción."
+        },
+        "unresolved": "T5 representa T2; escalera y B pendientes",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D02-P01-05-S02",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "sceneDescription": "Escaleras mecánicas",
+        "location": "Terminal 5 representa Terminal 2",
+        "primaryFilmStill": {
+          "id": "CIN-D02-P01-05-S02-A",
+          "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+          "source": "https://moviemaps.org/images/1r53",
+          "verification": "direct_image_observed_current_review",
+          "approval": "approved",
+          "referenceType": "film_still"
+        },
+        "contextFilmStills": [],
+        "realPhotos": [
+          {
+            "id": "CIN-D02-P01-05-S02-B",
+            "directUrl": null,
+            "sourcePageUrl": "https://moviemaps.org/locations/byl",
+            "repositoryFile": null,
+            "author": null,
+            "license": null,
+            "retrievalStatus": "pending_exact_image",
+            "approvalStatus": "approved",
+            "exactDisplayedImageIdentity": "pending",
+            "redistributionAuthorized": false,
+            "url": null,
+            "source": "https://moviemaps.org/locations/byl",
+            "match": "missing_direct_url"
+          }
+        ],
+        "geometry": {
+          "locationReferenceCoordinates": null,
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "horizontal suggested",
+          "pose": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%205%20representa%20Terminal%202%20London%20Heathrow%20UK",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S02-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+          "characters": [],
+          "narrativeContext": "Escaleras mecánicas",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Escaleras mecánicas Terminal 5 representa Terminal 2"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r53",
+          "limitations": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+          "visualElements": "rear view of people ascending escalators",
+          "exactFrameCertification": "pending"
+        },
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r53",
+          "https://moviemaps.org/locations/byl"
+        ],
+        "independentReview": {
+          "finding": "MovieMaps entry and direct image reopened; actual T5 represents T2, rear view of escalators.",
+          "source": "https://moviemaps.org/images/1r53",
+          "visualReopened": true
+        },
+        "userApproval": {
+          "status": "approved",
+          "approvedAt": "2026-12-04",
+          "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+        },
+        "technicalCertification": "pending",
+        "feasibility": "conditional",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "No buscar en T2; escalera exacta pendiente.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D02/lhr.json",
+          "blobSha": "f0ac00475e5b8debaaca105f389ed0ef9e9455da",
+          "images": {
+            "originalScene": {
+              "id": "CIN-D02-P01-05-S02-A",
+              "directUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+              "sourcePageUrl": "https://moviemaps.org/images/1r53",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "source_url_recorded_exact_display_pending",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            },
+            "realLocation": {
+              "id": "CIN-D02-P01-05-S02-B",
+              "directUrl": null,
+              "sourcePageUrl": "https://moviemaps.org/locations/byl",
+              "repositoryFile": null,
+              "author": null,
+              "license": null,
+              "retrievalStatus": "pending_exact_image",
+              "approvalStatus": "approved",
+              "exactDisplayedImageIdentity": "pending",
+              "redistributionAuthorized": false
+            }
+          },
+          "logistics": {
+            "distanceMeters": null,
+            "walkingMinutes": null,
+            "photoMinutes": null,
+            "additionalMinutes": null,
+            "access": null,
+            "restrictions": [
+              "No buscar en T2; escalera exacta pendiente."
+            ],
+            "hotelDependency": null
+          }
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication",
+          "videoAssignment": "pending coordinator; no new assignment"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
+          "blobSha": "7e8b8526cfd9c7be9176adab25277e9266b50acc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D02-P01-05-S02",
+        "day": 2,
+        "pointId": "lhr",
+        "production": "Spooks: The Greater Good (MI-5)",
+        "year": 2015,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S02.json",
+          "blobSha": "b8d7c81bce84d40da0cfe6f84961568f88c3782b",
+          "commitSha": "b5efb4bc790c1f2465af67933f7d5e9f20c75d72"
+        },
+        "sceneDescription": "Escaleras mecánicas",
+        "frameReferences": [
+          {
+            "frameId": "CIN-D02-P01-05-S02-A",
+            "role": "primary",
+            "sourceUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg"
+          }
+        ],
+        "primaryVideoId": null,
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "complementary",
+            "videoUrl": "https://clip.cafe/mi-5-2015/holloway-s2/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "CIN-D02-P01-05-S02-A",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/mi-5-2015/holloway-s2/",
+                "finding": "Airport sequence dialogue about terminal transfer; escalator frame not confirmed."
+              }
+            ],
+            "directorApproval": {
+              "status": "pending",
+              "date": null,
+              "evidence": "Director authorized research, not individual video approval.",
+              "scope": "candidate links"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame comparison."
+              ]
+            },
+            "limitations": [
+              "Indexed metadata only; playback and rights not verified."
+            ]
+          }
+        ],
+        "filmTimeReferences": [],
+        "sourceUrls": [
+          "https://moviemaps.org/images/1r53",
+          "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+          "https://clip.cafe/mi-5-2015/holloway-s2/",
+          "https://moviemaps.org/locations/byl"
+        ],
+        "directorApproval": {
+          "status": "pending",
+          "date": null,
+          "evidence": "Director authorized research, not individual video approval.",
+          "scope": "candidate links"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame comparison."
+          ]
+        },
+        "limitations": [
+          "No buscar en T2; escalera exacta pendiente.",
+          "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
+          "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+          "T5 represents T2; candidate contextual only; no exact escalator match.",
+          "No portal publication or navigation permission."
+        ],
+        "coordinatorHandoff": {
+          "status": "closed_exception_approved",
+          "primaryVideoId": null,
+          "displayOrder": [],
+          "linkOnly": true,
+          "limitations": [
+            "Research only; no portal publication.",
+            "Director withdrew interest; historical candidates retained, not approved for display."
+          ]
+        },
+        "researchStatus": "closed_exception_approved",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "CIN-D02-P01-05-S02-A",
+          "frameUrl": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+          "characters": [],
+          "narrativeContext": "Escaleras mecánicas",
+          "keywords": [
+            "Spooks: The Greater Good (MI-5) Escaleras mecánicas Terminal 5 representa Terminal 2"
+          ],
+          "reportedTime": null,
+          "sourcePage": "https://moviemaps.org/images/1r53",
+          "limitations": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
+          "visualElements": "rear view of people ascending escalators",
+          "exactFrameCertification": "pending"
+        },
+        "extensions": {
+          "order": "05",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted web and source search",
+              "candidatesAdded": 1,
+              "exact": 0,
+              "result": "T5 represents T2; candidate contextual only; no exact escalator match."
+            }
+          ],
+          "researchExcluded": [],
+          "directorDisposition": {
+            "date": "2026-12-09",
+            "status": "withdrawn_from_further_research",
+            "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+            "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+          },
+          "historicalVideoIds": [
+            "V01"
+          ]
+        }
+      }
+    }
+  ]
+}
