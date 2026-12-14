@@ -120,7 +120,8 @@
     "originStatus": "propuesto",
     "straightLineMeters": 205,
     "method": "haversine, approximate inventory origin and landmark pin",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=52.365,4.904&destination=52.3634,4.9025&travelmode=walking"
   },
   "access": {
     "public": "Foto de hermanos en puente desde zona peatonal; comparar con fotograma antes de orientar.",
@@ -144,7 +145,8 @@
     "verification": "source captions independently read 2026-12-10, not playback",
     "additionalFrame": {
       "value": "00:16:25",
-      "source": "https://extstreet.com/Diamonds_Are_Forever.html"
+      "source": "https://extstreet.com/Diamonds_Are_Forever.html",
+      "verification": "Source entry directly read 2026-12-13; contextual shot, not exact actor frame"
     },
     "independentMinuteCorroboration": {
       "minute": 16,
@@ -189,9 +191,10 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "No new media playback, standalone image access, walking or panorama certification in this intervention."
   ],
   "duplicateControl": {
     "status": "pending"
