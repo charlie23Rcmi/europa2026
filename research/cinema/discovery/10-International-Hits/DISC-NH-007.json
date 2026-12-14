@@ -31,12 +31,37 @@
       51.51,
       -0.13
     ],
-    "originSource": "research/inventory.json",
+    "originSource": "research/inventory.json#opt-3-3",
     "straightLineMeters": 104,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine approximate reference pins; not walking",
     "historicalLancasterRoadReferenceMeters": 5233,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "historicalDistance": {
+      "origin": "Leicester Square",
+      "originCoordinates": [
+        51.51,
+        -0.13
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 104,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 5233,
+      "historicalReferenceNotConfirmedStop": true
+    },
+    "originPointId": "opt-3-3",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.13&destination=51.510906,-0.130355&travelmode=walking",
+    "hotelReference": {
+      "origin": "Park Plaza London Park Royal",
+      "originPointId": "pp-royal",
+      "originCoordinates": [
+        51.527,
+        -0.284
+      ],
+      "straightLineMeters": 10781,
+      "method": "Haversine; alternative reference only"
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
@@ -69,7 +94,9 @@
     "https://www.latlong.net/location/notting-hill-locations-81",
     "https://londononlocation.co.uk/films/notting-hill/",
     "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
-    "https://thecinemaholic.com/where-was-notting-hill-filmed/"
+    "https://thecinemaholic.com/where-was-notting-hill-filmed/",
+    "https://www.sceen-it.com/sceen/34/Notting-Hill/Empire",
+    "https://www.movie-locations.com/movies/n/Notting-Hill.php"
   ],
   "duplicateControl": {
     "status": "reviewed_title_level",
@@ -101,7 +128,8 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending.",
-    "Empire versus Odeon discrepancy must be resolved."
+    "Empire versus Odeon discrepancy must be resolved.",
+    "2026-12-14: approximate distance updated; walking, panorama, exact camera, direct media and full dedup not certified."
   ],
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
@@ -142,5 +170,14 @@
     "matchingNote": "Odeon vs Empire conflict remains unresolved; do not change GPS or timestamp.",
     "exactPairCertified": false,
     "publication": "not authorized yet; external source URLs only"
+  },
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Sceen-It and Movie-Locations attribute fictional premiere to Empire/Cineworld; Reelstreets attributes shot to Odeon. Preserve disagreement and provisional pin; no visual resolution."
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical candidates retained, direct image pixels not rechecked",
+    "strategy": "Central London opportunity near existing itinerary, hotel reference secondary"
   }
 }
