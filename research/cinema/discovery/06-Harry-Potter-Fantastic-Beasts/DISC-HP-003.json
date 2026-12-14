@@ -72,6 +72,16 @@
     "classification": "reserve_closed_on_trip_date",
     "visitDate": "2026-12-23",
     "source": "https://www.new.ox.ac.uk/planned-closures",
-    "note": "Official 2026 closures page read 2026-12-14: closed 23 December 2026 through 4 January 2027; lawn also closed until spring 2027. No interior visit recommended."
+    "note": "Official 2026 closures page read 2026-12-14: closed 23 December 2026 through 4 January 2027; lawn also closed until spring 2027. No interior visit recommended.",
+    "scopeNote": {
+      "date": "2026-12-14",
+      "sceneType": "Exterior al aire libre, dentro del recinto universitario de New College; patio y claustros de acceso controlado.",
+      "closureScope": "Cierre de New College a visitantes del 23 de diciembre de 2026 al 4 de enero de 2027; no implica cierre de toda la Universidad de Oxford ni de las calles públicas adyacentes. No limitar la interpretación del cierre a aulas o salones. Césped del árbol sujeto a restricción adicional hasta primavera de 2027.",
+      "tourImpact": "New College no está mencionado expresamente en el itinerario contratado. El cierre no afecta las visitas previstas al Puente de los Suspiros, Saint Mary, Cornmarket y High Street.",
+      "exception": "No se ha confirmado permiso especial para el guía ni para turistas durante el cierre. Consultar con guía o departamento de turismo antes de intentar ingresar; no presumir acceso.",
+      "decision": "Charlie autoriza mantener la escena en inventario como oportunidad restringida, sin eliminarla. No recomendar desvío si no se confirma autorización excepcional.",
+      "source": "https://www.new.ox.ac.uk/planned-closures",
+      "additionalSource": "https://www.new.ox.ac.uk/our-buildings-gardens"
+    }
   }
 }
