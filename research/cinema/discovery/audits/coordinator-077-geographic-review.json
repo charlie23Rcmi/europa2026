@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-13",
+  "sourceCommit": "77693354143a532d204f52275b610162c6e2ac01",
+  "sources": [
+    "research/inventory.json",
+    "data/rutas.json",
+    "research/cinema/discovery/MASTER-INDEX.json",
+    "research/cinema/discovery/strategic/ADDITIONAL-INDEX.json"
+  ],
+  "method": "Haversine from documented scene pin to assigned inventory point; not walking distance or independent validation of pin. Nine priority records revisited, counted only once.",
+  "groups": [
+    {
+      "group": "007",
+      "reviewed": 30,
+      "gps": 21,
+      "recalculated": 17,
+      "noGps": 9,
+      "uncomputable": 4
+    },
+    {
+      "group": "BAT",
+      "reviewed": 18,
+      "gps": 7,
+      "recalculated": 7,
+      "noGps": 11,
+      "uncomputable": 0
+    },
+    {
+      "group": "DC",
+      "reviewed": 22,
+      "gps": 6,
+      "recalculated": 6,
+      "noGps": 16,
+      "uncomputable": 0
+    },
+    {
+      "group": "MV",
+      "reviewed": 25,
+      "gps": 11,
+      "recalculated": 11,
+      "noGps": 14,
+      "uncomputable": 0
+    },
+    {
+      "group": "NH",
+      "reviewed": 14,
+      "gps": 13,
+      "recalculated": 13,
+      "noGps": 1,
+      "uncomputable": 0
+    },
+    {
+      "group": "MI",
+      "reviewed": 11,
+      "gps": 4,
+      "recalculated": 2,
+      "noGps": 7,
+      "uncomputable": 2
+    },
+    {
+      "group": "HP",
+      "reviewed": 9,
+      "gps": 4,
+      "recalculated": 4,
+      "noGps": 5,
+      "uncomputable": 0
+    },
+    {
+      "group": "ACT",
+      "reviewed": 13,
+      "gps": 3,
+      "recalculated": 3,
+      "noGps": 10,
+      "uncomputable": 0
+    },
+    {
+      "group": "ADV",
+      "reviewed": 5,
+      "gps": 0,
+      "recalculated": 0,
+      "noGps": 5,
+      "uncomputable": 0
+    },
+    {
+      "group": "INT",
+      "reviewed": 6,
+      "gps": 1,
+      "recalculated": 1,
+      "noGps": 5,
+      "uncomputable": 0
+    },
+    {
+      "group": "SER",
+      "reviewed": 2,
+      "gps": 1,
+      "recalculated": 1,
+      "noGps": 1,
+      "uncomputable": 0
+    },
+    {
+      "group": "XMAS",
+      "reviewed": 1,
+      "gps": 0,
+      "recalculated": 0,
+      "noGps": 1,
+      "uncomputable": 0
+    }
+  ],
+  "totals": {
+    "reviewed": 156,
+    "gps": 71,
+    "recalculated": 65,
+    "noGps": 85,
+    "uncomputable": 6
+  },
+  "excluded": "DISC-BAT-010 retired without dossier",
+  "corrections": [
+    {
+      "id": "DISC-HP-001",
+      "meters": 749,
+      "note": "Calculated from existing pins; dossier distance absent"
+    },
+    {
+      "id": "DISC-007-026",
+      "note": "328 m reported but assigned Trocadero inventory point has no coordinates"
+    },
+    {
+      "id": "DISC-MI-003",
+      "note": "1611 m refers to alternative Bateaux Mouches, not assigned Bir-Hakeim"
+    },
+    {
+      "id": "DISC-MI-001",
+      "note": "1283 m from Bateaux Mouches, not assigned Trocadero"
+    },
+    {
+      "id": "DISC-BAT-007",
+      "meters": 3540,
+      "note": "Reserve, Canary Wharf"
+    },
+    {
+      "id": "DISC-007-012",
+      "note": "Source allows 1–2 km uncertainty; 353 m arithmetic does not certify pin"
+    },
+    {
+      "id": "DISC-007-010",
+      "note": "Conflicting sector, provisional"
+    },
+    {
+      "id": "DISC-NH-007",
+      "note": "Cinema venue disputed"
+    },
+    {
+      "id": "DISC-DC-018",
+      "note": "Pin vicinity of 8–10 Old Square, not verified no. 11"
+    },
+    {
+      "id": "DISC-NH-001/002/004/005/009/010/011/012/013/014",
+      "note": "Separate hotel-return excursion; not main tour detour"
+    }
+  ],
+  "limitations": [
+    "Inventory reference coordinates approximate; optional visits and actual free time unconfirmed.",
+    "No external GPS or walking route certification performed.",
+    "No publication or changes to source dossiers."
+  ],
+  "next": "Audit timestamp, scene still, place photograph and video evidence; final consolidated verdict before publication."
+}
