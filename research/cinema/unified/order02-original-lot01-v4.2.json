@@ -615,19 +615,23 @@
       "country": "United Kingdom",
       "pointId": "lhr",
       "sceneDescription": "Reencuentro inicial",
-      "characters": [],
+      "characters": [
+        "Prime Minister (voice-over)",
+        "real arriving passengers"
+      ],
       "location": {
         "address": "Terminal 3, llegadas",
         "coordinates": [
-          51.470833,
-          -0.46
+          51.470141,
+          -0.459458
         ],
-        "precision": "terminal_reference",
-        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_3",
-        "mapsUrl": "https://www.google.com/maps?q=51.470833,-0.46",
+        "precision": "functional arrivals hall photo geotag (2018); not film camera",
+        "source": "https://commons.wikimedia.org/wiki/File:Arrivals_hall,_Heathrow_Terminal_3_-_geograph.org.uk_-_5762696.jpg",
+        "mapsUrl": "https://www.google.com/maps?q=51.470141,-0.459458",
         "streetView": {
           "url": null,
-          "verified": false
+          "verified": false,
+          "alternativeVirtualTour": "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide/terminal-3-virtual-guide"
         }
       },
       "geometry": {
@@ -650,7 +654,12 @@
         "historicalMeters": null,
         "method": null
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:01:12.640–00:01:55.330",
+        "source": "https://big5.lwltv.com/subtitles/1700813149499846656",
+        "edition": "BluRay 720p CMCT",
+        "precision": "opening narration interval, not exact frame"
+      },
       "filmTimeReferences": [],
       "primaryFilmStill": {
         "id": "CIN-D02-P01-02-S01-A",
@@ -675,6 +684,17 @@
           "url": null,
           "source": "https://mediacentre.heathrow.com/pressrelease/detail/13594",
           "match": "missing_direct_url"
+        },
+        {
+          "id": "B02",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Arrivals_hall,_Heathrow_Terminal_3_-_geograph.org.uk_-_5762696.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Arrivals_hall,_Heathrow_Terminal_3_-_geograph.org.uk_-_5762696.jpg",
+          "author": "Derek Harper",
+          "license": "CC BY-SA 2.0",
+          "date": "2018-05-01",
+          "verification": "image pixels viewed 2026-12-14",
+          "match": "contextual public arrivals hall; exact 2003 camera not certified",
+          "approval": "candidate"
         }
       ],
       "contextFilmStills": [],
@@ -779,7 +799,11 @@
         "https://mediacentre.heathrow.com/pressrelease/detail/13594",
         "https://locationledger.co.uk/guides/love-actually/map/",
         "https://www.youtube.com/watch?v=U9YpfMFcmNo",
-        "https://clip.cafe/love-actually-2003/i-think-about-the-arrivals-gate-at-heathrow-airportgeneral-opinion-makes-out-that-we-live-in-a/"
+        "https://clip.cafe/love-actually-2003/i-think-about-the-arrivals-gate-at-heathrow-airportgeneral-opinion-makes-out-that-we-live-in-a/",
+        "https://commons.wikimedia.org/wiki/File:Arrivals_hall,_Heathrow_Terminal_3_-_geograph.org.uk_-_5762696.jpg",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide/terminal-3-virtual-guide",
+        "https://big5.lwltv.com/subtitles/1700813149499846656",
+        "https://www.britishairways.com/content/en/us/information/airport-information/london-heathrow-airport/heathrow-t3"
       ],
       "userApproval": {
         "status": "approved",
@@ -787,7 +811,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "complemented_pending_distance_and_audit",
       "practicalDecision": {
         "status": "optional_on_site",
         "instruction": "Solo si ya se visita T3; no traslado exclusivo; sala exacta no identificada."
@@ -801,7 +825,8 @@
         "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing.",
         "2021 airport recreation and final montage excluded; distinct from original opening.",
         "No portal publication or navigation permission.",
-        "T3 llegadas, sala y B pendientes"
+        "T3 llegadas, sala y B pendientes",
+        "2026-12-14: contextual B and functional photo geotag recovered; exact 2003 frame, T2 distance and duplicate reconciliation remain pending."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -1281,6 +1306,19 @@
             }
           ]
         }
+      },
+      "componentReview": {
+        "gps": "functional photo geotag sourced",
+        "maps": "coordinate link generated",
+        "streetView": "official virtual tour alternative; no indoor Google panorama",
+        "distance": "not measured from T2; no special detour authorized; pending itinerary origin measurement",
+        "time": "sourced subtitle interval",
+        "A": "historical approved direct URL; pixels not reopened",
+        "B": "contextual photo pixels inspected; not exact match",
+        "video": "historical candidates retained; no playback claim",
+        "access": "public arrivals only, optional if already in T3",
+        "replication": "two brothers greeting in public hall, horizontal framing; avoid strangers",
+        "duplicates": "pending cross inventory"
       }
     }
   ]
