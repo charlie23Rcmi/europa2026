@@ -25,10 +25,12 @@
     }
   },
   "primaryFilmStill": {
-    "url": null,
-    "source": "https://tokyofox.net/2011/02/17/london-pt-007-james-bond-filming-locations/",
+    "url": "https://www.extstreet.com/stills/1301836171557096967081995347759310366687179160548995205.jpg",
+    "source": "https://www.extstreet.com/On_Her_Majesty%27s_Secret_Service.html",
     "status": "pending direct image",
-    "credit": null
+    "credit": "Film rights holders",
+    "id": "A01",
+    "verification": "Image pixels returned through source-page click and visually inspected; independent direct repeat not tested"
   },
   "contextFilmStills": [],
   "realPhotos": [],
@@ -44,7 +46,8 @@
     "originSource": "research/inventory.json#opt-3-6",
     "straightLineMeters": 292,
     "walkingMeters": null,
-    "method": "haversine; approximate itinerary origin and published location reference; not walking"
+    "method": "haversine; approximate itinerary origin and published location reference; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=St%20Paul's%20Cathedral%20London&destination=College%20of%20Arms%2C%20Queen%20Victoria%20Street%2C%20London&travelmode=walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -52,12 +55,12 @@
     "cost": null
   },
   "filmTimestamp": {
-    "value": "00:47:56",
+    "value": "00:45:30",
     "source": "https://www.extstreet.com/On_Her_Majesty%27s_Secret_Service.html",
-    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
+    "verification": "Source entry read and associated still opened via numbered source link; independent playback not performed"
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "not verified; authorized video exception",
     "url": null,
     "duration": null,
     "sceneOffset": null
@@ -73,10 +76,11 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
-    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable.",
+    "Published time and source-page A verified; B not recovered; standalone image access, walking distance, panorama and historical dedup not certified."
   ],
   "duplicateControl": {
     "status": "pending"
@@ -86,5 +90,13 @@
     "conditional": true,
     "distanceBand": "0–300 m",
     "note": "No confirmed descent or walking route; complementary GPS source, not a new blanket portal authorization."
+  },
+  "historicalTimestampCorrection": {
+    "previous": {
+      "value": "00:47:56",
+      "source": "https://www.extstreet.com/On_Her_Majesty%27s_Secret_Service.html",
+      "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
+    },
+    "reason": "Ext.Street assigns 00:47:56 to Lauterbrunnen train, not College of Arms"
   }
 }
