@@ -9,12 +9,17 @@
   "location": {
     "address": "Two Temple Place, London",
     "coordinates": [
-      51.5111,
-      -0.1143
+      51.51151,
+      -0.1123
     ],
-    "precision": "Temple Place street reference, not exact camera",
+    "precision": "published building reference, not cinematic camera",
     "source": "https://www.framepin.co/en/location/temple-place",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Two%20Temple%20Place%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.51151,-0.1123",
+    "coordinateSource": "https://commons.wikimedia.org/wiki/File:2_Temple_Place.jpg",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51151,-0.1123",
+      "verified": false
+    }
   },
   "distance": {
     "origin": "Covent Garden",
@@ -22,14 +27,18 @@
       51.512,
       -0.124
     ],
-    "straightLineMeters": 679,
+    "originSource": "research/inventory.json#opt-3-1",
+    "straightLineMeters": 812,
     "walkingMeters": null,
-    "method": "approximate straight line, optional origin"
+    "method": "Haversine from approximate itinerary pin; routing unavailable",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent%20Garden%20London&destination=Two%20Temple%20Place%2C%20London&travelmode=walking"
   },
   "primaryFilmStill": {
     "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/55064.jpg/w/600/h/340/crop/true/nos/4397_the%20batman_two%20temple%20place_0.png",
     "source": "https://www.sceen-it.com/sceen/4397/The-Batman/Two-Temple-Place",
-    "status": "pixels inspected 2026-12-13; scene match"
+    "status": "pixels inspected 2026-12-13; scene match",
+    "id": "A01",
+    "verification": "source page image link returned pixels; inspected 2026-12-13"
   },
   "comparisonEvidence": [
     {
@@ -38,31 +47,69 @@
       "status": "pixels inspected; composite A/B, not separate assets; credit Atlas of Wonders / Warner Bros / Google Maps"
     }
   ],
-  "videoEvidence": null,
-  "filmTimestamp": null,
+  "videoEvidence": {
+    "videoId": "V01",
+    "url": "https://clip.cafe/the-batman-2022/tonight-a-son-lost-a-father/",
+    "provider": "Clip.Cafe",
+    "duration": 7,
+    "status": "indexed metadata accessible; direct playback not verified; media exception applies"
+  },
+  "filmTimestamp": {
+    "value": "00:17:29",
+    "seconds": 1049,
+    "source": "https://clip.cafe/the-batman-2022/tonight-a-son-lost-a-father/",
+    "precision": "published start of press statement clip",
+    "verification": "indexed clip metadata and transcript retrieved 2026-12-13; direct playback not verified"
+  },
   "sourceUrls": [
     "https://www.sceen-it.com/sceen/4397/The-Batman/Two-Temple-Place",
     "https://mapsofmovies.com/f/the-batman/",
     "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
-    "https://www.framepin.co/en/location/temple-place"
+    "https://www.framepin.co/en/location/temple-place",
+    "https://commons.wikimedia.org/wiki/File:2_Temple_Place.jpg",
+    "https://clip.cafe/the-batman-2022/tonight-a-son-lost-a-father/"
   ],
   "access": {
-    "public": "public exterior only; visit-date conditions not checked"
+    "public": "Exterior public pavement; entry to private grounds not assumed"
   },
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Audit 076 distinguishes BAT-014 and BAT-018; exhaustive historical match pending"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
+    "Walking distance and Street View panorama not certified.",
+    "No independent film playback.",
+    "Exact camera match not established; direct video access unverified.",
+    "Historical duplicate review partial."
   ],
   "temporalLead": {
     "value": "00:15:32",
     "source": "https://clip.cafe/the-batman-2022/i-asked-him-to-come-pete/",
     "status": "related interior dialogue mentioning press downstairs; not exterior press conference timestamp"
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2_Temple_Place.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2_Temple_Place.jpg",
+      "author": "Paul Farmer",
+      "license": "CC BY-SA 2.0",
+      "cameraCoordinates": [
+        51.51124,
+        -0.1123
+      ],
+      "cameraBearing": 0,
+      "verification": "original file link returned image pixels; inspected 2026-12-13",
+      "match": "same building and entrance gates; exact camera not matched"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "B01 faces building and entrance gates; A01 shows press gathering at steps"
   }
 }
