@@ -1,0 +1,938 @@
+{
+  "start": 64,
+  "rows": [
+    {
+      "id": "DISC-DC-017",
+      "category": "03-DC",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-017.json",
+      "sha": "95ddffb7209df681cddbd5b35377414d79fc5fd0",
+      "production": "Wonder Woman",
+      "scene": "Steve apremia a Diana cuando ella se detiene a ver un bebé.",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "production": "candidate_approved",
+        "scene": "candidate_approved"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published location reference; source not independently certified",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:48:14",
+          "source": "https://clip.cafe/wonder-woman-2017/no-no-no-no-babies-oh-oh/t/2",
+          "precision": "published film-time reference in search result",
+          "verification": "search index consulted; direct clip page inaccessible in this session; no playback",
+          "edition": "unspecified",
+          "sceneMatchSource": "https://moviemaps.org/movies/22b",
+          "sceneCue": "Diana notices baby; Steve urges her onward"
+        },
+        "A": false,
+        "B": true,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [
+          {
+            "url": "https://www.movie-locations.com/movies/w/Wonder-Woman-Stone-Buildings-2018.jpg",
+            "source": "https://www.movie-locations.com/movies/w/Wonder-Woman.php",
+            "credit": "movie-locations.com watermark",
+            "match": "location reference, exact camera comparison pending",
+            "verified": "direct pixels inspected 2026-12-13",
+            "portalEmbedding": "untested"
+          }
+        ],
+        "V": [
+          {
+            "url": "https://clip.cafe/wonder-woman-2017/no-no-no-no-babies-oh-oh/t/2",
+            "status": "indexed matching clip, playback not verified"
+          }
+        ]
+      },
+      "access": {
+        "public": null,
+        "hours": null,
+        "limitations": "visit-date and exact access pending"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified.",
+        "No new exact timestamp or image playback certified. Walking and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-DC-018",
+      "category": "03-DC",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-018.json",
+      "sha": "29d6737d841d7a5ffe32f0362a5b5bb6c7737717",
+      "production": "Wonder Woman",
+      "scene": "Steve explica a Diana que debe presentarse ante sus superiores.",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "production": "candidate_approved",
+        "scene": "candidate_approved"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "8–10 Old Square vicinity, not verified number 11",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:47:54",
+          "source": "https://clip.cafe/wonder-woman-2017/you-come-with-me-first-to-deliver-this-and-then-well-get-you-a-ticket-uh/",
+          "precision": "published dialogue anchor; precise Old Square frame unverified",
+          "verification": "indexed Timestamp in Movie and matching transcript; no playback",
+          "sceneMatchSource": "https://moviemaps.org/movies/22b"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": null,
+        "hours": null,
+        "limitations": "visit-date and exact access pending"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Direct A/B images, GPS, distance, timestamp, video, access, historical dedup and portal compatibility not verified.",
+        "No new exact timestamp or image playback certified. Walking and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-DC-019",
+      "category": "03-DC",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-019.json",
+      "sha": "f9e86c1d7d5d06ccbf048c8a3db76d867c52e1d5",
+      "production": "Superman",
+      "scene": "UK premiere 2025-07-02, not a movie scene",
+      "status": "closed_homage_not_filming",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": false,
+        "gpsPrecision": null,
+        "maps": true,
+        "streetView": false,
+        "panoramaVerified": false,
+        "distance": false,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=jM5rIlULr7k",
+            "publisher": "Warner Bros UK & Ireland",
+            "status": "Official event listing found; playback not verified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit conditions not verified; no restricted access"
+      },
+      "exceptions": {
+        "timestampStatus": "not applicable: premiere, not film scene",
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "homage only",
+          "note": "Retain historical opportunity, not a filming location."
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+        "No new exact timestamp or image playback certified. Walking and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-DC-020",
+      "category": "03-DC",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-020.json",
+      "sha": "3d77ec1dbed858a753916d075924962491563f74",
+      "production": "The Flash",
+      "scene": "Two Barrys watch television",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "venue reference, not interior camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit conditions not verified; no restricted access"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+        "No new exact timestamp or image playback certified. Walking and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-DC-021",
+      "category": "03-DC",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-021.json",
+      "sha": "43cdd56f80e133bfd7cd768860c71a903d4f3993",
+      "production": "The Flash",
+      "scene": "Two Barrys approach bar",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "nearby Flight Club reference only; junction not independently pinpointed",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit conditions not verified; no restricted access"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+        "No new exact timestamp or image playback certified. Walking and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-DC-022",
+      "category": "03-DC",
+      "path": "research/cinema/discovery/03-DC/DISC-DC-022.json",
+      "sha": "f6fc6ebda874cac78eb08b6afd43408dea7a3605",
+      "production": "The Flash",
+      "scene": "Interior appeal hearing",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "college reference, not Great Hall camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit conditions not verified; no restricted access"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+        "No new exact timestamp or image playback certified. Walking and panorama unverified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-001",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-001.json",
+      "sha": "ceb6a7f3b00711cf9b1832691656cf8d111f91db",
+      "production": "Spider-Man: Far From Home",
+      "scene": "MJ and Ned on tour bus",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark/street reference; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "id": "A01",
+            "url": "https://storage.googleapis.com/moviemaps/img/1p6n.13iikt.940.jpg",
+            "source": "https://moviemaps.org/images/1p6n",
+            "verification": "Source-page click returned actual visible pixels 2026-12-13; standalone repeat not tested",
+            "credit": "Columbia Pictures Industries, Inc."
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access and safe photo position not verified; no roadway posing"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, exact film time and historical deduplication pending.",
+        "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "pending",
+        "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-002",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-002.json",
+      "sha": "e4da55a6c744f57b4435dcf2ecfb70411bfcc934",
+      "production": "Spider-Man: Far From Home",
+      "scene": "Exterior battle production; exact shot unresolved",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "Tower Bridge vicinity only; Wharf exact coordinates unresolved",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access and safe photo position not verified; no roadway posing"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, exact film time and historical deduplication pending.",
+        "Studio backlot and CGI used for battle; do not assume shot filmed at real bridge.",
+        "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "pending",
+        "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-003",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-003.json",
+      "sha": "d82fb438dc9e511ff082f3582ae283496487261f",
+      "production": "Avengers: Age of Ultron",
+      "scene": "Thor's vision of Asgard",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark/street reference; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://clip.cafe/avengers-age-of-ultron-2015/youre-a-destroyer-odinson/",
+            "status": "Indexed dialogue matches vision; direct page inaccessible; timestamp and playback unverified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit-date access unverified; interiors conditional"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+        "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-004",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-004.json",
+      "sha": "403ee44d480cb5a8e2c9a29fc90cfd93a5847cc6",
+      "production": "Captain America: The First Avenger",
+      "scene": "VE Day celebration",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark/street reference; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": true,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/32504.jpg/w/600/h/340/crop/true/nos/p2h.8r7y3a.940-1.jpg",
+            "source": "https://www.sceen-it.com/sceen/1405/Captain-America-The-First-Avenger/Trafalgar-Square",
+            "status": "direct pixels inspected 2026-12-13; new Discovery reference, prior portal duplication not excluded",
+            "role": "contextual establishing shot"
+          }
+        ],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access and safe photo position not verified; no roadway posing"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, exact film time and historical deduplication pending.",
+        "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "pending",
+        "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-005",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-005.json",
+      "sha": "527508640cccd759bd3c5013b29976ea7d935249",
+      "production": "Captain America: The First Avenger",
+      "scene": "Newspapers sold above Allied bunker",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark/street reference; not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access and safe photo position not verified; no roadway posing"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, exact film time and historical deduplication pending.",
+        "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "pending",
+        "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-006",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-006.json",
+      "sha": "0e88b24bae4b61ae3bbfd56fe2e762fc9f2e6be3",
+      "production": "Doctor Strange",
+      "scene": "Kaleidoscopic church scene",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit-date access unverified; interiors conditional"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+        "Walking route, panorama, media and historical dedup not certified. Exact cinematic timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-007",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-007.json",
+      "sha": "145da8e46f073d5ae4f6186fb43f51583a2b437e",
+      "production": "Doctor Strange",
+      "scene": "Opening escape from library",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=ycIFXaKMe5g",
+            "status": "search listing retrieved; playback and individual shot offsets not verified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit-date access unverified; interiors conditional"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+        "Walking route, panorama, media and historical dedup not certified. Exact cinematic timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-008",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-008.json",
+      "sha": "a600806da0521ed3a695065ba846aa749b7c4ed4",
+      "production": "Doctor Strange",
+      "scene": "Ancient One falls to street",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "postal building vicinity, not fall camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit-date access unverified; interiors conditional"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS and itinerary relationship provisional; distance, exact time, visual match, access and duplicate control pending.",
+        "Walking route, panorama, media and historical dedup not certified. Exact cinematic timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-009",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-009.json",
+      "sha": "3824d3e5121a71d445a7707840f7cb533a299d71",
+      "production": "Thor: The Dark World",
+      "scene": "Darcy drives Jane toward warehouse",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "visit access and safe photo position not verified; no roadway posing"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, distance, exact film time and historical deduplication pending.",
+        "Walking route, panorama, media and historical dedup not certified. Exact cinematic timestamp unresolved."
+      ],
+      "duplicateControl": {
+        "status": "pending",
+        "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-MV-010",
+      "category": "04-Marvel",
+      "path": "research/cinema/discovery/04-Marvel/DISC-MV-010.json",
+      "sha": "537f07273392555620be1d8e55a7bc3d566d105c",
+      "production": "Loki",
+      "scene": "Movie premiere exterior",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "map center, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "00:03:56",
+          "range": "00:03:56.500–00:04:02.125",
+          "source": "https://www.subtitlecat.com/subs/569/Loki.S02E02.1080p.WEB.H264-LAZYCUNTS.html",
+          "precision": "dialogue anchor during premiere sequence; exact exterior facade frame not timed",
+          "verification": "subtitle page directly read 2026-12-13; no playback"
+        },
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=wv6l6FIJkAY",
+            "status": "official clip indexed 2026-10-27; direct opening failed; playback and individual location offsets unverified"
+          }
+        ]
+      },
+      "access": {
+        "public": "visit access unverified; lower levels conditional; no restricted entry"
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Exact frame time, visual inspection, walking route, historical deduplication and access pending. Shared clip counts once.",
+        "Walking route, panorama, media and historical dedup not certified. Subtitle anchor only, not exact facade timestamp."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    }
+  ]
+}
