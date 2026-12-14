@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue authorized recovery to 156/156, reconcile component indicators and technical dispositions; no portal edits.",
+  "next": "Reconcile component counts and prepare final inventory for coordinator; no portal edits.",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -585,18 +585,18 @@
     "publicationAuthorized": false
   },
   "correction01": {
-    "status": "authorized_autonomous_recovery",
+    "status": "interventions_finished_component_audit_pending",
     "baseline": 156,
     "checkpoints": [
       39,
       110,
       156
     ],
-    "intervened": 150,
+    "intervened": 156,
     "complete": 0,
     "exceptionsComplete": 0,
-    "incomplete": 150,
-    "pending": 6,
+    "incomplete": 156,
+    "pending": 0,
     "newGPS": 2,
     "newPublishedTimes": 0,
     "newAContext": 2,
@@ -626,10 +626,10 @@
       "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
       "newVideoReferences": 1
     },
-    "percentage": 96.15,
+    "percentage": 100,
     "nextCheckpoint": 156,
     "nextCheckpointPercentage": 100,
-    "remainingToCheckpoint": 6,
+    "remainingToCheckpoint": 0,
     "coordinatorValidatedIntervened": 110,
     "priorityGpsCorrections": [
       "DISC-007-011",
@@ -638,11 +638,12 @@
     "metricNote": "110 interventions accepted by coordinator at 70% checkpoint; component counters historical, to be reconciled at final audit; not technical completeness.",
     "portalChanged": false,
     "lastBatch": [
-      "DISC-NH-006",
-      "DISC-NH-007",
-      "DISC-NH-008",
-      "DISC-NH-009",
-      "DISC-NH-010"
+      "DISC-NH-012",
+      "DISC-NH-013",
+      "DISC-NH-014",
+      "DISC-SER-001",
+      "DISC-SER-002",
+      "DISC-BAT-019"
     ]
   }
 }
