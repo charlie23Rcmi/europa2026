@@ -9,21 +9,39 @@
   "sceneDescription": "Hellfire Club interior; original club closed in 2020",
   "location": {
     "address": "Former Café de Paris, Coventry Street, London, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5106,
+      -0.132
+    ],
+    "precision": "published building/street reference, not camera",
     "source": "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Former%20Caf%C3%A9%20de%20Paris%2C%20Coventry%20Street%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5106,-0.132",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101264006-former-rialto-cinema-and-cafe-de-paris-st-jamess-ward/maps",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5106,-0.132",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 1109,
+    "walkingMeters": null,
+    "origin": "Mayfair",
+    "originCoordinates": [
+      51.51,
+      -0.148
+    ],
+    "originSource": "research/inventory.json#d3-9",
+    "method": "Haversine; approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.148&destination=51.5106,-0.132&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php"
+    "https://www.movie-locations.com/movies/x/X-Men-First-Class.php",
+    "https://www.londonpicturearchive.org.uk/view-item?i=139905",
+    "https://gb.britishlistedbuildings.co.uk/101264006-former-rialto-cinema-and-cafe-de-paris-st-jamess-ward/maps"
   ],
   "access": {
     "public": "former club closed in 2020; current interior access not verified"
@@ -32,11 +50,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
-  ]
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+    "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Former club reopened as Lío in 2023 per archive; current interior condition and access unresolved."
+  }
 }
