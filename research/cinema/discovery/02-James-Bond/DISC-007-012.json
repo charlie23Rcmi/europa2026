@@ -30,10 +30,28 @@
     "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
     "credit": "film rights holders; linked via Ext.Street"
   },
-  "contextFilmStills": [],
-  "realPhotos": [],
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://www.reelstreets.com/wp-content/uploads/2022/11/7C075C13-1A8A-4AC3-AEB4-ECE0DC5351DA.jpeg",
+      "source": "https://www.reelstreets.com/films/skyfall/",
+      "verification": "Source-page link returned image pixels; visually inspected 2026-12-13; standalone repeat test pending"
+    }
+  ],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "frameId": "A02",
+      "url": "https://www.reelstreets.com/wp-content/uploads/2022/10/skyfall31n.jpg",
+      "source": "https://www.reelstreets.com/films/skyfall/",
+      "credit": "SJ / ReelStreets",
+      "verification": "Source-page link returned image pixels; visually inspected 2026-12-13; standalone repeat test pending",
+      "match": "Matching theatre and station entrance from pavement"
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "comparison": "Matching theatre and station entrance from pavement"
   },
   "distance": {
     "origin": "Trafalgar Square",
@@ -54,7 +72,7 @@
   "filmTimestamp": {
     "value": "01:38:52",
     "source": "https://www.extstreet.com/Skyfall.html",
-    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
+    "verification": "Published scene time read 2026-12-13; exact ReelStreets frame offset not independently timed"
   },
   "videoEvidence": {
     "status": "pending",
@@ -75,10 +93,11 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
-    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable.",
+    "GPS/distance not newly certified; source-page image retrieval only; walking and panorama unverified; no playback."
   ],
   "duplicateControl": {
     "status": "pending"
