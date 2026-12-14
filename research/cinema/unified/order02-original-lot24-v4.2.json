@@ -1,0 +1,894 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D04-V4-OX-01",
+      "origin": "Cine original",
+      "production": "Tomorrow Never Dies",
+      "year": 1997,
+      "day": 4,
+      "country": "United Kingdom",
+      "pointId": "extra-d4-pdf-1",
+      "sceneDescription": "Aston Martin DB5 parked in university precinct while Bond studies Danish",
+      "characters": [
+        "James Bond (Pierce Brosnan), associated sequence",
+        "Inga Bergstrom (Cecilie Thomsen), associated sequence"
+      ],
+      "location": {
+        "address": "New College, Holywell Street, Oxford",
+        "coordinates": [
+          51.7549086,
+          -1.2516265
+        ],
+        "precision": "college_reference_not_courtyard",
+        "source": "https://www.parksandgardens.org/places/new-college-oxford",
+        "mapsUrl": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+        "streetView": {
+          "url": null,
+          "verified": false,
+          "reason": "courtyard unavailable; exterior not equivalent"
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "orientation": null,
+        "pose": null
+      },
+      "distance": {
+        "origin": "Centro histórico de Oxford",
+        "originCoordinates": null,
+        "originSource": "research/inventory.json#extra-d4-pdf-1",
+        "straightLineMeters": null,
+        "walkingMeters": null,
+        "method": "not calculated; itinerary reference has no coordinates and courtyard inaccessible"
+      },
+      "filmTimestamp": {
+        "value": "00:23:52",
+        "source": "https://www.imcdb.org/v004211.html",
+        "precision": "historical reported DB5 captured-frame time; exact A01 match not certified"
+      },
+      "filmTimeReferences": [
+        {
+          "referenceId": "FT01",
+          "originalValue": "00:23:52",
+          "seconds": 1432,
+          "meaning": "IMCDb captured-frame position for DB5; exact A01 equivalence and edition unverified",
+          "edition": null,
+          "sourceUrl": "https://www.imcdb.org/v004211.html",
+          "accuracy": "reported"
+        },
+        {
+          "referenceId": "FT02",
+          "originalValue": "00:00:00",
+          "seconds": 0,
+          "meaning": "Clip.Cafe reported timestamp for interior clip; inconsistent with DB5 context, not usable",
+          "edition": null,
+          "sourceUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+          "accuracy": "conflicting"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+        "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+        "opened": true
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1623.jpg",
+          "match": "access toward courtyard, non-equivalent",
+          "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+          "author": "Piotr Zając",
+          "license": "not verified",
+          "cameraCoordinates": null,
+          "opened": true
+        },
+        {
+          "id": "B02",
+          "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1625.jpg",
+          "match": "Holywell Street entrance, non-equivalent",
+          "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+          "author": "Piotr Zając",
+          "license": "not verified",
+          "cameraCoordinates": null,
+          "opened": true
+        }
+      ],
+      "relatedContextScenes": [
+        {
+          "sceneId": "CIN-D04-V4-OX-02",
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-02.json",
+          "role": "context_only",
+          "independentVideoRequired": false
+        }
+      ],
+      "contextFilmStills": [
+        {
+          "sceneId": "CIN-D04-V4-OX-02",
+          "frameId": "A01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+          "role": "optional_context"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "alternative",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+              "finding": "Indexed title describes Danish lesson; no confirmation of DB5 or Oxford establishing shot; uploader and playback unverified."
+            }
+          ],
+          "directorApproval": {
+            "status": "rejected",
+            "date": "2026-12-08",
+            "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+            "scope": "V01 and V02 audiovisual links only"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame-by-frame verification; source metadata only."
+            ]
+          },
+          "limitations": [
+            "No exact frame or video timestamp confirmed; playback not verified.",
+            "No affirmative provider authorization; no public portal integration.",
+            "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
+          ]
+        },
+        {
+          "videoId": "V02",
+          "role": "complementary",
+          "videoUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+          "provider": "Clip.Cafe",
+          "durationSeconds": 27,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "reported",
+          "matchStatus": "alternative",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+              "finding": "Page opens, transcript confirms interior dialogue; reported 00:00:00 film timestamp unusable as actual scene time."
+            },
+            {
+              "sourceUrl": "https://clip.cafe/termsandconditions",
+              "finding": "Personal-use terms do not establish title-specific studio authorization."
+            }
+          ],
+          "directorApproval": {
+            "status": "rejected",
+            "date": "2026-12-08",
+            "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+            "scope": "V01 and V02 audiovisual links only"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending",
+            "evidence": [
+              "No playback/frame-by-frame verification; source metadata only."
+            ]
+          },
+          "limitations": [
+            "No exact frame or video timestamp confirmed; playback not verified.",
+            "No affirmative provider authorization; no public portal integration.",
+            "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
+          ]
+        },
+        {
+          "videoId": "V03",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": 1266,
+          "temporalAccuracy": "reported",
+          "matchStatus": "partial",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "unknown",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+              "finding": "Search index chapter 21:06 identifies Tomorrow Never Dies in Aston Martin all-scenes compilation; playback inaccessible to researcher."
+            },
+            {
+              "source": "director validation, order 02 round 2",
+              "finding": "Director confirms automobile in Oxford; no exact A01 frame offset or OX-02 panorama confirmation supplied."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+            "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "unknown",
+            "overall": "pending"
+          },
+          "limitations": [
+            "Chapter timestamp not exact frame timestamp; uploader authorization unverified; no public portal integration."
+          ]
+        }
+      ],
+      "activeVideoIds": [
+        "V03"
+      ],
+      "primaryVideoId": "V03",
+      "access": {
+        "description": "New College cerrado del 23 dic al 4 ene; visita prevista 23 dic, no acceso al patio; solo exterior alternativo, no réplica exacta.",
+        "source": "https://www.new.ox.ac.uk/planned-closures",
+        "status": "source_review_partial",
+        "visitDate": "2026-12-23",
+        "historicalReview": {
+          "date": "2026-12-23",
+          "hours": "closed",
+          "cost": null,
+          "access": "no college courtyard visit; exterior only",
+          "source": "https://www.new.ox.ac.uk/planned-closures"
+        }
+      },
+      "sourceUrls": [
+        "https://www.reelstreets.com/films/tomorrow-never-dies/",
+        "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
+        "https://www.new.ox.ac.uk/planned-closures",
+        "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+        "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+        "https://www.imcdb.org/v004211.html",
+        "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+        "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+        "https://clip.cafe/termsandconditions",
+        "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+        "https://bondscenes.com/cars/aston-martin-db5/",
+        "https://www.parksandgardens.org/places/new-college-oxford"
+      ],
+      "userApproval": {
+        "status": "approved",
+        "date": "2026-12-08",
+        "scope": "Director accepted scene 100%; DB5 is cinematic protagonist; access and technical limitations retained"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "historical_exception",
+        "instruction": "Patio cerrado durante visita; exterior no equivalente"
+      },
+      "componentReview": {
+        "gps": "college reference only, courtyard exact position unknown",
+        "maps": "historical coordinate link",
+        "streetView": "not available for target",
+        "distance": "not calculable from unpinned itinerary reference",
+        "time": "reported 00:23:52; frame not certified",
+        "A": "approved A01 retained",
+        "B": "approved access references, not equivalent to film frame",
+        "video": "V03 approved, chapter 21:06 not film timestamp; V01/V02 rejected and excluded from active presentation",
+        "access": "historical official closure Dec 23–Jan 4; exterior only, no equivalent replica",
+        "replication": "historical exception; no exact replica during visit",
+        "duplicates": "cross-inventory pending; London moving DB5 distinct; OX-02 context only"
+      },
+      "limitations": [
+        "007 Travelers article contains comparison material; direct B file not recovered",
+        "Front Quad photos inspected but not accepted as equivalent facade",
+        "No exact GPS; no interior replication during visit",
+        "New B01/B02 show access/entrance, not matching film frame; license unverified; director approved reference.",
+        "OX-02 contextual only; no separate record. DB5 and panorama exact video offsets pending. Excluded Clip.Cafe they-frequently-do-with-you because transcript describes BMW briefing despite Danish lesson title; reported 28:34 is not DB5 timing.",
+        "No playback or individual frame match certified; access and authorization pending.",
+        "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+        "Round 2: Oxford parked DB5 distinct from moving DB5 at Strand/Somerset House, London; OX-02 context remains unverified.",
+        "V03 approved by director for Oxford automobile; exact A01 frame, OX-02 context, temporal certification and rights still pending.",
+        "Protected historical scene; no new external research. No new distance or precise courtyard GPS fabricated. Current access notice not rechecked."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory",
+        "contextOnly": [
+          "CIN-D04-V4-OX-02"
+        ]
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-01.json",
+          "sha": "66040ec15861ce3412a2c3408fa546a382a10083"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D04-V4-OX-01.json",
+          "sha": "5c6727e0ae6a6f3e5c61e81594abb7a7b3b09066"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D04-V4-OX-01",
+        "day": 4,
+        "production": "Tomorrow Never Dies",
+        "title": "Aston Martin DB5 en New College",
+        "proposedDisposition": "H",
+        "reason": "Patio cerrado durante visita; exterior no equivalente",
+        "historicalApproval": "approved",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+          "B": [
+            "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1623.jpg",
+            "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1625.jpg"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.7549086,
+            -1.2516265
+          ],
+          "precision": "college_reference_not_courtyard",
+          "source": "https://www.parksandgardens.org/places/new-college-oxford",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "New College cerrado del 23 dic al 4 ene; visita prevista 23 dic, no acceso al patio; solo exterior alternativo, no réplica exacta.",
+          "source": "https://www.new.ox.ac.uk/planned-closures",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D04-V4-OX-01",
+              "day": 4,
+              "production": "Tomorrow Never Dies",
+              "priorPin": {
+                "coordinates": [
+                  51.7549086,
+                  -1.2516265
+                ],
+                "precision": "college_reference_not_courtyard",
+                "source": "https://www.parksandgardens.org/places/new-college-oxford",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-oxford-landmark-verification-v4.2.json",
+            "sha": "19dc9b5a50862ac9f6aaf17fea76ef8cf183e641",
+            "record": {
+              "id": "CIN-D04-V4-OX-01",
+              "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-01.json",
+              "sha": "66040ec15861ce3412a2c3408fa546a382a10083",
+              "sources": [
+                "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+                "https://www.filminginengland.co.uk/over-25-years-of-007-filming-locations-in-england/",
+                "https://www.new.ox.ac.uk/planned-closures",
+                "https://www.new.ox.ac.uk/directions"
+              ],
+              "finding": "Courtyard at college entrance corroborated; Christmas closure Dec 23 through Jan 4 confirmed on official 2026 list. Main entrance Holywell Street distinct from original New College Lane entrance. No exact courtyard pin newly verified. Do not present exterior alternative as equivalent.",
+              "disposition": "access_exception_confirmed",
+              "panoramaVerified": false
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D04-V4-OX-01",
+              "day": 4,
+              "production": "Tomorrow Never Dies",
+              "geographyReference": {
+                "coordinates": [
+                  51.7549086,
+                  -1.2516265
+                ],
+                "precision": "college_reference_not_courtyard",
+                "source": "https://www.parksandgardens.org/places/new-college-oxford",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.7549086,-1.2516265",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-23",
+                "hours": "closed",
+                "cost": null,
+                "access": "no college courtyard visit; exterior only",
+                "source": "https://www.new.ox.ac.uk/planned-closures"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D04-V4-OX-01",
+        "day": 4,
+        "production": "Tomorrow Never Dies",
+        "title": "Aston Martin DB5 en New College",
+        "priorDisposition": "H",
+        "practicalDecision": {
+          "status": "historical_exception",
+          "instruction": "Patio cerrado durante visita; exterior no equivalente"
+        },
+        "unresolved": "Patio cerrado durante visita; exterior no equivalente",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.1",
+        "day": 4,
+        "sceneId": "CIN-D04-V4-OX-01",
+        "pointId": "extra-d4-pdf-1",
+        "production": "Tomorrow Never Dies",
+        "year": 1997,
+        "sceneDescription": "Aston Martin DB5 parked in university precinct while Bond studies Danish",
+        "location": "New College, Holywell Street, Oxford",
+        "sourceUrls": [
+          "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
+          "https://www.new.ox.ac.uk/planned-closures",
+          "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+          "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/"
+        ],
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+          "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "opened": true
+        },
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1623.jpg",
+            "match": "access toward courtyard, non-equivalent",
+            "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+            "author": "Piotr Zając",
+            "license": "not verified",
+            "cameraCoordinates": null,
+            "opened": true
+          },
+          {
+            "id": "B02",
+            "url": "https://bondlocations.com/wp-content/uploads/2026/01/oxford-1625.jpg",
+            "match": "Holywell Street entrance, non-equivalent",
+            "source": "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+            "author": "Piotr Zając",
+            "license": "not verified",
+            "cameraCoordinates": null,
+            "opened": true
+          }
+        ],
+        "photoSourceScope": "Bond Locations supplemental photographic evidence; license not verified",
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "accessStatus": "Closed to tourists Dec 23 2026–Jan 4 per official calendar",
+        "orientation": null,
+        "subjectPose": null,
+        "status": "user_approved_partial_replication",
+        "limitations": [
+          "007 Travelers article contains comparison material; direct B file not recovered",
+          "Front Quad photos inspected but not accepted as equivalent facade",
+          "No exact GPS; no interior replication during visit",
+          "New B01/B02 show access/entrance, not matching film frame; license unverified; director approved reference."
+        ],
+        "userApproval": {
+          "status": "approved",
+          "date": "2026-12-08",
+          "scope": "Director accepted scene 100%; DB5 is cinematic protagonist; access and technical limitations retained"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_coordinator_audit",
+          "primaryImage": "A01",
+          "realPhotos": [
+            "B01",
+            "B02"
+          ],
+          "displayDirectLinks": true,
+          "showMapPins": [],
+          "videoStatus": "pending Alfred Cine Videos",
+          "replicationNote": "007 Travelers article contains comparison material; direct B file not recovered; Front Quad photos inspected but not accepted as equivalent facade; No exact GPS; no interior replication during visit",
+          "portalStatus": "pending_coordinator_audit"
+        },
+        "videoSearchHints": {
+          "characters": [
+            "James Bond (Pierce Brosnan), associated sequence",
+            "Inga Bergstrom (Cecilie Thomsen), associated sequence"
+          ],
+          "narrativeContext": "After Oxford establishing shot OX-02, DB5 parked during Danish lesson. Search same sequence for actors; do not substitute interior for courtyard shot.",
+          "keywords": [
+            "Tomorrow Never Dies Oxford Danish lesson Aston Martin DB5",
+            "Tomorrow Never Dies Inga Bergstrom New College"
+          ],
+          "filmTimeStatus": "pending",
+          "dialogue": null,
+          "frameId": "A01",
+          "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+          "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately.",
+          "contextFrames": [
+            {
+              "sceneId": "CIN-D04-V4-OX-02",
+              "frameId": "A01",
+              "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+              "role": "optional_context"
+            }
+          ]
+        },
+        "relatedContextScenes": [
+          {
+            "sceneId": "CIN-D04-V4-OX-02",
+            "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-02.json",
+            "role": "context_only",
+            "independentVideoRequired": false
+          }
+        ]
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D04-V4-OX-01",
+        "day": 4,
+        "pointId": "extra-d4-pdf-1",
+        "production": "Tomorrow Never Dies",
+        "year": 1997,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-01.json",
+          "blobSha": "66040ec15861ce3412a2c3408fa546a382a10083",
+          "commitSha": "43dbf5788f8d8e2d86479883a8044adc19141703"
+        },
+        "sceneDescription": "Aston Martin DB5 parked in university precinct while Bond studies Danish",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg"
+          }
+        ],
+        "primaryVideoId": "V03",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "alternative",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+                "finding": "Indexed title describes Danish lesson; no confirmation of DB5 or Oxford establishing shot; uploader and playback unverified."
+              }
+            ],
+            "directorApproval": {
+              "status": "rejected",
+              "date": "2026-12-08",
+              "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+              "scope": "V01 and V02 audiovisual links only"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame-by-frame verification; source metadata only."
+              ]
+            },
+            "limitations": [
+              "No exact frame or video timestamp confirmed; playback not verified.",
+              "No affirmative provider authorization; no public portal integration.",
+              "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
+            ]
+          },
+          {
+            "videoId": "V02",
+            "role": "complementary",
+            "videoUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+            "provider": "Clip.Cafe",
+            "durationSeconds": 27,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "reported",
+            "matchStatus": "alternative",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+                "finding": "Page opens, transcript confirms interior dialogue; reported 00:00:00 film timestamp unusable as actual scene time."
+              },
+              {
+                "sourceUrl": "https://clip.cafe/termsandconditions",
+                "finding": "Personal-use terms do not establish title-specific studio authorization."
+              }
+            ],
+            "directorApproval": {
+              "status": "rejected",
+              "date": "2026-12-08",
+              "evidence": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+              "scope": "V01 and V02 audiovisual links only"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending",
+              "evidence": [
+                "No playback/frame-by-frame verification; source metadata only."
+              ]
+            },
+            "limitations": [
+              "No exact frame or video timestamp confirmed; playback not verified.",
+              "No affirmative provider authorization; no public portal integration.",
+              "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified."
+            ]
+          },
+          {
+            "videoId": "V03",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": 1266,
+            "temporalAccuracy": "reported",
+            "matchStatus": "partial",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "unknown",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+                "finding": "Search index chapter 21:06 identifies Tomorrow Never Dies in Aston Martin all-scenes compilation; playback inaccessible to researcher."
+              },
+              {
+                "source": "director validation, order 02 round 2",
+                "finding": "Director confirms automobile in Oxford; no exact A01 frame offset or OX-02 panorama confirmation supplied."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-08",
+              "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+              "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "unknown",
+              "overall": "pending"
+            },
+            "limitations": [
+              "Chapter timestamp not exact frame timestamp; uploader authorization unverified; no public portal integration."
+            ]
+          }
+        ],
+        "filmTimeReferences": [
+          {
+            "referenceId": "FT01",
+            "originalValue": "00:23:52",
+            "seconds": 1432,
+            "meaning": "IMCDb captured-frame position for DB5; exact A01 equivalence and edition unverified",
+            "edition": null,
+            "sourceUrl": "https://www.imcdb.org/v004211.html",
+            "accuracy": "reported"
+          },
+          {
+            "referenceId": "FT02",
+            "originalValue": "00:00:00",
+            "seconds": 0,
+            "meaning": "Clip.Cafe reported timestamp for interior clip; inconsistent with DB5 context, not usable",
+            "edition": null,
+            "sourceUrl": "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+            "accuracy": "conflicting"
+          }
+        ],
+        "sourceUrls": [
+          "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "https://www.007travelers.com/007-travel-stories/007-travel-story-oxford-england-2017/",
+          "https://www.new.ox.ac.uk/planned-closures",
+          "https://www.007travelers.com/filming-location/007-filming-location-oxford-colleges-courtyard-where-bond-parked-his-car-tomorrow-never-dies-1997/",
+          "https://bondlocations.com/2016/09/30/tomorrow-never-dies-in-oxford/",
+          "https://www.imcdb.org/v004211.html",
+          "https://www.youtube.com/watch?v=BaBkO1mvMpg",
+          "https://clip.cafe/tomorrow-never-dies-1997/how-do-say-im-not-here-in-danish/",
+          "https://clip.cafe/termsandconditions",
+          "https://www.youtube.com/watch?v=qpmC45nsJ_8",
+          "https://bondscenes.com/cars/aston-martin-db5/"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-08",
+          "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+          "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "No playback/frame-by-frame verification; source metadata only."
+          ]
+        },
+        "limitations": [
+          "OX-02 contextual only; no separate record. DB5 and panorama exact video offsets pending. Excluded Clip.Cafe they-frequently-do-with-you because transcript describes BMW briefing despite Danish lesson title; reported 28:34 is not DB5 timing.",
+          "No playback or individual frame match certified; access and authorization pending.",
+          "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+          "Round 2: Oxford parked DB5 distinct from moving DB5 at Strand/Somerset House, London; OX-02 context remains unverified.",
+          "V03 approved by director for Oxford automobile; exact A01 frame, OX-02 context, temporal certification and rights still pending."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V03",
+          "displayOrder": [
+            "V03"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Approved for director review; no public integration until provider permission confirmed."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-08",
+        "videoSearchHints": {
+          "characters": [
+            "James Bond (Pierce Brosnan), associated sequence",
+            "Inga Bergstrom (Cecilie Thomsen), associated sequence"
+          ],
+          "narrativeContext": "After Oxford establishing shot OX-02, DB5 parked during Danish lesson. Search same sequence for actors; do not substitute interior for courtyard shot.",
+          "keywords": [
+            "Tomorrow Never Dies Oxford Danish lesson Aston Martin DB5",
+            "Tomorrow Never Dies Inga Bergstrom New College"
+          ],
+          "filmTimeStatus": "pending",
+          "dialogue": null,
+          "frameId": "A01",
+          "frameUrl": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne005-535x227.jpeg",
+          "sourceUrl": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "limitations": "No inferred timestamp or actor identification from image alone; verify frame separately.",
+          "contextFrames": [
+            {
+              "sceneId": "CIN-D04-V4-OX-02",
+              "frameId": "A01",
+              "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+              "role": "optional_context"
+            }
+          ]
+        },
+        "extensions": {
+          "relatedContextScenes": [
+            {
+              "sceneId": "CIN-D04-V4-OX-02",
+              "path": "research/cinema/v4/recovery/CIN-D04-V4-OX-02.json",
+              "role": "context_only",
+              "independentVideoRequired": false
+            }
+          ],
+          "contextFrameMatches": [
+            {
+              "sceneId": "CIN-D04-V4-OX-02",
+              "frameId": "A01",
+              "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne004-535x227.jpeg",
+              "role": "optional_context",
+              "status": "pending",
+              "videoReferences": []
+            }
+          ],
+          "providerCheck": "2026-12-08: individually searched; YouTube uploader and rights unverified; Clip.Cafe terms reviewed.",
+          "directorFeedback": "Director rejected V01 and V02: romantic sequence precedes target shot of car passing, per director observation; exact continuity remains unverified.",
+          "rejectedVideoIds": [
+            "V01",
+            "V02"
+          ],
+          "round2": "2026-12-08 directed search; rejected links preserved",
+          "round2DirectorApproval": {
+            "status": "approved",
+            "date": "2026-12-08",
+            "evidence": "Director selected approved — contains the automobile in Oxford — in second validation OX-01 V03; no additional observations or exact seconds supplied.",
+            "scope": "V03 audiovisual link; Oxford automobile sequence confirmed by director, not independent technical certification"
+          }
+        }
+      }
+    }
+  ]
+}
