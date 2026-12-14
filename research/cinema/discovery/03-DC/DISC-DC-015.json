@@ -4,18 +4,27 @@
   "production": "Superman IV",
   "year": 1987,
   "day": 3,
-  "pointId": null,
+  "pointId": "opt-3-1",
   "sceneDescription": "Metropolis South subway",
   "location": {
     "address": "Aldwych Underground Station, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5119,
+      -0.1158
+    ],
     "source": "https://extstreet.com/Superman_IV.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aldwych%20Underground%20Station%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5119,-0.1158",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101401034-aldwych-underground-station-st-jamess-ward",
+    "precision": "published landmark/street reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5119,-0.1158",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:13:42",
     "source": "https://extstreet.com/Superman_IV.html",
-    "verification": "published frame timestamp read; independent playback not performed"
+    "verification": "Ext.Street indexed entry confirms 00:13:42 and Aldwych; independent playback not performed"
   },
   "primaryFilmStill": {
     "url": "https://extstreet.com/stills/65774080433408940893575.jpg",
@@ -25,24 +34,35 @@
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 568,
+    "walkingMeters": null,
+    "origin": "Covent Garden",
+    "originCoordinates": [
+      51.512,
+      -0.124
+    ],
+    "originSource": "research/inventory.json#opt-3-1",
+    "method": "Haversine, approximate pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.512,-0.124&destination=51.5119,-0.1158&travelmode=walking"
   },
   "sourceUrls": [
-    "https://extstreet.com/Superman_IV.html"
+    "https://extstreet.com/Superman_IV.html",
+    "https://gb.britishlistedbuildings.co.uk/101401034-aldwych-underground-station-st-jamess-ward",
+    "https://railwaymoviedatabase.com/superman-iv-the-quest-for-peace/"
   ],
   "access": {
-    "public": "visit conditions not verified; no restricted access"
+    "public": "closed station; interior access not assumed"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene."
+    "GPS, distance, precise framing and deduplication pending. Premiere is not a film scene.",
+    "Geographic reference is not camera GPS; walking and panorama not verified. Historical media not recertified."
   ]
 }
