@@ -15,7 +15,11 @@
     ],
     "precision": "source embedded map center, not camera",
     "source": "https://mculocationscout.com/2023/07/09/london-portrait-gallery-mcu-location-scout/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trinity%20House%2C%20Trinity%20Square%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.51022228523853,-0.07754306595829191",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51022228523853,-0.07754306595829191",
+      "verified": false
+    }
   },
   "distance": {
     "pointId": "opt-3-4",
@@ -27,8 +31,10 @@
     "originStatus": "alternativo",
     "straightLineMeters": 269,
     "walkingMeters": null,
-    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
-    "classification": "high proximity"
+    "method": "Haversine; approximate pins",
+    "classification": "high proximity",
+    "originSource": "research/inventory.json#opt-3-4",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.076&destination=51.51022228523853,-0.07754306595829191&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
@@ -48,12 +54,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+    "Exact timestamp unresolved; no newly certified images or playback. Walking route and panorama unverified."
   ],
   "strategicReview": {
     "pointId": "opt-3-4",
@@ -68,5 +75,14 @@
     "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
     "classification": "high proximity",
     "conditional": true
+  },
+  "episode": {
+    "season": 1,
+    "episode": 3,
+    "title": "Betrayed"
+  },
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Source page directly read: S01E03, exterior Trinity House, interiors Pinewood. Existing map center retained."
   }
 }
