@@ -8,10 +8,19 @@
   "sceneDescription": "Interior comisaría, escalera de escape",
   "location": {
     "address": "Lethaby Building, Southampton Row, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.5189,
+      -0.1205
+    ],
+    "precision": "listed building reference; not film camera",
     "source": "https://mapsofmovies.com/f/the-batman/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lethaby%20Building%2C%20Southampton%20Row%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5189,-0.1205",
+    "coordinateSource": "https://britishlistedbuildings.co.uk/101378790-central-st-martins-college-of-art-and-design-holborn-and-covent-garden-ward/maps",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5189,-0.1205",
+      "verified": false,
+      "scope": "exterior only"
+    }
   },
   "distance": {
     "origin": "Covent Garden",
@@ -19,29 +28,71 @@
       51.512,
       -0.124
     ],
-    "straightLineMeters": null,
+    "originSource": "research/inventory.json#opt-3-1",
+    "straightLineMeters": 805,
     "walkingMeters": null,
-    "method": "approximate straight line, optional origin"
+    "method": "Haversine from approximate itinerary pin to listed building",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent%20Garden%20London&destination=Lethaby%20Building%2C%20Southampton%20Row%2C%20London%20London&travelmode=walking"
   },
-  "primaryFilmStill": null,
+  "primaryFilmStill": {
+    "url": null,
+    "status": "not recovered; authorized media exception"
+  },
   "comparisonEvidence": [],
-  "videoEvidence": null,
-  "filmTimestamp": null,
+  "videoEvidence": {
+    "videoId": "V01",
+    "url": "https://www.youtube.com/watch?v=pVow54IEcw4",
+    "provider": "Max / YouTube",
+    "status": "official indexed escape sequence; playback and offset not verified",
+    "relatedDialogue": {
+      "url": "https://clip.cafe/the-batman-2022/you-listen-to-me-s6/",
+      "duration": 27
+    }
+  },
+  "filmTimestamp": {
+    "value": "01:12:24",
+    "source": "https://clip.cafe/the-batman-2022/you-listen-to-me-s6/",
+    "precision": "published clip dialogue anchor; exact target frame not independently timed",
+    "verification": "source page metadata read 2026-12-13"
+  },
   "sourceUrls": [
-    "https://mapsofmovies.com/f/the-batman/"
+    "https://mapsofmovies.com/f/the-batman/",
+    "https://britishlistedbuildings.co.uk/101378790-central-st-martins-college-of-art-and-design-holborn-and-covent-garden-ward/maps",
+    "https://www.movie-locations.com/movies/b/The-Batman-2022-2.php",
+    "https://clip.cafe/the-batman-2022/you-listen-to-me-s6/",
+    "https://www.youtube.com/watch?v=pVow54IEcw4"
   ],
   "access": {
-    "public": "access not established; no entry into restricted areas"
+    "public": "Interior not open to public per Movie Locations; exterior only",
+    "source": "https://www.movie-locations.com/movies/b/The-Batman-2022-2.php"
   },
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Historical exhaustive match not established"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
-  ]
+    "No independently verified exact film frame timestamp; dialogue reference only.",
+    "Walking distance and Street View panorama not certified.",
+    "B01 contextual only; interior photo opportunity not guaranteed.",
+    "Historical duplicate review incomplete.",
+    "Exact A not recovered; authorized exception."
+  ],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.movie-locations.com/movies/i/Imitation-Game-Central-St-Martins.jpg",
+      "source": "https://www.movie-locations.com/movies/b/The-Batman-2022-2.php",
+      "verification": "source image link returned pixels and inspected 2026-12-13",
+      "match": "exterior facade only"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "Interior camera unknown; B01 contextual only"
+  }
 }
