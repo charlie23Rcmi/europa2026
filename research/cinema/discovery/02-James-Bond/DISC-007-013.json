@@ -28,12 +28,25 @@
     "url": "https://www.extstreet.com/stills/2199892766031112542.jpg",
     "source": "https://www.extstreet.com/Skyfall.html",
     "status": "opened and visually inspected 2026-12-10; source caption corroborated, not independent playback",
-    "credit": "film rights holders; linked via Ext.Street"
+    "credit": "film rights holders; linked via Ext.Street",
+    "id": "A01",
+    "verification": "Image pixels returned via source page link and visually inspected 2026-12-13; independent standalone repeat test pending"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://licencetolocate.com/photos/skyfall-ten-trinity-square-1.webp",
+      "source": "https://licencetolocate.com/locations/skyfall-ten-trinity-square",
+      "credit": "Ethan Doyle White CC BY-SA 4.0",
+      "verification": "Image pixels returned via source page link and visually inspected 2026-12-13; independent standalone repeat test pending",
+      "match": "Building facade from across gardens; contextual, not exact camera",
+      "type": "real location"
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "comparison": "Building facade from across gardens; contextual, not exact camera"
   },
   "distance": {
     "origin": "Tower of London",
@@ -44,7 +57,8 @@
     "originSource": "research/inventory.json#opt-3-4",
     "straightLineMeters": 269,
     "walkingMeters": null,
-    "method": "haversine; approximate itinerary origin and published location reference; not walking"
+    "method": "haversine; approximate itinerary origin and published location reference; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Tower%20of%20London%20London&destination=Trinity%20Square%2C%20London&travelmode=walking"
   },
   "access": {
     "public": "exterior proposed, specific access pending",
@@ -54,10 +68,11 @@
   "filmTimestamp": {
     "value": "01:41:07",
     "source": "https://www.extstreet.com/Skyfall.html",
-    "verification": "published frame anchor rechecked 2026-12-13; edition and independent playback unknown"
+    "verification": "Ext.Street page entry and linked film still opened 2026-12-13; published timestamp, not independent playback",
+    "seconds": 6067
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "No exact video certified; authorized exception",
     "url": null,
     "duration": null,
     "sceneOffset": null
@@ -74,13 +89,15 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "GPS destination, distance, exact B, video, poster, access and historical dedup pending.",
-    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable."
+    "Lot 027: GPS reference and published timestamp added/rechecked; exact camera, individual dedup, access window and media remain pending. Whitehall vicinity pin not sufficient for exact shot where applicable.",
+    "Source-page links returned pixels; standalone repeat test, exact camera, walking route, panorama and playback not certified."
   ],
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Exhaustive historical review pending"
   },
   "strategicReview": {
     "classification": "tiempo libre",
