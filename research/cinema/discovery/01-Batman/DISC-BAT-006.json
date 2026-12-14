@@ -36,10 +36,11 @@
     "straightLineMeters": 623,
     "walkingMeters": null,
     "method": "haversine; approximate itinerary reference; no guaranteed stop",
-    "originStatus": "alternative"
+    "originStatus": "alternative",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=St%20Paul's%20Cathedral%20London&destination=Bank%20Junction%20London&travelmode=walking"
   },
   "filmTimestamp": null,
-  "filmTimestampStatus": "not applicable before release",
+  "filmTimestampStatus": "not applicable: unreleased production; no final scene time can be verified",
   "productionEvidence": {
     "status": "corroborated",
     "dates": [
@@ -50,18 +51,33 @@
     "sources": [
       "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
       "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
-      "https://www.doogal.co.uk/StationMap?station=Bank"
+      "https://www.doogal.co.uk/StationMap?station=Bank",
+      "https://app.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html"
     ],
-    "finalSceneVerified": false
+    "finalSceneVerified": false,
+    "recheck": {
+      "date": "2026-12-13",
+      "source": "https://app.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
+      "finding": "Published report corroborates filming at named location; final cut unavailable"
+    }
   },
   "primaryFilmStill": {
     "url": null,
     "status": "not applicable before release"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bank_Junction_and_Royal_Exchange%2C_City_of_London_-_geograph.org.uk_-_6303190.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bank_Junction_and_Royal_Exchange,_City_of_London_-_geograph.org.uk_-_6303190.jpg",
+      "verification": "Original file link opened and image pixels inspected 2026-12-13; future standalone access not guaranteed",
+      "match": "Royal Exchange and Bank Junction contextual view"
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "cameraDirectionDescription": "Royal Exchange and Bank Junction contextual view"
   },
   "access": {
     "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
@@ -82,7 +98,9 @@
     "https://www.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html",
     "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
     "https://www.doogal.co.uk/StationMap?station=Bank",
-    "https://newikis.com/en/Bank_Junction"
+    "https://newikis.com/en/Bank_Junction",
+    "https://commons.wikimedia.org/wiki/File:Bank_Junction_and_Royal_Exchange,_City_of_London_-_geograph.org.uk_-_6303190.jpg",
+    "https://app.standard.co.uk/news/london/batman-movie-filming-bank-london-gotham-city-b1299520.html"
   ],
   "duplicateControl": {
     "status": "partial",
@@ -102,11 +120,12 @@
   },
   "autonomousPreselection": "candidate",
   "technicalCertification": "pending",
-  "status": "research_complete_pending_consolidated_audit",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "No final film frame or timestamp available before release.",
     "Direct image retrieval and playback not certified; sources retained.",
     "No future filming attendance guaranteed.",
-    "Consolidated duplicate audit pending."
+    "Consolidated duplicate audit pending.",
+    "B01 original image retrieved from source page; contextual only. Walking distance and panorama not verified. No final film timestamp possible."
   ]
 }
