@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Reconcile component counts and prepare final inventory for coordinator; no portal edits.",
+  "next": "Coordinator final technical review of delivered census; no further investigation or portal edits authorized.",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -585,7 +585,7 @@
     "publicationAuthorized": false
   },
   "correction01": {
-    "status": "interventions_finished_component_audit_pending",
+    "status": "recovery_closed_census_delivered_pending_coordinator_technical_certification",
     "baseline": 156,
     "checkpoints": [
       39,
@@ -630,12 +630,12 @@
     "nextCheckpoint": 156,
     "nextCheckpointPercentage": 100,
     "remainingToCheckpoint": 0,
-    "coordinatorValidatedIntervened": 110,
+    "coordinatorValidatedIntervened": 156,
     "priorityGpsCorrections": [
       "DISC-007-011",
       "DISC-007-014"
     ],
-    "metricNote": "110 interventions accepted by coordinator at 70% checkpoint; component counters historical, to be reconciled at final audit; not technical completeness.",
+    "metricNote": "Recovery phase closed by coordinator; final read-only census replaces historical partial component counts for current reporting. Legacy newGPS/newPublishedTimes/newAContext/newB/newVerifiedVideos/newVideoReferences fields are historical early-batch deltas, not final totals. All 156 technical certifications remain pending.",
     "portalChanged": false,
     "lastBatch": [
       "DISC-NH-012",
@@ -644,6 +644,47 @@
       "DISC-SER-001",
       "DISC-SER-002",
       "DISC-BAT-019"
-    ]
+    ],
+    "finalCensus": {
+      "path": "research/cinema/discovery/audits/final-census-2026-12-14.json",
+      "sha": "c76bd17f00e9edbe86c39088c500262a86c0707f",
+      "components": {
+        "gps": 152,
+        "maps": 156,
+        "streetView": 150,
+        "panoramaVerified": 0,
+        "distance": 147,
+        "walking": 0,
+        "time": 86,
+        "temporalLead": 15,
+        "A": 61,
+        "B": 60,
+        "video": 43,
+        "access": 141,
+        "source": 156
+      },
+      "statuses": {
+        "recovery_saved_conditioned_pending_coordinator": 82,
+        "reserve_unresolved_evidence": 72,
+        "closed_homage_not_filming": 2
+      },
+      "classification": {
+        "intervened": 156,
+        "completeCertified": 0,
+        "completeWithExceptionCertified": 0,
+        "incompletePendingTechnicalCertification": 156,
+        "conditioned": 82,
+        "reserve": 72,
+        "homageNotFilming": 2,
+        "notes": "Se conserva clasificación original por expediente. Los 82 condicionados, 72 reservas y 2 homenajes son subgrupos de los 156 sin certificación técnica. La autorización general de flexibilización audiovisual y el cierre de recuperación no certifican cada expediente; no se promueven estados sin dictamen."
+      },
+      "integrity": {
+        "expected": 156,
+        "unique": 156,
+        "treeCount": 156,
+        "allDossierBlobShasMatch": true,
+        "categories": 11
+      }
+    }
   }
 }
