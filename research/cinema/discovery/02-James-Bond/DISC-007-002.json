@@ -28,7 +28,9 @@
     "url": "https://www.extstreet.com/stills/44422408227105044821954279997917.jpg",
     "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
     "status": "image opened and visually inspected; source match, not playback",
-    "credit": "Film rights holders; link only"
+    "credit": "Film rights holders; link only",
+    "id": "A01",
+    "verification": "Exact image link opened from Ext.Street source page and returned pixels; visually inspected 2026-12-13; standalone repeatability not tested"
   },
   "contextFilmStills": [],
   "realPhotos": [
@@ -36,13 +38,16 @@
       "url": "https://bondlocations.com/wp-content/uploads/2026/03/paris-1560.jpg",
       "source": "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
       "credit": "Piotr Zając",
-      "match": "vista desde Esplanade, contextual",
+      "match": "Contextual view toward bridge pylons from Esplanade; does not reproduce river-level film angle",
       "verified": "opened and visually inspected",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B01",
+      "verification": "Standalone direct image URL returned pixels 2026-12-13"
     }
   ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "comparison": "B01 contextual bridge approach only, not exact film view"
   },
   "distance": {
     "origin": "Bateaux Mouches París",
@@ -54,7 +59,8 @@
     "originStatus": "alternativo",
     "straightLineMeters": 557,
     "method": "haversine, approximate inventory origin and landmark pin",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Bateaux%20Mouches%20Par%C3%ADs%20Paris&destination=Pont%20Alexandre%20III%2C%20Paris&travelmode=walking"
   },
   "access": {
     "public": "Retrato desde paseo peatonal; no reproducir salto.",
@@ -69,14 +75,15 @@
   "filmTimestamp": {
     "value": "00:20:58",
     "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
-    "verification": "published source, not independent playback"
+    "verification": "Ext.Street entry and linked still opened on 2026-12-13; published timestamp and location corroborated; no independent playback",
+    "seconds": 1258
   },
   "videoSearchHints": {
     "sceneDescription": "Bond alcanza el barco desde el puente; fotograma muestra arco y barco.",
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "No exact clip verified in this intervention; authorized audiovisual exception",
     "url": null,
     "sceneOffset": null,
     "duration": null
@@ -91,11 +98,14 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "Primary still retrieved through source-page link; no independent playback or standalone repeat test. Walking route and Street View panorama not certified.",
+    "B01 is contextual and not exact bridge-level comparison."
   ],
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Distinct production/scene; exhaustive historical comparison not established"
   }
 }
