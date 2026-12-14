@@ -1,0 +1,413 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P01-V4-01",
+      "origin": "Cine original",
+      "production": "Kingsman: The Secret Service",
+      "year": 2014,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-0",
+      "sceneDescription": "Exterior de casa de Harry Hart",
+      "characters": [
+        "Harry Hart",
+        "Eggsy (narrative context; neither visible in historical exterior frame)"
+      ],
+      "location": {
+        "address": "11 Stanhope Mews South, London SW7",
+        "coordinates": [
+          51.493255,
+          -0.181014
+        ],
+        "precision": "postcode_reference",
+        "source": "https://www.getthedata.com/postcode/SW7-4TF",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.493255,-0.181014",
+          "verified": false
+        }
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "orientation": "horizontal suggested",
+        "pose": "Exterior public pavement only, respect residents; use street axis as background, no exact camera location.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "access": "Public exterior only; exact access on visit pending"
+      },
+      "distance": {
+        "origin": "South Kensington",
+        "originCoordinates": [
+          51.494,
+          -0.174
+        ],
+        "originSource": "research/inventory.json#d3-0",
+        "straightLineMeters": 493,
+        "walkingMeters": null,
+        "method": "Haversine between contextual itinerary and postcode reference, not actual house distance"
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "description": "Exterior associated with Eggsy visiting Harry after failing final test; subsequent reprimand dialogue indexed. No reliable numerical time extracted; no exact exterior frame or clip established.",
+        "sources": [
+          "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+          "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+          "https://www.subtitlecat.com/subs/461/Kingsman.The.Secret.Service.2014.UNCUT.1080p.BluRay.x265-RARBG_eng.html",
+          "https://clip.cafe/s/kingsman-the-secret-service-2014"
+        ]
+      },
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+        "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "verification": "direct_image_reopened_2026-12-09"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://live.staticflickr.com/7653/16778040071_4a703bd87a.jpg",
+          "source": "https://www.flickr.com/photos/27086504@N06/16778040071",
+          "verification": "direct_access_failed_not_proven_broken",
+          "match": "pending"
+        }
+      ],
+      "additionalRealPhotoCandidates": [
+        {
+          "id": "B-candidate-02",
+          "url": "https://www.movie-locations.com/movies/k/Kingsman-Stanhope-Mews.jpg",
+          "source": "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+          "verification": "direct_image_observed_2026-12-09",
+          "match": "daytime view of house at end of mews; exact camera not certified",
+          "approval": "pending"
+        }
+      ],
+      "videoEvidence": [],
+      "access": {
+        "description": "11 Stanhope Mews South; exterior desde vía pública, respetar residentes; no entrar.",
+        "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+        "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+        "https://www.subtitlecat.com/subs/461/Kingsman.The.Secret.Service.2014.UNCUT.1080p.BluRay.x265-RARBG_eng.html",
+        "https://clip.cafe/s/kingsman-the-secret-service-2014",
+        "https://www.getthedata.com/postcode/SW7-4TF",
+        "https://www.flickr.com/photos/27086504@N06/16778040071"
+      ],
+      "userApproval": "Historical opportunity approved; exact A/B approval identity pending",
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Dirección específica; A/B históricos; B directo no reabierto"
+      },
+      "componentReview": {
+        "gps": "historical postcode reference, exact house pin not established",
+        "maps": "address search retained",
+        "streetView": "postcode-based link not panorama verified",
+        "distance": "contextual straight line to postcode reference only",
+        "time": "new contextual dialogue lead; numeric time unresolved",
+        "A": "historical frame retained, no actor",
+        "B": "historic direct access failed; separate candidate preserved without approval",
+        "video": "no exterior clip established; historical closure without video accepted in conversation, not individual approval of candidate",
+        "access": "public exterior only, respect residents",
+        "replication": "use facade as background from permitted public pavement",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+        "2026-12-14: location and narrative context rechecked in Sceen-It and Movie-Locations; subtitle and clip indexes provide dialogue context but no verified numerical timestamp extracted. No exact exterior clip, postcode is not house GPS. Historical approval scope remains unchanged."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.order05.json",
+          "sha": "269b24627bf8a20603f1fd9400fe3c64e19f3874"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P01-V4-01",
+        "day": 3,
+        "production": "Kingsman: The Secret Service",
+        "title": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+        "proposedDisposition": "U",
+        "reason": "Dirección específica; A/B históricos; B directo no reabierto",
+        "historicalApproval": "pending",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/42495-Harry-s-home@thumb.webp",
+          "B": [
+            "https://storage.filmovamista.cz/filmovamista-images/img/2013-Kingsman--The-Secret-Service/1500155677-3624@thumb.webp"
+          ]
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.order05.json",
+          "sha": "269b24627bf8a20603f1fd9400fe3c64e19f3874"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.493255,
+            -0.181014
+          ],
+          "precision": "postcode_reference",
+          "source": "https://www.getthedata.com/postcode/SW7-4TF",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.493255,-0.181014",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "11 Stanhope Mews South; exterior desde vía pública, respetar residentes; no entrar.",
+          "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.493255,-0.181014",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P01-V4-01",
+              "day": 3,
+              "production": "Kingsman: The Secret Service",
+              "priorPin": {
+                "coordinates": [
+                  51.493255,
+                  -0.181014
+                ],
+                "precision": "postcode_reference",
+                "source": "https://www.getthedata.com/postcode/SW7-4TF",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.493255,-0.181014",
+                "exactSceneCertified": false
+              },
+              "update": {
+                "access": "Exterior only; address corroborated by FilmingMap and Sceen It; private residence, no entry. Sceen It requires login for numeric GPS, so do not claim independent exact pin",
+                "source": "https://filmingmap.com/movie/kingsman-the-secret-service",
+                "secondary": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house"
+              },
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "new_source_review",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-exterior-landmark-review-v4.2.json",
+            "sha": "5f49adea4e351db44f049b4d80750eef33743bef",
+            "record": {
+              "sceneId": "CIN-D03-P01-V4-01",
+              "landmark": "11 Stanhope Mews South, end-of-mews house",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=11+Stanhope+Mews+South+London",
+              "sources": [
+                "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+                "https://filmingmap.com/movie/kingsman-the-secret-service",
+                "https://www.flickr.com/photos/27086504@N06/16778040071",
+                "https://movie-locations.com/movies/k/Kingsman-The-Secret-Service.php"
+              ],
+              "precision": "specific address corroborated; previous postcode GPS not certified as house; new numeric GPS not extracted",
+              "access": "public street only; private house",
+              "status": "address_corroborated_not_panorama_verified",
+              "previous": {
+                "access": "Exterior only; address corroborated by FilmingMap and Sceen It; private residence, no entry. Sceen It requires login for numeric GPS, so do not claim independent exact pin",
+                "source": "https://filmingmap.com/movie/kingsman-the-secret-service",
+                "secondary": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house"
+              }
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-visual-correction-pass-v4.2.json",
+            "sha": "0bcab6cf4cb50c12e3adc43e53f56ae4fdac8913",
+            "record": {
+              "sceneId": "CIN-D03-P01-V4-01",
+              "status": "architectural_pair_corroborated",
+              "A": {
+                "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+                "directImageObserved": true
+              },
+              "B": {
+                "url": "https://www.movie-locations.com/movies/k/Kingsman-Stanhope-Mews.jpg",
+                "source": "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+                "directImageObserved": true,
+                "approval": "candidate_pending",
+                "match": "same end-of-mews facade, gable, circular window, balcony, central street axis; daytime versus night, framing differs; no character in A"
+              },
+              "historicalBSource": "https://www.flickr.com/photos/27086504%40N06/16778040071",
+              "sources": [
+                "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+                "https://tokyofox.net/2020/10/25/london-filming-locations-kingsman-the-secret-service-2014/"
+              ],
+              "action": "Preserve historic B and new candidate separately; no approval inferred."
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P01-V4-01",
+              "day": 3,
+              "production": "Kingsman: The Secret Service",
+              "geographyReference": {
+                "coordinates": [
+                  51.493255,
+                  -0.181014
+                ],
+                "precision": "postcode_reference",
+                "source": "https://www.getthedata.com/postcode/SW7-4TF",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.493255,-0.181014",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "11 Stanhope Mews South; exterior desde vía pública, respetar residentes; no entrar.",
+                "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house"
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.493255,-0.181014",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P01-V4-01",
+        "day": 3,
+        "production": "Kingsman: The Secret Service",
+        "title": "Exterior de la casa de Harry Hart; tras la prueba final Eggsy recibe una reprimenda en la casa.",
+        "priorDisposition": "U",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Dirección específica; A/B históricos; B directo no reabierto"
+        },
+        "unresolved": "Dirección específica; A/B históricos; B directo no reabierto",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "pending",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P01-V4-01",
+        "day": 3,
+        "pointId": "d3-0",
+        "production": "Kingsman: The Secret Service",
+        "year": 2014,
+        "location": "11 Stanhope Mews South, London SW7",
+        "sceneDescription": "Exterior de casa de Harry Hart",
+        "referenceType": "film_still",
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+          "source": "https://www.sceen-it.com/sceen/1111/Kingsman-The-Secret-Service/11-Stanhope-Mews-South-house",
+          "verification": "direct_image_reopened_2026-12-09"
+        },
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://live.staticflickr.com/7653/16778040071_4a703bd87a.jpg",
+            "source": "https://www.flickr.com/photos/27086504@N06/16778040071",
+            "verification": "direct_access_failed_not_proven_broken",
+            "match": "pending"
+          }
+        ],
+        "historicalReference": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.json",
+          "blobSha": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+          "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+        },
+        "independentReview": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+        "approval": "Historical opportunity approved; exact A/B approval identity pending",
+        "technicalCertification": "pending",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "orientation": "horizontal suggested",
+          "pose": "Exterior public pavement only, respect residents; use street axis as background, no exact camera location.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "access": "Public exterior only; exact access on visit pending"
+        },
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/12365.jpg/w/600/h/340/crop/true/nos/207703_06_Kingsman_House.png",
+          "narrativeContext": "Exterior de casa de Harry Hart",
+          "keywords": [
+            "Kingsman: The Secret Service Exterior de casa de Harry Hart 11 Stanhope Mews South, London SW7"
+          ],
+          "reportedTime": null,
+          "limitations": "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted.",
+          "visualElements": "night exterior of mews, Eggsy visit after failed test",
+          "exactFrameCertification": "pending"
+        },
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Historical image A reopened: night street, no actor. Source identifies address and Eggsy visit. Historical B direct URL failed again; preserve, not proven broken. MovieLoci alternative not substituted."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot02-kensington-v4.2.json",
+          "blobSha": "83d0d0809c0a8ffa5990b6e653530d6339c0e48e"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "additionalRealPhotoCandidates": [
+          {
+            "id": "B-candidate-02",
+            "url": "https://www.movie-locations.com/movies/k/Kingsman-Stanhope-Mews.jpg",
+            "source": "https://www.movie-locations.com/movies/k/Kingsman-The-Secret-Service.php",
+            "verification": "direct_image_observed_2026-12-09",
+            "match": "daytime view of house at end of mews; exact camera not certified",
+            "approval": "pending"
+          }
+        ],
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending",
+        "masterPreserved": true,
+        "parentMaster": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P01-V4-01.json",
+          "blobSha": "4b2c1bba6ca49ddfa6d10dbe19f4fc0b136d5e76",
+          "legacyCodeBlobSha": "ab91307faf896d8196dfa653a676e3808734c793"
+        }
+      }
+    }
+  ]
+}
