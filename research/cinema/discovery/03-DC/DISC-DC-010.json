@@ -14,16 +14,17 @@
   "location": {
     "address": "Queen Anne statue, St Paul's Churchyard, London, UK",
     "coordinates": [
-      51.513344,
-      -0.098818
+      51.5137,
+      -0.0999
     ],
-    "precision": "churchyard reference, not statue",
+    "precision": "listed statue reference; digitally modified in film, camera unresolved",
     "source": "https://www.latlong.net/location/the-flash-2023-locations-1789",
-    "mapsUrl": "https://www.google.com/maps?q=51.513344,-0.098818",
+    "mapsUrl": "https://www.google.com/maps?q=51.5137,-0.0999",
     "streetView": {
-      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.513344,-0.098818",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5137,-0.0999",
       "verified": false
-    }
+    },
+    "coordinateSource": "https://britishlistedbuildings.co.uk/101079158-statue-of-queen-anne-in-forecourt-of-st-pauls-cathedral-castle-baynard-ward/maps/historic"
   },
   "primaryFilmStill": {
     "url": null,
@@ -52,9 +53,10 @@
     ],
     "originSource": "research/inventory.json#opt-3-6",
     "originStatus": "alternativo",
-    "straightLineMeters": 92,
+    "straightLineMeters": 136,
     "walkingMeters": null,
-    "method": "haversine from approximate inventory point to published reference"
+    "method": "Haversine from approximate itinerary pin; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.5137,-0.0999&travelmode=walking"
   },
   "access": {
     "public": null,
@@ -82,7 +84,8 @@
     "https://www.wbsl.com/studios/2023/06/16/the-flash-made-at-wbsl/",
     "https://www.thewrap.com/the-flash-2023-movie-ending-explained/",
     "https://subtitlecat.com/subs/518/The.Flash.2023.1080p.UHD.MA.WEB-DL.x264.DD%205.1-Pahe.in_%5BEnglish%5D%20%28SUBRIP%29-nl_%5BEnglish%5D%20%28SUBRIP%29.html",
-    "https://www.latlong.net/location/the-flash-2023-locations-1789"
+    "https://www.latlong.net/location/the-flash-2023-locations-1789",
+    "https://britishlistedbuildings.co.uk/101079158-statue-of-queen-anne-in-forecourt-of-st-pauls-cathedral-castle-baynard-ward/maps/historic"
   ],
   "sourceVerification": {
     "date": "2026-12-11",
@@ -101,12 +104,13 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending."
+    "Direct A/B, destination GPS, distance, timestamp, video, access, historical dedup and portal compatibility pending.",
+    "Geographic reference updated from published coordinates; historical temporal evidence retained without new playback or timestamp verification. Media not recertified. Walking and panorama unverified."
   ],
   "characters": [
     {
@@ -124,5 +128,10 @@
     "poster": "pixels returned",
     "A": "pending",
     "portalEmbedding": "untested"
+  },
+  "geographicCorrection": {
+    "date": "2026-12-13",
+    "source": "https://britishlistedbuildings.co.uk/101079158-statue-of-queen-anne-in-forecourt-of-st-pauls-cathedral-castle-baynard-ward/maps/historic",
+    "precision": "listed statue reference; digitally modified in film, camera unresolved"
   }
 }
