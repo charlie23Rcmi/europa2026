@@ -584,12 +584,22 @@
         "access": "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing."
       },
       "distance": {
-        "origin": "lhr",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Heathrow itinerary contextual pin lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
+        "straightLineMeters": 2345,
+        "walkingMeters": null,
+        "method": "Haversine; terminal reference not actual counter or transfer distance"
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:29:52.082",
+        "source": "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
+        "edition": "Spooks 2015-eng subtitle label",
+        "precision": "historical reported dialogue onset; exact frame not certified"
+      },
       "filmTimeReferences": [
         {
           "referenceId": "FT01",
@@ -646,7 +656,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_closed_director_withdrawal_pending_coordinator",
       "practicalDecision": {
         "status": "optional_on_site",
         "instruction": "Solo si ya está en T5; no garantizar mostrador actual."
@@ -660,7 +670,8 @@
         "Only in permitted public area; no staff or passenger photos without consent. Exact counter and B missing.",
         "Counter dialogue provides narrative anchor; no individual clip verified.",
         "No portal publication or navigation permission.",
-        "T5 mostrador no identificado; B ausente"
+        "T5 mostrador no identificado; B ausente",
+        "Order 02: director withdrawal recorded 2026-12-09 in audiovisual dossier; no new external investigation or active presentation undertaken. Preserve record and master approvals; coordinator to reconcile scope of withdrawal."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -1072,6 +1083,25 @@
           },
           "historicalVideoIds": []
         }
+      },
+      "directorDisposition": {
+        "date": "2026-12-09",
+        "status": "withdrawn_from_further_research",
+        "evidence": "Director: socks no me interesa (interpreted as Spooks in context).",
+        "scope": "Stop further investigation and exclude from active audiovisual presentation; preserve historical research and master approvals."
+      },
+      "componentReview": {
+        "gps": "historical terminal reference; exact counter unknown",
+        "maps": "historical coordinate link",
+        "streetView": "not recovered; stop rule per director withdrawal",
+        "distance": "calculated contextual itinerary distance",
+        "time": "historical subtitle reference retained",
+        "A": "historical approved direct image; not newly reopened",
+        "B": "missing direct image; stop rule per director withdrawal",
+        "video": "closed exception approved per audiovisual dossier",
+        "access": "historical conditional access retained; no dedicated visit",
+        "replication": "historical guidance retained",
+        "duplicates": "pending global reconciliation"
       }
     },
     {
