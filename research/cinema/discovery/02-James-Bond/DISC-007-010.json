@@ -16,7 +16,7 @@
       48.8598,
       2.2924
     ],
-    "precision": "conflicting sector; provisional pin",
+    "precision": "Historical pin disputed; Bondlocations identifies Quai Branly / Port de la Bourdonnais, tower side; exact stairs coordinates not certified",
     "source": "https://licencetolocate.com/locations/avtak-pont-iena",
     "mapsUrl": "https://www.google.com/maps?q=48.8598,2.2924",
     "streetView": {
@@ -38,7 +38,9 @@
       "credit": "Piotr Zając",
       "match": "escalones ribera lado torre, no confirma pin Trocadéro",
       "verified": "opened and visually inspected",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B01",
+      "verification": "Source link clicked 2026-12-13; image pixels returned and inspected; standalone repeat test pending"
     }
   ],
   "geometry": {
@@ -69,25 +71,25 @@
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
-    "url": null,
-    "sceneOffset": null,
-    "duration": null
+    "url": "https://www.youtube.com/watch?v=KArrrbKfZjs",
+    "status": "Indexed chase video; playback and offset unverified"
   },
   "sourceUrls": [
     "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
-    "https://licencetolocate.com/locations/avtak-pont-iena"
+    "https://licencetolocate.com/locations/avtak-pont-iena",
+    "https://www.youtube.com/watch?v=KArrrbKfZjs"
   ],
   "userApproval": {
     "production": "candidate_approved",
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
     "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
     "Proposed itinerary point without coordinate; no distance fabricated.",
-    "Conflicting riverbank references."
+    "Conflicting riverbank references.",
+    "Film time unresolved; B01 verified through source link, not standalone; no distance fabricated."
   ],
   "duplicateControl": {
     "status": "pending"
