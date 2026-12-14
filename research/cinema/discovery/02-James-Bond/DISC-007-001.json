@@ -38,7 +38,16 @@
       "source": "https://www.extstreet.com/A_View_to_a_Kill.html"
     }
   ],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://bondlocations.com/wp-content/uploads/2026/03/paris-2059.jpg",
+      "source": "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
+      "credit": "Piotr Zając",
+      "verification": "source-page image returned pixels and inspected in this turn",
+      "match": "contextual tower view"
+    }
+  ],
   "geometry": {
     "exactMatch": false
   },
@@ -67,28 +76,34 @@
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
-    "url": null,
-    "sceneOffset": null,
-    "duration": null
+    "url": "https://www.youtube.com/watch?v=WNGjgPgccYU",
+    "status": "source embed found but inaccessible to web reader; playback unverified"
   },
   "sourceUrls": [
     "https://www.extstreet.com/A_View_to_a_Kill.html",
     "https://bondlocations.com/2016/02/28/a-view-to-a-kill-in-paris/",
-    "https://www.jamesbondlocations.co.uk/operations/a-view-to-a-kill/"
+    "https://www.jamesbondlocations.co.uk/operations/a-view-to-a-kill/",
+    "https://www.homecinemachoice.com/content/licence-thrill-%E2%80%93-best-stunts-james-bond"
   ],
   "userApproval": {
     "production": "candidate_approved",
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "limitations": [
     "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
     "Proposed itinerary point without coordinate; no distance fabricated.",
-    "Exterior timestamp and frame missing; restaurant studio attribution conflict."
+    "Exterior timestamp and frame missing; restaurant studio attribution conflict.",
+    "Exterior sequence interval found; exact frame timestamp and A unresolved. No origin coordinate in inventory."
   ],
   "duplicateControl": {
     "status": "pending"
+  },
+  "temporalLead": {
+    "start": "00:17:51",
+    "end": "00:19:28",
+    "source": "https://www.homecinemachoice.com/content/licence-thrill-%E2%80%93-best-stunts-james-bond",
+    "precision": "published sequence interval; exact exterior frame unresolved"
   }
 }
