@@ -649,10 +649,16 @@
         "access": "Public arrivals hall only; two brothers greeting, avoid photographing strangers. A direct URL retained but not reopened; B missing."
       },
       "distance": {
-        "origin": "lhr",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Heathrow itinerary point lhr (contextual airport pin, not certified T2 entrance)",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
+        "straightLineMeters": 378,
+        "walkingMeters": null,
+        "method": "Haversine; contextual itinerary pin to T3 arrivals photo geotag",
+        "walkingRouteUrl": null
       },
       "filmTimestamp": {
         "value": "00:01:12.640–00:01:55.330",
@@ -811,7 +817,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "complemented_pending_distance_and_audit",
+      "status": "documentary_complete_with_exception_pending_coordinator",
       "practicalDecision": {
         "status": "optional_on_site",
         "instruction": "Solo si ya se visita T3; no traslado exclusivo; sala exacta no identificada."
@@ -826,7 +832,8 @@
         "2021 airport recreation and final montage excluded; distinct from original opening.",
         "No portal publication or navigation permission.",
         "T3 llegadas, sala y B pendientes",
-        "2026-12-14: contextual B and functional photo geotag recovered; exact 2003 frame, T2 distance and duplicate reconciliation remain pending."
+        "2026-12-14: contextual B and functional photo geotag recovered; exact 2003 frame, T2 distance and duplicate reconciliation remain pending.",
+        "Distance measured from contextual itinerary lhr pin; not a terminal-to-terminal walking measurement. Exact camera and duplicate reconciliation remain pending."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -1311,7 +1318,7 @@
         "gps": "functional photo geotag sourced",
         "maps": "coordinate link generated",
         "streetView": "official virtual tour alternative; no indoor Google panorama",
-        "distance": "not measured from T2; no special detour authorized; pending itinerary origin measurement",
+        "distance": "straight-line distance from official itinerary pin; actual T2 walking distance not certified; no special detour",
         "time": "sourced subtitle interval",
         "A": "historical approved direct URL; pixels not reopened",
         "B": "contextual photo pixels inspected; not exact match",
