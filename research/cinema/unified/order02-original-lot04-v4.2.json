@@ -1042,7 +1042,8 @@
         "mapsUrl": "https://www.google.com/maps?q=51.47029,-0.45205",
         "streetView": {
           "url": null,
-          "verified": false
+          "verified": false,
+          "alternativeVirtualTour": "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide"
         }
       },
       "geometry": {
@@ -1060,12 +1061,21 @@
         "access": "Two brothers walking with luggage, one gestures; horizontal view from permitted walkway, exact corridor unknown. Official virtual tour contextual, not exact B."
       },
       "distance": {
-        "origin": "lhr",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Heathrow itinerary contextual pin lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
+        "straightLineMeters": 139,
+        "walkingMeters": null,
+        "method": "Haversine; terminal reference, not corridor walking distance"
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:06:15",
+        "source": "https://extstreet.com/Ted_Lasso.html",
+        "precision": "historical reported episode timing; exact frame not independently certified"
+      },
       "filmTimeReferences": [
         {
           "referenceId": "FT01",
@@ -1103,7 +1113,17 @@
         }
       ],
       "contextFilmStills": [],
-      "videoEvidence": [],
+      "videoEvidence": [
+        {
+          "id": "V01",
+          "url": "https://www.youtube.com/watch?v=IcJ40XtVz7s",
+          "referenceSecond": 210,
+          "provider": "YouTube / Amber Reacts",
+          "approval": "historical approval for Amber Reacts pilot from 03:30; matching title and creator recovered 2026-12-14",
+          "verification": "indexed title and creator confirmed; no independent playback or exact historical URL comparison",
+          "rights": "unknown"
+        }
+      ],
       "access": {
         "description": "T2; confirmar Avianca en fecha; pasillo y acceso exactos pendientes; prioridad alta.",
         "source": "https://moviemaps.org/locations/c27",
@@ -1118,7 +1138,9 @@
         "https://lassoism.com/Ted-Lasso-Script.php?id=S01E01",
         "https://www.subtitlecat.com/subs/905/Ted%20Lasso%20-%201x01%20-%20Pilot.WEB.en.html",
         "https://lassoism.com/Ted-Lasso-S01E01-Pilot.php",
-        "https://www.youtube.com/watch?v=RqczvafX3hc"
+        "https://www.youtube.com/watch?v=RqczvafX3hc",
+        "https://www.youtube.com/watch?v=IcJ40XtVz7s",
+        "https://moviemaps.org/episodes/7mc"
       ],
       "userApproval": {
         "status": "approved",
@@ -1126,7 +1148,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_complete_with_exception_pending_coordinator",
       "practicalDecision": {
         "status": "priority_on_site",
         "instruction": "T2 llegadas; usar fotograma aprobado y guía oficial durante tránsito normal; no desvíos a zonas restringidas."
@@ -1141,7 +1163,8 @@
         "Ext.Street confirms S01E01 06:15; Clip.Cafe airport announcement is S03E01 and excluded.",
         "No portal publication or navigation permission.",
         "Pilot transcript corroborates luggage walk before meeting Ollie; historical 06:15 anchor retained. Episode analysis video not certified as containing target; no standalone clip located.",
-        "T2 pasillo exacto y B pendientes; prioridad por llegada"
+        "T2 pasillo exacto y B pendientes; prioridad por llegada",
+        "2026-12-14: recovered Amber Reacts pilot URL by title and creator; original historical URL not available in conversation retrieval; prior user approval from 03:30 retained, exact video identity and playback pending independent confirmation. Exact corridor and direct B remain unresolved."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -1598,6 +1621,19 @@
             }
           ]
         }
+      },
+      "componentReview": {
+        "gps": "functional T2 terminal reference, exact corridor unknown",
+        "maps": "coordinate link retained",
+        "streetView": "official virtual guide alternative",
+        "distance": "contextual itinerary straight line",
+        "time": "historical episode time retained",
+        "A": "approved historical direct still; not newly reopened",
+        "B": "official contextual virtual guide; exact direct B missing",
+        "video": "historical approval recovered, candidate URL matches creator and episode; playback not independently verified",
+        "access": "normal permitted arrival transit only",
+        "replication": "two brothers walking with luggage, horizontal framing; one gestures",
+        "duplicates": "pending global reconciliation"
       }
     },
     {
