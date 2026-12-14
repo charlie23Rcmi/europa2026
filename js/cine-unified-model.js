@@ -10,7 +10,7 @@ function normalize(r){
  const location=r.location||{},dist=r.distance||{},time=r.time?.filmTimestamp??(r.time?.value?r.time:null);
  const media=Object.fromEntries(["A","B","V"].map(role=>[role,list(r.media?.[role]).map(a=>({...a,url:url(a.url||a.directUrl||a.videoUrl),role}))]));
  const sourcePath=r.sourceDocument?.path;
- const country=r.id==="DISC-MV-020"?"United Kingdom":r.country;
+ const country=r.country;
  const refs=[...(r.sourceUrls||[]),location.source,time?.source,...Object.values(media).flat().map(x=>x.source)].map(url).filter(Boolean);
  return {...r,country,countryLabel:countries[country]||country,location:{...location,coordinates:coordinates(location.coordinates),mapsUrl:url(location.mapsUrl),streetView:{...location.streetView,url:url(location.streetView?.url)}},distance:{...dist,straightLineMeters:Number.isFinite(dist.straightLineMeters)?dist.straightLineMeters:null,walkingMeters:Number.isFinite(dist.walkingMeters)?dist.walkingMeters:null},timestamp:time,media,sourceLinks:[...new Set(refs)],sourcePath,statusLabel:labels[r.status]||"Estado por revisar",limitations:list(r.limitations).length?list(r.limitations):[],withdrawn:r.status==="documentary_closed_director_withdrawal_pending_coordinator"};
 }
@@ -21,6 +21,6 @@ function parse(data){
  return data.records.map(normalize).sort((a,b)=>a.day-b.day||a.production.localeCompare(b.production,"es")||a.id.localeCompare(b.id));
 }
 let pending;
-async function load(){if(!pending)pending=fetch("research/cinema/unified/ORDER02-MASTER-190-v4.2.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(parse).catch(e=>{pending=null;throw e});return pending}
+async function load(){if(!pending)pending=fetch("data/cine-unified.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(parse).catch(e=>{pending=null;throw e});return pending}
 root.europaCineModel=Object.freeze({parse,normalize,load,url,labels});
 })(globalThis);
