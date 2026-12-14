@@ -2,7 +2,7 @@
   "version": "4.2",
   "methodology": "V3.0",
   "day": 3,
-  "pointId": "d3-2",
+  "pointId": "pp-royal",
   "sceneId": "DISC-NH-013",
   "production": "Notting Hill",
   "year": 1999,
@@ -23,20 +23,36 @@
     "streetView": {
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.521236,-0.209143",
       "verified": false
-    }
+    },
+    "addressNote": "Two additional sources agree on 105 Golborne Road; historical 106 discrepancy retained. Exact frame time remains unresolved."
   },
   "distance": {
-    "origin": "Albert Memorial",
+    "origin": "Park Plaza London Park Royal",
     "originCoordinates": [
-      51.502,
-      -0.177
+      51.527,
+      -0.284
     ],
-    "originSource": "research/inventory.json",
-    "straightLineMeters": 3086,
+    "originSource": "data/rutas.json#pp-royal; data/hoteles.json#pp-royal",
+    "straightLineMeters": 5218,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine approximate pins; not walking",
     "historicalLancasterRoadReferenceMeters": 478,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "historicalDistance": {
+      "origin": "Albert Memorial",
+      "originCoordinates": [
+        51.502,
+        -0.177
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 3086,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 478,
+      "historicalReferenceNotConfirmedStop": true
+    },
+    "originPointId": "pp-royal",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.527,-0.284&destination=51.521236,-0.209143&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "~00:03:00",
@@ -74,7 +90,9 @@
     "https://londononlocation.co.uk/films/notting-hill/",
     "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
     "https://www.youtube.com/watch?v=3VXpAFbx0Pg",
-    "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/"
+    "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+    "https://screenspotter.com/locations/2fd88d3b-a0ea-4824-8118-3c661933b2ae",
+    "https://wherefilmed.com/en/notting-hill/"
   ],
   "duplicateControl": {
     "status": "reviewed_title_level",
@@ -106,7 +124,8 @@
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
     "Final duplicate audit pending.",
-    "Published time relates to driving sequence, not confirmed exact restaurant frame."
+    "Published time relates to driving sequence, not confirmed exact restaurant frame.",
+    "2026-12-14: geographic and source review saved; walking, panorama, direct media and full dedup not certified."
   ],
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
@@ -154,5 +173,9 @@
     "matchingNote": "Visual supports facade and visible 105, but source prose says 106; existing address conflict not resolved or changed.",
     "exactPairCertified": false,
     "publication": "pending coordinator audit and visual review; external source URLs only"
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical media retained; no new direct inspection or playback"
   }
 }
