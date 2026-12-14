@@ -5,42 +5,102 @@
   "year": 2025,
   "day": 3,
   "pointId": "d3-12",
-  "sceneDescription": "Hunt captured",
+  "sceneDescription": "Ethan Hunt turns himself in / is captured in London",
   "location": {
     "address": "King Charles Street, London, UK",
-    "coordinates": null,
-    "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=King%20Charles%20Street%2C%20London%2C%20UK"
+    "coordinates": [
+      51.502221,
+      -0.127659
+    ],
+    "source": "https://en.wikipedia.org/wiki/King_Charles_Street",
+    "mapsUrl": "https://www.google.com/maps?q=51.502221,-0.127659",
+    "precision": "published street reference; exact film camera not verified",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.502380,-0.126200&heading=270",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:39:02",
     "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "verification": "Published timestamp and named scene directly read on 2026-12-13; edition and independent playback unverified"
+    "verification": "Published timestamp and named scene re-read 2026-12-13; edition and independent playback unverified",
+    "precision": "published second",
+    "seconds": 2342
   },
   "primaryFilmStill": null,
-  "realPhotos": [],
-  "videoEvidence": null,
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+      "author": "Colin Smith",
+      "license": "CC BY-SA 2.0",
+      "cameraCoordinates": [
+        51.50238,
+        -0.1262
+      ],
+      "cameraBearing": 270,
+      "verification": "direct image opened and inspected 2026-12-13",
+      "match": "same street; exact cinematic frame not established"
+    }
+  ],
+  "videoEvidence": {
+    "url": null,
+    "status": "exception: exact scene clip not verified in this intervention"
+  },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Downing Street",
+    "originCoordinates": [
+      51.503,
+      -0.127
+    ],
+    "originSource": "research/inventory.json#d3-12",
+    "straightLineMeters": 98,
+    "walkingMeters": null,
+    "method": "Haversine from approximate itinerary pin to published street reference; routing source unavailable",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Downing+Street+London&destination=King+Charles+Street+London&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london"
+    "https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london",
+    "https://www.sceen-it.com/sceen/7909/Mission-Impossible-The-Final-Reckoning/King-Charles-Street",
+    "https://commons.wikimedia.org/wiki/File:King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+    "https://en.wikipedia.org/wiki/King_Charles_Street",
+    "https://www.sceen-it.com/movie/1483/Mission-Impossible-The-Final-Reckoning"
   ],
   "access": {
-    "public": "Exterior proposed; exact position, temporary props and public access unverified"
+    "public": "Exterior street reference; public access at visit date not independently confirmed; respect closures"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
   },
   "limitations": [
-    "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check."
-  ]
+    "A candidates listed by Sceen It and Ext.Street but direct image retrieval failed; omission authorized by director.",
+    "No verified exact scene clip; omission authorized by director.",
+    "Published time not independently played.",
+    "Street-level GPS, not film camera; B01 same street only; panorama not inspected.",
+    "Walking route source unavailable; straight-line distance from approximate itinerary pin.",
+    "Historical deduplication remains partial."
+  ],
+  "characters": [
+    "Ethan Hunt"
+  ],
+  "poster": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/Thumb/107579/w/155/jpg/true/nos/7910_mission_-impossible-the-final-reckoning_westminster-bridge_0-png",
+    "source": "https://www.sceen-it.com/movie/1483/Mission-Impossible-The-Final-Reckoning",
+    "status": "image opened 2026-12-13"
+  },
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "B01 faces west along street; film camera orientation unknown",
+    "cameraBearing": 270,
+    "cameraBearingScope": "B01 only",
+    "framing": "street facade reference; cinematic framing unknown"
+  }
 }
