@@ -7,25 +7,49 @@
   "episodeTitle": "Sunflowers",
   "year": 2023,
   "day": 7,
-  "pointId": null,
+  "pointId": "d7-10",
   "sceneDescription": "Jamie teaches Roy to ride a bicycle",
   "location": {
     "address": "Oude Turfmarkt 139, Amsterdam, Netherlands",
-    "coordinates": null,
+    "coordinates": [
+      52.368944,
+      4.892944
+    ],
     "source": "https://www.sceen-it.com/sceen/7121/Ted-Lasso/Rokin",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oude%20Turfmarkt%20139%2C%20Amsterdam"
+    "mapsUrl": "https://www.google.com/maps?q=52.368944,4.892944",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Allard_Pierson_Museum",
+    "precision": "adjacent museum at number 127, contextual pin only; number 139 exact GPS unresolved",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=52.368944,4.892944",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 557,
+    "walkingMeters": null,
+    "historicalDistance": {
+      "straightLineMeters": null,
+      "walkingMeters": null
+    },
+    "origin": "Waterlooplein",
+    "originPointId": "d7-10",
+    "originCoordinates": [
+      52.368,
+      4.901
+    ],
+    "originSource": "research/inventory.json#d7-10",
+    "method": "Haversine approximate pins; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=52.368,4.901&destination=52.368944,4.892944&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.sceen-it.com/sceen/7121/Ted-Lasso/Rokin",
-    "https://lassoism.com/Ted-Lasso-S03E06-sunflowers.php"
+    "https://lassoism.com/Ted-Lasso-S03E06-sunflowers.php",
+    "https://subtitlecat.com/subs/510/Ted%20Lasso%20-%2003x06%20-%20Sunflowers.CAKES.English.HI.C.updated.Addic7ed.com.html",
+    "https://en.wikipedia.org/wiki/Allard_Pierson_Museum"
   ],
   "strategicReview": {
     "classification": "conditional exterior two male characters",
@@ -35,11 +59,25 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending full historical check"
   },
   "limitations": [
-    "Source pages opened and scene text confirmed; image pixels and exact time not verified."
-  ]
+    "Source pages opened and scene text confirmed; image pixels and exact time not verified.",
+    "2026-12-14: geographic and source review saved; walking, panorama, direct media and full dedup not certified."
+  ],
+  "temporalLead": {
+    "value": "00:33:17",
+    "source": "https://subtitlecat.com/subs/510/Ted%20Lasso%20-%2003x06%20-%20Sunflowers.CAKES.English.HI.C.updated.Addic7ed.com.html",
+    "edition": "CAKES English HI",
+    "verification": "published subtitle dialogue anchor, not exact frame; playback not verified"
+  },
+  "access": {
+    "public": "Public exterior; avoid obstructing cyclists or pedestrians."
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical media retained; no new direct inspection or playback"
+  }
 }
