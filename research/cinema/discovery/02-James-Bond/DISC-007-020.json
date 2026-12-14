@@ -28,7 +28,8 @@
     "url": "https://www.extstreet.com/stills/44422408227105044821954279997855.jpg",
     "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
     "status": "indexed URL, opening failed",
-    "credit": "Film rights holders; link only"
+    "credit": "Film rights holders; link only",
+    "verification": "Source-page click failed 2026-12-13; not certified; historical lead only"
   },
   "contextFilmStills": [],
   "realPhotos": [],
@@ -45,7 +46,8 @@
     "originStatus": "alternativo",
     "straightLineMeters": 346,
     "method": "haversine, approximate inventory origin and landmark pin",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.864,2.306&destination=48.86281,2.31037&travelmode=walking"
   },
   "access": {
     "public": "Puente o ribera pública; encuadre pendiente.",
@@ -60,14 +62,15 @@
   "filmTimestamp": {
     "value": "00:20:38",
     "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
-    "verification": "published source, not independent playback"
+    "verification": "Published scene entry read directly 2026-12-13; independent playback not performed",
+    "precision": "published scene reference"
   },
   "videoSearchHints": {
     "sceneDescription": "May Day aterriza sobre barco según índice cinematográfico.",
     "delegated": false
   },
   "videoEvidence": {
-    "status": "pending",
+    "status": "not verified; authorized audiovisual exception",
     "url": null,
     "sceneOffset": null,
     "duration": null
@@ -82,9 +85,10 @@
     "scene": "candidate_approved"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending."
+    "Video, walking route, Street View inspection, exact A/B and exhaustive historical dedup pending.",
+    "Published time verified; no new photo or video certified. Walking route and panorama unverified; historical dedup pending."
   ],
   "duplicateControl": {
     "status": "pending"
