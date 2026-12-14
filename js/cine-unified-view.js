@@ -39,7 +39,17 @@ function drawScene(parent,r,rows,render){
  const location=section(right,"📍 Ubicación y ruta");const facts=el("div",null,location,"cu-facts");metric(facts,"Lugar real",r.location.address);metric(facts,"Punto de referencia",r.distance.origin);metric(facts,"Distancia en línea recta",km(r.distance.straightLineMeters));metric(facts,"Distancia a pie",km(r.distance.walkingMeters));metric(facts,"Coordenadas GPS",r.location.coordinates?.join(", "));el("small",r.location.precision||"Precisión no indicada",location);const actions=el("div",null,location,"cu-actions");link(actions,"Google Maps",r.location.mapsUrl);link(actions,"Street View",r.location.streetView?.url);link(actions,"Ruta a pie",r.distance.walkingRouteUrl);if(r.location.streetView?.url&&!r.location.streetView.verified)el("small","Panorama no comprobado.",location);
  const v=section(right,"Viabilidad de la fotografía");el("p",r.access?.description||r.access?.public||"Acceso pendiente de confirmar",v);if(r.access?.hours)el("p",r.access.hours,v);if(r.access?.cost)el("p",r.access.cost,v);el("p",r.disposition?.instruction||r.exceptions?.practicalDecision?.instruction||"Consultar restricciones antes de decidir.",v);el("small","Certificación técnica: "+(r.certification==="pending"?"Pendiente":asText(r.certification)),v);
  const sources=section(right,"Fuentes");for(const u of r.sourceLinks){link(sources,new URL(u).hostname,u)}if(r.sourcePath){const a=el("a","Expediente documental completo",sources,"cu-link");a.href=r.sourcePath;a.target="_blank";a.rel="noopener noreferrer"}
- const personal=section(right,"Mi decisión");el("p","Selección individual: se habilitará tras conectar y comprobar Firebase.",personal);for(const x of ["Quiero","Tal vez","No quiero"])btn(personal,x,()=>{}).disabled=true;
+ const personal=section(right,"Mi decisión");personal.dataset.cinePreference=r.id;
+ function refreshPreference(){
+  if(!personal.isConnected)return;while(personal.children.length>1)personal.lastChild.remove();
+  const svc=window.europaCinePreferences,s=svc?.state()||{},choice=s.values?.[r.id]?.choice;
+  const labels={yes:"Quiero",maybe:"Tal vez",no:"No quiero"};
+  el("p",s.authenticated?(s.displayName||"Mi cuenta"):"Iniciá sesión con Google desde el menú de cuenta.",personal);
+  const message=el("p",s.error||(!s.authenticated?"Solo consulta":!s.connected?"Sin conexión":!s.loaded?"Cargando preferencias…":s.busy?.includes(r.id)?"Guardando…":choice?"Mi selección: "+labels[choice]:"Sin decidir"),personal);message.setAttribute("role","status");
+  const row=el("div",null,personal,"cu-actions");
+  for(const [key,label] of Object.entries(labels)){const b=btn(row,label,async()=>{try{await svc.save(r.id,key)}catch(e){if(message.isConnected)message.textContent=e.message}});b.disabled=!s.authenticated||!s.connected||!s.loaded||!!s.error||s.busy?.includes(r.id);b.setAttribute("aria-pressed",String(choice===key));}
+ }
+ personal.refreshPreference=refreshPreference;refreshPreference();
  details(parent,"Ficha técnica completa · todos los campos",r);
 }
 async function route(){
@@ -57,4 +67,5 @@ async function route(){
  q.oninput=()=>{search=q.value;render()};chooser.onchange=()=>{selected=chooser.value;tab="summary";render()};render();
 }
 window.addEventListener("hashchange",route);
+window.addEventListener("europa-cine-preferences",()=>document.querySelector("[data-cine-preference]")?.refreshPreference?.());
 })();
