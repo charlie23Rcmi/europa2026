@@ -9,12 +9,16 @@
   "location": {
     "address": "Two Temple Place, London",
     "coordinates": [
-      51.5111,
-      -0.1143
+      51.511616,
+      -0.112355
     ],
-    "precision": "Temple Place street reference, not exact camera",
+    "precision": "building reference from prior investigation; not independently reverified in this execution; not camera",
     "source": "https://www.framepin.co/en/location/temple-place",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Two%20Temple%20Place%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.511616,-0.112355",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.511616,-0.112355",
+      "verified": false
+    }
   },
   "distance": {
     "origin": "Covent Garden",
@@ -22,34 +26,67 @@
       51.512,
       -0.124
     ],
-    "straightLineMeters": 679,
+    "straightLineMeters": 807,
     "walkingMeters": null,
-    "method": "approximate straight line, optional origin"
+    "method": "Haversine from existing approximate Covent Garden itinerary pin; walking service unavailable 2026-12-13",
+    "originSource": "research/inventory.json#opt-3-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent+Garden+Piazza+London&destination=Two+Temple+Place+London&travelmode=walking"
   },
   "primaryFilmStill": null,
   "comparisonEvidence": [],
   "videoEvidence": {
     "url": "https://www.youtube.com/watch?v=YrJTClYqPOs",
-    "status": "Vudu opening ten minutes listing; playback and exact shot offset unverified"
+    "videoId": "V01",
+    "provider": "Vudu / YouTube",
+    "status": "opening ten minutes listing verified; exact shot offset unverified",
+    "duration": null,
+    "sceneOffset": null
   },
-  "filmTimestamp": null,
+  "filmTimestamp": {
+    "value": "00:00–00:01",
+    "precision": "opening minute narrative reference, not edition-specific exact frame",
+    "source": "https://mapsofmovies.com/f/the-batman/",
+    "verification": "source identifies opening exterior; exact timing not independently played"
+  },
   "sourceUrls": [
     "https://www.framepin.co/en/location/temple-place",
     "https://mapsofmovies.com/f/the-batman/",
-    "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html"
+    "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+    "https://filmingmap.com/movie/the-batman",
+    "https://www.whereitwas.com/worlds/the-batman-film",
+    "https://www.movie-locations.com/movies/b/The-Batman-2022.php",
+    "https://www.youtube.com/watch?v=YrJTClYqPOs"
   ],
   "access": {
     "public": "public exterior only; visit-date conditions not checked"
   },
   "duplicateControl": {
-    "status": "pending"
+    "status": "partial",
+    "note": "Coordinator audit 076 distinguishes DISC-BAT-014 from DISC-BAT-018; exhaustive historical match not certified"
   },
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
-    "Exact film time, historical scene deduplication and visit access pending. No playback verification."
-  ]
+    "Exact film time, historical scene deduplication and visit access pending. No playback verification.",
+    "Director permits omission of exact still and video match; no exact A recovered.",
+    "Walking distance service unavailable; straight-line distance documented.",
+    "Opening-minute reference inferred from opening-scene descriptions, not independent playback.",
+    "Street View panorama and historical B URL not independently inspected this execution."
+  ],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://www.movie-locations.com/movies/b/The-Batman-Temple-Place.jpg",
+      "source": "https://www.movie-locations.com/movies/b/The-Batman-2022.php",
+      "verification": "historically reported retrieved; not independently opened this execution",
+      "match": "building reference, exact angle unverified"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "Use public pavement facing building frontage; exact film camera not verified"
+  }
 }
