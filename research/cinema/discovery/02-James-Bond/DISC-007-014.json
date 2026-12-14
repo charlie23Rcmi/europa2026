@@ -8,16 +8,30 @@
   "sceneDescription": "Madeleine looks back before kidnapping; related to safe house sequence",
   "location": {
     "address": "Admiralty Place, London",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.506345,
+      -0.128718
+    ],
+    "precision": "street reference only, exact camera unverified",
     "source": "https://www.extstreet.com/BondWalk.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Admiralty%20Place%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.506345,-0.128718",
+    "coordinateSource": "https://www.streetlist.co.uk/sw/sw1a/sw1a-2/admiralty-place",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.506345,-0.128718",
+      "verified": false
+    }
   },
   "distance": {
-    "originCoordinates": null,
-    "straightLineMeters": null,
+    "origin": "Trafalgar Square",
+    "originCoordinates": [
+      51.508,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-11",
+    "straightLineMeters": 191,
     "walkingMeters": null,
-    "method": null
+    "method": "Haversine from approximate itinerary pin; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.508,-0.128&destination=51.506345,-0.128718&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "02:00:55",
@@ -48,7 +62,9 @@
   "sourceUrls": [
     "https://www.extstreet.com/BondWalk.html",
     "https://www.extstreet.com/Spectre.html",
-    "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/"
+    "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
+    "https://www.streetlist.co.uk/sw/sw1a/sw1a-2/admiralty-place",
+    "https://moviemaps.org/locations/4po"
   ],
   "relatedDiscoveryIds": [
     "DISC-007-007"
@@ -72,10 +88,17 @@
   "limitations": [
     "Proposed itinerary anchor; no confirmed stop. Exact framing, historical deduplication and access pending.",
     "Source-page links returned pixels; standalone repeat test, exact camera, walking route, panorama and playback not certified.",
-    "GPS and distance unresolved; composite B is not a standalone real-location photograph."
+    "Coordinator priority GPS corrected using published location reference; camera and walking route not certified."
   ],
   "geometry": {
     "exactMatch": false,
     "comparison": "Composite of related farewell angle; same street architecture, not exact A01 angle"
+  },
+  "geographicCorrection": {
+    "date": "2026-12-13",
+    "source": "https://www.streetlist.co.uk/sw/sw1a/sw1a-2/admiralty-place",
+    "corroboration": "https://moviemaps.org/locations/4po",
+    "precision": "street reference only, exact camera unverified",
+    "walkingVerified": false
   }
 }
