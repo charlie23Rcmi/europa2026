@@ -23,7 +23,7 @@
   "primaryFilmStill": {
     "url": "https://www.extstreet.com/stills/2203460084214038347.jpg",
     "source": "https://www.extstreet.com/Spectre.html",
-    "status": "indexed image URL; retrieval failed",
+    "status": "source image link failed 2026-12-13; historical lead only; authorized A exception",
     "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established"
   },
   "contextFilmStills": [],
@@ -34,14 +34,17 @@
       "credit": "Martin Dunst, CC BY-SA 4.0",
       "match": "bridge context from bank, not confrontation viewpoint",
       "verified": "image opened and visually inspected 2026-12-10",
-      "approval": "candidate only"
+      "approval": "candidate only",
+      "id": "B01",
+      "verification": "Source-page image link returned pixels and inspected 2026-12-13"
     }
   ],
   "geometry": {
     "exactMatch": false,
     "camera": null,
     "subject": null,
-    "orientation": null
+    "orientation": null,
+    "comparison": "Real bridge contextual only; crash filmed on Pinewood replica per Licence to Locate"
   },
   "distance": {
     "origin": "Big Ben",
@@ -52,7 +55,8 @@
     "originSource": "research/inventory.json#d3-14",
     "straightLineMeters": 156,
     "method": "haversine; approximate inventory anchor and published location reference; not walking",
-    "walkingMeters": null
+    "walkingMeters": null,
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Big%20Ben%20London&destination=Westminster%20Bridge%2C%20London%2C%20UK&travelmode=walking"
   },
   "access": {
     "public": "Puente público; perspectiva exacta no inspeccionada, no posar en calzada.",
@@ -63,7 +67,8 @@
   "filmTimestamp": {
     "value": "02:17:11",
     "source": "https://www.extstreet.com/Spectre.html",
-    "verification": "published source, not independent playback"
+    "verification": "Published Ext.Street scene label and time read 2026-12-13; no independent playback",
+    "seconds": 8231
   },
   "videoSearchHints": {
     "sceneDescription": "Bond se enfrenta a Blofeld en Westminster Bridge.",
@@ -72,7 +77,7 @@
   "videoEvidence": {
     "url": "https://www.youtube.com/watch?v=EWf3GoGSYGw",
     "publisher": "James Bond 007 official channel",
-    "status": "official scene listing located; playback and offset unverified",
+    "status": "Direct URL inaccessible to web reader 2026-12-13; playback unverified; authorized video exception",
     "duration": null,
     "sceneOffset": null
   },
@@ -90,10 +95,11 @@
     "technical": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
-    "Primary A still unavailable; official video listing recovered but not played; actual bridge and studio replica both used."
+    "Primary A still unavailable; official video listing recovered but not played; actual bridge and studio replica both used.",
+    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified."
   ],
   "duplicateControl": {
     "status": "partial",
@@ -101,7 +107,8 @@
       "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
       "research/cinema/video/index.json"
     ],
-    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending"
+    "result": "No identical scene found in reviewed consolidated list; exhaustive check pending",
+    "note": "Historical full scene crosscheck pending"
   },
   "photoOpportunity": {
     "instructions": "Foto homenaje desde paseo peatonal con Parlamento; no reproducir acción en calzada. Rodaje real y réplica Pinewood.",
