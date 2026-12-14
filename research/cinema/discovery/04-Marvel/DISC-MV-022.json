@@ -31,15 +31,24 @@
     "originStatus": "propuesto",
     "straightLineMeters": 597,
     "walkingMeters": null,
-    "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
-    "classification": "reasonable"
+    "method": "Haversine approximate pins",
+    "classification": "reasonable",
+    "originSource": "research/inventory.json#d10-1",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=48.872,2.331&destination=48.8672778,2.3348889&travelmode=walking"
   },
   "filmTimestamp": null,
   "temporalLead": {
     "range": "00:03:02–00:05:20",
     "source": "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html",
     "edition": "720p WEB-DL ECI",
-    "verification": "dialogue anchors delimit approximate sequence; not exact frame or independent playback"
+    "verification": "dialogue anchors delimit approximate sequence; not exact frame or independent playback",
+    "independentSequenceBoundary": {
+      "value": "00:04:45",
+      "source": "https://www.moviemistakes.com/tv9945/episode59052/continuity",
+      "description": "Apartment fight, not exterior frame; user-contributed timing, edition unspecified"
+    },
+    "review": "2026-12-14: subtitle HTML dialogue accessible but timecodes not exposed; original window retained as historical, not recertified",
+    "searchHint": "Look before apartment fight; do not assume exact second"
   },
   "primaryFilmStill": {
     "url": "https://www.seeing-stars.com/Locations/SHIELD/Paris1.jpg",
@@ -51,7 +60,9 @@
   "sourceUrls": [
     "https://www.seeing-stars.com/Locations/SHIELD/Paris.shtml",
     "https://mculocationscout.com/2023/08/28/paris-france-mcu-location-scout/",
-    "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html"
+    "https://www.subtitlecat.com/subs/18/Marvel%20s%20Agents%20of%20S.H.I.E.L.D.%20-%201x01%20-%20Pilot.720p.WEB-DL.ECI.en.html",
+    "https://www.moviemistakes.com/tv9945/episode59052/continuity",
+    "https://mculocationscout.com/tv-shows/agents-of-shield-season-1/"
   ],
   "access": {
     "public": "visit access not verified"
@@ -60,12 +71,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending."
+    "Itinerary point and distance not yet established; exact frame timing and historical deduplication pending.",
+    "2026-12-14: itinerary anchor and straight-line distance now documented; historical contrary note retained. Exact frame time, direct media recheck, walking route, panorama and deduplication pending."
   ],
   "strategicReview": {
     "pointId": "d10-1",
@@ -80,5 +92,18 @@
     "method": "haversine from existing itinerary inventory reference; not confirmed stop or walking route",
     "classification": "reasonable",
     "conditional": true
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1,
+    "title": "Pilot"
+  },
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "MCU Location Scout full page confirms named location and specific action. Coordinates retained from historical source; no independent panorama inspection."
+  },
+  "photoOpportunity": {
+    "instructions": "Contextual portrait from public sidewalk, looking southwest along Avenue de l'Opéra; no roadway posing.",
+    "exactMatch": false
   }
 }
