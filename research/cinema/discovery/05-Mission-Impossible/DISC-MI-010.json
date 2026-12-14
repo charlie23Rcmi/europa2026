@@ -23,7 +23,7 @@
   "filmTimestamp": {
     "value": "00:32:45",
     "source": "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-    "verification": "published timestamp directly reconfirmed 2026-12-13; edition and playback unverified"
+    "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
   },
   "primaryFilmStill": {
     "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/105871.jpg/w/600/h/340/crop/true/nos/7910_mission_%20impossible%20%E2%80%93%20the%20final%20reckoning_westminster%20bridge_0.png",
@@ -62,8 +62,10 @@
         51.501,
         -0.124
       ],
+      "originSource": "research/inventory.json#d3-14",
       "straightLineMeters": 147,
-      "method": "Haversine; approximate",
+      "walkingMeters": null,
+      "method": "Haversine approximate pins",
       "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5008,-0.1219&travelmode=walking"
     }
   },
@@ -85,7 +87,7 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
@@ -94,7 +96,8 @@
     "GPS functional bridge midpoint, not camera; Sceen It exact GPS login restricted; alternate source LatLong pin differs, not adopted.",
     "Image A visually inspected, figure blurred, source may be trailer rather than theatrical frame. B context only, not matched camera angle.",
     "Trailer offset published by filming vendor; video playback unavailable. Street View and walking route not verified. Assigned itinerary extra lacks coordinates; alternate Big Ben distance only.",
-    "Historical duplicate comparison remains partial."
+    "Historical duplicate comparison remains partial.",
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
   ],
   "characters": [
     {
