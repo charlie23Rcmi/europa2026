@@ -8,25 +8,44 @@
   "sceneDescription": "MJ and Ned on tour bus",
   "location": {
     "address": "Tower Bridge, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.5056,
+      -0.0753
+    ],
     "source": "https://moviemaps.org/images/1p6n",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tower%20Bridge%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.5056,-0.0753",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Tower_Bridge",
+    "precision": "published landmark/street reference; not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5056,-0.0753",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Tower Bridge",
+    "originCoordinates": [
+      51.505,
+      -0.075
+    ],
+    "originSource": "research/inventory.json#opt-3-5",
+    "straightLineMeters": 70,
+    "walkingMeters": null,
+    "method": "Haversine approximate pins; Wharf vicinity only for MV-002",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.505,-0.075&destination=51.5056,-0.0753&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
+    "id": "A01",
     "url": "https://storage.googleapis.com/moviemaps/img/1p6n.13iikt.940.jpg",
     "source": "https://moviemaps.org/images/1p6n",
-    "status": "direct pixels inspected 2026-12-13; new Discovery reference, prior portal duplication not excluded",
-    "role": "scene reference"
+    "verification": "Source-page click returned actual visible pixels 2026-12-13; standalone repeat not tested",
+    "credit": "Columbia Pictures Industries, Inc."
   },
   "realPhotos": [],
   "videoEvidence": null,
   "sourceUrls": [
-    "https://moviemaps.org/images/1p6n"
+    "https://moviemaps.org/images/1p6n",
+    "https://en.wikipedia.org/wiki/Tower_Bridge"
   ],
   "access": {
     "public": "visit access and safe photo position not verified; no roadway posing"
@@ -35,12 +54,13 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending",
     "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
   },
   "limitations": [
-    "GPS, distance, exact film time and historical deduplication pending."
+    "GPS, distance, exact film time and historical deduplication pending.",
+    "Exact film timestamp unresolved; no fabricated value. Walking and panorama unverified; historical dedup pending."
   ]
 }
