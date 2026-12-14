@@ -2,7 +2,7 @@
   "version": "4.2",
   "methodology": "V3.0",
   "day": 3,
-  "pointId": "d3-1",
+  "pointId": "pp-royal",
   "sceneId": "DISC-NH-012",
   "production": "Notting Hill",
   "year": 1999,
@@ -26,22 +26,37 @@
     }
   },
   "distance": {
-    "origin": "Royal Albert Hall",
+    "origin": "Park Plaza London Park Royal",
     "originCoordinates": [
-      51.501,
-      -0.178
+      51.527,
+      -0.284
     ],
-    "originSource": "research/inventory.json",
-    "straightLineMeters": 2518,
+    "originSource": "data/rutas.json#pp-royal; data/hoteles.json#pp-royal",
+    "straightLineMeters": 5413,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine approximate pins; not walking",
     "historicalLancasterRoadReferenceMeters": 642,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "historicalDistance": {
+      "origin": "Royal Albert Hall",
+      "originCoordinates": [
+        51.501,
+        -0.178
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 2518,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 642,
+      "historicalReferenceNotConfirmedStop": true
+    },
+    "originPointId": "pp-royal",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.527,-0.284&destination=51.512535,-0.2093&travelmode=walking"
   },
   "filmTimestamp": {
     "value": "00:47:43",
     "source": "https://www.extstreet.com/Notting_Hill.html",
-    "verification": "published reference; not independent playback",
+    "verification": "Ext.Street published entry rechecked 2026-12-14; independent playback not verified",
     "precision": "published second"
   },
   "primaryFilmStill": {
@@ -56,7 +71,7 @@
     "exactMatch": false
   },
   "access": {
-    "public": "Exterior from public pavement only; private homes and garden no entry; cinema/hotel interior access not assumed",
+    "public": "Private garden; public pavement only, no climbing or entry.",
     "hours": null,
     "cost": null
   },
@@ -89,11 +104,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "essential_evidence_present_pending_final_dedup",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
-    "Final duplicate audit pending."
+    "Final duplicate audit pending.",
+    "2026-12-14: geographic and source review saved; walking, panorama, direct media and full dedup not certified."
   ],
   "photographicRecovery": {
     "date": "2026-12-11",
@@ -131,5 +147,9 @@
     "matchingNote": "B does not show exact gate clearly; context only. Private garden, no entry or climbing.",
     "exactPairCertified": false,
     "publication": "pending coordinator audit and visual review; external source URLs only"
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical media retained; no new direct inspection or playback"
   }
 }
