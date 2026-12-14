@@ -9,14 +9,30 @@
   "sceneDescription": "Sersi photographs museum advertisement and heads toward Underground",
   "location": {
     "address": "Piccadilly Circus, London, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.51,
+      -0.13389
+    ],
+    "precision": "tube station reference, not camera",
     "source": "https://mculocationscout.com/2021/11/07/piccadilly-circus-london-mcu-location-scout/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccadilly%20Circus%2C%20London"
+    "mapsUrl": "https://www.google.com/maps?q=51.51,-0.13389",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Piccadilly_line",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51,-0.13389",
+      "verified": false
+    }
   },
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 976,
+    "walkingMeters": null,
+    "origin": "Mayfair",
+    "originCoordinates": [
+      51.51,
+      -0.148
+    ],
+    "originSource": "research/inventory.json#d3-9",
+    "method": "Haversine approximate pins; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.148&destination=51.51,-0.13389&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
@@ -28,7 +44,11 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://mculocationscout.com/2021/11/07/piccadilly-circus-london-mcu-location-scout/",
-    "https://www.sceen-it.com/sceen/5664/Eternals/Piccadilly-Circus"
+    "https://www.sceen-it.com/sceen/5664/Eternals/Piccadilly-Circus",
+    "https://en.wikipedia.org/wiki/Piccadilly_line",
+    "https://moviemaps.org/movies/437",
+    "https://findthatlocation.com/film-title/eternals/location/426",
+    "https://mapsofmovies.com/f/eternals/"
   ],
   "access": {
     "public": "visit access not verified"
@@ -37,11 +57,12 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop."
+    "Exact time, distances, historical deduplication and visual embedding pending; proposed itinerary anchor not guaranteed stop.",
+    "Walking and panorama not certified; no new media verified; exact scene timestamp unresolved"
   ]
 }
