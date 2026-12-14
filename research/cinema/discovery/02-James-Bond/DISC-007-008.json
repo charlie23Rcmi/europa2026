@@ -26,7 +26,7 @@
     "status": "source image opened and visually inspected; match to source caption, not independent playback",
     "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
     "id": "A01",
-    "verification": "Direct open failed, source-page image link returned pixels and inspected 2026-12-13"
+    "verification": "Source-page click returned image pixels, inspected 2026-12-13; standalone accessibility not certified"
   },
   "contextFilmStills": [],
   "realPhotos": [
@@ -38,7 +38,8 @@
       "verified": "image opened and visually inspected 2026-12-10",
       "approval": "candidate only",
       "id": "B01",
-      "verification": "Direct open initially failed, source-page image link returned pixels and inspected 2026-12-13"
+      "verification": "Direct open initially failed, source-page image link returned pixels and inspected 2026-12-13",
+      "currentVerification": "Direct URL inaccessible via current web check; historical evidence retained"
     }
   ],
   "geometry": {
@@ -68,7 +69,7 @@
   "filmTimestamp": {
     "value": "01:05:06",
     "source": "https://extstreet.com/No_Time_To_Die.html",
-    "verification": "Published Ext.Street scene label and time read 2026-12-13; no independent playback",
+    "verification": "Ext.Street source page read 2026-12-13; published scene time confirmed; independent playback not performed",
     "seconds": 3906
   },
   "videoSearchHints": {
@@ -79,7 +80,8 @@
     "status": "No functional exact scene clip established; authorized exception",
     "url": null,
     "duration": null,
-    "sceneOffset": null
+    "sceneOffset": null,
+    "currentVerification": "No new clip verified"
   },
   "sourceUrls": [
     "https://extstreet.com/No_Time_To_Die.html",
@@ -96,7 +98,9 @@
   "limitations": [
     "Exact same-frame B not certified; Street View panorama not inspected; travel-date access and individual historical dedup pending; poster pending; video exact offset pending.",
     "Video clip pending.",
-    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified."
+    "Source-page image retrieval does not guarantee standalone direct URL repeatability. Walking route and panorama remain unverified.",
+    "Current check: published timestamp verified; B not recertified; walking route and panorama unverified.",
+    "A source-page image returned pixels; standalone access not certified."
   ],
   "duplicateControl": {
     "status": "partial",
