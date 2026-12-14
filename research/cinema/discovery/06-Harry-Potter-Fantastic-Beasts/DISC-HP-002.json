@@ -8,15 +8,23 @@
   "sceneDescription": "Station sequence",
   "location": {
     "address": "King's Cross Station, UK",
-    "coordinates": null,
-    "precision": null,
+    "coordinates": [
+      51.530972222222,
+      -0.12333333333333
+    ],
+    "precision": "station reference, not platform camera",
     "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=King's%20Cross%20Station%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.530972222222,-0.12333333333333",
+    "coordinateSource": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_King%27s_Cross",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.530972222222,-0.12333333333333",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:31:46",
     "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
-    "verification": "direct source page read; edition and independent playback unverified"
+    "verification": "Ext.Street named scene entry directly read 2026-12-14; independent playback not performed"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
@@ -26,19 +34,29 @@
     "walkingMeters": null
   },
   "sourceUrls": [
-    "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html"
+    "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
+    "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_King%27s_Cross",
+    "https://wherewasthemovie.com/en/locations/kings-cross-station/"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "partial",
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
     "No itinerary anchor established; not staged trolley",
-    "No verified image or walking distance; no full duplicate audit."
-  ]
+    "No verified image or walking distance; no full duplicate audit.",
+    "2026-12-14: published timing rechecked; walking, media playback, panorama, and exhaustive dedup not certified."
+  ],
+  "access": {
+    "public": "Real filming platforms 4–5, not tourist trolley; platform access subject to station rules."
+  },
+  "strategicReview": {
+    "classification": "reserve",
+    "note": "No existing itinerary anchor assigned; no detour recommended."
+  }
 }
