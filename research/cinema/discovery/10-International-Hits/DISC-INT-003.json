@@ -15,14 +15,19 @@
     "source": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
     "mapsUrl": "https://www.google.com/maps?q=52.36838,4.89628",
     "coordinateSource": "https://mapcarta.com/W563515435",
-    "precision": "landmark reference, not camera"
+    "precision": "landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=52.36838,4.89628",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "publishedMinute": 32,
-    "value": null,
-    "precision": "minute only; seconds unknown",
-    "source": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
-    "verification": "direct source page read; not independent playback"
+    "value": "00:33:01",
+    "precision": "published frame caption to second",
+    "source": "https://shotonlocation-eng.blogspot.com/2021/10/",
+    "verification": "Published comparison caption read 2026-12-14; independent playback and edition not confirmed",
+    "priorSource": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
@@ -36,11 +41,14 @@
     ],
     "straightLineMeters": 323,
     "walkingMeters": null,
-    "method": "haversine; itinerary reference not confirmed stop"
+    "method": "Haversine approximate planning pins",
+    "originSource": "research/inventory.json#d7-10",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=52.368,4.901&destination=52.36838,4.89628&travelmode=walking"
   },
   "sourceUrls": [
     "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta",
-    "https://mapcarta.com/W563515435"
+    "https://mapcarta.com/W563515435",
+    "https://shotonlocation-eng.blogspot.com/2021/10/"
   ],
   "strategicReview": {
     "classification": "conditional exterior portrait with two or three male characters",
@@ -50,12 +58,20 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "No matching filename in recursive tree search; full historical scene content not yet checked"
   },
   "limitations": [
-    "GPS, seconds, image, access and walking distance unverified."
-  ]
+    "GPS, seconds, image, access and walking distance unverified.",
+    "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Bridge reference; second published comparison at 00:33:18."
+  },
+  "access": {
+    "public": "Public exterior; visit-time access not verified."
+  }
 }
