@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-13",
+  "scope": "Five pilot dossiers only; Discovery handoff to Coordinator",
+  "status": "conditioned_not_publication_ready",
+  "method": "Reopen exact URLs with web reader; if unsuccessful follow original source page image link; inspect returned pixels. Direct failure is tool-specific, not proof of HTTP failure in end-user browser.",
+  "totals": {
+    "dossiers": 5,
+    "images": 12,
+    "direct": 3,
+    "sourcePage": 8,
+    "notRecovered": 1
+  },
+  "rows": [
+    {
+      "sceneId": "DISC-BAT-014",
+      "path": "research/cinema/discovery/01-Batman/DISC-BAT-014.json",
+      "blobSha": "54b69132b68dd41a635edd28b2609d750e5e4f53",
+      "commit": "14df6cb6beb07e43ce08322e3c72b53af1582edc",
+      "filmTimestamp": {
+        "value": "00:00–00:01",
+        "precision": "opening minute narrative reference, not edition-specific exact frame",
+        "source": "https://mapsofmovies.com/f/the-batman/",
+        "verification": "source identifies opening exterior; exact timing not independently played"
+      },
+      "images": [
+        {
+          "id": "B01",
+          "url": "https://www.movie-locations.com/movies/b/The-Batman-Temple-Place.jpg",
+          "source": "https://www.movie-locations.com/movies/b/The-Batman-2022.php",
+          "result": "source_page"
+        }
+      ],
+      "walkingDistanceCertified": false,
+      "streetViewCertified": false
+    },
+    {
+      "sceneId": "DISC-007-005",
+      "path": "research/cinema/discovery/02-James-Bond/DISC-007-005.json",
+      "blobSha": "44a4fd2dcf5eac00b83e5e705e8d9409e08ae416",
+      "commit": "946c82e672379d648e51d7ddd1c86bf84bc6aa8f",
+      "filmTimestamp": {
+        "value": "00:26:00",
+        "source": "https://clip.cafe/tomorrow-never-dies-1997/howd-get-the-paper-out-fast-s1/",
+        "precision": "published dialogue anchor in same car briefing; exact exterior cuts not timed",
+        "verification": "Clip.Cafe metadata directly read; no independent playback"
+      },
+      "images": [
+        {
+          "id": "A01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne008-535x227.jpeg",
+          "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "result": "source_page"
+        },
+        {
+          "id": "A02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2024/11/tomne009-535x227.jpeg",
+          "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "result": "source_page"
+        },
+        {
+          "id": "B01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2025/01/tomorrowneverdies08n-535x292.jpeg",
+          "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "result": "source_page"
+        },
+        {
+          "id": "B02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2025/01/tomorrowneverdies09n-535x258.jpeg",
+          "source": "https://www.reelstreets.com/films/tomorrow-never-dies/",
+          "result": "source_page"
+        }
+      ],
+      "walkingDistanceCertified": false,
+      "streetViewCertified": false
+    },
+    {
+      "sceneId": "DISC-MI-011",
+      "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
+      "blobSha": "dd84d4473ff4586f49ed4196ab3873742371256e",
+      "commit": "a6de578bbaec53d889566f2fd49b7004824ceae3",
+      "filmTimestamp": {
+        "value": "00:39:02",
+        "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+        "verification": "Published timestamp and named scene re-read 2026-12-13; edition and independent playback unverified",
+        "precision": "published second",
+        "seconds": 2342
+      },
+      "images": [
+        {
+          "id": "B01",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+          "result": "direct"
+        }
+      ],
+      "walkingDistanceCertified": false,
+      "streetViewCertified": false
+    },
+    {
+      "sceneId": "DISC-HP-007",
+      "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-007.json",
+      "blobSha": "606128b8720a04e50c664a2b1f02187666e0379f",
+      "commit": "0a52872a27d7f2a7700e28df3afcd54fc3e56943",
+      "filmTimestamp": {
+        "value": "00:18:17",
+        "seconds": 1097,
+        "source": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+        "precision": "published clip start; edition unspecified",
+        "verification": "source page opened and timestamp read 2026-12-13; no independent playback"
+      },
+      "images": [
+        {
+          "id": "A01",
+          "url": "https://storage.googleapis.com/moviemaps/img/oqr.5y39rs.940.jpg",
+          "source": "https://www.moviemaps.org/images/oqr",
+          "result": "direct"
+        },
+        {
+          "id": "A02",
+          "url": "https://clip.cafe/img800/ive-never-used-the-visitors-entrance-before.jpg",
+          "source": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+          "result": "not_recovered"
+        },
+        {
+          "id": "B01",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Scotland_Place_from_Whitehall_Place.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Scotland_Place_from_Whitehall_Place.jpg",
+          "result": "source_page"
+        }
+      ],
+      "walkingDistanceCertified": false,
+      "streetViewCertified": false
+    },
+    {
+      "sceneId": "DISC-NH-011",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-011.json",
+      "blobSha": "68f9cf04c97b9cff3b7f43e00f7d7935f3aabc98",
+      "commit": "5e5468949e86eb5c0de9a17aa0f696c69a7b090d",
+      "filmTimestamp": {
+        "value": "00:45:18",
+        "source": "https://www.extstreet.com/Notting_Hill.html",
+        "verification": "Ext.Street source page re-read 2026-12-13; independent playback not verified",
+        "precision": "published second",
+        "seconds": 2718
+      },
+      "images": [
+        {
+          "id": "A01",
+          "url": "https://www.extstreet.com/stills/59434371094088260596165899.jpg",
+          "source": "https://www.extstreet.com/Notting_Hill.html",
+          "result": "source_page"
+        },
+        {
+          "id": "A02",
+          "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008.jpg",
+          "source": "https://www.reelstreets.com/films/notting-hill/",
+          "result": "direct"
+        },
+        {
+          "id": "B01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth008n.jpg",
+          "source": "https://www.reelstreets.com/films/notting-hill/",
+          "result": "source_page"
+        }
+      ],
+      "walkingDistanceCertified": false,
+      "streetViewCertified": false
+    }
+  ],
+  "notes": [
+    "HP B01 original and 960px preview recovered from Wikimedia file page; preview https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Scotland_Place_from_Whitehall_Place.jpg/960px-Scotland_Place_from_Whitehall_Place.jpg",
+    "HP A02 thumbnail failed both direct and source link; A01 available directly, treat A02 as non-certified supplementary evidence, not publication-ready.",
+    "No independent video playback, walking distances, panorama or exact camera certification in final check.",
+    "No image copied or production portal modified. Preserve original dossiers and commits; this audit supersedes prior link-access claims for current test only.",
+    "Coordinator review required before expanding scope."
+  ]
+}
