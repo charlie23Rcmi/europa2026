@@ -14,7 +14,11 @@
     ],
     "precision": "published representative planning point, not camera",
     "source": "https://magicinlondon.co.uk/locations?evidence=confirmed",
-    "mapsUrl": "https://www.google.com/maps?q=51.506,-0.1263"
+    "mapsUrl": "https://www.google.com/maps?q=51.506,-0.1263",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.506,-0.1263",
+      "verified": false
+    }
   },
   "distance": {
     "origin": "Trafalgar Square",
@@ -24,26 +28,111 @@
     ],
     "straightLineMeters": 252,
     "walkingMeters": null,
-    "method": "haversine; itinerary reference not confirmed stop"
+    "method": "existing Haversine planning distance; live route service unavailable",
+    "originSource": "research/inventory.json#d3-11",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Trafalgar+Square+London&destination=Great+Scotland+Yard+and+Scotland+Place+London&travelmode=walking"
   },
-  "filmTimestamp": null,
-  "primaryFilmStill": null,
-  "realPhotos": [],
-  "videoEvidence": null,
+  "filmTimestamp": {
+    "value": "00:18:17",
+    "seconds": 1097,
+    "source": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+    "precision": "published clip start; edition unspecified",
+    "verification": "source page opened and timestamp read 2026-12-13; no independent playback"
+  },
+  "primaryFilmStill": {
+    "id": "A01",
+    "url": "https://storage.googleapis.com/moviemaps/img/oqr.5y39rs.940.jpg",
+    "source": "https://www.moviemaps.org/images/oqr",
+    "credit": "Warner Bros. Entertainment Inc.",
+    "verification": "direct image opened and inspected 2026-12-13",
+    "status": "candidate"
+  },
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Scotland_Place_from_Whitehall_Place.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Scotland_Place_from_Whitehall_Place.jpg",
+      "author": "Philafrenzy",
+      "license": "CC BY-SA 4.0",
+      "verification": "direct original image opened and inspected 2026-12-13",
+      "match": "same street and overhead stone bridge, different angle",
+      "frameId": "A01"
+    }
+  ],
+  "videoEvidence": {
+    "videoId": "V01",
+    "url": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+    "provider": "Clip.Cafe",
+    "duration": 6,
+    "sceneOffset": 0.838,
+    "status": "page and related thumbnail opened; playback not verified",
+    "frameMatches": [
+      {
+        "frameId": "A02",
+        "status": "thumbnail matches scene; playback unverified"
+      }
+    ],
+    "providerAuthorization": "unknown",
+    "evidence": [
+      {
+        "sourceUrl": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+        "finding": "Published clip duration 6 s, film timestamp 00:18:17; English transcript dialogue begins at 0.838 s."
+      }
+    ]
+  },
   "sourceUrls": [
     "https://magicinlondon.co.uk/locations?evidence=confirmed",
-    "https://find.london/harry-potter/scotland-place/"
+    "https://find.london/harry-potter/scotland-place/",
+    "https://www.moviemaps.org/images/oqr",
+    "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+    "https://commons.wikimedia.org/wiki/File:Scotland_Place_from_Whitehall_Place.jpg",
+    "https://www.moviemaps.org/locations/5hm",
+    "https://filmsonthemap.com/en/harry-potter/s31/"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
-    "status": "pending",
-    "note": "Check Harry and Arthur Ministry entrance, Order of the Phoenix, Great Scotland Yard; unrelated Piccadilly note removed."
+    "status": "partial",
+    "note": "Separate Order of Phoenix visitors entrance from Deathly Hallows disguise scene; exhaustive historical catalog comparison pending"
   },
   "limitations": [
-    "No exact time, image or video verified. No confirmed stop or walking route."
-  ]
+    "A01, A02, B01 and poster direct image URLs opened and visually inspected 2026-12-13; future availability not guaranteed.",
+    "Clip page and thumbnail accessible; playback not independently verified. YouTube alternative could not be opened, excluded from accepted evidence.",
+    "GPS is existing approximate planning reference, not exact camera; Maps and Street View could not be opened by tool.",
+    "Walking route service unavailable; walking distance not measured.",
+    "Temporary booth absent; B01 different angle; exact geometric match not certified.",
+    "Historical deduplication remains partial."
+  ],
+  "characters": [
+    "Harry Potter",
+    "Arthur Weasley"
+  ],
+  "poster": {
+    "url": "https://storage.googleapis.com/moviemaps/poster/1lq.100.jpg?time=151927",
+    "source": "https://www.moviemaps.org/movies/1lq",
+    "verification": "direct image opened and inspected 2026-12-13"
+  },
+  "contextFilmStills": [
+    {
+      "id": "A02",
+      "url": "https://clip.cafe/img800/ive-never-used-the-visitors-entrance-before.jpg",
+      "source": "https://clip.cafe/harry-potter-the-order-of-the-phoenix-2007/ive-never-used-the-visitors-entrance-before/",
+      "verification": "direct image opened and inspected 2026-12-13",
+      "status": "candidate"
+    }
+  ],
+  "geometry": {
+    "exactMatch": false,
+    "cameraDirectionDescription": "A01 looks along Scotland Place under overhead stone bridge; B01 taken from Whitehall Place toward arch; different viewpoint",
+    "framing": "horizontal wide shot with two subjects beside wall; red booth was temporary prop",
+    "subjectPose": "stand on public pavement near wall, walk side by side; do not enter carriageway",
+    "cameraBearing": null
+  },
+  "access": {
+    "public": "public exterior street; temporary restrictions possible; phone box removed",
+    "cost": "free exterior"
+  }
 }
