@@ -36,10 +36,11 @@
     "straightLineMeters": 3540,
     "walkingMeters": null,
     "method": "haversine; approximate itinerary reference; no guaranteed stop",
-    "originStatus": "alternative"
+    "originStatus": "alternative",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Tower%20Bridge%20London&destination=Cabot%20Square%20London&travelmode=walking"
   },
   "filmTimestamp": null,
-  "filmTimestampStatus": "not applicable before release",
+  "filmTimestampStatus": "not applicable: unreleased production; no final scene time can be verified",
   "productionEvidence": {
     "status": "district corroborated; exact building weak community report",
     "dates": [
@@ -55,16 +56,42 @@
       "https://historicengland.org.uk/listing/the-list/list-entry/1498230",
       "https://www.reddit.com/r/TheBatmanFilm/comments/1y8mtng/my_brother_in_law_is_at_canary_wharf_right_now/"
     ],
-    "finalSceneVerified": false
+    "finalSceneVerified": false,
+    "recheck": {
+      "date": "2026-12-13",
+      "source": "https://batmannews.com/2026/11/30/batman-part-2-set-videos-canary-wharf-london-snow-gotham/",
+      "finding": "Published report corroborates filming at named location; final cut unavailable"
+    }
   },
   "primaryFilmStill": {
     "url": null,
     "status": "not applicable before release"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/The_fountain_in_Cabot_Square%2C_Canary_Wharf_-_geograph.org.uk_-_2705851.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_fountain_in_Cabot_Square,_Canary_Wharf_-_geograph.org.uk_-_2705851.jpg",
+      "verification": "Original file link opened and image pixels inspected 2026-12-13; future standalone access not guaranteed",
+      "match": "Cabot Square sector only; hospital facade not established",
+      "author": "Steve Fareham",
+      "license": "CC BY-SA 2.0",
+      "cameraCoordinates": [
+        51.505323,
+        -0.023253
+      ],
+      "cameraBearing": 90
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "cameraDirectionDescription": "Cabot Square sector only; hospital facade not established",
+    "referencePhotoCameraCoordinates": [
+      51.505323,
+      -0.023253
+    ],
+    "referencePhotoBearing": 90
   },
   "access": {
     "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
@@ -87,7 +114,8 @@
     "https://batmannews.com/2026/12/06/gotham-central-hospital-batman-part-2-set-videos/",
     "https://historicengland.org.uk/listing/the-list/list-entry/1498230",
     "https://www.reddit.com/r/TheBatmanFilm/comments/1y8mtng/my_brother_in_law_is_at_canary_wharf_right_now/",
-    "https://www.ukpostcodecheck.com/address/2b18f90d/s-r-i-naam_10-cabot-square_london_e14-4qq"
+    "https://www.ukpostcodecheck.com/address/2b18f90d/s-r-i-naam_10-cabot-square_london_e14-4qq",
+    "https://commons.wikimedia.org/wiki/File:The_fountain_in_Cabot_Square,_Canary_Wharf_-_geograph.org.uk_-_2705851.jpg"
   ],
   "duplicateControl": {
     "status": "partial",
@@ -107,12 +135,13 @@
   },
   "autonomousPreselection": "reserve_no_detour",
   "technicalCertification": "pending",
-  "status": "research_complete_reserve_pending_consolidated_audit",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "No final film frame or timestamp available before release.",
     "Direct image retrieval and playback not certified; sources retained.",
     "No future filming attendance guaranteed.",
     "Consolidated duplicate audit pending.",
-    "Historical pin [51.50532,-0.02296] differs from postcode pin; retain both, no camera certainty."
+    "Historical pin [51.50532,-0.02296] differs from postcode pin; retain both, no camera certainty.",
+    "B01 original image retrieved from source page; contextual only. Walking distance and panorama not verified. No final film timestamp possible."
   ]
 }
