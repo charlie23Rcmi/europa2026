@@ -92,9 +92,8 @@
     "Ethan Hunt"
   ],
   "poster": {
-    "url": "https://www.sceen-it.com/Service/sceenit/sceen/Thumb/107579/w/155/jpg/true/nos/7910_mission_-impossible-the-final-reckoning_westminster-bridge_0-png",
-    "source": "https://www.sceen-it.com/movie/1483/Mission-Impossible-The-Final-Reckoning",
-    "status": "image opened 2026-12-13"
+    "url": null,
+    "status": "not recovered; previous thumbnail reclassified per audit 079"
   },
   "geometry": {
     "exactMatch": false,
@@ -102,5 +101,11 @@
     "cameraBearing": 270,
     "cameraBearingScope": "B01 only",
     "framing": "street facade reference; cinematic framing unknown"
+  },
+  "contextThumbnail": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/Thumb/107579/w/155/jpg/true/nos/7910_mission_-impossible-the-final-reckoning_westminster-bridge_0-png",
+    "source": "https://www.sceen-it.com/movie/1483/Mission-Impossible-The-Final-Reckoning",
+    "status": "image opened 2026-12-13",
+    "role": "Westminster Bridge scene thumbnail, not production poster"
   }
 }
