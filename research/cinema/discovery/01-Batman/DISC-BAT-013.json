@@ -36,10 +36,11 @@
     "straightLineMeters": 399,
     "walkingMeters": null,
     "method": "haversine; approximate itinerary reference; no guaranteed stop",
-    "originStatus": "alternative"
+    "originStatus": "alternative",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=Covent+Garden+London&destination=Freemasons+Hall+London&travelmode=walking"
   },
   "filmTimestamp": null,
-  "filmTimestampStatus": "not applicable before release",
+  "filmTimestampStatus": "not applicable before release; no final scene available",
   "productionEvidence": {
     "status": "reported filming, actual scene uncorroborated",
     "dates": [
@@ -53,16 +54,40 @@
       "https://www.batmannews.de/news/the-batman-part-ii-drehtagebuch-5-12-bis-15-september-2026/",
       "https://www.ugle.org.uk/freemasons-hall/hire-freemasons-hall/hire-venue-filming"
     ],
-    "finalSceneVerified": false
+    "finalSceneVerified": false,
+    "recheck": {
+      "date": "2026-12-13",
+      "source": "https://www.moviewalks.com/news/court-of-fowls-the-batman-part-ii-was-filmed-in-london-at-st-paul-s-cathedral-and-freemasons-hall~C7OWph87/",
+      "finding": "MovieWalks explicitly reports cameras rolling at Freemasons' Hall; exact scene and final cut unconfirmed"
+    }
   },
   "primaryFilmStill": {
     "url": null,
     "status": "not applicable before release"
   },
   "contextFilmStills": [],
-  "realPhotos": [],
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Front_exterior_of_Freemasons%27_Hall%2C_London.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_exterior_of_Freemasons%27_Hall,_London.jpg",
+      "author": "Ethan Doyle White",
+      "license": "CC BY-SA 4.0",
+      "cameraCoordinates": [
+        51.514883,
+        -0.121728
+      ],
+      "verification": "Original image returned pixels and visually inspected 2026-12-13 via source file link; independent standalone repeat check pending",
+      "match": "front facade contextual; final film frame unavailable"
+    }
+  ],
   "geometry": {
-    "exactMatch": false
+    "exactMatch": false,
+    "referencePhotoCameraCoordinates": [
+      51.514883,
+      -0.121728
+    ],
+    "cameraDirectionDescription": "Front facade viewed from Great Queen Street; contextual portrait only"
   },
   "access": {
     "public": "Contextual exterior only, comply with access restrictions, no active set entry; no shooting schedule asserted for trip dates",
@@ -84,7 +109,8 @@
     "https://comicbookmovie.com/batman/the-batman-2/update-the-batman-part-ii-set-photos-reveal-bruce-waynes-new-car---court-of-owls-now-confirmed-a229865",
     "https://www.batmannews.de/news/the-batman-part-ii-drehtagebuch-5-12-bis-15-september-2026/",
     "https://www.ugle.org.uk/freemasons-hall/hire-freemasons-hall/hire-venue-filming",
-    "https://gb.britishlistedbuildings.co.uk/101113218-freemasons-hall-holborn-and-covent-garden-ward/maps"
+    "https://gb.britishlistedbuildings.co.uk/101113218-freemasons-hall-holborn-and-covent-garden-ward/maps",
+    "https://commons.wikimedia.org/wiki/File:Front_exterior_of_Freemasons%27_Hall,_London.jpg"
   ],
   "duplicateControl": {
     "status": "partial",
@@ -104,11 +130,12 @@
   },
   "autonomousPreselection": "pending_evidence",
   "technicalCertification": "pending",
-  "status": "essential_evidence_pending",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "limitations": [
     "No final film frame or timestamp available before release.",
     "Direct image retrieval and playback not certified; sources retained.",
     "No future filming attendance guaranteed.",
-    "Consolidated duplicate audit pending."
+    "Consolidated duplicate audit pending.",
+    "B01 source file opened and visually inspected; standalone repeatability not tested. Walking distance and panorama unverified."
   ]
 }
