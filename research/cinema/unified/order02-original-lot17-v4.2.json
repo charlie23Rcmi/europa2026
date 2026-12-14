@@ -1,0 +1,412 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-P04-01-S02",
+      "origin": "Cine original",
+      "production": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-3",
+      "sceneDescription": "Reencuentro con Grace",
+      "characters": [
+        "Ethan Hunt",
+        "Grace"
+      ],
+      "location": {
+        "address": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "coordinates": [
+          51.49611,
+          -0.17639
+        ],
+        "precision": "building_reference",
+        "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+        "streetView": {
+          "url": null,
+          "verified": false,
+          "reason": "interior scene"
+        },
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      },
+      "geometry": {
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "photoCameraCoordinates": null,
+        "bearing": null,
+        "framing": "suggested horizontal; exact match pending",
+        "pose": "Suggested two-person conversation in permitted area; exact composition pending.",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+      },
+      "distance": {
+        "origin": "Natural History Museum",
+        "originCoordinates": [
+          51.496,
+          -0.176
+        ],
+        "originSource": "research/inventory.json#d3-3",
+        "straightLineMeters": 30,
+        "walkingMeters": null,
+        "method": "Haversine between contextual museum pins; not indoor route"
+      },
+      "filmTimestamp": null,
+      "temporalLead": {
+        "description": "Embassy sequence; companion reception record has reported time 00:11:27, not transferable to reunion.",
+        "relatedSceneId": "CIN-D03-P04-01-S01"
+      },
+      "primaryFilmStill": {
+        "id": "CIN-D03-P04-01-S02-A",
+        "directUrl": null,
+        "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "status": "official_clip_no_verified_still",
+        "approvalStatus": "scene_approved_image_not_individually_approved",
+        "noSubstitution": true,
+        "url": null,
+        "verification": "historical_preserved_not_reopened_this_round"
+      },
+      "realPhotos": [
+        {
+          "id": "CIN-D03-P04-01-S02-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_shared_orientation_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "displaySuppression": {
+        "B": [
+          {
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+          }
+        ]
+      },
+      "contextFilmStills": [],
+      "videoEvidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+          "role": "historical clip reference",
+          "verification": "not reopened; exact reunion match and timestamp unverified",
+          "approval": "scene approved, clip not individually certified"
+        }
+      ],
+      "access": {
+        "date": "2026-12-22",
+        "hours": "10:00–17:50; last entry 17:30",
+        "cost": "free general admission",
+        "interior": "Hintze Hall, Cromwell Road entrance; exact scene position pending",
+        "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      },
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+        "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+        "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+        "https://www.nhm.ac.uk/visit/visual-guide.html",
+        "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+      ],
+      "userApproval": {
+        "status": "approved"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "optional_on_site",
+        "instruction": "Agrupar con recepción; no presentar B repetida ni afirmar lugar exacto."
+      },
+      "componentReview": {
+        "gps": "historical building reference; exact interior position unknown",
+        "maps": "coordinate link and interior guide",
+        "streetView": "indoor exception",
+        "distance": "contextual pin separation",
+        "time": "no exact timestamp; companion scene anchor not assigned to reunion",
+        "A": "exact still absent; preserve clip source",
+        "B": "shared orientation image retained in evidence, display suppression preserved",
+        "video": "historical clip anchor; exact match not verified",
+        "access": "historical admission and photography policy; current access not rechecked",
+        "replication": "Suggested two-person conversation in permitted area; exact composition pending.",
+        "duplicates": "shared B image suppressed, not a duplicate scene; global reconciliation pending"
+      },
+      "limitations": [
+        "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+        "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified.",
+        "No new external verification in this pass. Exact reunion time, A and camera position remain unresolved. Shared B retained for traceability, not a separate displayed image."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory",
+        "relatedSceneIds": [
+          "CIN-D03-P04-01-S01"
+        ],
+        "sharedMedia": "B contextual image; suppressed for this scene"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-01-S02.json",
+          "sha": "fff192d1842c2fc72cfde8c1955aea6ee6a5f84c"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-P04-01-S02",
+        "day": 3,
+        "production": "Mission: Impossible – The Final Reckoning",
+        "title": "Reencuentro con Grace",
+        "proposedDisposition": "C",
+        "reason": "A exacta ausente; B compartida suprimida",
+        "historicalApproval": "previously_approved",
+        "protectedDecision": "complement_and_standardize",
+        "baselinePhotos": {
+          "A": null,
+          "B": []
+        },
+        "individualDossier": {
+          "path": "research/cinema/v4/recovery/CIN-D03-P04-01-S02.json",
+          "sha": "fff192d1842c2fc72cfde8c1955aea6ee6a5f84c"
+        },
+        "baselineGeo": {
+          "coordinates": [
+            51.49611,
+            -0.17639
+          ],
+          "precision": "building_reference",
+          "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Hintze Hall; reunión Grace; posición interior pendiente.",
+          "source": "https://www.nhm.ac.uk/visit.html",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": null,
+          "status": "interior_or_not_safe_or_no_pin"
+        },
+        "preferredDirectorLink": null,
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-P04-01-S02",
+              "day": 3,
+              "production": "Mission: Impossible – The Final Reckoning",
+              "priorPin": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "update": null,
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "no_link_or_indoor_exception",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-interior-navigation-review-v4.2.json",
+            "sha": "5b36abfe289b0f482e5d873f5c3515b00dd7887f",
+            "record": {
+              "sceneIds": [
+                "CIN-D03-P04-01-S01",
+                "CIN-D03-P04-01-S02",
+                "CIN-D03-P04-05-S01"
+              ],
+              "finding": "Official central building guide and Hintze Hall page corroborate central entrance Cromwell Road and hall layout. No exact individual scene positions determined.",
+              "sources": [
+                "https://www.nhm.ac.uk/visit/visual-guide.html",
+                "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html"
+              ],
+              "status": "shared_hall_reference_no_duplicate_photo_proposed"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-P04-01-S02",
+              "day": 3,
+              "production": "Mission: Impossible – The Final Reckoning",
+              "geographyReference": {
+                "coordinates": [
+                  51.49611,
+                  -0.17639
+                ],
+                "precision": "building_reference",
+                "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "date": "2026-12-22",
+                "hours": "10:00–17:50; last entry 17:30",
+                "cost": "free general admission",
+                "interior": "Hintze Hall, Cromwell Road entrance; exact scene position pending",
+                "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+                "hoursSource": "https://www.nhm.ac.uk/visit/visual-guide.html",
+                "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+              },
+              "streetView": {
+                "url": null,
+                "status": "interior_or_not_safe_or_no_pin"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "not_independently_certified",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-P04-01-S02",
+        "day": 3,
+        "production": "Mission: Impossible – The Final Reckoning",
+        "title": "Reencuentro con Grace",
+        "priorDisposition": "C",
+        "practicalDecision": {
+          "status": "optional_on_site",
+          "instruction": "Agrupar con recepción; no presentar B repetida ni afirmar lugar exacto."
+        },
+        "unresolved": "A exacta ausente; B compartida suprimida",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "previously_approved",
+        "preferredDirectorLink": null,
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-P04-01-S02",
+        "day": 3,
+        "pointId": "d3-3",
+        "production": "Mission: Impossible – The Final Reckoning",
+        "year": 2025,
+        "sceneDescription": "Reencuentro con Grace",
+        "location": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+        "primaryFilmStill": {
+          "id": "CIN-D03-P04-01-S02-A",
+          "directUrl": null,
+          "source": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+          "status": "official_clip_no_verified_still",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "url": null,
+          "verification": "historical_preserved_not_reopened_this_round"
+        },
+        "realPhotos": [
+          {
+            "id": "CIN-D03-P04-01-S02-B",
+            "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+            "status": "visually_inspected_shared_orientation_candidate_not_approved",
+            "approvalStatus": "candidate_not_approved",
+            "verification": "historical_candidate_not_reopened_this_round"
+          }
+        ],
+        "contextFilmStills": [],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+          "https://www.sceen-it.com/sceen/8020/Mission-Impossible-The-Final-Reckoning/Natural-History-Museum",
+          "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+          "https://www.nhm.ac.uk/visit/visual-guide.html"
+        ],
+        "independentReview": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+        "geometry": {
+          "filmCameraCoordinates": null,
+          "subjectCoordinates": null,
+          "photoCameraCoordinates": null,
+          "bearing": null,
+          "framing": "suggested horizontal; exact match pending",
+          "pose": "Suggested two-person conversation in permitted area; exact composition pending.",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Natural+History+Museum+London",
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "Personal noncommercial handheld photography permitted subject to museum policy, exhibit restrictions and privacy; no flash, tripod or selfie stick without permission. Interior camera position not certified."
+        },
+        "filmTimestamp": null,
+        "videoSearchHints": {
+          "frameId": "CIN-D03-P04-01-S02-A",
+          "frameUrl": null,
+          "sourcePage": "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+          "narrativeContext": "Reencuentro con Grace",
+          "keywords": [
+            "Mission: Impossible – The Final Reckoning Reencuentro con Grace Natural History Museum London"
+          ],
+          "reportedTime": null,
+          "limitations": "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+          "visualElements": "Ethan meets Grace at embassy event; official clip anchor",
+          "exactFrameCertification": "pending",
+          "officialClipAnchor": "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+        },
+        "userApproval": {
+          "status": "approved"
+        },
+        "technicalCertification": "pending",
+        "status": "individual_v42_partial",
+        "limitations": [
+          "Existing official clip reference retained; new Sceen It source confirms embassy sequence generally, not exact Grace reunion. A remains missing.",
+          "Historical B candidates are not individually approved; exact A/B geometry, access to exact position and timestamps unverified."
+        ],
+        "historicalReference": {
+          "path": "research/cinema/points/D03/d3-3.json",
+          "blobSha": "2ba7dbacfa8c67fad894a8aa42efe4c7de90d9e6",
+          "integrityAudit": "research/cinema/integrity-v2.1/d3-3.json"
+        },
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "videoAssignment": "pending coordinator",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "lotReference": {
+          "path": "research/cinema/v4/recovery/order05-lot03-museum-v4.2.json",
+          "blobSha": "6c1035344c09292fd3637ef5a88de9049e9444fc"
+        },
+        "order": "05",
+        "assignmentDisposition": "ready_limited",
+        "publicationStatus": "pending_coordinator_audit",
+        "displaySuppression": {
+          "B": [
+            {
+              "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+              "reason": "duplicate contextual image; retain only once under embassy as unapproved common hall reference; not exact equivalence"
+            }
+          ]
+        },
+        "consolidationSource": {
+          "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
+          "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
+        },
+        "certification": "pending"
+      }
+    }
+  ]
+}
