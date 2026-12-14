@@ -14,12 +14,16 @@
     ],
     "precision": "community source scene pin; not camera",
     "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
-    "mapsUrl": "https://www.google.com/maps?q=51.49477,-0.121"
+    "mapsUrl": "https://www.google.com/maps?q=51.49477,-0.121",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49477,-0.121",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:04:30",
     "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
-    "verification": "Published community source page read directly; no independent playback or edition check"
+    "verification": "Movieloci full entry read 2026-12-14; independent playback not performed"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
@@ -32,7 +36,10 @@
     ],
     "straightLineMeters": 723,
     "walkingMeters": null,
-    "method": "haversine; not a confirmed stop"
+    "method": "Haversine approximate itinerary and landmark pins",
+    "originPointId": "d3-14",
+    "originSource": "research/inventory.json#d3-14",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.49477,-0.121&travelmode=walking"
   },
   "sourceUrls": [
     "https://movieloci.com/11257-Fast-amp-Furious-6"
@@ -41,11 +48,16 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending historical check"
   },
   "limitations": [
-    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent."
-  ]
+    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
+    "Exact camera, walking and panorama not certified; no new image inspection or video playback. Published time retained."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Movieloci full entry confirms 04:30 and coordinates; London bridge represents Russia. Community attribution, no independent playback."
+  }
 }
