@@ -12,7 +12,7 @@
     83,
     110
   ],
-  "next": "Continue correction 01 existing dossiers only; MI-010 remaining exceptions not certified",
+  "next": "Continue autonomous recovery until 110/156; no portal edits",
   "portalChanged": true,
   "individualDrafts": 109,
   "batch002": {
@@ -585,25 +585,57 @@
     "publicationAuthorized": false
   },
   "correction01": {
-    "status": "in_progress_nonconforming",
+    "status": "authorized_autonomous_recovery",
     "baseline": 156,
     "checkpoints": [
       39,
-      78,
-      117,
+      110,
       156
     ],
-    "intervened": 2,
+    "intervened": 39,
     "complete": 0,
     "exceptionsComplete": 0,
-    "incomplete": 2,
-    "pending": 154,
+    "incomplete": 39,
+    "pending": 117,
     "newGPS": 2,
     "newPublishedTimes": 0,
     "newAContext": 2,
     "newB": 2,
     "newVerifiedVideos": 0,
     "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
-    "newVideoReferences": 1
+    "newVideoReferences": 1,
+    "previousSnapshot": {
+      "status": "in_progress_nonconforming",
+      "baseline": 156,
+      "checkpoints": [
+        39,
+        78,
+        117,
+        156
+      ],
+      "intervened": 2,
+      "complete": 0,
+      "exceptionsComplete": 0,
+      "incomplete": 2,
+      "pending": 154,
+      "newGPS": 2,
+      "newPublishedTimes": 0,
+      "newAContext": 2,
+      "newB": 2,
+      "newVerifiedVideos": 0,
+      "auditPath": "research/cinema/discovery/audits/correction-01-lot-002.json",
+      "newVideoReferences": 1
+    },
+    "percentage": 25,
+    "nextCheckpoint": 110,
+    "nextCheckpointPercentage": 70.51,
+    "remainingToCheckpoint": 71,
+    "coordinatorValidatedIntervened": 39,
+    "priorityGpsCorrections": [
+      "DISC-007-011",
+      "DISC-007-014"
+    ],
+    "metricNote": "39 unique interventions accepted by coordinator; not technical completeness. Historical batch counters preserved; not recalculated.",
+    "portalChanged": false
   }
 }
