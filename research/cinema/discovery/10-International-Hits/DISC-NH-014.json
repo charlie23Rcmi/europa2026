@@ -2,7 +2,7 @@
   "version": "4.2",
   "methodology": "V3.0",
   "day": 3,
-  "pointId": "d3-2",
+  "pointId": "pp-royal",
   "sceneId": "DISC-NH-014",
   "production": "Notting Hill",
   "year": 1999,
@@ -26,17 +26,32 @@
     }
   },
   "distance": {
-    "origin": "Albert Memorial",
+    "origin": "Park Plaza London Park Royal",
     "originCoordinates": [
-      51.502,
-      -0.177
+      51.527,
+      -0.284
     ],
-    "originSource": "research/inventory.json",
-    "straightLineMeters": 2397,
+    "originSource": "data/rutas.json#pp-royal; data/hoteles.json#pp-royal",
+    "straightLineMeters": 5656,
     "walkingMeters": null,
-    "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+    "method": "Haversine approximate pins; not walking",
     "historicalLancasterRoadReferenceMeters": 295,
-    "historicalReferenceNotConfirmedStop": true
+    "historicalReferenceNotConfirmedStop": true,
+    "historicalDistance": {
+      "origin": "Albert Memorial",
+      "originCoordinates": [
+        51.502,
+        -0.177
+      ],
+      "originSource": "research/inventory.json",
+      "straightLineMeters": 2397,
+      "walkingMeters": null,
+      "method": "haversine; closest among reviewed day 3 central anchors, not actual walking route",
+      "historicalLancasterRoadReferenceMeters": 295,
+      "historicalReferenceNotConfirmedStop": true
+    },
+    "originPointId": "pp-royal",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.527,-0.284&destination=51.515091,-0.20452&travelmode=walking"
   },
   "filmTimestamp": null,
   "primaryFilmStill": {
@@ -69,7 +84,8 @@
     "https://www.latlong.net/location/notting-hill-locations-81",
     "https://londononlocation.co.uk/films/notting-hill/",
     "https://kensingtonandchelsea.london/blog/notting-hill-on-film-every-location-you-can-visit",
-    "https://flixchatter.net/2023/09/23/happy-first-day-of-fall-reminiscing-on-the-changing-seasons-scene-in-notting-hill/"
+    "https://flixchatter.net/2023/09/23/happy-first-day-of-fall-reminiscing-on-the-changing-seasons-scene-in-notting-hill/",
+    "https://wherefilmed.com/en/places/london/"
   ],
   "duplicateControl": {
     "status": "reviewed_title_level",
@@ -100,7 +116,8 @@
   "limitations": [
     "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
     "Multimedia URLs not individually recovered; source capture references retained.",
-    "Final duplicate audit pending."
+    "Final duplicate audit pending.",
+    "2026-12-14: geographic and source review saved; walking, panorama, direct media and full dedup not certified."
   ],
   "consolidatedAudit": {
     "path": "research/cinema/discovery/audits/023-notting-hill-batman-part-ii-consolidated.json",
@@ -169,5 +186,9 @@
     "matchingNote": "Three visual comparisons, not three independent scenes or certified exact pairs. No timestamp established. Capture 17 belongs here, not opening tattoo.",
     "exactPairCertified": false,
     "publication": "pending coordinator audit and visual review; external source URLs only"
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical media retained; no new direct inspection or playback"
   }
 }
