@@ -4,7 +4,7 @@
   "production": "Spectre",
   "year": 2015,
   "day": 3,
-  "pointId": null,
+  "pointId": "pp-royal",
   "sceneDescription": "Bond's apartment exterior; interior at Pinewood",
   "location": {
     "address": "1 Stanley Gardens, Notting Hill, London, UK",
@@ -14,12 +14,16 @@
     ],
     "source": "https://www.scenefound.com/locations/places/178",
     "precision": "published building pin not camera",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=1%20Stanley%20Gardens%2C%20Notting%20Hill%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.5123,-0.2043",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5123,-0.2043",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "00:19:25",
     "source": "https://extstreet.com/Spectre.html",
-    "verification": "direct source page read; not independent playback"
+    "verification": "Published Ext.Street scene entry checked 2026-12-13; no independent playback"
   },
   "primaryFilmStill": {
     "url": "https://extstreet.com/stills/2203460084213828946.jpg",
@@ -36,12 +40,20 @@
     }
   ],
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "origin": "Park Plaza London Park Royal",
+    "originCoordinates": [
+      51.527,
+      -0.284
+    ],
+    "originSource": "research/inventory.json#pp-royal",
+    "straightLineMeters": 5752,
+    "walkingMeters": null,
+    "method": "Haversine; approximate inventory and destination pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.527,-0.284&destination=51.5123,-0.2043&travelmode=walking"
   },
   "strategicReview": {
     "classification": "conditional Notting Hill outing",
-    "note": "No confirmed walking route or visit access"
+    "note": "Optional Notting Hill visit; hotel reference, not guaranteed stop."
   },
   "videoEvidence": null,
   "sourceUrls": [
@@ -53,11 +65,15 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
-  ]
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification.",
+    "Published timestamp checked; walking route, panorama and historical media not recertified. Exact camera and duplicate review pending."
+  ],
+  "mediaRecheck": {
+    "status": "Historical images retained; not reopened in this intervention; no new certification"
+  }
 }
