@@ -27,17 +27,25 @@
   "videoEvidence": null,
   "sourceUrls": [
     "https://extranet.transworldconsortium.co.uk/sites/windsor-great-park-united-kingdom/",
-    "https://cinetrotter.com/en/movies/no-time-to-die-2021-qydcf325ijghatclrbua"
+    "https://cinetrotter.com/en/movies/no-time-to-die-2021-qydcf325ijghatclrbua",
+    "https://www.geograph.org.uk/photo/6244543",
+    "https://www.cntraveler.com/story/on-location-no-time-to-die"
   ],
   "userApproval": {
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification."
-  ]
+    "Historical scene duplication, distances and access not verified; no playback or portal embedding verification.",
+    "Exact forest camera, timestamp and itinerary anchor unresolved; no detour recommended.",
+    "No new media playback, standalone image access, walking or panorama certification in this intervention."
+  ],
+  "sourceVerification": {
+    "date": "2026-12-13",
+    "finding": "Director interview confirms fern and woods sequence at Windsor Great Park; Geograph documents filming closure at Buttersteep entrance, not exact camera."
+  }
 }
