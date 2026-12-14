@@ -1,0 +1,1066 @@
+{
+  "start": 128,
+  "rows": [
+    {
+      "id": "DISC-ADV-001",
+      "category": "08-Adventure",
+      "path": "research/cinema/discovery/08-Adventure/DISC-ADV-001.json",
+      "sha": "577a689ea74f9199c3f22f0db2f68d14a9802191",
+      "production": "Transformers: The Last Knight",
+      "scene": "Street sequence; exact frame unresolved",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "adjacent Admiralty Arch contextual reference only",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional_priority"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+        "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; exact timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ADV-002",
+      "category": "08-Adventure",
+      "path": "research/cinema/discovery/08-Adventure/DISC-ADV-002.json",
+      "sha": "599b5921f225b3320749066eefa0ca6b7e5b3304",
+      "production": "Indiana Jones and the Last Crusade",
+      "scene": "Berlin airport interior",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Interior access not established; no entry assumed."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_interior"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+        "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; exact timestamp unresolved"
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ADV-003",
+      "category": "08-Adventure",
+      "path": "research/cinema/discovery/08-Adventure/DISC-ADV-003.json",
+      "sha": "b1ad433ea67f14a485cbb813d2fd0ca8be3fb06d",
+      "production": "Jurassic World: Dominion",
+      "scene": "Biosyn headquarters interior",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building reference, not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "classification": "conditional",
+        "note": "White spiral atrium represents Biosyn headquarters; actual school at Walton Street, not Merton Street. Visitor entry to atrium not confirmed; exterior only unless authorised."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_interior"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+        "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ADV-004",
+      "category": "08-Adventure",
+      "path": "research/cinema/discovery/08-Adventure/DISC-ADV-004.json",
+      "sha": "ad6bd4bd86aa378eae9e91879cc6940e857b7a5c",
+      "production": "Andor",
+      "scene": "Kleya meets Vel on Coruscant (Announcement)",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building reference, not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "classification": "conditional",
+        "note": "Season 1 episode 7 Announcement, Kleya meets Vel on Coruscant. MovieMaps identifies Barbican Centre; complex pin not exact walkway. Exact time unresolved."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional_scene_pending"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+        "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-ADV-005",
+      "category": "08-Adventure",
+      "path": "research/cinema/discovery/08-Adventure/DISC-ADV-005.json",
+      "sha": "0b2fe3ab50f55065c1a7173db18dd8ac7c799168",
+      "production": "Jurassic World: Rebirth",
+      "scene": "Early museum meeting of Zora Bennett, Henry Loomis and Martin Krebs",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building reference, not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "classification": "conditional",
+        "note": "Early museum meeting with Zora, Henry Loomis and Martin Krebs. Interior ticket required; no visit slot verified. No detour recommended."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_no_detour"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+        "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+      ],
+      "duplicateControl": {
+        "status": "pending"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-XMAS-001",
+      "category": "09-Christmas",
+      "path": "research/cinema/discovery/09-Christmas/DISC-XMAS-001.json",
+      "sha": "8467abc24d52716596b4d1464550236600dc455d",
+      "production": "The Claus Family 2",
+      "scene": "Reported filming at Belgian Comics Art Museum; specific scene and actor unidentified",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published building reference, not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "classification": "conditional",
+        "note": "Secondary production-location report names museum; no independently identified shot or actor. Museum ticket and holiday hours require confirmation; do not detour."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "reserve_scene_unidentified",
+          "note": "Secondary source names museum; Netflix confirms production, not museum. No detour recommended."
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "2026-12-14: exact timestamp, walking route, camera, direct media, panorama and exhaustive dedup not verified."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "checked": [
+          "research/cinema/v4/recovery/CIN-D05-V4-CF-01.json",
+          "research/cinema/v4/recovery/CIN-D05-V4-CF-02.json"
+        ]
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-INT-001",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-001.json",
+      "sha": "0aaae6a51fa898f95772d30f3b0a4e3fb06bb294",
+      "production": "Ocean's Twelve",
+      "scene": "Danny, Rusty and Linus walk toward Matsui",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published street or landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "publishedMinute": 24,
+          "value": "00:24:10",
+          "precision": "published frame caption to second",
+          "source": "https://shotonlocation-eng.blogspot.com/2021/10/",
+          "verification": "Published comparison caption read 2026-12-14; independent playback and edition not confirmed",
+          "priorSource": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior; visit-time access not verified."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional exterior portrait with two or three male characters",
+          "note": "No confirmed itinerary distance yet"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, seconds, image, access and walking distance unverified.",
+        "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "note": "No matching filename in recursive tree search; full historical scene content not yet checked"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-INT-002",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-002.json",
+      "sha": "280769f04e10d74314c3e62da311d4190a41b7c2",
+      "production": "Ocean's Twelve",
+      "scene": "Danny, Rusty and Linus linger outside after meeting Matsui",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published street or landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "publishedMinute": 26,
+          "value": "00:26:53",
+          "precision": "published frame caption to second",
+          "source": "https://shotonlocation-eng.blogspot.com/2021/10/",
+          "verification": "Published comparison caption read 2026-12-14; independent playback and edition not confirmed",
+          "priorSource": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior; visit-time access not verified."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional exterior portrait with two or three male characters",
+          "note": "No confirmed itinerary distance yet"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, seconds, image, access and walking distance unverified.",
+        "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "note": "No matching filename in recursive tree search; full historical scene content not yet checked"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-INT-003",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-003.json",
+      "sha": "2fb82f45870a7a4c159e6ce954b864b0592d3910",
+      "production": "Ocean's Twelve",
+      "scene": "Danny and Rusty stop on bridge to discuss money",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "publishedMinute": 32,
+          "value": "00:33:01",
+          "precision": "published frame caption to second",
+          "source": "https://shotonlocation-eng.blogspot.com/2021/10/",
+          "verification": "Published comparison caption read 2026-12-14; independent playback and edition not confirmed",
+          "priorSource": "https://cinetrotter.com/en/movies/ocean-s-twelve-2004-7aeyfrhnjepvkacou4ta"
+        },
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior; visit-time access not verified."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional exterior portrait with two or three male characters",
+          "note": "Landmark pin sourced from Mapcarta/OSM; exact frame not confirmed."
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "GPS, seconds, image, access and walking distance unverified.",
+        "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "note": "No matching filename in recursive tree search; full historical scene content not yet checked"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-INT-004",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-004.json",
+      "sha": "12246cb968357a073783fa635df3420f0a4a8b37",
+      "production": "In Bruges",
+      "scene": "Ray and Ken discuss climbing the tower",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published street or landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:05:02",
+          "precision": "dialogue anchor approximate to second; subtitle start 00:05:02.542",
+          "edition": "1080p BluRay x264 AC3 ETRG",
+          "source": "https://subtitlecat.com/subs/641/In.Bruges.2008.1080p.BluRay.x264.AC3-ETRG.English.html",
+          "verification": "indexed subtitle cue and location description corroborated; exact frame and independent playback not verified"
+        },
+        "A": false,
+        "B": false,
+        "video": true,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": [
+          {
+            "url": "https://clip.cafe/in-bruges-2008/coming-up-whats-up-there/",
+            "status": "indexed clip page, not opened or played"
+          }
+        ]
+      },
+      "access": {
+        "public": "Public exterior; visit-time access not verified."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional high priority at itinerary landmark",
+          "note": "Public exterior only; exact pose and visit timing unverified"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No camera GPS, verified walking distance, new inspected image or playback.",
+        "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+      ],
+      "duplicateControl": {
+        "status": "pending full historical review"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-INT-005",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-005.json",
+      "sha": "9f3ca6c6038fabaebede0340f8e9f732c0eb8e51",
+      "production": "In Bruges",
+      "scene": "Ray and Ken sit beneath statue",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published street or landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior; visit-time access not verified."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional exterior",
+          "note": "Public exterior only; exact pose and visit timing unverified"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No camera GPS, verified walking distance, new inspected image or playback.",
+        "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+      ],
+      "duplicateControl": {
+        "status": "pending full historical review"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-INT-006",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-INT-006.json",
+      "sha": "0b3a465fb9d41239a427b90ed58605186addac55",
+      "production": "In Bruges",
+      "scene": "Harry walks across bridge",
+      "status": "reserve_unresolved_evidence",
+      "certification": "pending",
+      "approval": {
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published street or landmark reference, not camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "access": {
+        "public": "Public exterior; visit-time access not verified."
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": {
+          "classification": "conditional exterior",
+          "note": "Public exterior only; exact pose and visit timing unverified"
+        },
+        "productionEvidence": null
+      },
+      "limitations": [
+        "No camera GPS, verified walking distance, new inspected image or playback.",
+        "Exact camera, walking, panorama, direct media and exhaustive dedup not certified."
+      ],
+      "duplicateControl": {
+        "status": "pending full historical review"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-NH-001",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-001.json",
+      "sha": "8589aa36f54dd57471425697e66851cecfbb3c99",
+      "production": "Notting Hill",
+      "scene": "Spike ante periodistas frente a la puerta azul.",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "production": "pending",
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published location or street reference; not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "01:23:28",
+          "source": "https://www.extstreet.com/Notting_Hill.html",
+          "verification": "Ext.Street full named entry read 2026-12-14; independent playback and edition not verified",
+          "precision": "published second"
+        },
+        "A": true,
+        "B": true,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.extstreet.com/stills/59434371094088260596248514.jpg",
+            "source": "https://www.extstreet.com/Notting_Hill.html",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Spike outside blue door, published 01:23:28",
+            "author": null,
+            "license": null
+          }
+        ],
+        "B": [
+          {
+            "url": "https://tokyofox.net/wp-content/uploads/2014/08/img_5081.jpg?h=225&w=300",
+            "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Blue doorway with male visitor; contextual not same framing",
+            "author": "Tokyo Fox",
+            "license": null
+          }
+        ],
+        "V": []
+      },
+      "access": {
+        "public": "Exterior from public pavement only; private homes and garden no entry; cinema/hotel interior access not assumed",
+        "hours": null,
+        "cost": null
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
+        "Multimedia URLs not individually recovered; source capture references retained.",
+        "Final duplicate audit pending.",
+        "2026-12-14: hotel anchor updated; exact camera, walking route, panorama, media recheck and full historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "checked": [
+          "research/cinema/master.json",
+          "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "research/cinema/video/index.json"
+        ],
+        "result": "No text matches for Notting Hill in reviewed records; remaining historical selections and handoffs not reviewed; internal overlap NH-004/014 and NH-010/014 distinguish scene sequences"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-NH-002",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-002.json",
+      "sha": "c322d044b75bf7e49dbb9d5ecd60d4f43dbd4265",
+      "production": "Notting Hill",
+      "scene": "Fachada de la librería ficticia de William.",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "production": "pending",
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published location or street reference; not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:05:19",
+          "source": "https://www.extstreet.com/Notting_Hill.html",
+          "verification": "Ext.Street full named entry read 2026-12-14; independent playback and edition not verified",
+          "precision": "published second"
+        },
+        "A": true,
+        "B": true,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.extstreet.com/stills/1917237777228653567619036.jpg",
+            "source": "https://www.extstreet.com/Notting_Hill.html",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Bookshop exterior, published 00:05:19",
+            "author": null,
+            "license": null
+          }
+        ],
+        "B": [
+          {
+            "url": "https://www.reelstreets.com/wp-content/uploads/Films/notting_hill/noth022n.jpg",
+            "source": "https://www.reelstreets.com/films/notting-hill/",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Actual blue storefront at 142 Portobello; comparable facade",
+            "author": "SJ",
+            "license": null
+          }
+        ],
+        "V": []
+      },
+      "access": {
+        "public": "Exterior from public pavement only; private homes and garden no entry; cinema/hotel interior access not assumed",
+        "hours": null,
+        "cost": null
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
+        "Multimedia URLs not individually recovered; source capture references retained.",
+        "Final duplicate audit pending.",
+        "2026-12-14: hotel anchor updated; exact camera, walking route, panorama, media recheck and full historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "checked": [
+          "research/cinema/master.json",
+          "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "research/cinema/video/index.json"
+        ],
+        "result": "No text matches for Notting Hill in reviewed records; remaining historical selections and handoffs not reviewed; internal overlap NH-004/014 and NH-010/014 distinguish scene sequences"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-NH-003",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-003.json",
+      "sha": "29ce5c39de2204d1fc0d8dee6149bdc1b07fcfb9",
+      "production": "Notting Hill",
+      "scene": "Librería inspiradora, no fachada de rodaje.",
+      "status": "closed_homage_not_filming",
+      "certification": "pending",
+      "approval": {
+        "production": "pending",
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published shop reference; inspiration only",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "timeDetail": null,
+        "A": false,
+        "B": true,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [],
+        "B": [
+          {
+            "url": "https://tokyofox.net/wp-content/uploads/2014/08/img_5080.jpg?h=225&w=300",
+            "source": "https://tokyofox.net/2014/09/03/london-filming-locations-notting-hill-1999/",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Actual inspiration bookshop at 13 Blenheim Crescent, not filming location",
+            "author": "Tokyo Fox",
+            "license": null
+          }
+        ],
+        "V": []
+      },
+      "access": {
+        "public": "Operating bookshop, opening hours for visit not verified; inspiration only, not filming location.",
+        "hours": null,
+        "cost": null
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
+        "Multimedia URLs not individually recovered; source capture references retained.",
+        "Final duplicate audit pending.",
+        "2026-12-14: hotel anchor updated; exact camera, walking route, panorama, media recheck and full historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "reviewed_title_level",
+        "checked": [
+          "research/cinema/selection-v3.1/D02.json",
+          "research/cinema/selection-v3.1/D03-closure-v3.2.json",
+          "research/cinema/selection-v3.1/D03-lote-01.json",
+          "research/cinema/selection-v3.1/D03-lote-02.json",
+          "research/cinema/selection-v3.1/D03-lote-03.json",
+          "research/cinema/selection-v3.1/D03-lote-04.json",
+          "research/cinema/v4/recovery/day05-approved-productions-scene-screening-v4.2.json",
+          "research/cinema/v4/recovery/day05-director-selection-v4.2.json",
+          "research/cinema/master.json",
+          "research/cinema/video/index.json",
+          "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "research/cinema/v4/recovery/order05-individual-handoff-v4.2.json",
+          "research/cinema/v4/recovery/order04-audit-handoff-v4.2.json",
+          "research/cinema/v4/recovery/order03-audit-handoff-v4.2.json"
+        ],
+        "result": "title text search in 14 listed files across iterations; no matching titles; individual dossiers not exhaustively scanned; no blanket duplicate certification"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    },
+    {
+      "id": "DISC-NH-004",
+      "category": "10-International-Hits",
+      "path": "research/cinema/discovery/10-International-Hits/DISC-NH-004.json",
+      "sha": "dc2ea929850e438edd0f980e37f114f691095d94",
+      "production": "Notting Hill",
+      "scene": "William camina por el mercado al inicio.",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "certification": "pending",
+      "approval": {
+        "production": "pending",
+        "scene": "pending"
+      },
+      "components": {
+        "gps": true,
+        "gpsPrecision": "published location or street reference; not exact camera",
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": true,
+        "temporalLead": false,
+        "timeDetail": {
+          "value": "00:02:35",
+          "source": "https://www.extstreet.com/Notting_Hill.html",
+          "verification": "Ext.Street full named entry read 2026-12-14; independent playback and edition not verified",
+          "precision": "published second"
+        },
+        "A": true,
+        "B": true,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "media": {
+        "A": [
+          {
+            "url": "https://www.extstreet.com/stills/1917237777228653567617234.jpg",
+            "source": "https://www.extstreet.com/Notting_Hill.html",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Market opening, published 00:02:35",
+            "author": null,
+            "license": null
+          }
+        ],
+        "B": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2010-06-05_Portobello_Road_market.jpg/960px-2010-06-05_Portobello_Road_market.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:2010-06-05_Portobello_Road_market.jpg",
+            "status": "candidate_pending_director_approval",
+            "retrieval": "image pixels returned and inspected 2026-12-11",
+            "note": "Street-level market context, not same elevated camera position",
+            "author": "Mario Sánchez Prada",
+            "license": "CC BY-SA 2.0"
+          }
+        ],
+        "V": []
+      },
+      "access": {
+        "public": "Exterior from public pavement only; private homes and garden no entry; cinema/hotel interior access not assumed",
+        "hours": null,
+        "cost": null
+      },
+      "exceptions": {
+        "timestampStatus": null,
+        "releaseStatus": null,
+        "explicit": null,
+        "strategicReview": null,
+        "productionEvidence": null
+      },
+      "limitations": [
+        "Day 3 is candidate only; western neighborhood not a confirmed itinerary stop; no detour assumed.",
+        "Multimedia URLs not individually recovered; source capture references retained.",
+        "Final duplicate audit pending.",
+        "2026-12-14: hotel anchor updated; exact camera, walking route, panorama, media recheck and full historical dedup pending."
+      ],
+      "duplicateControl": {
+        "status": "partial",
+        "checked": [
+          "research/cinema/master.json",
+          "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "research/cinema/video/index.json"
+        ],
+        "result": "No text matches for Notting Hill in reviewed records; remaining historical selections and handoffs not reviewed; internal overlap NH-004/014 and NH-010/014 distinguish scene sequences"
+      },
+      "disposition": "incomplete_pending_technical_certification"
+    }
+  ]
+}
