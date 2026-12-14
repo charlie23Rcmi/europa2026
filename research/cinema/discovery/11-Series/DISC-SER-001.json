@@ -18,7 +18,11 @@
     "source": "https://www.sceen-it.com/sceen/7118/Ted-Lasso/Skinny-Bridge",
     "mapsUrl": "https://www.google.com/maps?q=52.3634,4.9025",
     "coordinateSource": "research/cinema/discovery/02-James-Bond/DISC-007-027.json",
-    "precision": "landmark reference, not camera"
+    "precision": "landmark reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=52.3634,4.9025",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
@@ -33,11 +37,25 @@
     ],
     "straightLineMeters": 205,
     "walkingMeters": null,
-    "method": "haversine; itinerary reference not confirmed stop"
+    "method": "Haversine approximate pins; not walking",
+    "historicalDistance": {
+      "origin": "Holocaust Names Monument",
+      "originPointId": "d7-8",
+      "originCoordinates": [
+        52.365,
+        4.904
+      ],
+      "straightLineMeters": 205,
+      "walkingMeters": null,
+      "method": "haversine; itinerary reference not confirmed stop"
+    },
+    "originSource": "research/inventory.json#d7-8",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=52.365,4.904&destination=52.3634,4.9025&travelmode=walking"
   },
   "sourceUrls": [
     "https://www.sceen-it.com/sceen/7118/Ted-Lasso/Skinny-Bridge",
-    "https://lassoism.com/Ted-Lasso-S03E06-sunflowers.php"
+    "https://lassoism.com/Ted-Lasso-S03E06-sunflowers.php",
+    "https://subtitlecat.com/subs/510/Ted%20Lasso%20-%2003x06%20-%20Sunflowers.CAKES.English.HI.C.updated.Addic7ed.com.html"
   ],
   "strategicReview": {
     "classification": "conditional exterior two male characters",
@@ -47,14 +65,28 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending full historical check"
   },
   "limitations": [
-    "Source pages opened and scene text confirmed; image pixels and exact time not verified."
+    "Source pages opened and scene text confirmed; image pixels and exact time not verified.",
+    "2026-12-14: geographic and source review saved; walking, panorama, direct media and full dedup not certified."
   ],
   "relatedDiscoveryIds": [
     "DISC-007-027"
-  ]
+  ],
+  "temporalLead": {
+    "value": "00:06:54",
+    "source": "https://subtitlecat.com/subs/510/Ted%20Lasso%20-%2003x06%20-%20Sunflowers.CAKES.English.HI.C.updated.Addic7ed.com.html",
+    "edition": "CAKES English HI",
+    "verification": "published subtitle dialogue anchor, not exact frame; playback not verified"
+  },
+  "access": {
+    "public": "Public exterior; avoid obstructing cyclists or pedestrians."
+  },
+  "recoveryReview": {
+    "date": "2026-12-14",
+    "media": "Historical media retained; no new direct inspection or playback"
+  }
 }
