@@ -13,19 +13,22 @@
       "country": "United Kingdom",
       "pointId": "lhr",
       "sceneDescription": "Escalera mecánica",
-      "characters": [],
+      "characters": [
+        "Westray (Brad Pitt)"
+      ],
       "location": {
         "address": "Terminal 5",
         "coordinates": [
-          51.47278,
-          -0.48756
+          51.47189,
+          -0.48962
         ],
-        "precision": "terminal_reference",
-        "source": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5",
-        "mapsUrl": "https://www.google.com/maps?q=51.47278,-0.48756",
+        "precision": "Movieloci venue pin, exact escalator unknown",
+        "source": "https://movieloci.com/2847-The-Counselor",
+        "mapsUrl": "https://www.google.com/maps?q=51.47189,-0.48962",
         "streetView": {
           "url": null,
-          "verified": false
+          "verified": false,
+          "alternativeVirtualTour": "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide/terminal-5-virtual-guide"
         }
       },
       "geometry": {
@@ -43,18 +46,34 @@
         "access": "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing."
       },
       "distance": {
-        "origin": "lhr",
-        "straightLineMeters": null,
-        "historicalMeters": null,
-        "method": null
+        "origin": "Heathrow itinerary contextual pin lhr",
+        "originCoordinates": [
+          51.47,
+          -0.454
+        ],
+        "originSource": "research/inventory.json#lhr",
+        "straightLineMeters": 2476,
+        "walkingMeters": null,
+        "method": "Haversine; not terminal transfer distance"
       },
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "01:58:28",
+        "source": "https://movieloci.com/2847-The-Counselor",
+        "edition": "unspecified",
+        "precision": "published Westray arrival sequence, exact escalator frame not certified",
+        "corroboration": {
+          "source": "https://www.subtitlecat.com/subs/11/The.Counselor.2013.EXTENDED.1080p.BluRay.H264.AAC-RARBG.html",
+          "edition": "EXTENDED 1080p BluRay RARBG",
+          "value": "01:58:06.831–01:58:18.134",
+          "meaning": "terminal announcement"
+        }
+      },
       "filmTimeReferences": [],
       "primaryFilmStill": {
         "id": "CIN-D02-P01-04-S01-A",
         "url": "https://storage.googleapis.com/moviemaps/img/1s75.f8d3bp.940.jpg",
         "source": "https://moviemaps.org/images/1s75",
-        "verification": "direct_image_observed_current_review",
+        "verification": "direct pixels reopened 2026-12-14; Westray on escalator, yellow C signage",
         "approval": "approved",
         "referenceType": "film_still"
       },
@@ -73,6 +92,14 @@
           "url": null,
           "source": "https://moviemaps.org/locations/byl",
           "match": "missing_direct_url"
+        },
+        {
+          "id": "B02",
+          "url": null,
+          "source": "https://commons.wikimedia.org/wiki/File:Escalator_to_departure_gates.jpg",
+          "author": "chris.rycroft",
+          "license": "CC BY 2.0",
+          "match": "contextual T5 escalator source; exact match and direct image not verified"
         }
       ],
       "contextFilmStills": [],
@@ -86,7 +113,11 @@
         "https://moviemaps.org/images/1s75",
         "https://moviemaps.org/locations/byl",
         "https://clip.cafe/?p=4&s=escalator&ss=1",
-        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-counselor"
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-counselor",
+        "https://movieloci.com/2847-The-Counselor",
+        "https://www.subtitlecat.com/subs/11/The.Counselor.2013.EXTENDED.1080p.BluRay.H264.AAC-RARBG.html",
+        "https://commons.wikimedia.org/wiki/File:Escalator_to_departure_gates.jpg",
+        "https://www.heathrow.com/at-the-airport/terminal-guides/terminal-virtual-guide/terminal-5-virtual-guide"
       ],
       "userApproval": {
         "status": "approved",
@@ -94,7 +125,7 @@
         "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
       },
       "technicalCertification": "pending",
-      "status": "homologated_documentary_pending_audit",
+      "status": "documentary_complete_with_exception_pending_coordinator",
       "practicalDecision": {
         "status": "optional_on_site",
         "instruction": "Solo si itinerario pasa por T5 y zona permitida; no búsqueda exclusiva."
@@ -108,7 +139,8 @@
         "T5 confirmed by source, exact escalator and access unknown; horizontal photograph from safe landing, do not obstruct. B missing.",
         "Search index mentions escalator and Heathrow but no individual target clip URL confirmed.",
         "No portal publication or navigation permission.",
-        "T5 escalera y acceso exactos desconocidos; B ausente"
+        "T5 escalera y acceso exactos desconocidos; B ausente",
+        "Exact escalator, access zone, B direct pixels and clip unverified; no dedicated detour."
       ],
       "duplicateControl": {
         "status": "pending_cross_inventory"
@@ -497,6 +529,19 @@
           ],
           "researchExcluded": []
         }
+      },
+      "componentReview": {
+        "gps": "sourced terminal pin, exact escalator unknown",
+        "maps": "coordinate link",
+        "streetView": "official virtual tour alternative",
+        "distance": "straight line from itinerary pin",
+        "time": "published sequence anchor with extended subtitle corroboration",
+        "A": "pixels reopened",
+        "B": "contextual source only; exact image exception",
+        "video": "no individual target clip established; authorized media exception",
+        "access": "optional only if already at T5 and permitted area",
+        "replication": "horizontal from safe landing; do not obstruct",
+        "duplicates": "pending global review"
       }
     },
     {
