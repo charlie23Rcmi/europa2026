@@ -4,24 +4,44 @@
   "production": "Indiana Jones and the Last Crusade",
   "year": 1989,
   "day": 3,
-  "pointId": null,
+  "pointId": "d3-13",
   "sceneDescription": "Berlin airport interior",
   "location": {
     "address": "Lawrence Hall, Westminster, London, UK",
-    "coordinates": null,
+    "coordinates": [
+      51.4984,
+      -0.128
+    ],
     "source": "https://moviemaps.org/movies/3",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lawrence%20Hall%2C%20Westminster%2C%20London%2C%20UK"
+    "mapsUrl": "https://www.google.com/maps?q=51.4984,-0.128",
+    "coordinateSource": "https://www.framepin.co/en/location/lawrence-hall",
+    "precision": "published building reference, not camera",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.4984,-0.128",
+      "verified": false
+    }
   },
   "filmTimestamp": null,
   "primaryFilmStill": null,
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
-    "straightLineMeters": null,
-    "walkingMeters": null
+    "straightLineMeters": 67,
+    "walkingMeters": null,
+    "origin": "Westminster Abbey",
+    "originPointId": "d3-13",
+    "originCoordinates": [
+      51.499,
+      -0.128
+    ],
+    "originSource": "research/inventory.json#d3-13",
+    "method": "Haversine, approximate pins; not walking",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.499,-0.128&destination=51.4984,-0.128&travelmode=walking"
   },
   "sourceUrls": [
-    "https://moviemaps.org/movies/3"
+    "https://moviemaps.org/movies/3",
+    "https://www.framepin.co/en/location/lawrence-hall",
+    "https://www.sceen-it.com/sceen/696/Indiana-Jones-and-the-Last-Crusade/New-Royal-Horticultural-Hall-Lawrence-Hall"
   ],
   "strategicReview": {
     "classification": "reserve_interior"
@@ -30,11 +50,19 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "reserve_unresolved_evidence",
   "duplicateControl": {
     "status": "pending"
   },
   "limitations": [
-    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified."
-  ]
+    "Source search excerpt reviewed 2026-12-13; exact time, image, GPS, access, itinerary distance and historical duplicate check not certified.",
+    "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; exact timestamp unresolved"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Two sources identify Lawrence Hall as Berlin airport interior. Access not established. Exact time unresolved; do not substitute airship interior dialogue."
+  },
+  "access": {
+    "public": "Interior access not established; no entry assumed."
+  }
 }
