@@ -1,0 +1,704 @@
+{
+  "version": "4.2",
+  "order": "02",
+  "count": 1,
+  "records": [
+    {
+      "version": "4.2",
+      "sceneId": "CIN-D03-V4-BB-02",
+      "origin": "Cine original",
+      "production": "Skyfall",
+      "year": 2012,
+      "day": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-14",
+      "sceneDescription": "Bond emerges from station and runs towards Whitehall",
+      "characters": [
+        "James Bond"
+      ],
+      "location": {
+        "address": "Exterior Westminster Station, 5 Parliament Street, London",
+        "coordinates": [
+          51.5014,
+          -0.1249
+        ],
+        "precision": "secondary published station reference; not extracted from director link",
+        "source": "https://www.framepin.co/en/location/westminster-station",
+        "mapsUrl": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+        "secondaryMapsUrl": "https://www.google.com/maps?q=51.5014,-0.1249",
+        "streetView": {
+          "url": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+          "verified": false,
+          "historicalDirectorApproval": true
+        }
+      },
+      "geometry": {
+        "itineraryPointId": "d3-14",
+        "filmingLocationAddress": "Westminster Station, Parliament Street, London",
+        "filmingLocationCoordinates": null,
+        "subjectPositionCoordinates": null,
+        "cameraPositionCoordinates": null,
+        "cameraBearing": null,
+        "cameraDirectionDescription": "On pavement in front of stair opening; adjust to align sign and arches, approximate toward Parliament Square for establishing view",
+        "framing": "Horizontal medium shot for character; wider for sign",
+        "subjectPose": "Walk on pavement beside stair railing; do not block entrance",
+        "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Station%2C%20Parliament%20Street%2C%20London",
+        "mapsSubjectUrl": null,
+        "mapsCameraUrl": null,
+        "streetViewUrl": null,
+        "distanceMeters": null,
+        "distanceMethod": null,
+        "access": "current access not checked; public pavement only where applicable",
+        "accuracyStatus": "approximate"
+      },
+      "distance": {
+        "origin": "Big Ben",
+        "originCoordinates": [
+          51.501,
+          -0.124
+        ],
+        "originSource": "research/inventory.json#d3-14",
+        "straightLineMeters": 77,
+        "walkingMeters": null,
+        "method": "Haversine; secondary reference pin, not director link coordinates"
+      },
+      "filmTimestamp": {
+        "value": "01:40:14–01:40:32",
+        "source": "https://clip.cafe/skyfall-2012/chairman-ministerstoday-ive-repeatedly-heard-howirrelevant-my-department-has-becomewhy-do-we-need/",
+        "precision": "estimated search interval derived from reported clip start 01:39:00 and dialogue offsets around 01:14–01:32; screenplay places exterior during this passage; exact frame not verified",
+        "corroboration": "https://overblack.org/script/skyfall-2012?char=EVE"
+      },
+      "filmTimeReferences": [
+        {
+          "value": "01:39:00",
+          "source": "https://clip.cafe/skyfall-2012/chairman-ministerstoday-ive-repeatedly-heard-howirrelevant-my-department-has-becomewhy-do-we-need/",
+          "meaning": "published clip start, not target frame"
+        }
+      ],
+      "primaryFilmStill": {
+        "id": "A01",
+        "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+        "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+        "verification": "historical_record_not_reopened",
+        "role": "primary_candidate"
+      },
+      "realPhotos": [
+        {
+          "id": "B01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "match": "partial_or_unverified",
+          "cameraCoordinates": null,
+          "verification": "historical_record_not_reopened"
+        }
+      ],
+      "contextFilmStills": [
+        {
+          "id": "A02",
+          "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "role": "context_only"
+        }
+      ],
+      "videoEvidence": [
+        {
+          "videoId": "V01",
+          "role": "primary",
+          "videoUrl": "https://www.youtube.com/watch?v=QbQkatHdNu0",
+          "provider": "YouTube",
+          "durationSeconds": null,
+          "clipStartSeconds": null,
+          "clipEndSeconds": null,
+          "referenceSecond": null,
+          "temporalAccuracy": "pending",
+          "matchStatus": "pending",
+          "frameMatches": [
+            {
+              "frameId": "A01",
+              "status": "pending"
+            },
+            {
+              "frameId": "A02",
+              "status": "pending"
+            }
+          ],
+          "accessStatus": "pending",
+          "providerAuthorization": "verified_authorized",
+          "evidence": [
+            {
+              "sourceUrl": "https://www.youtube.com/watch?v=QbQkatHdNu0",
+              "finding": "Official Silva Attacks M clip; possible approach cross-cut, station exit not verified."
+            }
+          ],
+          "directorApproval": {
+            "status": "approved",
+            "date": "2026-12-09",
+            "evidence": "Director validation order 04 explicitly approved V01; observations: Excelente trabajo.",
+            "scope": "V01 link only; no technical certification or navigation authorization implied."
+          },
+          "technicalCertification": {
+            "visual": "pending",
+            "temporal": "pending",
+            "providerAuthorization": "verified_authorized",
+            "overall": "pending",
+            "evidence": [
+              "Search metadata and textual corroboration only; no playback or frame comparison."
+            ]
+          },
+          "limitations": [
+            "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+          ]
+        }
+      ],
+      "access": {
+        "description": "Westminster Station salida hacia Whitehall/Parliament Street; vía pública; salida exacta pendiente.",
+        "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+        "status": "source_review_partial"
+      },
+      "sourceUrls": [
+        "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+        "https://www.sceen-it.com/sceen/1290/Skyfall/Westminster-Station",
+        "https://www.reelstreets.com/films/skyfall/",
+        "https://www.youtube.com/watch?v=QbQkatHdNu0",
+        "https://www.youtube.com/watch?v=2SedmeoNQ6k",
+        "https://www.youtube.com/watch?v=Oe0sPgwAhY0",
+        "https://clip.cafe/skyfall-2012/oh-see-you/",
+        "https://www.framepin.co/en/location/westminster-station",
+        "https://clip.cafe/skyfall-2012/chairman-ministerstoday-ive-repeatedly-heard-howirrelevant-my-department-has-becomewhy-do-we-need/",
+        "https://overblack.org/script/skyfall-2012?char=EVE",
+        "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac"
+      ],
+      "userApproval": {
+        "status": "pending",
+        "scope": "autonomous preselection only"
+      },
+      "directorGpsApproval": {
+        "status": "approved",
+        "scope": "Use director-supplied Google Maps Street View link as preferred navigable scene point, replacing generic station navigation"
+      },
+      "technicalCertification": "pending",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "practicalDecision": {
+        "status": "usable_landmark",
+        "instruction": "Enlace exterior aprobado por director; coordenada numérica no extraída"
+      },
+      "componentReview": {
+        "gps": "director preferred exterior link preserved; numeric coordinates could not be extracted, secondary reference kept separately",
+        "maps": "director supplied link; attempted reopening failed",
+        "streetView": "historically approved perspective; not reopened",
+        "distance": "contextual straight line from secondary pin",
+        "time": "new sourced estimated search interval; no exact frame claim",
+        "A": "historical candidate retained",
+        "B": "historical partial match retained",
+        "video": "V01 approved historical link retained",
+        "access": "public pavement only; current access not checked",
+        "replication": "Walk on pavement beside stair railing; do not block entrance",
+        "duplicates": "pending global reconciliation"
+      },
+      "limitations": [
+        "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+        "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+        "No independent playback or exact frame verification; all clip offsets pending.",
+        "No streaming fallback and no inherited navigation permission.",
+        "Actual station exit corroborated; Mind the gap clip is underground dialogue and direct page failed; no new candidate.",
+        "2026-12-14: director short link could not be reopened. New approximate timing derived from Clip.Cafe published start and dialogue offsets, correlated to screenplay; no visual playback. Historical approvals unchanged."
+      ],
+      "duplicateControl": {
+        "status": "pending_cross_inventory"
+      },
+      "provenance": {
+        "original": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-BB-02.json",
+          "sha": "354d614b0873c85843d1b0f8e1dcc738ef8513f8"
+        },
+        "video": {
+          "path": "research/cinema/video/CIN-D03-V4-BB-02.json",
+          "sha": "52fbdbc328cef4c7cc6744a16e88ec85ade977c5"
+        },
+        "closure": {
+          "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+          "sha": "bbb96b37f96132f3c1ded6cee0759c2beddd6431"
+        },
+        "handoff": {
+          "path": "research/cinema/v4/recovery/order05-final-practical-handoff-v4.2.json",
+          "sha": "10f7fd0197b6301f64cb7b34f583c2e7707d96c3"
+        },
+        "directorGps": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-BB-02.director-gps.json",
+          "sha": "8b05bcf1fba14eef514afccfea89d05a8b395fec"
+        }
+      },
+      "historicalClosure": {
+        "sceneId": "CIN-D03-V4-BB-02",
+        "day": 3,
+        "production": "Skyfall",
+        "title": "Bond emerges from station and runs towards Whitehall",
+        "proposedDisposition": "U",
+        "reason": "Enlace exterior aprobado por director; coordenada numérica no extraída",
+        "historicalApproval": "pending",
+        "protectedDecision": "protected_no_research",
+        "baselinePhotos": {
+          "A": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+          "B": [
+            "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp"
+          ]
+        },
+        "individualDossier": null,
+        "baselineGeo": {
+          "coordinates": [
+            51.5012,
+            -0.126
+          ],
+          "precision": "station_reference",
+          "source": "https://www.scenefound.com/locations/places/168",
+          "googleMapsUrl": "https://www.google.com/maps?q=51.5012,-0.126",
+          "exactSceneCertified": false
+        },
+        "baselineAccess": {
+          "description": "Westminster Station salida hacia Whitehall/Parliament Street; vía pública; salida exacta pendiente.",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "status": "source_review_partial"
+        },
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5012,-0.126",
+          "status": "navigation_link_not_panorama_verified"
+        },
+        "preferredDirectorLink": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+        "relatedEvidence": [
+          {
+            "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+            "sha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f",
+            "record": {
+              "sceneId": "CIN-D03-V4-BB-02",
+              "day": 3,
+              "production": "Skyfall",
+              "priorPin": {
+                "coordinates": [
+                  51.5012,
+                  -0.126
+                ],
+                "precision": "station_reference",
+                "source": "https://www.scenefound.com/locations/places/168",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.5012,-0.126",
+                "exactSceneCertified": false
+              },
+              "update": {
+                "pin": [
+                  51.5014,
+                  -0.1249
+                ],
+                "precision": "published station-exit reference; not exact camera; external geodata source only",
+                "source": "https://www.framepin.co/en/location/westminster-station",
+                "filmSources": [
+                  "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+                  "https://www.sceen-it.com/sceen/1290/Skyfall/Westminster-Station"
+                ],
+                "maps": "https://www.google.com/maps?q=51.5014,-0.1249",
+                "comparison": "007 Travelers page offers photographs; individual direct B identity not verified"
+              },
+              "geographyDisposition": "reference_pin_available_not_exact",
+              "streetViewDisposition": "link_generated_panorama_not_verified",
+              "photoDisposition": "prior references preserved; no new exact A/B certification in this pass",
+              "accessDisposition": "prior access documentation retained",
+              "videoDisposition": "delegated",
+              "walkingRouteDisposition": "excluded"
+            }
+          },
+          {
+            "path": "research/cinema/v4/recovery/order05-access-completion-pass-v4.2.json",
+            "sha": "f74dd37d407c48a63caa2a2ebb8ee0c1a469d91d",
+            "record": {
+              "sceneId": "CIN-D03-V4-BB-02",
+              "day": 3,
+              "production": "Skyfall",
+              "geographyReference": {
+                "coordinates": [
+                  51.5012,
+                  -0.126
+                ],
+                "precision": "station_reference",
+                "source": "https://www.scenefound.com/locations/places/168",
+                "googleMapsUrl": "https://www.google.com/maps?q=51.5012,-0.126",
+                "exactSceneCertified": false
+              },
+              "accessReview": {
+                "status": "previous practical pass retained; current date-specific corroboration pending",
+                "description": "Westminster Station salida hacia Whitehall/Parliament Street; vía pública; salida exacta pendiente.",
+                "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/"
+              },
+              "streetView": {
+                "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5012,-0.126",
+                "status": "navigation_link_not_panorama_verified"
+              },
+              "walkingRouteRequirement": "excluded_by_director",
+              "videoResearch": "delegated_to_Alfred_Video",
+              "photoAB": "pending independent comparison or documented exception"
+            }
+          }
+        ],
+        "visualGpsStatus": "director_approved_exterior_link_not_exact_camera",
+        "video": "unchanged_delegated"
+      },
+      "historicalHandoff": {
+        "sceneId": "CIN-D03-V4-BB-02",
+        "day": 3,
+        "production": "Skyfall",
+        "title": "Bond emerges from station and runs towards Whitehall",
+        "priorDisposition": "U",
+        "practicalDecision": {
+          "status": "usable_landmark",
+          "instruction": "Enlace exterior aprobado por director; coordenada numérica no extraída"
+        },
+        "unresolved": "Enlace exterior aprobado por director; coordenada numérica no extraída",
+        "technicalStatus": "not newly certified",
+        "historicalApproval": "pending",
+        "preferredDirectorLink": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+        "sourceRecord": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
+        "changeToMaster": false
+      },
+      "originalRecord": {
+        "version": "4.2",
+        "sceneId": "CIN-D03-V4-BB-02",
+        "day": 3,
+        "pointId": "d3-14",
+        "production": "Skyfall",
+        "year": 2012,
+        "seasonEpisode": null,
+        "sceneDescription": "Bond emerges from station and runs towards Whitehall",
+        "location": "Westminster Station, Parliament Street, London",
+        "sourceUrls": [
+          "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/"
+        ],
+        "primaryFilmStill": {
+          "id": "A01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "verification": "historical_record_not_reopened",
+          "role": "primary_candidate"
+        },
+        "contextFilmStills": [
+          {
+            "id": "A02",
+            "url": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp",
+            "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+            "role": "context_only"
+          }
+        ],
+        "realPhotos": [
+          {
+            "id": "B01",
+            "url": "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp",
+            "source": "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+            "match": "partial_or_unverified",
+            "cameraCoordinates": null,
+            "verification": "historical_record_not_reopened"
+          }
+        ],
+        "geometry": {
+          "itineraryPointId": "d3-14",
+          "filmingLocationAddress": "Westminster Station, Parliament Street, London",
+          "filmingLocationCoordinates": null,
+          "subjectPositionCoordinates": null,
+          "cameraPositionCoordinates": null,
+          "cameraBearing": null,
+          "cameraDirectionDescription": "On pavement in front of stair opening; adjust to align sign and arches, approximate toward Parliament Square for establishing view",
+          "framing": "Horizontal medium shot for character; wider for sign",
+          "subjectPose": "Walk on pavement beside stair railing; do not block entrance",
+          "mapsLocationUrl": "https://www.google.com/maps/search/?api=1&query=Westminster%20Station%2C%20Parliament%20Street%2C%20London",
+          "mapsSubjectUrl": null,
+          "mapsCameraUrl": null,
+          "streetViewUrl": null,
+          "distanceMeters": null,
+          "distanceMethod": null,
+          "access": "current access not checked; public pavement only where applicable",
+          "accuracyStatus": "approximate"
+        },
+        "locationReferenceCoordinates": null,
+        "filmCameraCoordinates": null,
+        "subjectCoordinates": null,
+        "filmTimestamp": null,
+        "distanceMeters": null,
+        "accessStatus": "current access not checked; public pavement only where applicable",
+        "userApproval": {
+          "status": "pending",
+          "scope": "autonomous preselection only"
+        },
+        "technicalCertification": "pending",
+        "status": "video_search_ready_partial",
+        "relatedParentScene": null,
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+          "characters": [
+            "James Bond"
+          ],
+          "narrativeContext": "Bond emerges from station and runs towards Whitehall",
+          "keywords": [
+            "Skyfall Westminster Station, Parliament Street, London Bond emerges from station and runs towards Whitehall"
+          ],
+          "reportedTime": null,
+          "accuracy": "pending",
+          "limitations": "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit."
+        },
+        "limitations": [
+          "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS."
+        ],
+        "coordinatorHandoff": {
+          "status": "pending_audit",
+          "portalStatus": "not_authorized_for_publication"
+        },
+        "historicalReference": {
+          "batch": "CIN-D03-V4-BB-02",
+          "originalFilmStillUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp",
+          "originalRealPhotoUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/COPY_LONDONDSC05387-1024x768.jpg.webp",
+          "originalStatus": "preselected_not_user_approved"
+        }
+      },
+      "audiovisualRecord": {
+        "schemaVersion": "4.1",
+        "sceneId": "CIN-D03-V4-BB-02",
+        "day": 3,
+        "pointId": "d3-14",
+        "production": "Skyfall",
+        "year": 2012,
+        "seasonEpisode": null,
+        "masterReference": {
+          "path": "research/cinema/v4/recovery/CIN-D03-V4-BB-02.json",
+          "blobSha": "354d614b0873c85843d1b0f8e1dcc738ef8513f8",
+          "commitSha": null
+        },
+        "sceneDescription": "Bond emerges from station and runs towards Whitehall",
+        "frameReferences": [
+          {
+            "frameId": "A01",
+            "role": "primary",
+            "sourceUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp"
+          },
+          {
+            "frameId": "A02",
+            "role": "context",
+            "sourceUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05559-1024x576.jpg.webp"
+          }
+        ],
+        "primaryVideoId": "V01",
+        "videos": [
+          {
+            "videoId": "V01",
+            "role": "primary",
+            "videoUrl": "https://www.youtube.com/watch?v=QbQkatHdNu0",
+            "provider": "YouTube",
+            "durationSeconds": null,
+            "clipStartSeconds": null,
+            "clipEndSeconds": null,
+            "referenceSecond": null,
+            "temporalAccuracy": "pending",
+            "matchStatus": "pending",
+            "frameMatches": [
+              {
+                "frameId": "A01",
+                "status": "pending"
+              },
+              {
+                "frameId": "A02",
+                "status": "pending"
+              }
+            ],
+            "accessStatus": "pending",
+            "providerAuthorization": "verified_authorized",
+            "evidence": [
+              {
+                "sourceUrl": "https://www.youtube.com/watch?v=QbQkatHdNu0",
+                "finding": "Official Silva Attacks M clip; possible approach cross-cut, station exit not verified."
+              }
+            ],
+            "directorApproval": {
+              "status": "approved",
+              "date": "2026-12-09",
+              "evidence": "Director validation order 04 explicitly approved V01; observations: Excelente trabajo.",
+              "scope": "V01 link only; no technical certification or navigation authorization implied."
+            },
+            "technicalCertification": {
+              "visual": "pending",
+              "temporal": "pending",
+              "providerAuthorization": "verified_authorized",
+              "overall": "pending",
+              "evidence": [
+                "Search metadata and textual corroboration only; no playback or frame comparison."
+              ]
+            },
+            "limitations": [
+              "No exact frame offset or Guatemala playback verified; no portal navigation authorization."
+            ]
+          }
+        ],
+        "filmTimeReferences": [],
+        "sourceUrls": [
+          "https://www.007travelers.com/filming-location/007-filming-location-entrance-of-westminster-underground-station-skyfall-2012/",
+          "https://www.sceen-it.com/sceen/1290/Skyfall/Westminster-Station",
+          "https://www.reelstreets.com/films/skyfall/",
+          "https://www.youtube.com/watch?v=QbQkatHdNu0",
+          "https://www.youtube.com/watch?v=2SedmeoNQ6k",
+          "https://www.youtube.com/watch?v=Oe0sPgwAhY0",
+          "https://clip.cafe/skyfall-2012/oh-see-you/"
+        ],
+        "directorApproval": {
+          "status": "approved",
+          "date": "2026-12-09",
+          "evidence": "Director validation order 04 explicitly approved V01; observations: Excelente trabajo.",
+          "scope": "Audiovisual links only; no exact frame, temporal, provider rights or external navigation authorization implied."
+        },
+        "technicalCertification": {
+          "visual": "pending",
+          "temporal": "pending",
+          "providerAuthorization": "unknown",
+          "overall": "pending",
+          "evidence": [
+            "Search metadata and textual corroboration only; no playback or frame comparison."
+          ]
+        },
+        "limitations": [
+          "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit.",
+          "No exact camera or subject GPS, measured distance or current access certification; location map is not camera GPS.",
+          "No independent playback or exact frame verification; all clip offsets pending.",
+          "No streaming fallback and no inherited navigation permission.",
+          "Actual station exit corroborated; Mind the gap clip is underground dialogue and direct page failed; no new candidate."
+        ],
+        "coordinatorHandoff": {
+          "status": "review_ready_partial",
+          "primaryVideoId": "V01",
+          "displayOrder": [
+            "V01"
+          ],
+          "linkOnly": true,
+          "limitations": [
+            "Research review only; no public portal integration or external navigation authorization.",
+            "Director approval of links does not grant external navigation or portal publication permission. Existing Oxford permission not inherited."
+          ]
+        },
+        "researchStatus": "review_ready_partial",
+        "updatedAt": "2026-12-09",
+        "videoSearchHints": {
+          "frameId": "A01",
+          "frameUrl": "https://www.007travelers.com/wp-content/uploads/2018/11/DSC05556-1024x469.jpg.webp",
+          "characters": [
+            "James Bond"
+          ],
+          "narrativeContext": "Bond emerges from station and runs towards Whitehall",
+          "keywords": [
+            "Skyfall Westminster Station, Parliament Street, London Bond emerges from station and runs towards Whitehall"
+          ],
+          "reportedTime": null,
+          "accuracy": "pending",
+          "limitations": "Historical actor frame selected ahead of establishing frame based on batch description; not independently re-opened. Confirm A/B and exact station exit."
+        },
+        "extensions": {
+          "order": "04",
+          "integrationVersion": "4.2",
+          "autonomousPreselection": [
+            "V01"
+          ],
+          "relatedContextScenes": [
+            {
+              "sceneId": "CIN-D03-V4-BB-03",
+              "path": "research/cinema/v4/recovery/CIN-D03-V4-BB-03.json",
+              "blobSha": "dd385024143835fe63682d66e0550e3a4a4f381d",
+              "frameId": "A01",
+              "sourceUrl": "https://www.007travelers.com/wp-content/uploads/2019/01/DSC05561-1024x514.jpg",
+              "role": "context_only",
+              "matchStatus": "pending"
+            }
+          ],
+          "sharedCandidateWith": [],
+          "researchExcluded": [
+            {
+              "url": "https://www.youtube.com/watch?v=2SedmeoNQ6k",
+              "reason": "Official underground pursuit; exterior exit not established, not selected",
+              "decisionBy": "researcher"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=Oe0sPgwAhY0",
+              "reason": "Underground crash, not established exterior",
+              "decisionBy": "researcher"
+            }
+          ],
+          "rounds": [
+            {
+              "round": 1,
+              "focus": "Targeted scene and location search",
+              "candidatesAdded": 1,
+              "exact": 0
+            },
+            {
+              "round": 2,
+              "focus": "Dialogue, alternative sources and reported timestamps",
+              "timeReferences": 0,
+              "exact": 0
+            },
+            {
+              "round": 4,
+              "focus": "Targeted improvement",
+              "candidatesAdded": 0,
+              "exact": 0,
+              "result": "Actual station exit corroborated; Mind the gap clip is underground dialogue and direct page failed; no new candidate."
+            }
+          ],
+          "directorValidation": {
+            "date": "2026-12-09",
+            "approvedVideoIds": [
+              "V01"
+            ],
+            "rejectedVideoIds": [],
+            "observations": "Excelente trabajo"
+          }
+        }
+      },
+      "directorGpsRecord": {
+        "version": "4.2",
+        "order": "05",
+        "date": "2026-12-09",
+        "sceneId": "CIN-D03-V4-BB-02",
+        "production": "Skyfall",
+        "location": "Exterior Westminster Station, 5 Parliament Street, London",
+        "directorApproval": {
+          "status": "approved",
+          "scope": "Use director-supplied Google Maps Street View link as preferred navigable scene point, replacing generic station navigation"
+        },
+        "preferredMapsUrl": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+        "evidence": {
+          "type": "director-supplied Street View screenshot",
+          "captureDate": "2024-07",
+          "visibleElements": [
+            "Westminster Station public subway sign",
+            "black railings",
+            "bollards",
+            "arched facade",
+            "Palace of Westminster tower"
+          ],
+          "addressVisible": "5 Parliament St",
+          "perspective": "different angle from film frame; scene entrance identified"
+        },
+        "coordinates": null,
+        "previousReferencePin": [
+          51.5014,
+          -0.1249
+        ],
+        "coordinateStatus": "Exact numerical coordinates of shared link not extracted; do not equate previous station pin with approved exterior perspective",
+        "comparisonSources": [
+          "https://www.reelstreets.com/films/skyfall/",
+          "https://www.reelstreets.com/wp-content/uploads/2022/11/0E12C36C-BDC4-4FC1-953D-0DA2F58CCDB4.jpeg",
+          "https://www.reelstreets.com/wp-content/uploads/2022/10/skyfall33n.jpg"
+        ],
+        "parent": {
+          "path": "research/cinema/v4/recovery/order05-geography-access-gap-matrix-v4.2.json",
+          "blobSha": "2d3bd3e41a1644e8d9bd04c998fa99e9e0cdd17f"
+        },
+        "portalChanged": false,
+        "videoChanged": false,
+        "masterChanged": false
+      }
+    }
+  ]
+}
