@@ -14,12 +14,16 @@
     ],
     "precision": "community source scene pin; not camera",
     "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
-    "mapsUrl": "https://www.google.com/maps?q=51.5022,-0.12771"
+    "mapsUrl": "https://www.google.com/maps?q=51.5022,-0.12771",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5022,-0.12771",
+      "verified": false
+    }
   },
   "filmTimestamp": {
     "value": "01:07:46",
     "source": "https://movieloci.com/11257-Fast-amp-Furious-6",
-    "verification": "Published community source page read directly; no independent playback or edition check"
+    "verification": "Movieloci full entry read 2026-12-14; community reference, no independent playback"
   },
   "primaryFilmStill": null,
   "realPhotos": [],
@@ -32,7 +36,10 @@
     ],
     "straightLineMeters": 102,
     "walkingMeters": null,
-    "method": "haversine; not a confirmed stop"
+    "method": "Haversine, approximate pins; not walking",
+    "originPointId": "d3-12",
+    "originSource": "research/inventory.json#d3-12",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.503,-0.127&destination=51.5022,-0.12771&travelmode=walking"
   },
   "sourceUrls": [
     "https://movieloci.com/11257-Fast-amp-Furious-6"
@@ -41,11 +48,19 @@
     "scene": "pending"
   },
   "technicalCertification": "pending",
-  "status": "incomplete_do_not_close",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "pending historical check"
   },
   "limitations": [
-    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent."
-  ]
+    "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
+    "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; published time rechecked"
+  ],
+  "sourceVerification": {
+    "date": "2026-12-14",
+    "finding": "Movieloci full entry confirms race, 01:07:46 and published coordinates."
+  },
+  "access": {
+    "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+  }
 }
