@@ -3,6 +3,7 @@
 "use strict";
 const routes=new Set(["#cine-gaming","#cine-accion","#cine","#cine-investigacion","#cine-oxford","#cine-historico","#cine-legado"]);
 let generation=0,selected=null,search="",day="",country="",origin="",tab="summary";
+let multimedia="";
 const el=(tag,text,parent,cls)=>{const n=document.createElement(tag);if(text!==null&&text!==undefined)n.textContent=String(text);if(cls)n.className=cls;if(parent)parent.append(n);return n};
 const asText=v=>v===null||v===undefined||v===""?"Sin información":typeof v==="object"?JSON.stringify(v):String(v);
 const link=(p,label,value)=>{const u=europaCineModel.url(value);if(!u)return;const a=el("a",label,p,"cu-link");a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a};
@@ -67,14 +68,20 @@ async function route(){
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69a · Multimedia",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
- if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";tab="summary";}
+ if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";multimedia="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
  function select(label,values,value,change){const s=el("select",null,filters);s.setAttribute("aria-label",label);const a=el("option",label,s);a.value="";for(const [v,l] of values){const o=el("option",l,s);o.value=v}s.value=value;s.onchange=()=>{change(s.value);render()};return s}
  select("Todos los días",[...new Set(all.map(x=>x.day))].map(x=>[String(x),"Día "+x]),day,v=>day=v);
  select("Todos los países",[...new Map(all.map(x=>[x.country,x.countryLabel]))],country,v=>country=v);
  select("Todos los orígenes",[...new Set(all.map(x=>x.origin))].map(x=>[x,x]),origin,v=>origin=v);
+ const has=(x,k)=>x.media[k].some(a=>referenceAllowed(x,a));
+ const mediaMatch=x=>!multimedia||(multimedia==="photo"&&(has(x,"A")||has(x,"B")))||(multimedia==="no-photo"&&!has(x,"A")&&!has(x,"B"))||(multimedia==="no-a"&&!has(x,"A"))||(multimedia==="no-b"&&!has(x,"B"))||(multimedia==="video"&&has(x,"V"))||(multimedia==="no-video"&&!has(x,"V"))||(multimedia==="all"&&["A","B","V"].every(k=>has(x,k)));
+ select("Todos los recursos",[["photo","Con alguna foto"],["no-photo","Sin fotografías"],["no-a","Sin fotograma A"],["no-b","Sin foto B"],["video","Con video"],["no-video","Sin video"],["all","Con A, B y video"]],multimedia,v=>multimedia=v);
+ const stats=el("small",null,p,"cu-media-stats");
+ stats.textContent="Referencias habilitadas: "+all.filter(x=>has(x,"A")||has(x,"B")).length+" escenas con foto · "+all.filter(x=>has(x,"V")).length+" con video. Accesibilidad y aprobación no equivalentes.";
+
  const chooser=el("select",null,p,"cu-chooser");chooser.setAttribute("aria-label","Elegir escena");const body=el("div",null,p);
- function render(){const term=search.trim().toLocaleLowerCase("es");const rows=all.filter(x=>(!day||String(x.day)===day)&&(!country||x.country===country)&&(!origin||x.origin===origin)&&(!term||[x.id,x.production,x.scene,x.location.address].join(" ").toLocaleLowerCase("es").includes(term)));chooser.replaceChildren();for(const x of rows){const o=el("option","D"+x.day+" · "+x.production+" · "+(x.location.address||x.id),chooser);o.value=x.id}if(!rows.length){body.replaceChildren();el("p","No hay escenas con estos filtros.",body);return}if(!rows.some(x=>x.id===selected))selected=rows[0].id;chooser.value=selected;drawScene(body,rows.find(x=>x.id===selected),rows,render)}
+ function render(){const term=search.trim().toLocaleLowerCase("es");const rows=all.filter(x=>(!day||String(x.day)===day)&&(!country||x.country===country)&&(!origin||x.origin===origin)&&mediaMatch(x)&&(!term||[x.id,x.production,x.scene,x.location.address].join(" ").toLocaleLowerCase("es").includes(term)));chooser.replaceChildren();for(const x of rows){const o=el("option","D"+x.day+" · "+x.production+" · "+(x.location.address||x.id),chooser);o.value=x.id}if(!rows.length){body.replaceChildren();el("p","No hay escenas con estos filtros.",body);return}if(!rows.some(x=>x.id===selected))selected=rows[0].id;chooser.value=selected;drawScene(body,rows.find(x=>x.id===selected),rows,render)}
  q.oninput=()=>{search=q.value;render()};chooser.onchange=()=>{selected=chooser.value;tab="summary";render()};render();
 }
 window.addEventListener("hashchange",route);
