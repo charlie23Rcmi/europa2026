@@ -39,10 +39,25 @@ function referenceAllowed(r,a){
  const state=[a.status,a.approval,a.approvalStatus,a.directorApproval?.status,r.approval?.[a.id]].filter(v=>typeof v==="string").join(" ");
  return !/reject|rechaz|suppress|withdraw|not proposed|not authorized|unrelated|no display/i.test(state);
 }
+function instagramPost(a){return a.embedType==="instagram"&&/^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/$/.test(a.url||"")}
+function instagramEmbed(p,a){
+ if(!instagramPost(a)||!externalPreview)return false;
+ const wrap=el("div",null,p,"cu-instagram");
+ const quote=el("blockquote",null,wrap,"instagram-media");
+ quote.setAttribute("data-instgrm-permalink",a.url);quote.setAttribute("data-instgrm-version","14");
+ link(quote,"Ver publicación en Instagram ↗",a.url);
+ el("small","Aportado por Charlie · contenido pendiente de validación independiente",wrap);
+ link(wrap,"Abrir en Instagram ↗",a.url);
+ if(window.instgrm?.Embeds?.process){window.instgrm.Embeds.process()}else{
+  let script=document.getElementById("cu-instagram-script");
+  if(!script){script=document.createElement("script");script.id="cu-instagram-script";script.async=true;script.src="https://www.instagram.com/embed.js";script.addEventListener("load",()=>window.instgrm?.Embeds?.process());script.addEventListener("error",()=>{script.remove()});document.head.append(script)}
+ }
+ return true;
+}
 function mediaTile(p,r,a,role){
  const tile=el("div",null,p,"cu-media");el("strong",role+" · "+(a.id||a.videoId||"Referencia"),tile);
  if(!referenceAllowed(r,a)){el("small","Referencia excluida o no disponible.",tile);return}
- if(role!=="Video"&&canPreview(r,a)){const frame=el("div",null,tile,"cu-photo");const im=el("img",null,frame);im.alt=role;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("span","Imagen no accesible · consultar enlace",frame)};im.src=a.url}
+ if(instagramEmbed(tile,a)){}else if(role!=="Video"&&canPreview(r,a)){const frame=el("div",null,tile,"cu-photo");const im=el("img",null,frame);im.alt=role;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("span","Imagen no accesible · consultar enlace",frame)};im.src=a.url}
  else if(role!=="Video")el("div","▧ Imagen externa · abrir referencia",tile,"cu-placeholder");
  const approved=a.directorApproval?.status==="approved"||/^(approved|approved_primary|approved_primary_replication|approved_context|user_approved_protected_url)$/.test(r.approval?.[a.id]||a.approvalStatus||a.approval||"");
  el("small",approved?"Aprobación histórica":"Referencia por validar",tile);
@@ -65,15 +80,15 @@ function drawScene(parent,r,rows,render){
    const available=r.media[role].filter(a=>referenceAllowed(r,a));
    const unique=[...new Map(available.map(a=>[a.url,a])).values()];
    if(!unique.length){el("small","Sin referencia disponible",tile);continue}
-   if(role==="V"){for(const a of unique){const l=link(tile,"▶ Ver video "+(a.videoId||a.id||"")+" ↗",a.url);if(l)l.classList.add("cu-media-action");el("small",a.directorApproval?.status==="approved"?"Aprobado":"Por validar",tile)}}
+   if(role==="V"){for(const a of unique){instagramEmbed(tile,a);const l=link(tile,"▶ Ver video "+(a.videoId||a.id||"")+" ↗",a.url);if(l)l.classList.add("cu-media-action");el("small",a.directorApproval?.status==="approved"?"Aprobado":"Por validar",tile)}}
    else{
-    const visible=unique.filter(a=>canPreview(r,a));
+    const visible=unique.filter(a=>canPreview(r,a)||(externalPreview&&instagramPost(a)));
     const primary=visible.find(a=>/^(approved_primary|approved_primary_replication)$/.test(r.approval?.[a.id]||a.approvalStatus||a.approval||""))||visible[0];
-    if(primary){
+    if(primary&&instagramPost(primary)){instagramEmbed(tile,primary)}else if(primary){
      const im=el("img",null,tile,"cu-inline-photo");im.alt=label;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("small","Imagen no accesible · abrir fuente",tile)};im.src=primary.url;
      el("small",primary.match||primary.note||"Referencia; coincidencia por validar",tile);previewCredit(tile,r,primary);link(tile,"Abrir imagen completa ↗",primary.url);
     }else el("small","Vista directa no disponible; consultá la referencia externa.",tile);
-    for(const a of unique.filter(x=>x!==primary)){link(tile,"Abrir imagen "+(a.id||"")+" ↗",a.url);link(tile,"Fuente",a.source||a.sourcePageUrl)}
+    for(const a of unique.filter(x=>x!==primary)){instagramEmbed(tile,a);link(tile,"Abrir imagen "+(a.id||"")+" ↗",a.url);link(tile,"Fuente",a.source||a.sourcePageUrl)}
    }
    if(unique.length>1)btn(tile,"Ver todas las referencias",()=>{tab="evidence";render()});
   }
@@ -101,7 +116,7 @@ async function route(){
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  await loadPreviewIndex();if(gen!==generation||!routes.has(location.hash))return;externalPreview=sessionPreview();
- p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69k · Prioridad por distancia",bar);
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69l · Piloto Instagram",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
  if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";multimedia="";proximityColor="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
