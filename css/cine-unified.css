@@ -52,3 +52,12 @@
 @media(max-width:900px){.cu-grid{grid-template-columns:minmax(0,1fr)}.cu-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.cu-chips{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:480px){.cu-page{padding:12px;border-radius:10px}.cu-heading{margin:14px 0}.cu-chips{grid-template-columns:repeat(2,minmax(0,1fr))}.cu-media-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cu-filters{grid-template-columns:minmax(0,1fr)}.cu-top{justify-content:flex-start}.cu-top small{margin-left:auto}.cu-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.cu-hero{min-height:150px}.cu-page .cu-button,.cu-page .cu-link{min-height:44px}}
 @media(prefers-color-scheme:dark){.cu-page{--cu-bg:#111e30;--cu-card:#1b2b40;--cu-text:#edf3fd;--cu-muted:#bac9db;--cu-line:#354860;--cu-blue:#a6ccff}.cu-page button.cu-button,.cu-page a.cu-link{background:#23364e;border-color:#455c77;color:#bcd8ff}.cu-page button.cu-button[aria-pressed="true"]{background:#a6ccff;color:#142c47}.cu-chip,.cu-status,.cu-metric,.cu-media,.cu-detail,.cu-detail pre{background:#23364e;color:var(--cu-text);border-color:var(--cu-line)}.cu-chip strong{color:#c5dfff}.cu-placeholder,.cu-photo{background:#31465f;color:#d6e3f4}}
+
+/* V0.7.69d — keep the entire frame visible, regardless of global image rules. */
+.cu-page .cu-media-grid{grid-template-columns:minmax(0,1fr);align-items:start;gap:12px}
+.cu-page .cu-media{display:block;min-width:0;max-width:100%;height:auto}
+.cu-page .cu-media .cu-inline-photo,.cu-page .cu-media .cu-photo img,.cu-page .cu-hero img{display:block;width:100%;max-width:100%;height:auto;max-height:min(440px,60vh);min-height:0;aspect-ratio:auto;object-fit:contain;object-position:center;margin:8px auto;border-radius:8px;background:#e6edf6}
+.cu-page .cu-media .cu-photo{display:block;aspect-ratio:auto;height:auto;min-height:0;max-width:100%;padding:0;overflow:hidden}
+.cu-page .cu-hero:has(img){aspect-ratio:auto;height:auto;min-height:0}
+.cu-page .cu-media .cu-link,.cu-page .cu-media .cu-button{width:auto;min-height:44px;margin:6px 6px 0 0}
+@media(max-width:480px){.cu-page .cu-media .cu-inline-photo,.cu-page .cu-media .cu-photo img,.cu-page .cu-hero img{max-height:min(360px,55vh)}}
