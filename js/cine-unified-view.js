@@ -4,9 +4,9 @@
 const routes=new Set(["#cine-gaming","#cine-accion","#cine","#cine-investigacion","#cine-oxford","#cine-historico","#cine-legado"]);
 let generation=0,selected=null,search="",day="",country="",origin="",tab="summary";
 let multimedia="";
-let externalPreview=false,previewUrls=new Set(),previewReady=false;
+let externalPreview=true,previewUrls=new Set(),previewReady=false;
 async function loadPreviewIndex(){if(previewReady)return;try{const response=await fetch("data/cine-external-preview.json",{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();if(!Array.isArray(data.urls))throw Error("Invalid index");previewUrls=new Set(data.urls.map(europaCineModel.url).filter(Boolean));previewReady=true}catch(e){previewReady=false}}
-function sessionPreview(){try{return sessionStorage.getItem("europa.cine.externalPreview")==="yes"}catch{return false}}
+function sessionPreview(){try{return sessionStorage.getItem("europa.cine.externalPreview")!=="no"}catch{return externalPreview}}
 const el=(tag,text,parent,cls)=>{const n=document.createElement(tag);if(text!==null&&text!==undefined)n.textContent=String(text);if(cls)n.className=cls;if(parent)parent.append(n);return n};
 const asText=v=>v===null||v===undefined||v===""?"Sin información":typeof v==="object"?JSON.stringify(v):String(v);
 const link=(p,label,value)=>{const u=europaCineModel.url(value);if(!u)return;const a=el("a",label,p,"cu-link");a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a};
@@ -100,7 +100,7 @@ async function route(){
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  await loadPreviewIndex();if(gen!==generation||!routes.has(location.hash))return;externalPreview=sessionPreview();
- p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69g · Navegación",bar);
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69h · Fotos externas",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
  if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";multimedia="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
