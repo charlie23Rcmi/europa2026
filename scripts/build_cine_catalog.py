@@ -43,6 +43,33 @@ def build():
         if r["id"] in seen: raise ValueError("Duplicate ID: "+r["id"])
         if r.get("certification")!="pending": raise ValueError("New scene requires pending certification: "+r["id"])
         seen.add(r["id"]); records.append(r)
+    supplements = ROOT / "research/cinema/catalog-media-supplements.json"
+    if supplements.exists():
+        additions = json.loads(supplements.read_text(encoding="utf-8"))
+        by_id = {r["id"]: r for r in records}
+        for scene_id, roles in additions.items():
+            if scene_id not in by_id:
+                raise ValueError("Unknown media supplement scene: " + scene_id)
+            r = by_id[scene_id]
+            for role, assets in roles.items():
+                if role not in ("A", "B", "V") or not isinstance(assets, list):
+                    raise ValueError("Invalid supplement role: " + scene_id)
+                current = r["media"].get(role) or []
+                if isinstance(current, dict):
+                    current = [current]
+                for asset in assets:
+                    url = asset.get("url", "")
+                    expected = r"https://www\.instagram\.com/" + ("reel" if role == "V" else "p") + r"/[A-Za-z0-9_-]+/"
+                    if asset.get("embedType") != "instagram" or not re.fullmatch(expected, url):
+                        raise ValueError("Invalid Instagram supplement: " + scene_id)
+                    if not any(a.get("url") == url for a in current):
+                        current.append(asset)
+                r["media"][role] = current
+                key = "video" if role == "V" else role
+                if assets:
+                    r["components"][key] = True
+                    r.setdefault("componentDetail", {})[key] = "Historical references retained; director supplied Instagram evidence; independent verification pending."
+                    r["sourceUrls"] = list(dict.fromkeys((r.get("sourceUrls") or []) + [a["url"] for a in assets]))
     data={"version":"4.2","schemaVersion":1,"baselineCount":190,"recordCount":len(records),"countryCounts":dict(sorted(Counter(r["country"] for r in records).items())),"records":records}
     OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Cinema catalog: {len(records)} unique records")
