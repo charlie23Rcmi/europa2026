@@ -60,7 +60,7 @@ test('operational alerts, budget and panorama catalogs',()=>{
 
 test('visual menu catalog covers all existing destinations and calendar',()=>{
  const m=json('data/menu.json'),days=json('data/itinerario.json').days;
- const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','cine-accion','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots'];
+ const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots'];
  assert.deepEqual(m.modules.map(x=>x.id),expected);
  assert.deepEqual(m.groups.flatMap(g=>g.items).sort(),[...expected].sort());
  assert.equal(days.length,13);assert.equal(days[0].date,'2026-12-20');assert.equal(days.at(-1).date,'2027-01-01');
