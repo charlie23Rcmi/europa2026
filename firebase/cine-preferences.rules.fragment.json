@@ -1,0 +1,20 @@
+{
+  "cinePreferences": {
+    ".read": "auth != null && auth.token.email_verified == true && auth.token.firebase.sign_in_provider == 'google.com' && (auth.token.email == 'AUTHORIZED_GOOGLE_EMAIL_1' || auth.token.email == 'AUTHORIZED_GOOGLE_EMAIL_2')",
+    "$uid": {
+      "$sceneId": {
+        ".write": "auth != null && auth.token.email_verified == true && auth.token.firebase.sign_in_provider == 'google.com' && (auth.token.email == 'AUTHORIZED_GOOGLE_EMAIL_1' || auth.token.email == 'AUTHORIZED_GOOGLE_EMAIL_2') && auth.uid == $uid && $sceneId.matches(/^(CIN|DISC)-[A-Z0-9-]{1,100}$/) && newData.exists()",
+        ".validate": "newData.hasChildren(['choice','updatedAt'])",
+        "choice": {
+          ".validate": "newData.isString() && (newData.val() == 'yes' || newData.val() == 'maybe' || newData.val() == 'no')"
+        },
+        "updatedAt": {
+          ".validate": "newData.isNumber() && newData.val() == now"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}

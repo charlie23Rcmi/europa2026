@@ -46,4 +46,4 @@ async function ciResearchRender(){
  }catch(err){if(active())status.textContent='No se pudo cargar la investigación: '+err.message}
  document.title='Alfred Cine | Europa 2026';
 }
-window.addEventListener('hashchange',ciResearchRender);window.addEventListener('storage',ev=>{if(ev.key===routeKey&&location.hash==='#cine-historico')ciResearchRender()});
+/* Legacy functions retained; unified cinema owns navigation. */

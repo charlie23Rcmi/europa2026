@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "V0.7.66a",
+  "version": "V0.7.69-dev",
   "groups": [
     {
       "id": "explorar",
@@ -9,8 +9,7 @@
       "items": [
         "panoramica",
         "photo-spots",
-        "cine-gaming",
-        "cine-accion"
+        "cine-gaming"
       ]
     },
     {
@@ -135,25 +134,13 @@
     },
     {
       "id": "cine-gaming",
-      "label": "Cine y gaming",
-      "description": "Escenas y locaciones",
+      "label": "Cine",
+      "description": "Escenas cinematográficas y selección personal",
       "icon": "M3 7h4l2-3h6l2 3h4v14H3z M16 14a4 4 0 1 1-8 0 4 4 0 0 1 8 0",
       "image": {
         "kind": "direct",
         "url": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout-Canon-Alley.jpg",
         "source": "https://www.movie-locations.com/movies/m/Mission-Impossible-Fallout.php",
-        "status": "existing_reverification_pending"
-      }
-    },
-    {
-      "id": "cine-accion",
-      "label": "Cine de Acción",
-      "description": "Misiones cinematográficas",
-      "icon": "M3 7h18v14H3z M3 7l3-4h18l-3 4 M9 3l-3 4 M15 3l-3 4 M10 11l6 3-6 3z",
-      "image": {
-        "kind": "direct",
-        "url": "https://movie-locations.com/movies/d/Dark-Knight-Criterion.jpg",
-        "source": "https://movie-locations.com/movies/d/Dark-Knight.php",
         "status": "existing_reverification_pending"
       }
     },

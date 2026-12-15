@@ -64,7 +64,7 @@ function apply(snapshot){
   else if(h==='#alimentacion')foodRender();
   else if(h==='#pendientes')pendingRender();
   else if(h==='#photo-spots')psPreviewRender();
-  else if(h==='#cine-historico')ciResearchRender();
+  else if(h==='#cine-historico')window.dispatchEvent(new Event('hashchange'));
   else if(h==='#cine-gaming')window.dispatchEvent(new Event('hashchange'));
 }
 function reject(message){notice=message;refresh();return false}
@@ -90,6 +90,7 @@ refresh();
       appId:'1:624539945749:web:217cfc5673e41ac62af71c'
     });
     const auth=authSdk.getAuth(firebaseApp),db=dbSdk.getDatabase(firebaseApp);
+    window.europaCinePreferences?.connect({auth,db,authSdk,dbSdk});
     const hotels=dbSdk.ref(db,'hotels');
     const provider=new authSdk.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
     authSdk.onAuthStateChanged(auth,(u)=>{user=u;refresh()},()=>reject('No se pudo comprobar la sesión.'));
