@@ -1,0 +1,721 @@
+{
+  "version": "D10-V1",
+  "day": 10,
+  "points": [
+    {
+      "id": "d10-0",
+      "name": "Place de la Concorde",
+      "c": [
+        48.866,
+        2.321
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D10-CON-01",
+          "title": "Retrato de invierno junto a la fuente",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d10-1",
+      "name": "Opéra Garnier",
+      "c": [
+        48.872,
+        2.331
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d10-2",
+      "name": "Champs Élysées",
+      "c": [
+        48.87,
+        2.307
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D10-CHA-01",
+          "title": "Postal navideña masculina",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d10-3",
+      "name": "Arc de Triomphe",
+      "c": [
+        48.874,
+        2.295
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D10-ARC-01",
+          "title": "Retrato elegante de invierno",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d10-4",
+      "name": "Saint Germain des Prés",
+      "c": [
+        48.854,
+        2.334
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D10-SGP-01",
+          "title": "Retrato frente al café literario",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d10-5",
+      "name": "Grands Boulevards París",
+      "c": [
+        48.871,
+        2.347
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "opt-10-0",
+      "name": "Bateaux Mouches París",
+      "c": [
+        48.864,
+        2.306
+      ],
+      "status": "Actividad contemplada · confirmar ejecución",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D10-BAT-01",
+          "title": "Retrato desde cubierta al anochecer",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "opt-10-1",
+      "name": "Barrio Latino París",
+      "c": [
+        48.849,
+        2.346
+      ],
+      "status": "Actividad contemplada · confirmar ejecución",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D10-LAT-01",
+          "title": "Retrato elegante frente a librería histórica",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-1",
+      "name": "Torre Eiffel",
+      "c": [
+        48.8584,
+        2.2945
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-EIF-01",
+          "title": "Retrato con abrigo camel",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-2",
+      "name": "Trocadéro",
+      "c": [
+        48.862,
+        2.28873
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-TRO-01",
+          "title": "Caminata elegante con la torre completa",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-3",
+      "name": "Champ de Mars",
+      "c": [
+        48.8556,
+        2.2986
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-CHM-01",
+          "title": "Retrato casual con torre y jardines",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-4",
+      "name": "Rue de l’Université",
+      "c": [
+        48.8593,
+        2.3004
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-UNI-01",
+          "title": "Caminata cinematográfica entre fachadas",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-5",
+      "name": "Avenue de Camoëns",
+      "c": [
+        48.8608,
+        2.2876
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-CAM-01",
+          "title": "Retrato en balaustrada parisina",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-6",
+      "name": "Pont de Bir-Hakeim",
+      "c": [
+        48.8558,
+        2.2879
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": []
+    },
+    {
+      "id": "extra-d10-pdf-1",
+      "name": "Río Sena · Pont Alexandre III",
+      "c": [
+        48.8637,
+        2.3136
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-SEN-01",
+          "title": "Retrato cinematográfico entre esculturas",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-7",
+      "name": "Notre-Dame de París",
+      "c": [
+        48.853,
+        2.3499
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-NOT-01",
+          "title": "Postal masculina navideña",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d10-proposal-8",
+      "name": "Louvre exterior",
+      "c": [
+        48.861,
+        2.335861
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de referencia; no cámara",
+      "spots": [
+        {
+          "id": "PS-D10-LOU-01",
+          "title": "Retrato invernal con pirámide",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "novotel-paris-defense",
+      "name": "Novotel Paris La Défense Esplanade",
+      "c": [
+        48.88805,
+        2.253039
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado",
+      "precision": "GPS publicado por Accor según inventario",
+      "spots": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "DISC-007-001",
+      "p": "A View to a Kill",
+      "l": "Torre Eiffel, Paris",
+      "c": [
+        48.8584,
+        2.2945
+      ],
+      "pointId": "extra-d10-proposal-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-007-002",
+      "p": "A View to a Kill",
+      "l": "Pont Alexandre III, Paris",
+      "c": [
+        48.8637,
+        2.3136
+      ],
+      "pointId": "opt-10-0",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark reference, not camera",
+      "t": "00:20:58"
+    },
+    {
+      "id": "DISC-007-010",
+      "p": "A View to a Kill",
+      "l": "Pont d'Iéna, Paris",
+      "c": [
+        48.8598,
+        2.2924
+      ],
+      "pointId": "extra-d10-proposal-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "Historical pin disputed; Bondlocations identifies Quai Branly / Port de la Bourdonnais, tower side; exact stairs coordinates not certified",
+      "t": ""
+    },
+    {
+      "id": "DISC-007-020",
+      "p": "A View to a Kill",
+      "l": "Pont des Invalides, Paris",
+      "c": [
+        48.86281,
+        2.31037
+      ],
+      "pointId": "opt-10-0",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark reference, not camera",
+      "t": "00:20:38"
+    },
+    {
+      "id": "DISC-007-026",
+      "p": "Thunderball",
+      "l": "35 Avenue d'Eylau, Paris",
+      "c": [
+        48.8651,
+        2.2835
+      ],
+      "pointId": "extra-d10-proposal-2",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark reference, not camera",
+      "t": "00:08:02"
+    },
+    {
+      "id": "DISC-DC-006",
+      "p": "Wonder Woman",
+      "l": "Musée du Louvre, Paris, France",
+      "c": [
+        48.861,
+        2.335861
+      ],
+      "pointId": "extra-d10-proposal-8",
+      "status": "reserve_unresolved_evidence",
+      "precision": "pyramid landmark, not Diana camera",
+      "t": "00:00:49"
+    },
+    {
+      "id": "DISC-DC-007",
+      "p": "Superman II",
+      "l": "Eiffel Tower, Paris, France",
+      "c": [
+        48.858222,
+        2.2945
+      ],
+      "pointId": "extra-d10-proposal-1",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "tower landmark, not press camera",
+      "t": "00:11:30"
+    },
+    {
+      "id": "DISC-MV-021",
+      "p": "Agents of S.H.I.E.L.D.",
+      "l": "Seine bank opposite Notre-Dame, Paris",
+      "c": [
+        48.851,
+        2.3523889
+      ],
+      "pointId": "opt-10-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published Street View DMS position",
+      "t": ""
+    },
+    {
+      "id": "DISC-MV-022",
+      "p": "Agents of S.H.I.E.L.D.",
+      "l": "Avenue de l'Opéra / Rue de l'Échelle, Paris",
+      "c": [
+        48.8672778,
+        2.3348889
+      ],
+      "pointId": "d10-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published Street View DMS position",
+      "t": ""
+    },
+    {
+      "id": "DISC-MV-023",
+      "p": "Agents of S.H.I.E.L.D.",
+      "l": "Cour du Commerce Saint-André, Le Relais Odéon, Paris",
+      "c": [
+        48.853180219808095,
+        2.3378976622364065
+      ],
+      "pointId": "d10-4",
+      "status": "reserve_unresolved_evidence",
+      "precision": "embedded map center; not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-MV-024",
+      "p": "Agents of S.H.I.E.L.D.",
+      "l": "82 Avenue Kléber, Paris",
+      "c": [
+        48.86678347121374,
+        2.287036112468149
+      ],
+      "pointId": "d10-3",
+      "status": "reserve_unresolved_evidence",
+      "precision": "embedded map center; not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-MI-001",
+      "p": "Mission: Impossible – Fallout",
+      "l": "Esplanade du Trocadéro, Paris, France",
+      "c": [
+        48.862,
+        2.28873
+      ],
+      "pointId": "extra-d10-proposal-2",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "Esplanade general viewpoint; not camera",
+      "t": "00:47:00"
+    },
+    {
+      "id": "DISC-MI-002",
+      "p": "Mission: Impossible – Fallout",
+      "l": "Place des Pyramides / Rue des Pyramides, Paris, France",
+      "c": [
+        48.86388,
+        2.33218
+      ],
+      "pointId": "d10-0",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "Joan of Arc statue reference, not motorcycle frame",
+      "t": "00:57:44"
+    },
+    {
+      "id": "DISC-MI-003",
+      "p": "Mission: Impossible – Fallout",
+      "l": "Square Alboni near Passy station, Paris, France",
+      "c": [
+        48.858079,
+        2.285907
+      ],
+      "pointId": "extra-d10-proposal-6",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "Street reference, not garage door; verify public access",
+      "t": "01:01:29"
+    },
+    {
+      "id": "DISC-MI-004",
+      "p": "Mission: Impossible – Fallout",
+      "l": "Quai Saint-Michel near Pont Saint-Michel, Paris, France",
+      "c": [
+        48.8534,
+        2.34561
+      ],
+      "pointId": "opt-10-1",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published quay reference, not exact lower-bank camera",
+      "t": "01:10:27"
+    },
+    {
+      "id": "DISC-MI-005",
+      "p": "Mission: Impossible – Fallout",
+      "l": "Jardin du Palais-Royal, Paris, France",
+      "c": [
+        48.864983,
+        2.337749
+      ],
+      "pointId": "d10-1",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "Garden reference, not exact tree alley",
+      "t": "01:13:42"
+    },
+    {
+      "id": "DISC-ACT-001",
+      "p": "The Bourne Identity",
+      "l": "104 Avenue Kléber, Paris, France",
+      "c": [
+        48.865284,
+        2.288396
+      ],
+      "pointId": "d10-3",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published apartment building, not camera",
+      "t": "00:38:13"
+    },
+    {
+      "id": "DISC-ACT-002",
+      "p": "The Bourne Identity",
+      "l": "Rue de Rivoli, Paris, France",
+      "c": [
+        48.863831,
+        2.332583
+      ],
+      "pointId": "d10-0",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "Hotel Regina reference opposite Tuileries; phone booth exact pin unresolved",
+      "t": "01:05:34"
+    },
+    {
+      "id": "DISC-ACT-003",
+      "p": "The Bourne Identity",
+      "l": "Pont Neuf, Paris, France",
+      "c": [
+        48.85701,
+        2.341193
+      ],
+      "pointId": "d10-4",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published bridge reference, not camera",
+      "t": "01:36:52"
+    },
+    {
+      "id": "DISC-ACT-004",
+      "p": "The Bourne Identity",
+      "l": "Gare du Nord, Paris, France",
+      "c": [
+        48.880924,
+        2.355269
+      ],
+      "pointId": "d10-5",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published station reference, not camera",
+      "t": "00:49:34"
+    },
+    {
+      "id": "DISC-ACT-006",
+      "p": "John Wick: Chapter 4",
+      "l": "Parvis du Trocadéro, Paris, France",
+      "c": [
+        48.862,
+        2.28873
+      ],
+      "pointId": "extra-d10-proposal-2",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-ACT-007",
+      "p": "John Wick: Chapter 4",
+      "l": "Arc de Triomphe, Paris, France",
+      "c": [
+        48.873778,
+        2.295028
+      ],
+      "pointId": "d10-3",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-ACT-008",
+      "p": "John Wick: Chapter 4",
+      "l": "Rue Foyatier, Montmartre, Paris, France",
+      "c": [
+        48.8853,
+        2.34243
+      ],
+      "pointId": "d10-5",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-ACT-009",
+      "p": "John Wick: Chapter 4",
+      "l": "Sacré-Cœur, Paris, France",
+      "c": [
+        48.8868,
+        2.34303
+      ],
+      "pointId": "d10-5",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "t": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "D10-TR-1",
+      "label": "Hotel → Concordia (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "novotel-paris-defense",
+        "d10-0"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D10-PAN-1",
+      "label": "París · panorámica hipotética",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "d10-0",
+        "d10-1",
+        "d10-2",
+        "d10-3",
+        "d10-4",
+        "d10-5"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D10-TR-SENA",
+      "label": "Traslado al embarcadero (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d10-5",
+        "opt-10-0"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D10-TR-LAT",
+      "label": "Traslado al Barrio Latino (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "opt-10-0",
+        "opt-10-1"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D10-PIE-LAT",
+      "label": "Barrio Latino · paseo personal propuesto",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "opt-10-1",
+        "extra-d10-proposal-7",
+        "d10-4"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D10-PIE-EIF",
+      "label": "Trocadéro · Torre Eiffel · Champ de Mars (personal)",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "extra-d10-proposal-5",
+        "extra-d10-proposal-2",
+        "extra-d10-proposal-1",
+        "extra-d10-proposal-4",
+        "extra-d10-proposal-3",
+        "extra-d10-proposal-6"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D10-PIE-CEN",
+      "label": "Concordia · Pont Alexandre III · Louvre (personal)",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "extra-d10-pdf-1",
+        "d10-0",
+        "extra-d10-proposal-8"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D10-TR-REG",
+      "label": "Regreso al hotel (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "opt-10-1",
+        "novotel-paris-defense"
+      ],
+      "phase": "day"
+    }
+  ],
+  "note": "Paseo por el Sena y Barrio Latino contemplados según paquete; confirmar ejecución y horarios. No se dibuja ruta fluvial sin trazado acreditado. Panorámica y paseos personales hipotéticos; no garantizan paradas. Se preservan las 24 escenas del inventario D10, incluso Montmartre, sin reasignación. GPS de spots de referencia, no de cámara."
+}
