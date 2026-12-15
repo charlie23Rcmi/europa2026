@@ -1,0 +1,37 @@
+{
+  "DISC-BAT-011": {
+    "A": [
+      {
+        "id": "A-IG01",
+        "url": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
+        "source": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
+        "provider": "Instagram",
+        "embedType": "instagram",
+        "status": "director supplied reference; visual validation by director",
+        "verification": "User confirmed display in portal; independent content verification pending."
+      }
+    ],
+    "V": [
+      {
+        "videoId": "V-IG01",
+        "url": "https://www.instagram.com/reel/Dg9XSTXvK5Y/",
+        "provider": "Instagram",
+        "embedType": "instagram",
+        "status": "director supplied reference; embed visible to director",
+        "verification": "Full playback not independently verified."
+      }
+    ]
+  },
+  "CIN-D02-P01-40-S01": {
+    "V": [
+      {
+        "videoId": "V-IG01",
+        "url": "https://www.instagram.com/reel/Dg9ekthP7dF/",
+        "provider": "Instagram",
+        "embedType": "instagram",
+        "status": "director supplied reference; playback pending",
+        "verification": "User identifies this as Ted Lasso Terminal 2 arrival; independent content and playback not verified."
+      }
+    ]
+  }
+}
