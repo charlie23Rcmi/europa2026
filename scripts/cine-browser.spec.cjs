@@ -20,6 +20,20 @@ for(const viewport of [{width:1366,height:900},{width:390,height:844}]){
   await expect(page.getByRole('button',{name:'Quiero',exact:true})).toBeDisabled();
   await page.screenshot({path:'test-results/cine-'+viewport.width+'.png',fullPage:true});
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();
+
+  // Simulate a tall portrait and a wide frame with no dependence on external hosts.
+  await page.route('https://upload.wikimedia.org/**',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="1600"><rect width="200" height="1600" fill="green"/></svg>'}));
+  await page.locator('.cu-chooser').selectOption('DISC-BAT-015');
+  const photo=page.locator('.cu-inline-photo').first();
+  await expect(photo).toBeVisible();
+  await expect.poll(()=>photo.evaluate(im=>im.complete&&im.naturalHeight>0)).toBeTruthy();
+  const dimensions=await photo.evaluate(im=>({h:im.getBoundingClientRect().height,w:im.getBoundingClientRect().width,fit:getComputedStyle(im).objectFit,grid:getComputedStyle(im.closest('.cu-media-grid')).gridTemplateColumns}));
+  expect(dimensions.h).toBeLessThanOrEqual(441);
+  expect(dimensions.w).toBeGreaterThan(180);
+  expect(dimensions.fit).toBe('contain');
+  expect(dimensions.grid.trim().split(/\s+/)).toHaveLength(1);
+  await page.screenshot({path:'test-results/cine-portrait-'+viewport.width+'.png',fullPage:true});
+
   await page.getByRole('link',{name:'Planificación familiar',exact:true}).click();
   await expect(page.locator('[data-cine-family]')).toContainText('Iniciá sesión');
  });
