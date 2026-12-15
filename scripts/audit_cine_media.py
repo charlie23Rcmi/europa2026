@@ -3,14 +3,17 @@ import concurrent.futures, json, re, urllib.request, urllib.error
 from pathlib import Path
 data=json.loads(Path("data/cine-unified.json").read_text())
 refs={}
+def obj(x): return x if isinstance(x,dict) else {}
 for r in data["records"]:
-    if r["status"]=="documentary_closed_director_withdrawal_pending_coordinator" or (r.get("exceptions") or {}).get("displaySuppression"): continue
+    if r["status"]=="documentary_closed_director_withdrawal_pending_coordinator" or obj(r.get("exceptions")).get("displaySuppression"): continue
     for role in ("A","B","V"):
         items=(r.get("media") or {}).get(role) or []
         if isinstance(items,dict): items=[items]
+        if not isinstance(items,list): continue
         for a in items:
+            if not isinstance(a,dict): continue
             u=a.get("url") or a.get("directUrl") or a.get("videoUrl") or ""
-            state=" ".join(x for x in [a.get("status"),a.get("approval"),a.get("approvalStatus"),(a.get("directorApproval") or {}).get("status"),(r.get("approval") or {}).get(a.get("id"))] if isinstance(x,str))
+            state=" ".join(x for x in [a.get("status"),a.get("approval"),a.get("approvalStatus"),obj(a.get("directorApproval")).get("status"),obj(r.get("approval")).get(a.get("id"))] if isinstance(x,str))
             if not u.startswith("https://") or re.search(r"reject|rechaz|suppress|withdraw|not proposed|not authorized|unrelated|no display",state,re.I): continue
             refs.setdefault(u,[]).append({"scene":r["id"],"role":role,"reference":a.get("id") or a.get("videoId")})
 def probe(item):
