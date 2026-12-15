@@ -1,5 +1,5 @@
 {
-  "version": "D03-V6",
+  "version": "D03-V7",
   "day": 3,
   "points": [
     {
@@ -1024,7 +1024,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "approximate building pin reused from BAT-002; interior camera unknown",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-BAT-002",
@@ -1039,7 +1043,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference, interior camera unknown",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-003",
@@ -1054,7 +1062,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "approximate building pin reused from BAT-002; interior camera unknown",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-004",
@@ -1069,7 +1081,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "listed building reference; not film camera",
-      "maps": "https://www.google.com/maps?q=51.5189,-0.1205"
+      "maps": "https://www.google.com/maps?q=51.5189,-0.1205",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-005",
@@ -1084,7 +1100,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published reference of building or sector, not camera",
-      "maps": "https://www.google.com/maps?q=51.5138,-0.0985"
+      "maps": "https://www.google.com/maps?q=51.5138,-0.0985",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
     },
     {
       "id": "DISC-BAT-006",
@@ -1099,7 +1119,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published reference of building or sector, not camera",
-      "maps": "https://www.google.com/maps?q=51.513433,-0.089045"
+      "maps": "https://www.google.com/maps?q=51.513433,-0.089045",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
     },
     {
       "id": "DISC-BAT-007",
@@ -1114,7 +1138,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published reference of building or sector, not camera",
-      "maps": "https://www.google.com/maps?q=51.504805,-0.023854"
+      "maps": "https://www.google.com/maps?q=51.504805,-0.023854",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
     },
     {
       "id": "DISC-BAT-008",
@@ -1129,7 +1157,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5197,-0.0897"
+      "maps": "https://www.google.com/maps?q=51.5197,-0.0897",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-009",
@@ -1144,7 +1176,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "listed building reference; not film camera",
-      "maps": "https://www.google.com/maps?q=51.5208,-0.1013"
+      "maps": "https://www.google.com/maps?q=51.5208,-0.1013",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-011",
@@ -1159,7 +1195,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not cinematic camera",
-      "maps": "https://www.google.com/maps?q=51.51,-0.12778"
+      "maps": "https://www.google.com/maps?q=51.51,-0.12778",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-012",
@@ -1174,7 +1214,11 @@
       "category": "01-Batman",
       "status": "reserve_unresolved_evidence",
       "precision": "published approximate place reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.5117,-0.1176"
+      "maps": "https://www.google.com/maps?q=51.5117,-0.1176",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-BAT-013",
@@ -1189,7 +1233,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published reference of building or sector, not camera",
-      "maps": "https://www.google.com/maps?q=51.5151,-0.1211"
+      "maps": "https://www.google.com/maps?q=51.5151,-0.1211",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
     },
     {
       "id": "DISC-BAT-014",
@@ -1204,7 +1252,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building pin corroborated by coordinator audit 079; not camera position",
-      "maps": "https://www.google.com/maps?q=51.511616,-0.112355"
+      "maps": "https://www.google.com/maps?q=51.511616,-0.112355",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-015",
@@ -1219,7 +1271,11 @@
       "category": "01-Batman",
       "status": "reserve_unresolved_evidence",
       "precision": "published approximate place reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.518621,-0.12098"
+      "maps": "https://www.google.com/maps?q=51.518621,-0.12098",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-BAT-016",
@@ -1231,7 +1287,11 @@
       "category": "01-Batman",
       "status": "reserve_unresolved_evidence",
       "precision": "",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Former%20Guinness%20factory%2C%20Park%20Royal%2C%20London"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Former%20Guinness%20factory%2C%20Park%20Royal%2C%20London",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-BAT-017",
@@ -1246,7 +1306,11 @@
       "category": "01-Batman",
       "status": "reserve_unresolved_evidence",
       "precision": "published approximate place reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.5169,-0.1433"
+      "maps": "https://www.google.com/maps?q=51.5169,-0.1433",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-BAT-018",
@@ -1261,7 +1325,11 @@
       "category": "01-Batman",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not cinematic camera",
-      "maps": "https://www.google.com/maps?q=51.51151,-0.1123"
+      "maps": "https://www.google.com/maps?q=51.51151,-0.1123",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-BAT-019",
@@ -1276,7 +1344,11 @@
       "category": "01-Batman",
       "status": "reserve_unresolved_evidence",
       "precision": "published reference of building or sector, not camera",
-      "maps": "https://www.google.com/maps?q=51.5,-0.1301"
+      "maps": "https://www.google.com/maps?q=51.5,-0.1301",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
     },
     {
       "id": "DISC-007-003",
@@ -1291,7 +1363,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.5114,-0.1174"
+      "maps": "https://www.google.com/maps?q=51.5114,-0.1174",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-007-004",
@@ -1306,7 +1382,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.5114,-0.1174"
+      "maps": "https://www.google.com/maps?q=51.5114,-0.1174",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-005",
@@ -1321,7 +1401,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published junction reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.513433,-0.089045"
+      "maps": "https://www.google.com/maps?q=51.513433,-0.089045",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-007-006",
@@ -1336,7 +1420,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "venue facade; corroborates prior approximate pin",
-      "maps": "https://www.google.com/maps?q=51.5107,-0.1236"
+      "maps": "https://www.google.com/maps?q=51.5107,-0.1236",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-007",
@@ -1351,7 +1439,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "street reference not camera or rooftop",
-      "maps": "https://www.google.com/maps?q=51.5065,-0.1279"
+      "maps": "https://www.google.com/maps?q=51.5065,-0.1279",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-008",
@@ -1366,7 +1458,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published intersection pin, not camera",
-      "maps": "https://www.google.com/maps?q=51.505,-0.1235"
+      "maps": "https://www.google.com/maps?q=51.505,-0.1235",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-009",
@@ -1381,7 +1477,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "bridge reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.5007,-0.1218"
+      "maps": "https://www.google.com/maps?q=51.5007,-0.1218",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-007-011",
@@ -1396,7 +1496,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference, private residence; not camera",
-      "maps": "https://www.google.com/maps?q=51.4941,-0.1609"
+      "maps": "https://www.google.com/maps?q=51.4941,-0.1609",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-012",
@@ -1411,7 +1515,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "vicinity only; source explicitly allows 1–2 km error; not sufficient for exact shot",
-      "maps": "https://www.google.com/maps?q=51.5065,-0.1235"
+      "maps": "https://www.google.com/maps?q=51.5065,-0.1235",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-013",
@@ -1426,7 +1534,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference, not exact running position",
-      "maps": "https://www.google.com/maps?q=51.5099,-0.0784"
+      "maps": "https://www.google.com/maps?q=51.5099,-0.0784",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-014",
@@ -1441,7 +1553,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "street reference only, exact camera unverified",
-      "maps": "https://www.google.com/maps?q=51.506345,-0.128718"
+      "maps": "https://www.google.com/maps?q=51.506345,-0.128718",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-015",
@@ -1456,7 +1572,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published hotel pin, not camera",
-      "maps": "https://www.google.com/maps?q=51.517658,-0.143566"
+      "maps": "https://www.google.com/maps?q=51.517658,-0.143566",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-016",
@@ -1471,7 +1591,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference; private, exterior only",
-      "maps": "https://www.google.com/maps?q=51.5076,-0.1283"
+      "maps": "https://www.google.com/maps?q=51.5076,-0.1283",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-017",
@@ -1486,7 +1610,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Old%20War%20Office%2C%20Whitehall%2C%20London"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Old%20War%20Office%2C%20Whitehall%2C%20London",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-018",
@@ -1501,7 +1629,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference; Mayfair origin is a district pin",
-      "maps": "https://www.google.com/maps?q=51.513,-0.1449"
+      "maps": "https://www.google.com/maps?q=51.513,-0.1449",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-019",
@@ -1516,7 +1648,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference; photo from public street; exact frame not inspected",
-      "maps": "https://www.google.com/maps?q=51.5118,-0.1003"
+      "maps": "https://www.google.com/maps?q=51.5118,-0.1003",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-021",
@@ -1531,7 +1667,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "vicinity only; Frobisher Crescent scene, exact camera unresolved",
-      "maps": "https://www.google.com/maps?q=51.5202,-0.0937"
+      "maps": "https://www.google.com/maps?q=51.5202,-0.0937",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-022",
@@ -1546,7 +1686,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5172,-0.1683"
+      "maps": "https://www.google.com/maps?q=51.5172,-0.1683",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-023",
@@ -1561,7 +1705,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "dock reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5022,-0.071"
+      "maps": "https://www.google.com/maps?q=51.5022,-0.071",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-024",
@@ -1576,7 +1724,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published building pin not camera",
-      "maps": "https://www.google.com/maps?q=51.5123,-0.2043"
+      "maps": "https://www.google.com/maps?q=51.5123,-0.2043",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-025",
@@ -1591,7 +1743,11 @@
       "category": "02-James-Bond",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "memorial where actor left park, not exact crossing camera",
-      "maps": "https://www.google.com/maps?q=51.50546,-0.13104"
+      "maps": "https://www.google.com/maps?q=51.50546,-0.13104",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-007-029",
@@ -1606,7 +1762,11 @@
       "category": "02-James-Bond",
       "status": "reserve_unresolved_evidence",
       "precision": "building, not interior camera",
-      "maps": "https://www.google.com/maps?q=51.5049,-0.0787"
+      "maps": "https://www.google.com/maps?q=51.5049,-0.0787",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-001",
@@ -1621,7 +1781,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "published building coordinates, not camera",
-      "maps": "https://www.google.com/maps?q=51.51583,-0.101806"
+      "maps": "https://www.google.com/maps?q=51.51583,-0.101806",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-002",
@@ -1636,7 +1800,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "published building coordinates, not camera",
-      "maps": "https://www.google.com/maps?q=51.51583,-0.101806"
+      "maps": "https://www.google.com/maps?q=51.51583,-0.101806",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-003",
@@ -1651,7 +1819,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "approximate museum reference, room unknown",
-      "maps": "https://www.google.com/maps?q=51.5194,-0.127"
+      "maps": "https://www.google.com/maps?q=51.5194,-0.127",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-004",
@@ -1666,7 +1838,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "churchyard reference, not entrance",
-      "maps": "https://www.google.com/maps?q=51.513344,-0.098818"
+      "maps": "https://www.google.com/maps?q=51.513344,-0.098818",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-005",
@@ -1681,7 +1857,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "square reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.507923,-0.128188"
+      "maps": "https://www.google.com/maps?q=51.507923,-0.128188",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-008",
@@ -1696,7 +1876,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference, not digitally altered entrance",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-009",
@@ -1711,7 +1895,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "street reference, not exact walking shot",
-      "maps": "https://www.google.com/maps?q=51.5178,-0.1022"
+      "maps": "https://www.google.com/maps?q=51.5178,-0.1022",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-010",
@@ -1726,7 +1914,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "listed statue reference; digitally modified in film, camera unresolved",
-      "maps": "https://www.google.com/maps?q=51.5137,-0.0999"
+      "maps": "https://www.google.com/maps?q=51.5137,-0.0999",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-011",
@@ -1741,7 +1933,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5186,-0.1213"
+      "maps": "https://www.google.com/maps?q=51.5186,-0.1213",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-012",
@@ -1756,7 +1952,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "building reference",
-      "maps": "https://www.google.com/maps?q=51.519379,-0.122256"
+      "maps": "https://www.google.com/maps?q=51.519379,-0.122256",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-013",
@@ -1771,7 +1971,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.523021,-0.130609"
+      "maps": "https://www.google.com/maps?q=51.523021,-0.130609",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-014",
@@ -1786,7 +1990,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.518997,-0.124179"
+      "maps": "https://www.google.com/maps?q=51.518997,-0.124179",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-015",
@@ -1801,7 +2009,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published landmark/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5119,-0.1158"
+      "maps": "https://www.google.com/maps?q=51.5119,-0.1158",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-016",
@@ -1813,7 +2025,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Piccadilly%2C%20London"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Piccadilly%2C%20London",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-017",
@@ -1828,7 +2044,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location reference; source not independently certified",
-      "maps": "https://www.google.com/maps?q=51.517347,-0.113778"
+      "maps": "https://www.google.com/maps?q=51.517347,-0.113778",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-018",
@@ -1843,7 +2063,11 @@
       "category": "03-DC",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "8–10 Old Square vicinity, not verified number 11",
-      "maps": "https://www.google.com/maps?q=51.517003,-0.113452"
+      "maps": "https://www.google.com/maps?q=51.517003,-0.113452",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-019",
@@ -1855,7 +2079,11 @@
       "category": "03-DC",
       "status": "closed_homage_not_filming",
       "precision": "",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Cineworld%20Leicester%20Square%2C%20London"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cineworld%20Leicester%20Square%2C%20London",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-DC-020",
@@ -1870,7 +2098,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "venue reference, not interior camera",
-      "maps": "https://www.google.com/maps?q=51.52198,-0.08654"
+      "maps": "https://www.google.com/maps?q=51.52198,-0.08654",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-021",
@@ -1885,7 +2117,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "nearby Flight Club reference only; junction not independently pinpointed",
-      "maps": "https://www.google.com/maps?q=51.52198,-0.08654"
+      "maps": "https://www.google.com/maps?q=51.52198,-0.08654",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-DC-022",
@@ -1900,7 +2136,11 @@
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
       "precision": "college reference, not Great Hall camera",
-      "maps": "https://www.google.com/maps?q=51.52444444444444,-0.11805555555555555"
+      "maps": "https://www.google.com/maps?q=51.52444444444444,-0.11805555555555555",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-001",
@@ -1915,7 +2155,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.5056,-0.0753"
+      "maps": "https://www.google.com/maps?q=51.5056,-0.0753",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-002",
@@ -1930,7 +2174,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "Tower Bridge vicinity only; Wharf exact coordinates unresolved",
-      "maps": "https://www.google.com/maps?q=51.5056,-0.0753"
+      "maps": "https://www.google.com/maps?q=51.5056,-0.0753",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-003",
@@ -1945,7 +2193,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.5189,-0.0995"
+      "maps": "https://www.google.com/maps?q=51.5189,-0.0995",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-004",
@@ -1960,7 +2212,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.50806,-0.12806"
+      "maps": "https://www.google.com/maps?q=51.50806,-0.12806",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-005",
@@ -1975,7 +2231,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.502221,-0.127659"
+      "maps": "https://www.google.com/maps?q=51.502221,-0.127659",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-007",
@@ -1990,7 +2250,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5061,-0.1239"
+      "maps": "https://www.google.com/maps?q=51.5061,-0.1239",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-008",
@@ -2005,7 +2269,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "postal building vicinity, not fall camera",
-      "maps": "https://www.google.com/maps?q=51.519348,-0.089631"
+      "maps": "https://www.google.com/maps?q=51.519348,-0.089631",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-009",
@@ -2020,7 +2288,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5144,-0.0918"
+      "maps": "https://www.google.com/maps?q=51.5144,-0.0918",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-010",
@@ -2035,7 +2307,11 @@
       "category": "04-Marvel",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "map center, not camera",
-      "maps": "https://www.google.com/maps?q=51.5109484318641,-0.1286289730904116"
+      "maps": "https://www.google.com/maps?q=51.5109484318641,-0.1286289730904116",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-011",
@@ -2050,7 +2326,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published map marker from DMS",
-      "maps": "https://www.google.com/maps?q=51.50980556,-0.12572222"
+      "maps": "https://www.google.com/maps?q=51.50980556,-0.12572222",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-012",
@@ -2065,7 +2345,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published map marker from DMS",
-      "maps": "https://www.google.com/maps?q=51.51161111,-0.11569444"
+      "maps": "https://www.google.com/maps?q=51.51161111,-0.11569444",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-013",
@@ -2080,7 +2364,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published Street View reference",
-      "maps": "https://www.google.com/maps?q=51.51061188369007,-0.1173123182524023"
+      "maps": "https://www.google.com/maps?q=51.51061188369007,-0.1173123182524023",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-014",
@@ -2095,7 +2383,11 @@
       "category": "04-Marvel",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "community-published scene reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.51098,-0.11679"
+      "maps": "https://www.google.com/maps?q=51.51098,-0.11679",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-015",
@@ -2110,7 +2402,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "tube station reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.51,-0.13389"
+      "maps": "https://www.google.com/maps?q=51.51,-0.13389",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-016",
@@ -2125,7 +2421,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-017",
@@ -2140,7 +2440,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "source embedded map center, not camera",
-      "maps": "https://www.google.com/maps?q=51.51022228523853,-0.07754306595829191"
+      "maps": "https://www.google.com/maps?q=51.51022228523853,-0.07754306595829191",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-018",
@@ -2155,7 +2459,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5064,-0.1256"
+      "maps": "https://www.google.com/maps?q=51.5064,-0.1256",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MV-019",
@@ -2170,7 +2478,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5129,-0.1157"
+      "maps": "https://www.google.com/maps?q=51.5129,-0.1157",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-020",
@@ -2185,7 +2497,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5106,-0.132"
+      "maps": "https://www.google.com/maps?q=51.5106,-0.132",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MV-025",
@@ -2200,7 +2516,11 @@
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
       "precision": "embedded map center; not camera",
-      "maps": "https://www.google.com/maps?q=51.500306163592235,-0.20040869373141482"
+      "maps": "https://www.google.com/maps?q=51.500306163592235,-0.20040869373141482",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MI-006",
@@ -2215,7 +2535,11 @@
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published approach pin at 1 Air Street; exact shop entrance unresolved",
-      "maps": "https://www.google.com/maps?q=51.50962,-0.13601"
+      "maps": "https://www.google.com/maps?q=51.50962,-0.13601",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MI-007",
@@ -2230,7 +2554,11 @@
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published functional scene pin, not camera",
-      "maps": "https://www.google.com/maps?q=51.51105,-0.134"
+      "maps": "https://www.google.com/maps?q=51.51105,-0.134",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MI-008",
@@ -2245,7 +2573,11 @@
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published landmark/building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5156,-0.0862"
+      "maps": "https://www.google.com/maps?q=51.5156,-0.0862",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MI-009",
@@ -2260,7 +2592,11 @@
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published landmark/building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.50806,-0.12806"
+      "maps": "https://www.google.com/maps?q=51.50806,-0.12806",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-MI-010",
@@ -2275,7 +2611,11 @@
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "functional bridge midpoint; not camera",
-      "maps": "https://www.google.com/maps?q=51.5008,-0.1219"
+      "maps": "https://www.google.com/maps?q=51.5008,-0.1219",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-MI-011",
@@ -2290,7 +2630,11 @@
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published street reference; exact film camera not verified",
-      "maps": "https://www.google.com/maps?q=51.502221,-0.127659"
+      "maps": "https://www.google.com/maps?q=51.502221,-0.127659",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-HP-001",
@@ -2305,7 +2649,11 @@
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published representative planning pin, not entrance",
-      "maps": "https://www.google.com/maps?q=51.5128,-0.0836"
+      "maps": "https://www.google.com/maps?q=51.5128,-0.0836",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-HP-002",
@@ -2320,7 +2668,11 @@
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "reserve_unresolved_evidence",
       "precision": "station reference, not platform camera",
-      "maps": "https://www.google.com/maps?q=51.530972222222,-0.12333333333333"
+      "maps": "https://www.google.com/maps?q=51.530972222222,-0.12333333333333",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-HP-006",
@@ -2335,7 +2687,11 @@
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "reserve_unresolved_evidence",
       "precision": "St Margaret Lothbury street vicinity, not crossing camera",
-      "maps": "https://www.google.com/maps?q=51.51486,-0.08881"
+      "maps": "https://www.google.com/maps?q=51.51486,-0.08881",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-HP-007",
@@ -2350,7 +2706,11 @@
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published representative planning point, not camera",
-      "maps": "https://www.google.com/maps?q=51.506,-0.1263"
+      "maps": "https://www.google.com/maps?q=51.506,-0.1263",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-HP-008",
@@ -2365,7 +2725,11 @@
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "reserve_unresolved_evidence",
       "precision": "published representative planning point, not camera",
-      "maps": "https://www.google.com/maps?q=51.5101,-0.134"
+      "maps": "https://www.google.com/maps?q=51.5101,-0.134",
+      "a": false,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-HP-009",
@@ -2380,7 +2744,11 @@
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "reserve_unresolved_evidence",
       "precision": "published representative planning point, not camera",
-      "maps": "https://www.google.com/maps?q=51.5095,-0.0985"
+      "maps": "https://www.google.com/maps?q=51.5095,-0.0985",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ACT-005",
@@ -2395,7 +2763,11 @@
       "category": "07-Action",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "station reference, not interior camera",
-      "maps": "https://www.google.com/maps?q=51.5031,-0.1132"
+      "maps": "https://www.google.com/maps?q=51.5031,-0.1132",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ACT-010",
@@ -2410,7 +2782,11 @@
       "category": "07-Action",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "community source scene pin; not camera",
-      "maps": "https://www.google.com/maps?q=51.49477,-0.121"
+      "maps": "https://www.google.com/maps?q=51.49477,-0.121",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ACT-011",
@@ -2425,7 +2801,11 @@
       "category": "07-Action",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "community source scene pin; not camera",
-      "maps": "https://www.google.com/maps?q=51.50853,-0.08407"
+      "maps": "https://www.google.com/maps?q=51.50853,-0.08407",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ACT-012",
@@ -2440,7 +2820,11 @@
       "category": "07-Action",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "community source scene pin; not camera",
-      "maps": "https://www.google.com/maps?q=51.5022,-0.12771"
+      "maps": "https://www.google.com/maps?q=51.5022,-0.12771",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ACT-013",
@@ -2455,7 +2839,11 @@
       "category": "07-Action",
       "status": "reserve_unresolved_evidence",
       "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5108827,-0.1401665"
+      "maps": "https://www.google.com/maps?q=51.5108827,-0.1401665",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ADV-001",
@@ -2470,7 +2858,11 @@
       "category": "08-Adventure",
       "status": "reserve_unresolved_evidence",
       "precision": "adjacent Admiralty Arch contextual reference only",
-      "maps": "https://www.google.com/maps?q=51.50678,-0.12869"
+      "maps": "https://www.google.com/maps?q=51.50678,-0.12869",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ADV-002",
@@ -2485,7 +2877,11 @@
       "category": "08-Adventure",
       "status": "reserve_unresolved_evidence",
       "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.4984,-0.128"
+      "maps": "https://www.google.com/maps?q=51.4984,-0.128",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ADV-004",
@@ -2500,7 +2896,11 @@
       "category": "08-Adventure",
       "status": "reserve_unresolved_evidence",
       "precision": "published building reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.5202,-0.095"
+      "maps": "https://www.google.com/maps?q=51.5202,-0.095",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-ADV-005",
@@ -2515,7 +2915,11 @@
       "category": "08-Adventure",
       "status": "reserve_unresolved_evidence",
       "precision": "published building reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.4829,-0.00611"
+      "maps": "https://www.google.com/maps?q=51.4829,-0.00611",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-001",
@@ -2530,7 +2934,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.516941,-0.205993"
+      "maps": "https://www.google.com/maps?q=51.516941,-0.205993",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-002",
@@ -2545,7 +2953,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.514679,-0.20418"
+      "maps": "https://www.google.com/maps?q=51.514679,-0.20418",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-003",
@@ -2560,7 +2972,11 @@
       "category": "10-International-Hits",
       "status": "closed_homage_not_filming",
       "precision": "published shop reference; inspiration only",
-      "maps": "https://www.google.com/maps?q=51.51567,-0.20556"
+      "maps": "https://www.google.com/maps?q=51.51567,-0.20556",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-004",
@@ -2575,7 +2991,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.515091,-0.20452"
+      "maps": "https://www.google.com/maps?q=51.515091,-0.20452",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-005",
@@ -2590,7 +3010,11 @@
       "category": "10-International-Hits",
       "status": "reserve_unresolved_evidence",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.508541,-0.198181"
+      "maps": "https://www.google.com/maps?q=51.508541,-0.198181",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-006",
@@ -2605,7 +3029,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.507065,-0.14157"
+      "maps": "https://www.google.com/maps?q=51.507065,-0.14157",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-007",
@@ -2620,7 +3048,11 @@
       "category": "10-International-Hits",
       "status": "reserve_unresolved_evidence",
       "precision": "Empire/Cineworld pin only; final scene venue disputed; do not use as confirmed",
-      "maps": "https://www.google.com/maps?q=51.510906,-0.130355"
+      "maps": "https://www.google.com/maps?q=51.510906,-0.130355",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-008",
@@ -2635,7 +3067,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.509907,-0.120293"
+      "maps": "https://www.google.com/maps?q=51.509907,-0.120293",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-009",
@@ -2650,7 +3086,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.516769,-0.20568"
+      "maps": "https://www.google.com/maps?q=51.516769,-0.20568",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-010",
@@ -2665,7 +3105,11 @@
       "category": "10-International-Hits",
       "status": "reserve_unresolved_evidence",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.515991,-0.205195"
+      "maps": "https://www.google.com/maps?q=51.515991,-0.205195",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-011",
@@ -2680,7 +3124,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.512798,-0.2085"
+      "maps": "https://www.google.com/maps?q=51.512798,-0.2085",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-012",
@@ -2695,7 +3143,11 @@
       "category": "10-International-Hits",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.512535,-0.2093"
+      "maps": "https://www.google.com/maps?q=51.512535,-0.2093",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "DISC-NH-013",
@@ -2710,7 +3162,11 @@
       "category": "10-International-Hits",
       "status": "reserve_unresolved_evidence",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.521236,-0.209143"
+      "maps": "https://www.google.com/maps?q=51.521236,-0.209143",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "DISC-NH-014",
@@ -2725,7 +3181,11 @@
       "category": "10-International-Hits",
       "status": "reserve_unresolved_evidence",
       "precision": "published location or street reference; not exact camera",
-      "maps": "https://www.google.com/maps?q=51.515091,-0.20452"
+      "maps": "https://www.google.com/maps?q=51.515091,-0.20452",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-P03-01-S01",
@@ -2735,12 +3195,16 @@
         51.5026,
         -0.1775
       ],
-      "t": "",
+      "t": "00:37:54",
       "pointId": "d3-2",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "monument_reference",
-      "maps": "https://www.google.com/maps?q=51.5026,-0.1775"
+      "maps": "https://www.google.com/maps?q=51.5026,-0.1775",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-WB-01",
@@ -2750,12 +3214,16 @@
         51.5009,
         -0.1198
       ],
-      "t": "",
+      "t": "01:00:24",
       "pointId": "extra-d3-proposal-1",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "published monument location rounded to four decimals, not camera or door GPS",
-      "maps": "https://www.google.com/maps?q=51.500900,-0.119800"
+      "maps": "https://www.google.com/maps?q=51.500900,-0.119800",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-BB-02",
@@ -2765,12 +3233,16 @@
         51.5014,
         -0.1249
       ],
-      "t": "",
+      "t": "01:40:14–01:40:32",
       "pointId": "d3-14",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "secondary published station reference; not extracted from director link",
-      "maps": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac"
+      "maps": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-SP-01",
@@ -2780,12 +3252,16 @@
         51.5145,
         -0.0984388889
       ],
-      "t": "",
+      "t": "01:31:53",
       "pointId": "opt-3-6",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "published alley reference, not exact frame",
-      "maps": "https://www.google.com/maps?q=51.514500,-0.098439"
+      "maps": "https://www.google.com/maps?q=51.514500,-0.098439",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-SP-02",
@@ -2795,12 +3271,16 @@
         51.514,
         -0.098
       ],
-      "t": "",
+      "t": "01:32:13",
       "pointId": "opt-3-6",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "contextual cathedral reference; actual entrance pin not established",
-      "maps": "https://www.google.com/maps?q=51.514,-0.098"
+      "maps": "https://www.google.com/maps?q=51.514,-0.098",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-PIC-01",
@@ -2810,12 +3290,16 @@
         51.51,
         -0.13417
       ],
-      "t": "",
+      "t": "00:19:56",
       "pointId": "d3-10",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "building_reference",
-      "maps": "https://www.google.com/maps?q=51.51,-0.13417"
+      "maps": "https://www.google.com/maps?q=51.51,-0.13417",
+      "a": true,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-TR-01",
@@ -2825,12 +3309,16 @@
         51.5088,
         -0.1283
       ],
-      "t": "",
+      "t": "00:38:46",
       "pointId": "d3-11",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "historical_venue_reference",
-      "maps": "https://www.google.com/maps?q=51.5088,-0.1283"
+      "maps": "https://www.google.com/maps?q=51.5088,-0.1283",
+      "a": true,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-V4-BP-01",
@@ -2840,12 +3328,16 @@
         51.50094,
         -0.14289
       ],
-      "t": "",
+      "t": "00:51:26",
       "pointId": "d3-15",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "palace_reference",
-      "maps": "https://www.google.com/maps?q=51.50094,-0.14289"
+      "maps": "https://www.google.com/maps?q=51.50094,-0.14289",
+      "a": true,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-P01-V4-01",
@@ -2860,7 +3352,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "postcode_reference",
-      "maps": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7"
+      "maps": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-P01-09-S01",
@@ -2875,7 +3371,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "postcode reference only; disputed frame location",
-      "maps": "https://www.google.com/maps?q=51.497257,-0.185681"
+      "maps": "https://www.google.com/maps?q=51.497257,-0.185681",
+      "a": true,
+      "b": false,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-P02-02-E02",
@@ -2890,7 +3390,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "venue_reference",
-      "maps": "https://www.google.com/maps?q=51.501032,-0.17743413"
+      "maps": "https://www.google.com/maps?q=51.501032,-0.17743413",
+      "a": true,
+      "b": false,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-P04-01-S01",
@@ -2900,12 +3404,16 @@
         51.49611,
         -0.17639
       ],
-      "t": "",
+      "t": "00:11:27",
       "pointId": "d3-3",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "building_reference",
-      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-P04-01-S02",
@@ -2920,7 +3428,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "building_reference",
-      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "a": false,
+      "b": true,
+      "v": true,
+      "release": ""
     },
     {
       "id": "CIN-D03-P04-02-S01",
@@ -2935,7 +3447,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "building_reference",
-      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-P04-03-S01",
@@ -2950,7 +3466,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "building_reference",
-      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     },
     {
       "id": "CIN-D03-P04-05-S01",
@@ -2965,7 +3485,11 @@
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
       "precision": "building_reference",
-      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639",
+      "a": true,
+      "b": true,
+      "v": false,
+      "release": ""
     }
   ],
   "segments": [
