@@ -121,6 +121,21 @@
           "status": "pending"
         }
       ]
+    },
+    {
+      "id": "extra-d8-proposal-2",
+      "name": "Eiserner Steg · vista del distrito financiero",
+      "c": null,
+      "status": "Paseo personal opcional",
+      "precision": "GPS pendiente; no marcador",
+      "spots": [
+        {
+          "id": "PS-D08-FIN-01",
+          "title": "Retrato de invierno ante el skyline",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
     }
   ],
   "scenes": [],
