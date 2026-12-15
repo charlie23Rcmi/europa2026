@@ -1,0 +1,187 @@
+{
+  "version": "D08-V1",
+  "day": 8,
+  "points": [
+    {
+      "id": "d8-0",
+      "name": "Ámsterdam",
+      "c": [
+        52.37,
+        4.895
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d8-1",
+      "name": "Catedral de Colonia",
+      "c": [
+        50.941,
+        6.958
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d8-2",
+      "name": "Boppard",
+      "c": [
+        50.23,
+        7.59
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D08-BOP-01",
+          "title": "Retrato masculino junto al Rin",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d8-3",
+      "name": "St Goar",
+      "c": [
+        50.15,
+        7.71
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D08-STG-01",
+          "title": "Retrato elegante junto al río",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d8-4",
+      "name": "Römerberg Frankfurt",
+      "c": [
+        50.11,
+        8.682
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D08-ROM-01",
+          "title": "Selfie masculina con casas entramadas",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ibis-schiphol",
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "c": [
+        52.3254,
+        4.7918
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado · salida",
+      "precision": "GPS aproximado heredado D07",
+      "spots": []
+    },
+    {
+      "id": "novotel",
+      "name": "Novotel Frankfurt City",
+      "c": [
+        50.115482,
+        8.642122
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado · llegada",
+      "precision": "GPS publicado en ficha hotelera; referencia del edificio",
+      "source": "https://allaccor.live/hotel/1049/index.en.shtml",
+      "spots": []
+    },
+    {
+      "id": "extra-d8-proposal-1",
+      "name": "Fischmarkt · centro histórico Colonia",
+      "c": [
+        50.93833,
+        6.9625
+      ],
+      "status": "Paseo personal opcional",
+      "precision": "Referencia aproximada de la plaza; no cámara",
+      "source": "https://trek.zone/en/germany/places/147145/fischmarkt-cologne",
+      "spots": [
+        {
+          "id": "PS-D08-COL-01",
+          "title": "Retrato con casas de colores",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    }
+  ],
+  "scenes": [],
+  "segments": [
+    {
+      "id": "D08-TR-1",
+      "label": "Hotel Ámsterdam → Colonia",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "ibis-schiphol",
+        "d8-1"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D08-PIE-1",
+      "label": "Colonia · paseo personal ida y vuelta",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d8-1",
+        "extra-d8-proposal-1",
+        "d8-1"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D08-TR-2",
+      "label": "Colonia → Boppard",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d8-1",
+        "d8-2"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D08-TR-3",
+      "label": "St Goar → Frankfurt",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d8-3",
+        "d8-4"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D08-TR-4",
+      "label": "Römerberg → hotel Frankfurt",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d8-4",
+        "novotel"
+      ],
+      "phase": "day"
+    }
+  ],
+  "note": "Crucero Boppard–St Goar incluido: muelles y trayectoria fluvial sin confirmar, no se dibuja línea terrestre ni recta ficticia. Alcance de vistas Loreley pendiente. Paseo Fischmarkt opcional. Coordenadas de fotos agrupadas, no de cámara."
+}
