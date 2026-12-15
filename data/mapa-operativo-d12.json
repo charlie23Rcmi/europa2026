@@ -1,0 +1,121 @@
+{
+  "version": "D12-V1",
+  "day": 12,
+  "points": [
+    {
+      "id": "d12-0",
+      "name": "París",
+      "c": [
+        48.856,
+        2.352
+      ],
+      "status": "Referencia del itinerario confirmado",
+      "precision": "GPS aproximado del aeropuerto o ciudad, no de terminal ni puerta",
+      "spots": []
+    },
+    {
+      "id": "d12-1",
+      "name": "CDG · Terminal 2F · 09:55",
+      "c": [
+        49.01,
+        2.55
+      ],
+      "status": "Referencia del itinerario confirmado",
+      "precision": "GPS aproximado del aeropuerto o ciudad, no de terminal ni puerta",
+      "spots": []
+    },
+    {
+      "id": "d12-2",
+      "name": "Ginebra · T1 · 11:10–12:50",
+      "c": [
+        46.238,
+        6.109
+      ],
+      "status": "Referencia del itinerario confirmado",
+      "precision": "GPS aproximado del aeropuerto o ciudad, no de terminal ni puerta",
+      "spots": []
+    },
+    {
+      "id": "d12-3",
+      "name": "Heathrow · T2 · 13:40–21:35",
+      "c": [
+        51.47,
+        -0.454
+      ],
+      "status": "Referencia del itinerario confirmado",
+      "precision": "GPS aproximado del aeropuerto o ciudad, no de terminal ni puerta",
+      "spots": []
+    },
+    {
+      "id": "d12-bog",
+      "name": "Bogotá · T1 · llegada 03:35 del 1 de enero",
+      "c": [
+        4.7016,
+        -74.1469
+      ],
+      "status": "Referencia del itinerario confirmado",
+      "precision": "GPS aproximado del aeropuerto o ciudad, no de terminal ni puerta",
+      "spots": []
+    },
+    {
+      "id": "novotel-paris-defense",
+      "name": "Novotel Paris La Défense Esplanade",
+      "c": [
+        48.88805,
+        2.253039
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado · salida",
+      "precision": "GPS publicado por Accor según inventario",
+      "spots": []
+    }
+  ],
+  "scenes": [],
+  "segments": [
+    {
+      "id": "D12-TR-1",
+      "label": "Hotel → CDG · traslado incluido, horario pendiente",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "novotel-paris-defense",
+        "d12-1"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D12-TR-2",
+      "label": "LX4605 · CDG 09:55 → GVA 11:10",
+      "mode": "flight",
+      "color": "#64748b",
+      "ids": [
+        "d12-1",
+        "d12-2"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D12-TR-3",
+      "label": "LX354 · GVA 12:50 → LHR 13:40",
+      "mode": "flight",
+      "color": "#64748b",
+      "ids": [
+        "d12-2",
+        "d12-3"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D12-TR-4",
+      "label": "AV121 · LHR 21:35 → BOG 03:35 (+1 día)",
+      "mode": "flight",
+      "color": "#64748b",
+      "ids": [
+        "d12-3",
+        "d12-bog"
+      ],
+      "phase": "day"
+    }
+  ],
+  "note": "Horarios locales según data/vuelos.json cotejado 11/12/2026; puertas pendientes. Escalas Ginebra 1 h 40 min y Heathrow 7 h 55 min. Reservas distintas SWISS/Avianca: verificar tránsito, equipaje y check-in. Líneas aéreas esquemáticas, no trayectoria real. Sin recorridos interiores inventados ni oportunidades Cine/Spots asignadas a esta jornada."
+}
