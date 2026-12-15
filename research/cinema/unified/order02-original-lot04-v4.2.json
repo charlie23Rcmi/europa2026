@@ -1122,6 +1122,14 @@
           "approval": "historical approval for Amber Reacts pilot from 03:30; matching title and creator recovered 2026-12-14",
           "verification": "indexed title and creator confirmed; no independent playback or exact historical URL comparison",
           "rights": "unknown"
+        },
+        {
+          "videoId": "V-IG01",
+          "url": "https://www.instagram.com/reel/Dg9ekthP7dF/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; playback pending",
+          "verification": "User identifies this as Ted Lasso Terminal 2 arrival; independent content and playback not verified."
         }
       ],
       "access": {
@@ -1140,7 +1148,8 @@
         "https://lassoism.com/Ted-Lasso-S01E01-Pilot.php",
         "https://www.youtube.com/watch?v=RqczvafX3hc",
         "https://www.youtube.com/watch?v=IcJ40XtVz7s",
-        "https://moviemaps.org/episodes/7mc"
+        "https://moviemaps.org/episodes/7mc",
+        "https://www.instagram.com/reel/Dg9ekthP7dF/"
       ],
       "userApproval": {
         "status": "approved",
