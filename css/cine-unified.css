@@ -76,3 +76,7 @@
 .cu-page .cu-scene-amber .cu-media{background:#fff8ec;border-color:#e0bc7f}
 .cu-page .cu-scene-amber .cu-near-label{color:#88500b;font-weight:650;margin:0 0 12px}
 @media(prefers-color-scheme:dark){.cu-page .cu-panel.cu-scene-amber{background:#49341e;border-color:#d7a452;box-shadow:inset 0 0 0 1px #d7a452}.cu-page .cu-scene-amber .cu-media{background:#533e25;border-color:#927047}.cu-page .cu-scene-amber .cu-near-label{color:#ffda94}}
+
+/* V0.7.69l — responsive Instagram official embeds. */
+.cu-page .cu-instagram{width:100%;min-width:0;overflow:auto;margin:10px 0}
+.cu-page .cu-instagram .instagram-media,.cu-page .cu-instagram iframe{width:100%!important;max-width:540px!important;min-width:0!important;margin:0 auto 8px!important;display:block}
