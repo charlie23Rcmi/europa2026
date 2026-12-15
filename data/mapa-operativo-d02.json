@@ -1,0 +1,156 @@
+{
+  "version": "D02-V1",
+  "day": 2,
+  "points": [
+    {
+      "id": "lhr",
+      "name": "Heathrow · Terminal 2",
+      "c": [
+        51.47029,
+        -0.45205
+      ],
+      "status": "Llegada y encuentro T2",
+      "precision": "Referencia terminal 2 del catálogo Cine",
+      "spots": [
+        {
+          "id": "PS-D02-LHR-01",
+          "title": "Primera vista aérea de Londres",
+          "description": "Ala y paisaje urbano desde ventanilla en aproximación; identificación exacta del paisaje pendiente.",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D02-LHR-02",
+          "title": "Llegada a The Queen’s Terminal",
+          "description": "Retrato de llegada con equipaje y señalización de T2; posición exacta pendiente.",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D02-LHR-03",
+          "title": "Slipstream lateral",
+          "description": "Curvas de Slipstream con columnas y escaleras mecánicas.",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D02-LHR-04",
+          "title": "Slipstream frontal",
+          "description": "Perspectiva longitudinal de Slipstream y líneas arquitectónicas.",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "pp-royal",
+      "name": "Park Plaza London Park Royal",
+      "c": [
+        51.527,
+        -0.284
+      ],
+      "status": "Hotel confirmado",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D02-PPR-01",
+          "title": "Llegada nocturna al Park Plaza",
+          "description": "Fachada iluminada",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D02-PPR-02",
+          "title": "Underground Art Déco",
+          "description": "Park Royal Underground Station",
+          "status": "approved"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "CIN-D02-P01-03-S01",
+      "p": "Edge of Tomorrow",
+      "l": "Heathrow Airport, real aerial plate digitally modified",
+      "c": [
+        51.47,
+        -0.454
+      ],
+      "t": "00:10:27–00:10:37",
+      "pointId": "lhr",
+      "category": "Cine original",
+      "status": "documentary_complete_with_historical_exception_pending_coordinator",
+      "precision": "contextual airport itinerary pin only; not tower or camera position",
+      "maps": "https://www.google.com/maps?q=51.47,-0.454"
+    },
+    {
+      "id": "CIN-D02-P01-04-S01",
+      "p": "The Counselor",
+      "l": "Terminal 5",
+      "c": [
+        51.47189,
+        -0.48962
+      ],
+      "t": "01:58:28",
+      "pointId": "lhr",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "Movieloci venue pin, exact escalator unknown · T5 fuera de llegada T2",
+      "maps": "https://www.google.com/maps?q=51.47189,-0.48962"
+    },
+    {
+      "id": "CIN-D02-P01-05-S02",
+      "p": "Spooks: The Greater Good (MI-5)",
+      "l": "Terminal 5 representa Terminal 2",
+      "c": [
+        51.47278,
+        -0.48756
+      ],
+      "t": "",
+      "pointId": "lhr",
+      "category": "Cine original",
+      "status": "documentary_closed_director_withdrawal_pending_coordinator",
+      "precision": "terminal_reference · Rodaje T5; representa T2, acceso no garantizado",
+      "maps": "https://www.google.com/maps?q=51.47278,-0.48756"
+    },
+    {
+      "id": "CIN-D02-P01-40-S01",
+      "p": "Ted Lasso",
+      "l": "Terminal 2",
+      "c": [
+        51.47029,
+        -0.45205
+      ],
+      "t": "00:06:15",
+      "pointId": "lhr",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "terminal_reference",
+      "maps": "https://www.google.com/maps?q=51.47029,-0.45205"
+    },
+    {
+      "id": "CIN-D02-P02-01-S01",
+      "p": "The Gentlemen",
+      "l": "The Princess Victoria, 217 Uxbridge Road, London W12 9DH, United Kingdom",
+      "c": [
+        51.5064,
+        -0.241
+      ],
+      "t": "00:01:11.560",
+      "pointId": "hi-west",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "venue_reference · Salida personal opcional, no traslado contratado",
+      "maps": "https://www.google.com/maps?q=51.5064,-0.241"
+    }
+  ],
+  "segments": [
+    {
+      "id": "D02-TR-IDA",
+      "phase": "day",
+      "label": "Heathrow T2 → Park Plaza · traslado estimado",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "lhr",
+        "pp-royal"
+      ]
+    }
+  ]
+}
