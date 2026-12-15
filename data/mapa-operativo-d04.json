@@ -1,0 +1,423 @@
+{
+  "version": "D04-V1",
+  "day": 4,
+  "points": [
+    {
+      "id": "d4-1",
+      "name": "Bridge of Sighs Oxford",
+      "c": [
+        51.754,
+        -1.254
+      ],
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P02-02",
+          "title": "Señalando el puente"
+        },
+        {
+          "id": "PS-D04-P02-03",
+          "title": "Elegancia desde el lado opuesto"
+        },
+        {
+          "id": "PS-D04-P02-04",
+          "title": "Estilo universitario británico"
+        },
+        {
+          "id": "PS-D04-P02-05",
+          "title": "Retrato bajo el arco"
+        },
+        {
+          "id": "PS-D04-P02-06",
+          "title": "Elegancia entre calles históricas"
+        },
+        {
+          "id": "PS-D04-P02-07",
+          "title": "Recuerdo entre hermanos"
+        }
+      ]
+    },
+    {
+      "id": "d4-2",
+      "name": "University Church of St Mary Oxford",
+      "c": [
+        51.753,
+        -1.254
+      ],
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P03-01",
+          "title": "Elegancia universitaria"
+        },
+        {
+          "id": "PS-D04-P03-02",
+          "title": "Retrato universitario clásico"
+        }
+      ]
+    },
+    {
+      "id": "d4-3",
+      "name": "Cornmarket Street Oxford",
+      "c": [
+        51.752,
+        -1.258
+      ],
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P04-01",
+          "title": "Selfie al estilo británico"
+        },
+        {
+          "id": "PS-D04-P04-02",
+          "title": "Retrato frente a Carfax Tower"
+        }
+      ]
+    },
+    {
+      "id": "d4-4",
+      "name": "High Street Oxford",
+      "c": [
+        51.752,
+        -1.252
+      ],
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": []
+    },
+    {
+      "id": "d4-5",
+      "name": "Windsor Castle",
+      "c": [
+        51.484,
+        -0.604
+      ],
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P06-02",
+          "title": "Entrada al castillo"
+        },
+        {
+          "id": "PS-D04-P06-03",
+          "title": "Postal del castillo — Long Walk"
+        }
+      ]
+    },
+    {
+      "id": "extra-d4-pdf-1",
+      "name": "Centro histórico de Oxford",
+      "c": null,
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P08-02",
+          "title": "Elegancia universitaria"
+        },
+        {
+          "id": "PS-D04-P08-03",
+          "title": "Recuerdo entre hermanos"
+        },
+        {
+          "id": "PS-D04-P08-05",
+          "title": "Selfie entre hermanos"
+        },
+        {
+          "id": "PS-D04-P08-06",
+          "title": "Postal de Navidad"
+        },
+        {
+          "id": "PS-D04-P08-07",
+          "title": "Paseo navideño británico"
+        }
+      ]
+    },
+    {
+      "id": "extra-d4-pdf-2",
+      "name": "Centro histórico de Windsor",
+      "c": null,
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P09-01",
+          "title": "Dos viajeros por Windsor"
+        },
+        {
+          "id": "PS-D04-P09-02",
+          "title": "Navidad entre calles británicas"
+        },
+        {
+          "id": "PS-D04-P09-03",
+          "title": "Caminata cinematográfica de Navidad"
+        },
+        {
+          "id": "PS-D04-P09-04",
+          "title": "Navidad bajo la corona real"
+        },
+        {
+          "id": "PS-D04-P09-05",
+          "title": "Postal navideña real"
+        },
+        {
+          "id": "PS-D04-P09-06",
+          "title": "Recuerdo de dos hermanos en Windsor"
+        }
+      ]
+    },
+    {
+      "id": "extra-d4-pdf-3",
+      "name": "Plaza central de Windsor",
+      "c": null,
+      "status": "Referencia de visita",
+      "precision": "GPS de referencia del inventario; sin GPS individual si vacío",
+      "spots": [
+        {
+          "id": "PS-D04-P10-04",
+          "title": "Retrato junto a la reina Victoria"
+        },
+        {
+          "id": "PS-D04-P10-05",
+          "title": "Selfie entre hermanos"
+        },
+        {
+          "id": "PS-D04-P10-06",
+          "title": "Selfie frente a la entrada real"
+        }
+      ]
+    },
+    {
+      "id": "pp-royal",
+      "name": "Park Plaza London Park Royal",
+      "c": [
+        51.527,
+        -0.284
+      ],
+      "status": "Hotel confirmado",
+      "precision": "Referencia de inventario",
+      "spots": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "DISC-007-030",
+      "p": "No Time to Die",
+      "l": "Buttersteep Forest, Windsor Great Park, UK",
+      "c": null,
+      "pointId": null,
+      "status": "reserve_unresolved_evidence",
+      "precision": null,
+      "t": ""
+    },
+    {
+      "id": "DISC-MV-006",
+      "p": "Doctor Strange",
+      "l": "Exeter College Chapel, Oxford",
+      "c": [
+        51.7539,
+        -1.2561
+      ],
+      "pointId": "d4-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-HP-003",
+      "p": "Harry Potter and the Goblet of Fire",
+      "l": "New College cloisters, Oxford, UK",
+      "c": [
+        51.754184,
+        -1.252288
+      ],
+      "pointId": "d4-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published tree map pin; panorama not inspected",
+      "t": "00:51:09"
+    },
+    {
+      "id": "DISC-HP-004",
+      "p": "Harry Potter and the Philosopher's Stone",
+      "l": "Divinity School, Oxford, UK",
+      "c": [
+        51.7541,
+        -1.2546
+      ],
+      "pointId": "d4-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "listed Bodleian complex, not interior camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-HP-005",
+      "p": "Harry Potter and the Philosopher's Stone",
+      "l": "Duke Humfrey's Library, Oxford, UK",
+      "c": [
+        51.7541,
+        -1.2546
+      ],
+      "pointId": "d4-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "listed Bodleian complex, not interior camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-ADV-003",
+      "p": "Jurassic World: Dominion",
+      "l": "Blavatnik School of Government, Oxford, UK",
+      "c": [
+        51.75926,
+        -1.26438
+      ],
+      "pointId": "d4-3",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building reference, not exact camera",
+      "t": ""
+    },
+    {
+      "id": "CIN-D04-V4-BS-01",
+      "p": "X-Men: First Class",
+      "l": "New College Lane and Catte Street, Oxford",
+      "c": [
+        51.754397,
+        -1.254148
+      ],
+      "pointId": "d4-1",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "historical_photo_B_reference",
+      "t": "00:11:43"
+    },
+    {
+      "id": "CIN-D04-V4-BS-02",
+      "p": "The Saint",
+      "l": "Clarendon precinct facing Catte Street, Oxford",
+      "c": [
+        51.754444,
+        -1.254444
+      ],
+      "pointId": "d4-1",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "historical_photo_B_reference",
+      "t": ""
+    },
+    {
+      "id": "CIN-D04-V4-BS-03",
+      "p": "X-Men: First Class",
+      "l": "Sheldonian Theatre, Broad Street, Oxford",
+      "c": [
+        51.754444,
+        -1.254722
+      ],
+      "pointId": "d4-1",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "historical_photo_B_reference",
+      "t": ""
+    },
+    {
+      "id": "CIN-D04-V4-OX-01",
+      "p": "Tomorrow Never Dies",
+      "l": "New College, Holywell Street, Oxford",
+      "c": [
+        51.7549086,
+        -1.2516265
+      ],
+      "pointId": "extra-d4-pdf-1",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "college_reference_not_courtyard",
+      "t": "00:23:52"
+    },
+    {
+      "id": "CIN-D04-V4-RC-02",
+      "p": "The Riot Club",
+      "l": "Broad Street, Oxford",
+      "c": [
+        51.754326,
+        -1.255166
+      ],
+      "pointId": "extra-d4-pdf-1",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "historical_photo_B_context_only",
+      "t": ""
+    },
+    {
+      "id": "CIN-D04-V4-RC-03",
+      "p": "The Riot Club",
+      "l": "Bridge of Sighs, Oxford",
+      "c": [
+        51.754397,
+        -1.254148
+      ],
+      "pointId": "d4-1",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "historical_photo_B_reference",
+      "t": ""
+    },
+    {
+      "id": "CIN-D04-V4-KR-01",
+      "p": "King Ralph",
+      "l": "Castle Hill, Windsor, United Kingdom",
+      "c": [
+        51.482586,
+        -0.607517
+      ],
+      "pointId": "d4-5",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "A02 identifiable statue landmark, not camera",
+      "t": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "D04-TR-IDA",
+      "label": "Hotel → Oxford · traslado hipotético",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "pp-royal",
+        "d4-3"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D04-PIE-OX",
+      "label": "Oxford · paseo propuesto",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d4-1",
+        "d4-2",
+        "d4-3",
+        "d4-4"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D04-TR-WIN",
+      "label": "Oxford → Windsor · traslado hipotético",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d4-4",
+        "d4-5"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D04-TR-REG",
+      "label": "Windsor → hotel · regreso hipotético",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d4-5",
+        "pp-royal"
+      ],
+      "phase": "day"
+    }
+  ]
+}
