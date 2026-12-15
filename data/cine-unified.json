@@ -1473,7 +1473,7 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": true,
+        "A": false,
         "B": true,
         "video": true,
         "access": true,
@@ -1496,24 +1496,14 @@
           "precision": "published related dialogue immediately after opera; interior frame time unresolved",
           "verification": "indexed clip metadata and transcript retrieved 2026-12-13; direct playback not verified"
         },
-        "A": true,
+        "A": false,
         "B": true,
         "video": true,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [
-          {
-            "id": "A-IG01",
-            "url": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
-            "source": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
-            "provider": "Instagram",
-            "embedType": "instagram",
-            "status": "director supplied reference; visual verification pending",
-            "verification": "User identifies this as the film still for DISC-BAT-011; Instagram content inaccessible to independent inspection."
-          }
-        ],
+        "A": [],
         "B": [
           {
             "id": "B01",
@@ -1537,14 +1527,6 @@
             "provider": "Clip.Cafe",
             "duration": 16,
             "status": "indexed metadata accessible; direct playback not verified; media exception applies"
-          },
-          {
-            "videoId": "V-IG01",
-            "url": "https://www.instagram.com/reel/Dg9XSTXvK5Y/",
-            "provider": "Instagram",
-            "embedType": "instagram",
-            "status": "director supplied reference; playback pending",
-            "verification": "User identifies this as the scene clip for DISC-BAT-011; independent playback not verified."
           }
         ]
       },
@@ -1581,21 +1563,17 @@
         "Walking distance and Street View panorama not certified.",
         "No independent film playback.",
         "Exact opera interior time unresolved; A exception, B exterior only.",
-        "Historical duplicate review partial.",
-        "Instagram still and reel supplied by director; content and playback pending independent validation. Prior A exception describes historical investigation."
+        "Historical duplicate review partial."
       ],
       "priorDuplicateControl": {
         "status": "partial",
         "note": "Historical exhaustive match pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": [
-        "https://www.instagram.com/p/Dg9XP4EPJrJ/",
-        "https://www.instagram.com/reel/Dg9XSTXvK5Y/"
-      ],
+      "sourceUrls": null,
       "sourceDocument": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
-        "sha": "8e50f7cdd7894a829d21a4e8a7d9d73cf059ec01"
+        "sha": "f2080ea2c3f963cd817d187c1ea9ddeff5e255fb"
       },
       "provenance": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
