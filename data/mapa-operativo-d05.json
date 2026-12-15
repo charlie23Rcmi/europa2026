@@ -1,0 +1,383 @@
+{
+  "version": "D05-V1",
+  "day": 5,
+  "points": [
+    {
+      "id": "d5-1",
+      "name": "Folkestone Eurotunnel",
+      "c": [
+        51.097,
+        1.12
+      ],
+      "hotel": false,
+      "status": "propuesto",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d5-2",
+      "name": "Coquelles Eurotunnel",
+      "c": [
+        50.936,
+        1.813
+      ],
+      "hotel": false,
+      "status": "propuesto",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "dover",
+      "name": "Puerto de Dover, Reino Unido",
+      "c": [
+        51.126,
+        1.333
+      ],
+      "hotel": false,
+      "status": "alternativo",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "calais",
+      "name": "Puerto de Calais, Francia",
+      "c": [
+        50.966,
+        1.85
+      ],
+      "hotel": false,
+      "status": "alternativo",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "ibis-brugge",
+      "name": "Ibis Styles Brugge Centrum",
+      "c": [
+        51.202156,
+        3.226681
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado",
+      "precision": "GPS de referencia del hotel; https://all.accor.com/hotel/1047/index.en.shtml",
+      "spots": [
+        {
+          "id": "PS-D05-IBIS-01",
+          "title": "Conversación entre hermanos",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d5-3",
+      "name": "Brujas Markt",
+      "c": [
+        51.209,
+        3.224
+      ],
+      "hotel": false,
+      "status": "propuesto",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D05-P04-01",
+          "title": "Dos hermanos frente al campanario",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "opt-5-0",
+      "name": "Basílica de la Santa Sangre Brujas",
+      "c": [
+        51.208,
+        3.226
+      ],
+      "hotel": false,
+      "status": "alternativo",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D05-BLOOD-01",
+          "title": "Llegada cinematográfica a la basílica",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D05-BLOOD-02",
+          "title": "Subiendo juntos a la capilla",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "opt-5-1",
+      "name": "Burg Brujas",
+      "c": [
+        51.208,
+        3.226
+      ],
+      "hotel": false,
+      "status": "alternativo",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "opt-5-2",
+      "name": "Puente de San Bonifacio Brujas",
+      "c": [
+        51.205,
+        3.225
+      ],
+      "hotel": false,
+      "status": "alternativo",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D05-BON-01",
+          "title": "Retrato medieval entre hermanos",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d5-pdf-1",
+      "name": "Minnewater (Lago del Amor)",
+      "c": [
+        51.19865,
+        3.22399
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "Referencia del puente Minnewaterbrug, no del lago completo",
+      "spots": [
+        {
+          "id": "PS-D05-MIN-01",
+          "title": "Selfie de viaje junto a los cisnes",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d5-pdf-2",
+      "name": "Canal Dijver",
+      "c": null,
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D05-DIJ-01",
+          "title": "Retrato de cuerpo entero ante el canal",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D05-DIJ-02",
+          "title": "Conversación casual junto al canal",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D05-DIJ-03",
+          "title": "Retrato de invierno junto a Dijver",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d5-pdf-3",
+      "name": "Canales y puentes de Brujas",
+      "c": null,
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D05-CAN-01",
+          "title": "Dos viajeros contemplando el canal",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d5-pdf-4",
+      "name": "Región de Flandes",
+      "c": null,
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "pp-royal",
+      "name": "Park Plaza London Park Royal",
+      "c": [
+        51.527,
+        -0.284
+      ],
+      "hotel": true,
+      "status": "Hotel de salida confirmado",
+      "spots": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "DISC-INT-004",
+      "p": "In Bruges",
+      "l": "Markt / Belfry, Bruges, Belgium",
+      "c": [
+        51.20833,
+        3.22444
+      ],
+      "pointId": "d5-3",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published street or landmark reference, not camera",
+      "t": "00:05:02"
+    },
+    {
+      "id": "DISC-INT-005",
+      "p": "In Bruges",
+      "l": "Jan van Eyckplein, Bruges, Belgium",
+      "c": [
+        51.21158,
+        3.22583
+      ],
+      "pointId": "d5-3",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published street or landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-INT-006",
+      "p": "In Bruges",
+      "l": "Minnewaterbrug, Bruges, Belgium",
+      "c": [
+        51.19865,
+        3.22399
+      ],
+      "pointId": "extra-d5-pdf-1",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published street or landmark reference, not camera",
+      "t": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "D05-TR-UK",
+      "label": "Hotel → Folkestone",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "pp-royal",
+        "d5-1"
+      ],
+      "phase": "day",
+      "crossing": "shuttle"
+    },
+    {
+      "id": "D05-TR-TUNNEL",
+      "label": "Eurotúnel · bajo el canal (esquema)",
+      "mode": "shuttle",
+      "color": "#38bdf8",
+      "ids": [
+        "d5-1",
+        "d5-2"
+      ],
+      "phase": "day",
+      "crossing": "shuttle"
+    },
+    {
+      "id": "D05-TR-EU",
+      "label": "Coquelles → Brujas",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d5-2",
+        "d5-3"
+      ],
+      "phase": "day",
+      "crossing": "shuttle"
+    },
+    {
+      "id": "D05-TR-DOVER",
+      "label": "Hotel → Dover",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "pp-royal",
+        "dover"
+      ],
+      "phase": "day",
+      "crossing": "ferry"
+    },
+    {
+      "id": "D05-TR-FERRY",
+      "label": "Ferry Dover → Calais · línea marítima aproximada",
+      "mode": "ferry",
+      "color": "#38bdf8",
+      "ids": [
+        "dover",
+        "calais"
+      ],
+      "phase": "day",
+      "crossing": "ferry"
+    },
+    {
+      "id": "D05-TR-CALAIS",
+      "label": "Calais → Brujas",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "calais",
+        "d5-3"
+      ],
+      "phase": "day",
+      "crossing": "ferry"
+    },
+    {
+      "id": "D05-PIE",
+      "label": "Brujas · paseo opcional",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d5-3",
+        "opt-5-0",
+        "opt-5-1",
+        "opt-5-2"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D05-TR-HOTEL",
+      "label": "Centro → hotel",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d5-3",
+        "ibis-brugge"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D05-PIE-HOTEL",
+      "label": "Paseo personal hotel ↔ centro",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "ibis-brugge",
+        "d5-3"
+      ],
+      "phase": "day",
+      "optional": true
+    }
+  ]
+}
