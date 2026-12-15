@@ -1,0 +1,265 @@
+{
+  "version": "D09-V1",
+  "day": 9,
+  "points": [
+    {
+      "id": "d9-0",
+      "name": "Frankfurt",
+      "c": [
+        50.11,
+        8.682
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d9-1",
+      "name": "Verdún región",
+      "c": [
+        49.16,
+        5.38
+      ],
+      "status": "Paso regional · sin parada confirmada",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d9-2",
+      "name": "Catedral de Reims",
+      "c": [
+        49.254,
+        4.034
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D09-REI-01",
+          "title": "Retrato de espaldas ante la fachada gótica",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d9-3",
+      "name": "París",
+      "c": [
+        48.856,
+        2.352
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "novotel",
+      "name": "Novotel Frankfurt City",
+      "c": [
+        50.115482,
+        8.642122
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado · salida",
+      "precision": "GPS publicado en ficha hotelera; referencia del edificio",
+      "source": "https://allaccor.live/hotel/1049/index.en.shtml",
+      "spots": []
+    },
+    {
+      "id": "novotel-paris-defense",
+      "name": "Novotel Paris La Défense Esplanade",
+      "c": [
+        48.88805,
+        2.253039
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado · llegada",
+      "precision": "GPS publicado por Accor según inventario",
+      "spots": []
+    },
+    {
+      "id": "extra-d9-pdf-1",
+      "name": "Centro de Reims · Porte de Mars",
+      "c": [
+        49.2608,
+        4.0297
+      ],
+      "status": "Paseo personal opcional",
+      "precision": "Referencia aproximada; no GPS de cámara",
+      "spots": [
+        {
+          "id": "PS-D09-CEN-01",
+          "title": "Retrato invernal frente a la Porte de Mars",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d9-pdf-2",
+      "name": "Región de Champagne",
+      "c": null,
+      "status": "Paso regional · sin punto único",
+      "precision": "Sin GPS puntual",
+      "spots": []
+    },
+    {
+      "id": "extra-d9-pdf-3",
+      "name": "Iluminaciones de París · Trocadéro",
+      "c": [
+        48.8629,
+        2.288
+      ],
+      "status": "Referencia nocturna propuesta",
+      "precision": "Referencia aproximada; no GPS de cámara",
+      "spots": [
+        {
+          "id": "PS-D09-ILU-01",
+          "title": "Retrato invernal nocturno desde Trocadéro",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d9-eiffel",
+      "name": "Torre Eiffel",
+      "c": [
+        48.8584,
+        2.2945
+      ],
+      "status": "Referencia nocturna propuesta",
+      "precision": "Referencia aproximada; no GPS de cámara",
+      "spots": [
+        {
+          "id": "PS-D09-ILU-02",
+          "title": "Retrato frontal monumental nocturno",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "night-d10-0",
+      "name": "Place de la Concorde",
+      "c": [
+        48.866,
+        2.321
+      ],
+      "status": "Referencia nocturna propuesta",
+      "precision": "GPS aproximado heredado del inventario D10",
+      "spots": []
+    },
+    {
+      "id": "night-d10-3",
+      "name": "Arc de Triomphe",
+      "c": [
+        48.874,
+        2.295
+      ],
+      "status": "Referencia nocturna propuesta",
+      "precision": "GPS aproximado heredado del inventario D10",
+      "spots": []
+    },
+    {
+      "id": "night-d10-2",
+      "name": "Champs Élysées",
+      "c": [
+        48.87,
+        2.307
+      ],
+      "status": "Referencia nocturna propuesta",
+      "precision": "GPS aproximado heredado del inventario D10",
+      "spots": []
+    },
+    {
+      "id": "night-d10-1",
+      "name": "Opéra Garnier",
+      "c": [
+        48.872,
+        2.331
+      ],
+      "status": "Referencia nocturna propuesta",
+      "precision": "GPS aproximado heredado del inventario D10",
+      "spots": []
+    }
+  ],
+  "scenes": [],
+  "segments": [
+    {
+      "id": "D09-TR-1",
+      "label": "Frankfurt → Reims · vía región de Verdún (aproximación)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "novotel",
+        "d9-1",
+        "d9-2"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D09-PIE-1",
+      "label": "Reims · paseo personal a Porte de Mars",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d9-2",
+        "extra-d9-pdf-1",
+        "d9-2"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D09-TR-2",
+      "label": "Reims → hotel París (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d9-2",
+        "novotel-paris-defense"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D09-TR-N1",
+      "label": "Hotel → Trocadéro (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "novotel-paris-defense",
+        "extra-d9-pdf-3"
+      ],
+      "phase": "night"
+    },
+    {
+      "id": "D09-PAN-N",
+      "label": "Iluminaciones · recorrido ilustrativo no confirmado",
+      "mode": "car",
+      "color": "#9333ea",
+      "ids": [
+        "extra-d9-pdf-3",
+        "d9-eiffel",
+        "night-d10-3",
+        "night-d10-2",
+        "night-d10-0",
+        "night-d10-1"
+      ],
+      "phase": "night"
+    },
+    {
+      "id": "D09-TR-N2",
+      "label": "Regreso al hotel (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "night-d10-1",
+        "novotel-paris-defense"
+      ],
+      "phase": "night"
+    }
+  ],
+  "note": "Verdún y Champagne: referencias de paso, sin parada garantizada. La ruta terrestre calculada vía Verdún no acredita calles del autocar. Iluminaciones incluidas; orden y puntos nocturnos ilustrativos, no confirmados. GPS de fotos agrupados por referencia. Sin reasignar Cine del D10."
+}
