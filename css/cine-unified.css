@@ -61,3 +61,6 @@
 .cu-page .cu-hero:has(img){aspect-ratio:auto;height:auto;min-height:0}
 .cu-page .cu-media .cu-link,.cu-page .cu-media .cu-button{width:auto;min-height:44px;margin:6px 6px 0 0}
 @media(max-width:480px){.cu-page .cu-media .cu-inline-photo,.cu-page .cu-media .cu-photo img,.cu-page .cu-hero img{max-height:min(360px,55vh)}}
+
+/* V0.7.69g — scene navigation immediately above tabs. */
+.cu-page .cu-panel > .cu-nav{justify-content:center;flex-wrap:nowrap;margin:0 0 14px}
