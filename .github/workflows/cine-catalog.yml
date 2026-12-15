@@ -7,6 +7,7 @@ on:
       - 'research/cinema/unified/ORDER02-MASTER-190-v4.2.json'
       - 'scripts/build_cine_catalog.py'
       - 'scripts/test_cine_preferences.cjs'
+      - 'scripts/cine-browser.spec.cjs'
       - 'js/portal-bootstrap.js'
       - 'js/hotel-cloud.js'
       - 'index.html'
@@ -44,6 +45,17 @@ jobs:
           if (rows.find(r=>r.id==='DISC-MV-020').country !== 'United Kingdom') throw Error('Country correction absent');
           console.log('Parsed '+rows.length+' records');
           JS
+      - name: Browser smoke tests
+        run: |
+          npm install --no-save --no-package-lock @playwright/test
+          npx playwright install --with-deps chromium
+          npx playwright test scripts/cine-browser.spec.cjs --workers=1
+      - name: Upload browser test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cinema-browser-test-evidence
+          path: test-results/
       - name: Commit regenerated catalog if changed
         run: |
           git diff --quiet -- data/cine-unified.json && exit 0
