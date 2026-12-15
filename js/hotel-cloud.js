@@ -64,7 +64,7 @@ function apply(snapshot){
   else if(h==='#alimentacion')foodRender();
   else if(h==='#pendientes')pendingRender();
   else if(h==='#photo-spots')psPreviewRender();
-  else if(h==='#cine-historico')ciResearchRender();
+  else if(h==='#cine-historico')window.dispatchEvent(new Event('hashchange'));
   else if(h==='#cine-gaming')window.dispatchEvent(new Event('hashchange'));
 }
 function reject(message){notice=message;refresh();return false}
