@@ -37,7 +37,7 @@ async function visit(page,hash,selector,initial=false){
  assert(text.length>30,hash+' empty app');
  assert(!/No se pudo completar la carga de los datos del viaje/.test(text),hash+' bootstrap failed');
  if(hash==='#inicio'){
-  assert.equal(await page.locator('#app .eu-menu-tile').count(),17);
+  assert.equal(await page.locator('#app .eu-menu-tile').count(),16);
   assert.equal(await page.locator('#app .eu-day-chip').count(),13);
   assert.equal(await page.locator('#app .eu-menu-section').count(),4);
   assert.equal(await page.locator('#app .eu-lab-link').getAttribute('href'),'laboratorio/');
@@ -47,7 +47,7 @@ async function visit(page,hash,selector,initial=false){
   await page.locator('.eu-hero-dot').nth(1).click();assert.equal(await page.locator('.eu-hero-dot').nth(1).getAttribute('aria-pressed'),'true');
   await page.locator('.eu-day-toggle').click();assert.equal(await page.locator('#eu-days').getAttribute('open'),'');
   const links=await page.locator('#app .eu-menu-tile').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
-  assert.equal(new Set(links).size,17);
+  assert.equal(new Set(links).size,16);assert(links.includes('#cine-gaming'));assert(!links.includes('#cine-accion'));
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Home horizontal overflow');
  }
  if(hash==='#viaje-confirmado'){
@@ -60,12 +60,12 @@ async function visit(page,hash,selector,initial=false){
   assert.equal(await page.locator('#app .hotel-country').count(),5);
   assert.equal(await page.locator('#app .hoteloption').count(),13);
  }
- if(hash==='#cine-gaming')await page.waitForFunction(()=>document.querySelectorAll('#app .ox-scene').length===34);
+ if(hash==='#cine-gaming'||hash==='#cine-accion'){await page.waitForFunction(()=>document.querySelectorAll('#app .cu-chooser option').length===190);assert.equal(await page.locator('#app .cu-heading h1').count(),1);assert.equal(await page.locator('#app [data-cine-preference]').count(),1);}
  if(hash==='#panoramica'){await page.locator('html[data-explorer-ready=true]').waitFor();assert.equal(await page.locator('#app .pan-day').count(),1);assert.equal(await page.locator('.explorer-day').count(),10);}
  if(hash==='#photo-spots')await page.locator('.psg[data-gallery-ready=true]').waitFor({timeout:30000});
  console.log('PASS',hash,selector);
 }
-const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .ox-scene'],['#cine-accion','#app .dx-footer'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview']];
+const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .cu-heading'],['#cine-accion','#app .cu-heading'],['#cine-familia','#app [data-cine-family]'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview']];
 const failures=[];
 async function check(label,page,fn){
  try{await fn()}catch(e){failures.push(label+': '+e.message);console.error('FAIL',label,e.message);console.error('APP',await page.locator('#app').innerText().catch(()=>'(not available)'))}
