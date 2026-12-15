@@ -70,6 +70,19 @@ def build():
                     r["components"][key] = True
                     r.setdefault("componentDetail", {})[key] = "Historical references retained; director supplied Instagram evidence; independent verification pending."
                     r["sourceUrls"] = list(dict.fromkeys((r.get("sourceUrls") or []) + [a["url"] for a in assets]))
+    planning = ROOT / "research/cinema/catalog-planning-overrides.json"
+    overrides = json.loads(planning.read_text(encoding="utf-8")) if planning.exists() else {}
+    if not isinstance(overrides, dict) or set(overrides) - seen:
+        raise ValueError("Invalid planning override IDs")
+    for r in records:
+        r["originalDay"] = r["day"]
+        r["planningDay"] = r["day"]
+        if r["id"] in overrides:
+            entry = overrides[r["id"]]
+            if entry.get("originalDay") != r["day"] or type(entry.get("planningDay")) is not int or entry["planningDay"] not in (*range(1, 14), 99):
+                raise ValueError("Invalid planning override: " + r["id"])
+            r["planningDay"] = entry["planningDay"]
+            r["planningReason"] = entry.get("reason", "")
     data={"version":"4.2","schemaVersion":1,"baselineCount":190,"recordCount":len(records),"countryCounts":dict(sorted(Counter(r["country"] for r in records).items())),"records":records}
     OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Cinema catalog: {len(records)} unique records")
