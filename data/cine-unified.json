@@ -156,7 +156,9 @@
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
-      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search."
+      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-002",
@@ -312,7 +314,9 @@
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
-      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search."
+      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-003",
@@ -468,7 +472,9 @@
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
-      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search."
+      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-004",
@@ -618,7 +624,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-005",
@@ -791,7 +799,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-006",
@@ -949,7 +959,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-007",
@@ -1117,7 +1129,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-008",
@@ -1270,7 +1284,9 @@
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
-      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search."
+      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-009",
@@ -1429,7 +1445,9 @@
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
-      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search."
+      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-011",
@@ -1604,7 +1622,9 @@
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
-      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search."
+      "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-012",
@@ -1720,7 +1740,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-013",
@@ -1884,7 +1906,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-014",
@@ -2040,7 +2064,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-015",
@@ -2171,7 +2197,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-016",
@@ -2271,7 +2299,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-017",
@@ -2385,7 +2415,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part01.json",
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-018",
@@ -2546,7 +2578,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-019",
@@ -2705,7 +2739,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-001",
@@ -2837,7 +2873,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-007-002",
@@ -2989,7 +3027,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-007-003",
@@ -3162,7 +3202,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-004",
@@ -3314,7 +3356,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-005",
@@ -3487,7 +3531,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-006",
@@ -3658,7 +3704,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-007",
@@ -3819,7 +3867,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-008",
@@ -3980,7 +4030,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-009",
@@ -4150,7 +4202,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-010",
@@ -4284,7 +4338,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-007-011",
@@ -4425,7 +4481,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-012",
@@ -4573,7 +4631,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-013",
@@ -4727,7 +4787,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-014",
@@ -4871,7 +4933,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part02.json",
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-015",
@@ -5010,7 +5074,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-016",
@@ -5164,7 +5230,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-017",
@@ -5290,7 +5358,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-018",
@@ -5431,7 +5501,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-019",
@@ -5572,7 +5644,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-020",
@@ -5710,7 +5784,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-007-021",
@@ -5835,7 +5911,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-022",
@@ -5960,7 +6038,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-023",
@@ -6090,7 +6170,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-024",
@@ -6227,7 +6309,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-025",
@@ -6386,7 +6470,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-026",
@@ -6537,7 +6623,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-007-027",
@@ -6773,7 +6861,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "DISC-007-028",
@@ -6977,7 +7067,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "DISC-007-029",
@@ -7089,7 +7181,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-007-030",
@@ -7190,7 +7284,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part03.json",
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "DISC-DC-001",
@@ -7319,7 +7415,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-002",
@@ -7448,7 +7546,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-003",
@@ -7568,7 +7668,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-004",
@@ -7715,7 +7817,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-005",
@@ -7841,7 +7945,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-006",
@@ -7968,7 +8074,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-DC-007",
@@ -8104,7 +8212,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-DC-008",
@@ -8251,7 +8361,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-009",
@@ -8414,7 +8526,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-010",
@@ -8568,7 +8682,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-011",
@@ -8721,7 +8837,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-012",
@@ -8870,7 +8988,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-013",
@@ -8997,7 +9117,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-014",
@@ -9129,7 +9251,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-015",
@@ -9258,7 +9382,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-016",
@@ -9356,7 +9482,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part04.json",
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-017",
@@ -9504,7 +9632,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-018",
@@ -9634,7 +9764,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-019",
@@ -9741,7 +9873,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-020",
@@ -9856,7 +9990,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-021",
@@ -9971,7 +10107,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-022",
@@ -10086,7 +10224,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-001",
@@ -10210,7 +10350,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-002",
@@ -10327,7 +10469,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-003",
@@ -10447,7 +10591,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-004",
@@ -10570,7 +10716,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-005",
@@ -10686,7 +10834,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-006",
@@ -10801,7 +10951,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "DISC-MV-007",
@@ -10921,7 +11073,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-008",
@@ -11036,7 +11190,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-009",
@@ -11152,7 +11308,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-010",
@@ -11283,7 +11441,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part05.json",
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-011",
@@ -11402,7 +11562,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-012",
@@ -11521,7 +11683,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-013",
@@ -11640,7 +11804,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-014",
@@ -11767,7 +11933,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-015",
@@ -11888,7 +12056,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-016",
@@ -12003,7 +12173,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-017",
@@ -12139,7 +12311,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-018",
@@ -12259,7 +12433,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-019",
@@ -12374,7 +12550,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-020",
@@ -12489,7 +12667,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-021",
@@ -12625,7 +12805,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MV-022",
@@ -12761,7 +12943,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MV-023",
@@ -12897,7 +13081,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MV-024",
@@ -13027,7 +13213,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MV-025",
@@ -13158,7 +13346,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-001",
@@ -13307,7 +13497,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part06.json",
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MI-002",
@@ -13448,7 +13640,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MI-003",
@@ -13579,7 +13773,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MI-004",
@@ -13730,7 +13926,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MI-005",
@@ -13871,7 +14069,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-MI-006",
@@ -13997,7 +14197,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-007",
@@ -14147,7 +14349,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-008",
@@ -14279,7 +14483,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-009",
@@ -14404,7 +14610,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-010",
@@ -14564,7 +14772,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-011",
@@ -14710,7 +14920,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-001",
@@ -14834,7 +15046,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-002",
@@ -14954,7 +15168,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-003",
@@ -15099,7 +15315,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "DISC-HP-004",
@@ -15222,7 +15440,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "DISC-HP-005",
@@ -15345,7 +15565,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "DISC-HP-006",
@@ -15460,7 +15682,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part07.json",
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-007",
@@ -15634,7 +15858,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-008",
@@ -15751,7 +15977,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-009",
@@ -15863,7 +16091,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-001",
@@ -15987,7 +16217,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-002",
@@ -16111,7 +16343,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-003",
@@ -16235,7 +16469,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-004",
@@ -16359,7 +16595,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-005",
@@ -16483,7 +16721,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-006",
@@ -16605,7 +16845,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-007",
@@ -16722,7 +16964,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-008",
@@ -16845,7 +17089,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-009",
@@ -16967,7 +17213,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 10,
+      "planningDay": 10
     },
     {
       "id": "DISC-ACT-010",
@@ -17088,7 +17336,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-011",
@@ -17211,7 +17461,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-012",
@@ -17334,7 +17586,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-013",
@@ -17450,7 +17704,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ADV-001",
@@ -17568,7 +17824,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ADV-002",
@@ -17686,7 +17944,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ADV-003",
@@ -17805,7 +18065,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "DISC-ADV-004",
@@ -17924,7 +18186,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-ADV-005",
@@ -18043,7 +18307,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-XMAS-001",
@@ -18166,7 +18432,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 6,
+      "planningDay": 6
     },
     {
       "id": "DISC-INT-001",
@@ -18300,7 +18568,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "DISC-INT-002",
@@ -18434,7 +18704,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "DISC-INT-003",
@@ -18568,7 +18840,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "DISC-INT-004",
@@ -18704,7 +18978,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 5,
+      "planningDay": 5
     },
     {
       "id": "DISC-INT-005",
@@ -18823,7 +19099,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 5,
+      "planningDay": 5
     },
     {
       "id": "DISC-INT-006",
@@ -18942,7 +19220,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 5,
+      "planningDay": 5
     },
     {
       "id": "DISC-NH-001",
@@ -19114,7 +19394,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-002",
@@ -19286,7 +19568,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-003",
@@ -19447,7 +19731,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-004",
@@ -19619,7 +19905,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part09.json",
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-005",
@@ -19800,7 +20088,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-006",
@@ -19982,7 +20272,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-007",
@@ -20166,7 +20458,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-008",
@@ -20348,7 +20642,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-009",
@@ -20520,7 +20816,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-010",
@@ -20701,7 +20999,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-011",
@@ -20901,7 +21201,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-012",
@@ -21073,7 +21375,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-013",
@@ -21261,7 +21565,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-NH-014",
@@ -21434,7 +21740,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "DISC-SER-001",
@@ -21564,7 +21872,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "DISC-SER-002",
@@ -21687,7 +21997,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part10.json",
         "sha": "1628471cd6a11e7367e31a2b6455c866ba5eb77e"
-      }
+      },
+      "originalDay": 7,
+      "planningDay": 7
     },
     {
       "id": "CIN-D02-P01-01-S01",
@@ -21933,7 +22245,10 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
     },
     {
       "id": "CIN-D02-P01-02-S01",
@@ -22221,7 +22536,10 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
     },
     {
       "id": "CIN-D02-P01-02-S02",
@@ -22406,7 +22724,10 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
     },
     {
       "id": "CIN-D02-P01-03-S01",
@@ -22594,7 +22915,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 2
     },
     {
       "id": "CIN-D02-P01-04-S01",
@@ -22792,7 +23115,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 2
     },
     {
       "id": "CIN-D02-P01-05-S01",
@@ -22982,7 +23307,10 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
     },
     {
       "id": "CIN-D02-P01-05-S02",
@@ -23201,7 +23529,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 2
     },
     {
       "id": "CIN-D02-P01-05-S03",
@@ -23374,7 +23704,10 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
     },
     {
       "id": "CIN-D02-P01-05-S04",
@@ -23544,7 +23877,10 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
     },
     {
       "id": "CIN-D02-P01-40-S01",
@@ -23760,7 +24096,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 2
     },
     {
       "id": "CIN-D02-P02-01-S01",
@@ -24009,7 +24347,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 2,
+      "planningDay": 2
     },
     {
       "id": "CIN-D03-P03-01-S01",
@@ -24310,7 +24650,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-WB-01",
@@ -24500,7 +24842,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-BB-02",
@@ -24735,7 +25079,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-SP-01",
@@ -24962,7 +25308,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-SP-02",
@@ -25192,7 +25540,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-PIC-01",
@@ -25581,7 +25931,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-TR-01",
@@ -25810,7 +26162,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-V4-BP-01",
@@ -26123,7 +26477,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P01-V4-01",
@@ -26277,7 +26633,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P01-09-S01",
@@ -26431,7 +26789,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part01.json",
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P02-02-E02",
@@ -26565,7 +26925,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P04-01-S01",
@@ -26735,7 +27097,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P04-01-S02",
@@ -26919,7 +27283,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P04-02-S01",
@@ -27094,7 +27460,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P04-03-S01",
@@ -27257,7 +27625,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D03-P04-05-S01",
@@ -27432,7 +27802,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 3,
+      "planningDay": 3
     },
     {
       "id": "CIN-D04-V4-BS-01",
@@ -27833,7 +28205,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "CIN-D04-V4-BS-02",
@@ -28147,7 +28521,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "CIN-D04-V4-BS-03",
@@ -28512,7 +28888,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "CIN-D04-V4-OX-01",
@@ -28871,7 +29249,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "CIN-D04-V4-RC-02",
@@ -29140,7 +29520,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "CIN-D04-V4-RC-03",
@@ -29321,7 +29703,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     },
     {
       "id": "CIN-D04-V4-KR-01",
@@ -29556,7 +29940,9 @@
       "indexSource": {
         "path": "research/cinema/unified/order02-original-index-part02.json",
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
-      }
+      },
+      "originalDay": 4,
+      "planningDay": 4
     }
   ]
 }
