@@ -65,8 +65,14 @@
 /* V0.7.69g — scene navigation immediately above tabs. */
 .cu-page .cu-panel > .cu-nav{justify-content:center;flex-wrap:nowrap;margin:0 0 14px}
 
-/* V0.7.69i — proximity highlight, strictly below 500 m straight-line. */
+/* V0.7.69i — proximity highlight, green style, now below 250 m straight-line. */
 .cu-page .cu-panel.cu-scene-near{background:#e8f5eb;border-color:#4a9361;box-shadow:inset 0 0 0 1px #4a9361}
 .cu-page .cu-scene-near .cu-media{background:#f0faf2;border-color:#a5cdb0}
 .cu-page .cu-scene-near .cu-near-label{color:#21633b;font-weight:650;margin:0 0 12px}
 @media(prefers-color-scheme:dark){.cu-page .cu-panel.cu-scene-near{background:#183e30;border-color:#60ac7e;box-shadow:inset 0 0 0 1px #60ac7e}.cu-page .cu-scene-near .cu-media{background:#214b39;border-color:#477a5e}.cu-page .cu-scene-near .cu-near-label{color:#b5e9c5}}
+
+/* V0.7.69k — amber for 250 to below 500 m. */
+.cu-page .cu-panel.cu-scene-amber{background:#fff3df;border-color:#b87922;box-shadow:inset 0 0 0 1px #b87922}
+.cu-page .cu-scene-amber .cu-media{background:#fff8ec;border-color:#e0bc7f}
+.cu-page .cu-scene-amber .cu-near-label{color:#88500b;font-weight:650;margin:0 0 12px}
+@media(prefers-color-scheme:dark){.cu-page .cu-panel.cu-scene-amber{background:#49341e;border-color:#d7a452;box-shadow:inset 0 0 0 1px #d7a452}.cu-page .cu-scene-amber .cu-media{background:#533e25;border-color:#927047}.cu-page .cu-scene-amber .cu-near-label{color:#ffda94}}
