@@ -68,7 +68,7 @@ function mediaTile(p,r,a,role){
 }
 function drawScene(parent,r,rows,render){
  parent.replaceChildren();
- const header=el("div",null,parent,"cu-heading");const title=el("div",null,header);el("small",r.id+" · "+r.origin+" · Día "+String(r.day).padStart(2,"0")+" · "+r.countryLabel,title);el("h1",r.production+(r.year?" ("+r.year+")":""),title);el("span",r.statusLabel,title,"cu-status");
+ const header=el("div",null,parent,"cu-heading");const title=el("div",null,header);el("small",r.id+" · "+r.origin+" · Día "+String(r.planningDay).padStart(2,"0")+(r.planningDay===99?" · Reserva (original D"+r.originalDay+")":"")+" · "+r.countryLabel,title);el("h1",r.production+(r.year?" ("+r.year+")":""),title);el("span",r.statusLabel,title,"cu-status");
  const chips=el("div",null,parent,"cu-chips");for(const [key,label] of [["gps","GPS"],["maps","Maps"],["streetView","Street View"],["time","Tiempo"],["A","Foto A"],["B","Foto B"],["video","Video"]]){const c=el("div",null,chips,"cu-chip");el("strong",label,c);el("small",r.components?.[key]?"Referencia registrada":"Sin referencia",c)}
  const grid=el("div",null,parent,"cu-grid"),left=el("div",null,grid,"cu-column"),right=el("div",null,grid,"cu-column");
  const main=section(left,"Escena cinematográfica");const meters=r.distance?.straightLineMeters;const color=sceneColor(r);if(color!=="normal"){main.classList.add(color==="green"?"cu-scene-near":"cu-scene-amber");el("p","A "+meters+" m en línea recta del punto de referencia",main,"cu-near-label");}const nav=el("div",null,main,"cu-nav");nav.setAttribute("role","group");nav.setAttribute("aria-label","Navegación entre escenas");const idx=rows.findIndex(x=>x.id===r.id);btn(nav,"‹",()=>{selected=rows[idx-1].id;tab="summary";render()}).disabled=idx<=0;el("span",(idx+1)+" de "+rows.length,nav);btn(nav,"›",()=>{selected=rows[idx+1].id;tab="summary";render()}).disabled=idx>=rows.length-1;const tabs=el("div",null,main,"cu-tabs");for(const [id,label] of [["summary","Resumen"],["evidence","Evidencias"],["notes","Notas"]]){const b=btn(tabs,label,()=>{tab=id;render()});b.setAttribute("aria-pressed",String(tab===id))}
@@ -116,12 +116,12 @@ async function route(){
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  await loadPreviewIndex();if(gen!==generation||!routes.has(location.hash))return;externalPreview=sessionPreview();
- p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69n · Evidencias sincronizadas",bar);
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69o · Reserva cinematográfica",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
- if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";multimedia="";proximityColor="";tab="summary";}
+ if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day=all.find(x=>x.id===selected)?.planningDay===99?"99":"";country="";origin="";multimedia="";proximityColor="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
  function select(label,values,value,change){const s=el("select",null,filters);s.setAttribute("aria-label",label);const a=el("option",label,s);a.value="";for(const [v,l] of values){const o=el("option",l,s);o.value=v}s.value=value;s.onchange=()=>{change(s.value);render()};return s}
- select("Todos los días",[...new Set(all.map(x=>x.day))].map(x=>[String(x),"Día "+x]),day,v=>day=v);
+ select("Todos los días del viaje",[...new Set(all.map(x=>x.planningDay))].map(x=>[String(x),x===99?"Día 99 — Reserva cinematográfica":"Día "+x]),day,v=>day=v);
  select("Todos los países",[...new Map(all.map(x=>[x.country,x.countryLabel]))],country,v=>country=v);
  select("Todos los orígenes",[...new Set(all.map(x=>x.origin))].map(x=>[x,x]),origin,v=>origin=v);
  const has=(x,k)=>x.media[k].some(a=>referenceAllowed(x,a));
@@ -136,7 +136,7 @@ async function route(){
  stats.textContent="Referencias habilitadas: "+all.filter(x=>has(x,"A")||has(x,"B")).length+" escenas con foto · "+all.filter(x=>has(x,"V")).length+" con video. Accesibilidad y aprobación no equivalentes.";
 
  const chooser=el("select",null,p,"cu-chooser");chooser.setAttribute("aria-label","Elegir escena");const body=el("div",null,p);
- function render(){const term=search.trim().toLocaleLowerCase("es");const rows=all.filter(x=>(!day||String(x.day)===day)&&(!country||x.country===country)&&(!origin||x.origin===origin)&&mediaMatch(x)&&(!proximityColor||sceneColor(x)===proximityColor)&&(!term||[x.id,x.production,x.scene,x.location.address].join(" ").toLocaleLowerCase("es").includes(term)));chooser.replaceChildren();for(const x of rows){const o=el("option","D"+x.day+" · "+x.production+" · "+(x.location.address||x.id),chooser);o.value=x.id}if(!rows.length){body.replaceChildren();el("p","No hay escenas con estos filtros.",body);return}if(!rows.some(x=>x.id===selected))selected=rows[0].id;chooser.value=selected;drawScene(body,rows.find(x=>x.id===selected),rows,render)}
+ function render(){const term=search.trim().toLocaleLowerCase("es");const rows=all.filter(x=>(day?String(x.planningDay)===day:x.planningDay!==99)&&(!country||x.country===country)&&(!origin||x.origin===origin)&&mediaMatch(x)&&(!proximityColor||sceneColor(x)===proximityColor)&&(!term||[x.id,x.production,x.scene,x.location.address].join(" ").toLocaleLowerCase("es").includes(term)));chooser.replaceChildren();for(const x of rows){const o=el("option", "D"+x.planningDay+" · "+x.production+" · "+(x.location.address||x.id),chooser);o.value=x.id}if(!rows.length){body.replaceChildren();el("p","No hay escenas con estos filtros.",body);return}if(!rows.some(x=>x.id===selected))selected=rows[0].id;chooser.value=selected;drawScene(body,rows.find(x=>x.id===selected),rows,render)}
  q.oninput=()=>{search=q.value;render()};chooser.onchange=()=>{selected=chooser.value;tab="summary";render()};render();
 }
 window.addEventListener("hashchange",route);
