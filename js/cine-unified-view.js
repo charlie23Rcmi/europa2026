@@ -4,6 +4,9 @@
 const routes=new Set(["#cine-gaming","#cine-accion","#cine","#cine-investigacion","#cine-oxford","#cine-historico","#cine-legado"]);
 let generation=0,selected=null,search="",day="",country="",origin="",tab="summary";
 let multimedia="";
+let externalPreview=false,previewUrls=new Set(),previewReady=false;
+async function loadPreviewIndex(){if(previewReady)return;try{const response=await fetch("data/cine-external-preview.json",{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();if(!Array.isArray(data.urls))throw Error("Invalid index");previewUrls=new Set(data.urls.map(europaCineModel.url).filter(Boolean));previewReady=true}catch(e){previewReady=false}}
+function sessionPreview(){try{return sessionStorage.getItem("europa.cine.externalPreview")==="yes"}catch{return false}}
 const el=(tag,text,parent,cls)=>{const n=document.createElement(tag);if(text!==null&&text!==undefined)n.textContent=String(text);if(cls)n.className=cls;if(parent)parent.append(n);return n};
 const asText=v=>v===null||v===undefined||v===""?"Sin información":typeof v==="object"?JSON.stringify(v):String(v);
 const link=(p,label,value)=>{const u=europaCineModel.url(value);if(!u)return;const a=el("a",label,p,"cu-link");a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a};
@@ -22,6 +25,9 @@ function mediaAllowed(r,a){
  if(/unrelated|no display|not authorized/i.test(state))return false;
  return !!(licenseUrl(a)&&a.author&&europaCineModel.url(a.source||a.sourcePageUrl))||a.redistributionAuthorized===true;
 }
+function personalPreviewAllowed(r,a){return externalPreview&&referenceAllowed(r,a)&&previewUrls.has(a.url)&&! /unrelated|no display|not authorized|protected/i.test([a.status,a.match,a.verification].filter(v=>typeof v==="string").join(" "));}
+function canPreview(r,a){return mediaAllowed(r,a)||personalPreviewAllowed(r,a)}
+function previewCredit(p,r,a){if(!mediaAllowed(r,a))el("small","Vista personal desde la fuente externa · derechos no verificados · no constituye aprobación de la escena",p);credit(p,a)}
 function credit(p,a){
  if(a.author||a.license)el("small",[a.author,a.license].filter(Boolean).join(" · ")+" · Sin modificaciones",p);
  const l=licenseUrl(a);if(l)link(p,"Licencia",l);
@@ -35,14 +41,14 @@ function referenceAllowed(r,a){
 function mediaTile(p,r,a,role){
  const tile=el("div",null,p,"cu-media");el("strong",role+" · "+(a.id||a.videoId||"Referencia"),tile);
  if(!referenceAllowed(r,a)){el("small","Referencia excluida o no disponible.",tile);return}
- if(role!=="Video"&&mediaAllowed(r,a)){const frame=el("div",null,tile,"cu-photo");const im=el("img",null,frame);im.alt=role;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("span","Imagen no accesible · consultar enlace",frame)};im.src=a.url}
+ if(role!=="Video"&&canPreview(r,a)){const frame=el("div",null,tile,"cu-photo");const im=el("img",null,frame);im.alt=role;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("span","Imagen no accesible · consultar enlace",frame)};im.src=a.url}
  else if(role!=="Video")el("div","▧ Imagen externa · abrir referencia",tile,"cu-placeholder");
  const approved=a.directorApproval?.status==="approved"||/^(approved|approved_primary|approved_primary_replication|approved_context|user_approved_protected_url)$/.test(r.approval?.[a.id]||a.approvalStatus||a.approval||"");
  el("small",approved?"Aprobación histórica":"Referencia por validar",tile);
  el("small",asText(a.match||a.description||a.status||a.verification),tile);
  const action=link(tile,role==="Video"?"▶ Ver video ↗":"Abrir imagen ↗",a.url);if(action)action.classList.add("cu-media-action");
  if(a.source||a.sourcePageUrl)link(tile,"Consultar fuente",a.source||a.sourcePageUrl);
- if(role!=="Video")credit(tile,a);
+ if(role!=="Video")previewCredit(tile,r,a);
 }
 function drawScene(parent,r,rows,render){
  parent.replaceChildren();
@@ -61,11 +67,11 @@ function drawScene(parent,r,rows,render){
    if(!unique.length){el("small","Sin referencia disponible",tile);continue}
    if(role==="V"){for(const a of unique){const l=link(tile,"▶ Ver video "+(a.videoId||a.id||"")+" ↗",a.url);if(l)l.classList.add("cu-media-action");el("small",a.directorApproval?.status==="approved"?"Aprobado":"Por validar",tile)}}
    else{
-    const visible=unique.filter(a=>mediaAllowed(r,a));
+    const visible=unique.filter(a=>canPreview(r,a));
     const primary=visible.find(a=>/^(approved_primary|approved_primary_replication)$/.test(r.approval?.[a.id]||a.approvalStatus||a.approval||""))||visible[0];
     if(primary){
      const im=el("img",null,tile,"cu-inline-photo");im.alt=label;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("small","Imagen no accesible · abrir fuente",tile)};im.src=primary.url;
-     el("small",primary.match||primary.note||"Referencia; coincidencia por validar",tile);credit(tile,primary);link(tile,"Abrir imagen completa ↗",primary.url);
+     el("small",primary.match||primary.note||"Referencia; coincidencia por validar",tile);previewCredit(tile,r,primary);link(tile,"Abrir imagen completa ↗",primary.url);
     }else el("small","Vista directa no disponible; consultá la referencia externa.",tile);
     for(const a of unique.filter(x=>x!==primary)){link(tile,"Abrir imagen "+(a.id||"")+" ↗",a.url);link(tile,"Fuente",a.source||a.sourcePageUrl)}
    }
@@ -94,7 +100,8 @@ async function route(){
  if(!routes.has(location.hash)){generation++;return}
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
- p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69e · Multimedia",bar);
+ await loadPreviewIndex();if(gen!==generation||!routes.has(location.hash))return;externalPreview=sessionPreview();
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69f · Multimedia",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
  if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day="";country="";origin="";multimedia="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
@@ -105,6 +112,10 @@ async function route(){
  const has=(x,k)=>x.media[k].some(a=>referenceAllowed(x,a));
  const mediaMatch=x=>!multimedia||(multimedia==="photo"&&(has(x,"A")||has(x,"B")))||(multimedia==="no-photo"&&!has(x,"A")&&!has(x,"B"))||(multimedia==="no-a"&&!has(x,"A"))||(multimedia==="no-b"&&!has(x,"B"))||(multimedia==="video"&&has(x,"V"))||(multimedia==="no-video"&&!has(x,"V"))||(multimedia==="all"&&["A","B","V"].every(k=>has(x,k)));
  select("Todos los recursos",[["photo","Con alguna foto"],["no-photo","Sin fotografías"],["no-a","Sin fotograma A"],["no-b","Sin foto B"],["video","Con video"],["no-video","Sin video"],["all","Con A, B y video"]],multimedia,v=>multimedia=v);
+ const previewPanel=el("div",null,p,"cu-actions cu-external-preview");
+ const previewButton=btn(previewPanel,externalPreview?"Ocultar vistas externas":"Mostrar fotos externas aquí",()=>{externalPreview=!externalPreview;try{sessionStorage.setItem("europa.cine.externalPreview",externalPreview?"yes":"no")}catch{}previewButton.textContent=externalPreview?"Ocultar vistas externas":"Mostrar fotos externas aquí";previewButton.setAttribute("aria-pressed",String(externalPreview));render()});
+ previewButton.disabled=!previewReady;previewButton.setAttribute("aria-pressed",String(externalPreview));
+ el("small",previewReady?"Vista personal opcional: carga desde los sitios originales, sin copiar archivos. Si la fuente bloquea la imagen, usá el enlace.":"Índice de vistas externas no disponible; conservamos los enlaces.",previewPanel);
  const stats=el("small",null,p,"cu-media-stats");
  stats.textContent="Referencias habilitadas: "+all.filter(x=>has(x,"A")||has(x,"B")).length+" escenas con foto · "+all.filter(x=>has(x,"V")).length+" con video. Accesibilidad y aprobación no equivalentes.";
 
