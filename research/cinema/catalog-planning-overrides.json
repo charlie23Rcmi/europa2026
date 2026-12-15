@@ -1,0 +1,32 @@
+{
+  "CIN-D02-P01-01-S01": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "CIN-D02-P01-02-S01": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "CIN-D02-P01-02-S02": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "CIN-D02-P01-05-S01": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "CIN-D02-P01-05-S03": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "CIN-D02-P01-05-S04": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  }
+}
