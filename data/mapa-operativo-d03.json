@@ -1,5 +1,5 @@
 {
-  "version": "D03-V5",
+  "version": "D03-V6",
   "day": 3,
   "points": [
     {
@@ -2977,7 +2977,8 @@
       "ids": [
         "pp-royal",
         "d3-0"
-      ]
+      ],
+      "phase": "day"
     },
     {
       "id": "D03-PAN-AM",
@@ -3002,7 +3003,8 @@
         "extra-d3-pdf-1",
         "d3-14",
         "d3-15"
-      ]
+      ],
+      "phase": "day"
     },
     {
       "id": "D03-PIE-BOND",
@@ -3014,13 +3016,14 @@
         "d3-14",
         "extra-d3-proposal-1"
       ],
-      "optional": true
+      "optional": true,
+      "phase": "day"
     },
     {
       "id": "D03-PIE-TARDE",
       "label": "Tarde libre propuesta a pie",
       "mode": "foot",
-      "color": "#a855f7",
+      "color": "#16a34a",
       "ids": [
         "opt-3-0",
         "opt-3-1",
@@ -3028,14 +3031,16 @@
         "opt-3-3",
         "d3-10"
       ],
-      "optional": true
+      "optional": true,
+      "phase": "day"
     },
     {
       "id": "D03-PAN-PM",
-      "label": "Panorámica nocturna según plan interno; inclusión pendiente",
+      "label": "Panorámica nocturna estimada (inclusión por confirmar)",
       "mode": "car",
-      "color": "#2979ff",
+      "color": "#9333ea",
       "ids": [
+        "extra-d3-pdf-2",
         "d3-10",
         "opt-3-2",
         "opt-3-4",
@@ -3043,27 +3048,42 @@
         "opt-3-6",
         "extra-d3-pdf-3"
       ],
-      "optional": true
+      "optional": false,
+      "phase": "night"
     },
     {
       "id": "D03-TR-REG",
-      "label": "Regreso hipotético desde City al hotel",
+      "label": "Regreso nocturno hipotético al hotel",
       "mode": "car",
       "color": "#f97316",
       "ids": [
         "extra-d3-pdf-3",
         "pp-royal"
       ],
-      "optional": true
+      "optional": true,
+      "phase": "night"
     },
     {
       "id": "D03-TR-REG-ALT",
-      "label": "Regreso alternativo desde Buckingham al hotel",
+      "label": "Regreso intermedio hipotético desde Buckingham",
       "mode": "car",
       "color": "#f97316",
       "ids": [
         "d3-15",
         "pp-royal"
+      ],
+      "optional": true,
+      "phase": "day"
+    },
+    {
+      "id": "D03-TR-PM-IDA",
+      "phase": "night",
+      "label": "Segunda salida hipotética: hotel → Támesis",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "pp-royal",
+        "extra-d3-pdf-2"
       ],
       "optional": true
     }
