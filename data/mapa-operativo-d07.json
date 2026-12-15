@@ -1,0 +1,516 @@
+{
+  "version": "D07-V1",
+  "day": 7,
+  "points": [
+    {
+      "id": "d7-0",
+      "name": "Riekermolen Ámsterdam",
+      "c": [
+        52.326,
+        4.893
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-RIE-01",
+          "title": "Dos hermanos ante el molino neerlandés",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-1",
+      "name": "RAI Amsterdam",
+      "c": [
+        52.341,
+        4.89
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d7-2",
+      "name": "Museumplein",
+      "c": [
+        52.357,
+        4.881
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-MUS-01",
+          "title": "Diversión de invierno entre hermanos",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-3",
+      "name": "Rijksmuseum",
+      "c": [
+        52.36,
+        4.885
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-RIJ-01",
+          "title": "Retrato masculino con abrigo ante Rijksmuseum",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-4",
+      "name": "Stedelijk Museum",
+      "c": [
+        52.358,
+        4.879
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d7-5",
+      "name": "Van Gogh Museum",
+      "c": [
+        52.358,
+        4.881
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-VAN-01",
+          "title": "Retrato casual ante el rótulo Van Gogh",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-6",
+      "name": "Leidseplein",
+      "c": [
+        52.364,
+        4.882
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d7-7",
+      "name": "Heineken Experience",
+      "c": [
+        52.358,
+        4.891
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-HEI-01",
+          "title": "Dos viajeros frente a la antigua fábrica",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-8",
+      "name": "Holocaust Names Monument",
+      "c": [
+        52.365,
+        4.904
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d7-9",
+      "name": "Sinagoga Portuguesa Ámsterdam",
+      "c": [
+        52.367,
+        4.905
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d7-10",
+      "name": "Waterlooplein",
+      "c": [
+        52.368,
+        4.901
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-WAT-01",
+          "title": "Retrato de invierno entre puestos vintage",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-11",
+      "name": "NEMO Science Museum",
+      "c": [
+        52.37381,
+        4.91219
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-NEM-01",
+          "title": "Dos hermanos explorando la terraza de NEMO",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d7-12",
+      "name": "Museo Marítimo Ámsterdam",
+      "c": [
+        52.372,
+        4.914
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "opt-7-0",
+      "name": "Marken Países Bajos",
+      "c": [
+        52.458,
+        5.107
+      ],
+      "status": "Excursión opcional",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-MAR-01",
+          "title": "Retrato junto a casas tradicionales",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "opt-7-1",
+      "name": "Volendam Países Bajos",
+      "c": [
+        52.495,
+        5.075
+      ],
+      "status": "Excursión opcional",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-VOL-01",
+          "title": "Retrato masculino en el puerto",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D07-VOL-02",
+          "title": "Retrato con brazos cruzados ante barcos tradicionales",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d7-pdf-1",
+      "name": "Concertgebouw",
+      "c": [
+        52.357,
+        4.881
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS agrupado en d7-2, no ubicación exacta",
+      "spots": []
+    },
+    {
+      "id": "extra-d7-pdf-2",
+      "name": "Barrio judío",
+      "c": [
+        52.367,
+        4.905
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS agrupado en d7-9, no ubicación exacta",
+      "spots": []
+    },
+    {
+      "id": "extra-d7-pdf-3",
+      "name": "Puerto de Ámsterdam",
+      "c": [
+        52.37381,
+        4.91219
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS agrupado en d7-11, no ubicación exacta",
+      "spots": []
+    },
+    {
+      "id": "extra-d7-pdf-4",
+      "name": "Réplica del galeón Amsterdam",
+      "c": [
+        52.372,
+        4.914
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS agrupado en d7-12, no ubicación exacta",
+      "spots": [
+        {
+          "id": "PS-D07-GAL-01",
+          "title": "Retrato masculino ante el galeón",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d7-pdf-5",
+      "name": "Canales de Ámsterdam",
+      "c": null,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D07-CAN-01",
+          "title": "Retrato cinematográfico sobre puente",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D07-CAN-02",
+          "title": "Retrato frontal con canal y casas",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ibis-schiphol",
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "c": [
+        52.3254,
+        4.7918
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado",
+      "precision": "GPS aproximado de referencia; pendiente cotejo",
+      "spots": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "DISC-007-027",
+      "p": "Diamonds Are Forever",
+      "l": "Magere Brug, Amsterdam",
+      "c": [
+        52.3634,
+        4.9025
+      ],
+      "pointId": "d7-8",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark reference, not camera",
+      "t": "00:16:54"
+    },
+    {
+      "id": "DISC-007-028",
+      "p": "Diamonds Are Forever",
+      "l": "Reguliersgracht 36, Amsterdam",
+      "c": [
+        52.363724,
+        4.895685
+      ],
+      "pointId": "d7-8",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark reference, not camera",
+      "t": "00:17:21"
+    },
+    {
+      "id": "DISC-INT-001",
+      "p": "Ocean's Twelve",
+      "l": "Heiligeweg 45, Amsterdam, Netherlands",
+      "c": [
+        52.3677,
+        4.8908
+      ],
+      "pointId": "d7-10",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published street or landmark reference, not camera",
+      "t": "00:24:10"
+    },
+    {
+      "id": "DISC-INT-002",
+      "p": "Ocean's Twelve",
+      "l": "Handboogstraat, Amsterdam, Netherlands",
+      "c": [
+        52.3678,
+        4.8905
+      ],
+      "pointId": "d7-10",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published street or landmark reference, not camera",
+      "t": "00:26:53"
+    },
+    {
+      "id": "DISC-INT-003",
+      "p": "Ocean's Twelve",
+      "l": "Aluminiumbrug, Amsterdam, Netherlands",
+      "c": [
+        52.36838,
+        4.89628
+      ],
+      "pointId": "d7-10",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "landmark reference, not camera",
+      "t": "00:33:01"
+    },
+    {
+      "id": "DISC-SER-001",
+      "p": "Ted Lasso",
+      "l": "Magere Brug, Amsterdam, Netherlands",
+      "c": [
+        52.3634,
+        4.9025
+      ],
+      "pointId": "d7-8",
+      "status": "reserve_unresolved_evidence",
+      "precision": "landmark reference, not camera",
+      "t": ""
+    },
+    {
+      "id": "DISC-SER-002",
+      "p": "Ted Lasso",
+      "l": "Oude Turfmarkt 139, Amsterdam, Netherlands",
+      "c": [
+        52.368944,
+        4.892944
+      ],
+      "pointId": "d7-10",
+      "status": "reserve_unresolved_evidence",
+      "precision": "adjacent museum at number 127, contextual pin only; number 139 exact GPS unresolved",
+      "t": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "D07-TR-IDA",
+      "label": "Hotel → molino Riekermolen",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "ibis-schiphol",
+        "d7-0"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D07-PAN-AM",
+      "label": "Ámsterdam · panorámica hipotética",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "d7-0",
+        "d7-1",
+        "d7-2",
+        "d7-3",
+        "d7-4",
+        "d7-5",
+        "d7-6",
+        "d7-7",
+        "d7-8",
+        "d7-9",
+        "d7-10",
+        "d7-11",
+        "d7-12"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D07-PIE-CENTRO",
+      "label": "Tiempo libre · paseo personal propuesto",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d7-12",
+        "d7-11",
+        "d7-10",
+        "d7-9",
+        "d7-8"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D07-TR-MARKEN",
+      "label": "Excursión opcional · Ámsterdam → Marken",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "d7-12",
+        "opt-7-0"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D07-TR-VOLENDAM",
+      "label": "Excursión opcional · Marken → Volendam",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "opt-7-0",
+        "opt-7-1"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D07-TR-REG-OPT",
+      "label": "Regreso desde Volendam → hotel (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "opt-7-1",
+        "ibis-schiphol"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D07-TR-REG",
+      "label": "Regreso directo desde Ámsterdam → hotel (alternativo)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d7-12",
+        "ibis-schiphol"
+      ],
+      "phase": "day",
+      "optional": true
+    }
+  ],
+  "note": "Crucero opcional por canales: embarcadero y trazado no confirmados; sin línea marítima inventada. Retornos alternativos, no acumulativos. Solo molino tiene parada explícita."
+}
