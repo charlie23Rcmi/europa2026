@@ -1,0 +1,245 @@
+{
+  "version": "D11-V1",
+  "day": 11,
+  "points": [
+    {
+      "id": "d11-0",
+      "name": "París",
+      "c": [
+        48.856,
+        2.352
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d11-1",
+      "name": "Palacio de Versalles",
+      "c": [
+        48.805,
+        2.12
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D11-PAL-01",
+          "title": "Retrato simétrico en el Patio de Mármol",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d11-2",
+      "name": "Jardines de Versalles",
+      "c": [
+        48.807,
+        2.11
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D11-JAR-01",
+          "title": "Retrato sobre los jardines geométricos",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d11-3",
+      "name": "París",
+      "c": [
+        48.856,
+        2.352
+      ],
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "opt-11-0",
+      "name": "Montmartre París",
+      "c": [
+        48.887,
+        2.34
+      ],
+      "status": "Actividad contemplada · confirmar ejecución",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D11-MON-01",
+          "title": "Caminata cinematográfica entre cafés",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "opt-11-1",
+      "name": "Sacré-Cœur París",
+      "c": [
+        48.886,
+        2.343
+      ],
+      "status": "Actividad contemplada · confirmar ejecución",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D11-SAC-01",
+          "title": "Retrato monumental mirando de perfil",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d11-pdf-1",
+      "name": "Galería de los Espejos",
+      "c": [
+        48.805,
+        2.12
+      ],
+      "status": "Referencia interior del programa",
+      "precision": "GPS agrupado en palacio, no posición interior exacta",
+      "spots": [
+        {
+          "id": "PS-D11-ESP-01",
+          "title": "Retrato formal bajo las lámparas de cristal",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d11-pdf-2",
+      "name": "Capilla Real de Versalles",
+      "c": [
+        48.805,
+        2.12
+      ],
+      "status": "Referencia interior del programa",
+      "precision": "GPS agrupado en palacio, no posición interior exacta",
+      "spots": []
+    },
+    {
+      "id": "extra-d11-pdf-3",
+      "name": "Aposentos visitables",
+      "c": [
+        48.805,
+        2.12
+      ],
+      "status": "Referencia interior del programa",
+      "precision": "GPS agrupado en palacio, no posición interior exacta",
+      "spots": []
+    },
+    {
+      "id": "extra-d11-pdf-4",
+      "name": "Calles de Montmartre",
+      "c": [
+        48.8876,
+        2.3393
+      ],
+      "status": "Paseo personal propuesto",
+      "precision": "GPS aproximado de La Maison Rose; no cámara",
+      "spots": [
+        {
+          "id": "PS-D11-CAL-01",
+          "title": "Retrato elegante ante La Maison Rose",
+          "description": "Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "novotel-paris-defense",
+      "name": "Novotel Paris La Défense Esplanade",
+      "c": [
+        48.88805,
+        2.253039
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado",
+      "precision": "GPS publicado por Accor según inventario",
+      "spots": []
+    }
+  ],
+  "scenes": [],
+  "segments": [
+    {
+      "id": "D11-TR-1",
+      "label": "Hotel → Versalles (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "novotel-paris-defense",
+        "d11-1"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D11-PIE-JAR",
+      "label": "Palacio → jardines · paseo exterior hipotético",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d11-1",
+        "d11-2"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D11-TR-MON",
+      "label": "Versalles → Montmartre (actividad contemplada)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d11-1",
+        "opt-11-0"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D11-PIE-MON",
+      "label": "Montmartre · La Maison Rose · Sacré-Cœur",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "opt-11-0",
+        "extra-d11-pdf-4",
+        "opt-11-1"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D11-TR-REG-MON",
+      "label": "Montmartre → hotel (si se realiza excursión)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "opt-11-1",
+        "novotel-paris-defense"
+      ],
+      "phase": "day",
+      "optional": true
+    },
+    {
+      "id": "D11-TR-REG-DIR",
+      "label": "Versalles → hotel (regreso alternativo)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d11-1",
+        "novotel-paris-defense"
+      ],
+      "phase": "day",
+      "optional": true
+    }
+  ],
+  "note": "Montmartre contemplado según paquete; confirmar ejecución. Regresos alternativos, no acumulativos. El recorrido interior de Versalles depende del guía; Galería de los Espejos, capilla y aposentos agrupados en GPS del palacio, sin rutas interiores inventadas. Jardines sujetos a acceso y condiciones invernales. Las escenas de Montmartre conservan su asignación original D10; consultar capa Cine de ese día."
+}
