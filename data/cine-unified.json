@@ -1473,7 +1473,7 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": true,
+        "A": false,
         "B": true,
         "video": true,
         "access": true,
@@ -1496,24 +1496,14 @@
           "precision": "published related dialogue immediately after opera; interior frame time unresolved",
           "verification": "indexed clip metadata and transcript retrieved 2026-12-13; direct playback not verified"
         },
-        "A": true,
+        "A": false,
         "B": true,
         "video": true,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [
-          {
-            "id": "A-IG01",
-            "url": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
-            "source": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
-            "provider": "Instagram",
-            "embedType": "instagram",
-            "status": "director supplied reference; visual verification pending",
-            "verification": "User identifies this as the film still for DISC-BAT-011; Instagram content inaccessible to independent inspection."
-          }
-        ],
+        "A": [],
         "B": [
           {
             "id": "B01",
@@ -1537,14 +1527,6 @@
             "provider": "Clip.Cafe",
             "duration": 16,
             "status": "indexed metadata accessible; direct playback not verified; media exception applies"
-          },
-          {
-            "videoId": "V-IG01",
-            "url": "https://www.instagram.com/reel/Dg9XSTXvK5Y/",
-            "provider": "Instagram",
-            "embedType": "instagram",
-            "status": "director supplied reference; playback pending",
-            "verification": "User identifies this as the scene clip for DISC-BAT-011; independent playback not verified."
           }
         ]
       },
@@ -1588,13 +1570,10 @@
         "note": "Historical exhaustive match pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": [
-        "https://www.instagram.com/p/Dg9XP4EPJrJ/",
-        "https://www.instagram.com/reel/Dg9XSTXvK5Y/"
-      ],
+      "sourceUrls": null,
       "sourceDocument": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
-        "sha": "8e50f7cdd7894a829d21a4e8a7d9d73cf059ec01"
+        "sha": "f2080ea2c3f963cd817d187c1ea9ddeff5e255fb"
       },
       "provenance": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-011.json",
@@ -23606,7 +23585,7 @@
         "time": "historical episode time retained",
         "A": "approved historical direct still; not newly reopened",
         "B": "official contextual virtual guide; exact direct B missing",
-        "video": "Historical video retained; director supplied Instagram Reel added, independent playback pending.",
+        "video": "historical approval recovered, candidate URL matches creator and episode; playback not independently verified",
         "access": "normal permitted arrival transit only",
         "replication": "two brothers walking with luggage, horizontal framing; one gestures",
         "duplicates": "pending global reconciliation"
@@ -23646,14 +23625,6 @@
             "approval": "historical approval for Amber Reacts pilot from 03:30; matching title and creator recovered 2026-12-14",
             "verification": "indexed title and creator confirmed; no independent playback or exact historical URL comparison",
             "rights": "unknown"
-          },
-          {
-            "videoId": "V-IG01",
-            "url": "https://www.instagram.com/reel/Dg9ekthP7dF/",
-            "provider": "Instagram",
-            "embedType": "instagram",
-            "status": "director supplied reference; playback pending",
-            "verification": "User identifies this as Ted Lasso Terminal 2 arrival; independent content and playback not verified."
           }
         ]
       },
@@ -23732,12 +23703,11 @@
         "https://lassoism.com/Ted-Lasso-S01E01-Pilot.php",
         "https://www.youtube.com/watch?v=RqczvafX3hc",
         "https://www.youtube.com/watch?v=IcJ40XtVz7s",
-        "https://moviemaps.org/episodes/7mc",
-        "https://www.instagram.com/reel/Dg9ekthP7dF/"
+        "https://moviemaps.org/episodes/7mc"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot04-v4.2.json",
-        "sha": "e48f192affd920b4c84d92fa62cce812606609b2"
+        "sha": "2b00346785f0d0dd8090dbc6adbd227f2344897b"
       },
       "provenance": {
         "original": {
