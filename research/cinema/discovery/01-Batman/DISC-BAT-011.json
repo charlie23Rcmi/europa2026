@@ -74,7 +74,9 @@
     "https://en.wikipedia.org/wiki/Garrick_Theatre",
     "https://commons.wikimedia.org/wiki/File:Garrick_Theatre.jpg",
     "https://clip.cafe/batman-begins-2005/whats-wrong-bruce-no-no-it-me/",
-    "https://thegarricktheatre.co.uk/your-visit/"
+    "https://thegarricktheatre.co.uk/your-visit/",
+    "https://www.instagram.com/p/Dg9XP4EPJrJ/",
+    "https://www.instagram.com/reel/Dg9XSTXvK5Y/"
   ],
   "access": {
     "public": "Exterior from public street; interior ticket/venue permission required"
@@ -97,5 +99,30 @@
   "geometry": {
     "exactMatch": false,
     "cameraDirectionDescription": "B01 exterior only; film interior not established"
+  },
+  "userSuppliedMedia": {
+    "A": [
+      {
+        "id": "A-IG01",
+        "url": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
+        "source": "https://www.instagram.com/p/Dg9XP4EPJrJ/",
+        "provider": "Instagram",
+        "embedType": "instagram",
+        "status": "director supplied reference; visual verification pending",
+        "verification": "User identifies this as the film still for DISC-BAT-011; Instagram content inaccessible to independent inspection."
+      }
+    ],
+    "V": [
+      {
+        "videoId": "V-IG01",
+        "url": "https://www.instagram.com/reel/Dg9XSTXvK5Y/",
+        "provider": "Instagram",
+        "embedType": "instagram",
+        "status": "director supplied reference; playback pending",
+        "verification": "User identifies this as the scene clip for DISC-BAT-011; independent playback not verified."
+      }
+    ],
+    "integration": "Official Instagram embed; no media copied; original historical evidence and exceptions retained.",
+    "verification": "pending"
   }
 }
