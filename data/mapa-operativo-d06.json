@@ -1,0 +1,407 @@
+{
+  "version": "D06-V1",
+  "day": 6,
+  "points": [
+    {
+      "id": "d6-1",
+      "name": "Sablon Bruselas",
+      "c": [
+        50.84,
+        4.355
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-SAB-01",
+          "title": "Retrato masculino en jardín simétrico",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-2",
+      "name": "Palacio de Justicia Bruselas",
+      "c": [
+        50.837,
+        4.352
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-JUS-01",
+          "title": "Dos hermanos frente al horizonte de Bruselas",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-3",
+      "name": "Parlamento Europeo Bruselas",
+      "c": [
+        50.838,
+        4.375
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d6-4",
+      "name": "Atomium",
+      "c": [
+        50.895,
+        4.341
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d6-5",
+      "name": "Parque del Cincuentenario",
+      "c": [
+        50.841,
+        4.393
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-CIN-01",
+          "title": "Retrato masculino monumental",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D06-CIN-02",
+          "title": "Postal de cuerpo entero",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-6",
+      "name": "Laeken Bruselas",
+      "c": [
+        50.884,
+        4.356
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d6-7",
+      "name": "Plaza de España Bruselas",
+      "c": [
+        50.847,
+        4.355
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "d6-8",
+      "name": "Manneken Pis",
+      "c": [
+        50.845,
+        4.35
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-MAN-01",
+          "title": "Selfie frente a Manneken Pis",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-9",
+      "name": "Grand Place",
+      "c": [
+        50.847,
+        4.352
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": []
+    },
+    {
+      "id": "extra-d6-pdf-1",
+      "name": "Ayuntamiento de Bruselas",
+      "c": [
+        50.847,
+        4.352
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "Referencia agrupada Grand Place, no GPS individual",
+      "spots": [
+        {
+          "id": "PS-D06-AYU-01",
+          "title": "Conversación cinematográfica frente al Ayuntamiento",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d6-pdf-2",
+      "name": "Casas de los gremios",
+      "c": [
+        50.847,
+        4.352
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "Referencia agrupada Grand Place, no GPS individual",
+      "spots": [
+        {
+          "id": "PS-D06-GRE-01",
+          "title": "Selfie de invierno con fachadas doradas",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d6-pdf-3",
+      "name": "Casa del Rey",
+      "c": [
+        50.847,
+        4.352
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "Referencia agrupada Grand Place, no GPS individual",
+      "spots": [
+        {
+          "id": "PS-D06-REY-01",
+          "title": "Postal navideña de dos viajeros",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "extra-d6-pdf-4",
+      "name": "Centro histórico de Bruselas",
+      "c": [
+        50.847,
+        4.352
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "Referencia agrupada Grand Place, no GPS individual",
+      "spots": [
+        {
+          "id": "PS-D06-CEN-01",
+          "title": "Retrato bajo luces navideñas",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D06-CEN-02",
+          "title": "Retrato masculino en galería",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-10",
+      "name": "Palacio de la Paz La Haya",
+      "c": [
+        52.086,
+        4.295
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-PAZ-01",
+          "title": "Retrato individual ante el Palacio de la Paz",
+          "description": " · Estado: pending",
+          "status": "pending"
+        },
+        {
+          "id": "PS-D06-PAZ-02",
+          "title": "Selfie de dos viajeros ante el Palacio de la Paz",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-11",
+      "name": "Binnenhof La Haya",
+      "c": [
+        52.079,
+        4.313
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-BIN-01",
+          "title": "Contemplando el Parlamento desde Hofvijver",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "d6-12",
+      "name": "Palacio Noordeinde",
+      "c": [
+        52.08,
+        4.306
+      ],
+      "hotel": false,
+      "status": "Referencia del programa",
+      "precision": "GPS aproximado del inventario",
+      "spots": [
+        {
+          "id": "PS-D06-NOO-01",
+          "title": "Selfie real entre hermanos",
+          "description": " · Estado: pending",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ibis-schiphol",
+      "name": "Ibis Schiphol Amsterdam Airport",
+      "c": [
+        52.3254,
+        4.7918
+      ],
+      "hotel": true,
+      "status": "Hotel confirmado",
+      "precision": "GPS aproximado de referencia; pendiente cotejo",
+      "spots": []
+    },
+    {
+      "id": "ibis-brugge",
+      "name": "Ibis Styles Brugge Centrum",
+      "c": [
+        51.202156,
+        3.226681
+      ],
+      "hotel": true,
+      "status": "Hotel de salida confirmado",
+      "precision": "GPS de referencia del hotel; https://all.accor.com/hotel/1047/index.en.shtml",
+      "spots": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "DISC-XMAS-001",
+      "p": "The Claus Family 2",
+      "l": "Rue des Sables 20, Brussels, Belgium",
+      "c": [
+        50.85111,
+        4.36
+      ],
+      "pointId": "d6-7",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building reference, not exact camera",
+      "t": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "D06-TR-IDA",
+      "label": "Hotel Brujas → Bruselas",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "ibis-brugge",
+        "d6-1"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D06-PAN-AM",
+      "label": "Bruselas · panorámica hipotética",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "d6-1",
+        "d6-2",
+        "d6-3",
+        "d6-4",
+        "d6-5",
+        "d6-6",
+        "d6-7"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D06-PIE-BRU",
+      "label": "Bruselas · paseo centro histórico",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d6-7",
+        "d6-8",
+        "d6-9"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D06-TR-HAYA",
+      "label": "Bruselas → La Haya",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d6-9",
+        "d6-10"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D06-PIE-HAYA",
+      "label": "La Haya · paseo propuesto",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d6-10",
+        "d6-11",
+        "d6-12"
+      ],
+      "phase": "day"
+    },
+    {
+      "id": "D06-TR-HOTEL",
+      "label": "La Haya → hotel Schiphol",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d6-12",
+        "ibis-schiphol"
+      ],
+      "phase": "day"
+    }
+  ]
+}
