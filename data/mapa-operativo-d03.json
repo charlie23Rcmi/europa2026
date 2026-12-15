@@ -1,0 +1,3071 @@
+{
+  "version": "D03-V5",
+  "day": 3,
+  "points": [
+    {
+      "id": "d3-0",
+      "name": "South Kensington",
+      "c": [
+        51.494,
+        -0.174
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P01-01",
+          "title": "Londres victoriano",
+          "description": "Thurloe Street",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P01-02",
+          "title": "Underground histórico",
+          "description": "South Kensington Underground Station",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P01-03",
+          "title": "Elegancia británica",
+          "description": "Thurloe Square",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P01-04",
+          "title": "Navidad en South Kensington",
+          "description": "GAIL's South Kensington",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P01-05",
+          "title": "La casa más delgada",
+          "description": "5 Thurloe Square",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-1",
+      "name": "Royal Albert Hall",
+      "c": [
+        51.501,
+        -0.178
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P02-A",
+          "title": "Pose casual",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P02-B",
+          "title": "Sentado",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P02-C",
+          "title": "Panorámica",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P02-D",
+          "title": "Caminando",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P02-E",
+          "title": "Estilo de invierno",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-2",
+      "name": "Albert Memorial",
+      "c": [
+        51.502,
+        -0.177
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P03-01",
+          "title": "Retrato casual",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P03-03",
+          "title": "Caminando en invierno",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-3",
+      "name": "Natural History Museum",
+      "c": [
+        51.496,
+        -0.176
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P04-01",
+          "title": "Estilo casual británico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P04-02",
+          "title": "Recuerdo del museo",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P04-03",
+          "title": "Frente a la ballena gigante",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P04-04",
+          "title": "El explorador del museo",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P04-05",
+          "title": "Santa Claws — Navidad",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-4",
+      "name": "Victoria and Albert Museum",
+      "c": [
+        51.497,
+        -0.172
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P05-01",
+          "title": "Elegancia británica",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P05-02",
+          "title": "Escalinata aristocrática",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P05-03",
+          "title": "Retrato en el jardín victoriano",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P05-04",
+          "title": "Navidad con Burberry",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-5",
+      "name": "Harrods",
+      "c": [
+        51.499,
+        -0.163
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P06-01",
+          "title": "Elegancia navideña",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P06-02",
+          "title": "Estilo londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P06-03",
+          "title": "Retrato frente al árbol navideño",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P06-04",
+          "title": "Navidad entre hermanos",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-6",
+      "name": "Hyde Park",
+      "c": [
+        51.507,
+        -0.165
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P07-01",
+          "title": "Elegancia junto al lago",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P07-02",
+          "title": "Invierno cinematográfico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P07-03",
+          "title": "Retrato navideño",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P07-04",
+          "title": "Navidad sobre el carrusel",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-7",
+      "name": "Chelsea",
+      "c": [
+        51.487,
+        -0.169
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P08-01",
+          "title": "Elegancia junto al Támesis",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P08-02",
+          "title": "Caminata de invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P08-03",
+          "title": "Estilo británico cinematográfico",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-8",
+      "name": "Belgravia",
+      "c": [
+        51.498,
+        -0.153
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P09-01",
+          "title": "Elegancia en las calles británicas",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P09-02",
+          "title": "Retrato aristocrático",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P09-03",
+          "title": "Navidad entre flores",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-9",
+      "name": "Mayfair",
+      "c": [
+        51.51,
+        -0.148
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P10-01",
+          "title": "Caballero de Savile Row",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P10-02",
+          "title": "Elegancia de invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P10-03",
+          "title": "Estilo cinematográfico británico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P10-04",
+          "title": "Navidad en The Connaught",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-10",
+      "name": "Piccadilly Circus",
+      "c": [
+        51.51,
+        -0.134
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P11-01",
+          "title": "Elegancia nocturna",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P11-02",
+          "title": "Caballero londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P11-03",
+          "title": "Londres cinematográfico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P11-04",
+          "title": "Recuerdo junto a Eros",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P11-05",
+          "title": "Navidad bajo los ángeles",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-11",
+      "name": "Trafalgar Square",
+      "c": [
+        51.508,
+        -0.128
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P12-01",
+          "title": "El guardián de Trafalgar",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P12-02",
+          "title": "Elegancia junto a la fuente",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P12-03",
+          "title": "Londres monumental",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P12-04",
+          "title": "Navidad en el corazón de Londres",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-12",
+      "name": "Downing Street",
+      "c": [
+        51.503,
+        -0.127
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P13-01",
+          "title": "Recuerdo de Downing Street",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P13-02",
+          "title": "Invierno en Whitehall",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P13-03",
+          "title": "Postal británica",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-13",
+      "name": "Westminster Abbey",
+      "c": [
+        51.499,
+        -0.128
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P14-01",
+          "title": "Elegancia entre torres góticas",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P14-02",
+          "title": "Caminata cinematográfica",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P14-03",
+          "title": "Caballero frente a la abadía",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P14-04",
+          "title": "Retrato monumental",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P14-05",
+          "title": "Explorador de Westminster",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P14-06",
+          "title": "Navidad gótica",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-14",
+      "name": "Big Ben",
+      "c": [
+        51.501,
+        -0.124
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P15-01",
+          "title": "Vista contemplativa",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P15-02",
+          "title": "Frente a Big Ben",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P15-03",
+          "title": "Cinemática sobre Westminster Bridge",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P15-04",
+          "title": "Big Ben + cabina roja",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P15-06",
+          "title": "Caballero británico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P15-07",
+          "title": "Recuerdo de Londres",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "d3-15",
+      "name": "Buckingham Palace",
+      "c": [
+        51.501,
+        -0.142
+      ],
+      "status": "propuesto",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P16-01",
+          "title": "Elegancia real",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P16-02",
+          "title": "Caballero británico de invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P16-03",
+          "title": "Postal del palacio",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P16-04",
+          "title": "Victoria monumental",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P16-05",
+          "title": "Una noche en Buckingham",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-0",
+      "name": "British Museum",
+      "c": [
+        51.519,
+        -0.127
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P17-01",
+          "title": "Explorador de la historia",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P17-02",
+          "title": "Elegancia neoclásica",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P17-03",
+          "title": "Retrato entre columnas",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P17-04",
+          "title": "Bajo el cielo de cristal",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-1",
+      "name": "Covent Garden",
+      "c": [
+        51.512,
+        -0.124
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P18-01",
+          "title": "Bajo el árbol icónico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P18-02",
+          "title": "Bajo las campanas gigantes",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P18-03",
+          "title": "Caballero de Covent Garden",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P18-05",
+          "title": "Nieve en la Piazza",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P18-06",
+          "title": "Postal navideña",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-2",
+      "name": "Soho Londres",
+      "c": [
+        51.514,
+        -0.133
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P19-01",
+          "title": "Elegancia en Carnaby Street",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P19-02",
+          "title": "Caballero bajo el arco de Carnaby",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P19-03",
+          "title": "Invierno londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P19-04",
+          "title": "Estilo urbano de Soho",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P19-05",
+          "title": "Navidad bajo las luces de Carnaby",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-3",
+      "name": "Leicester Square",
+      "c": [
+        51.51,
+        -0.13
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P20-01",
+          "title": "Encuentro divertido",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P20-02",
+          "title": "Elegancia en invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P20-03",
+          "title": "Compañero de viaje",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P20-04",
+          "title": "Navidad entre hermanos",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P20-05",
+          "title": "Postal del mercado navideño",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-4",
+      "name": "Tower of London",
+      "c": [
+        51.508,
+        -0.076
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P21-01",
+          "title": "Caballero medieval",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P21-04",
+          "title": "Navidad entre hermanos",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-5",
+      "name": "Tower Bridge",
+      "c": [
+        51.505,
+        -0.075
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P22-01",
+          "title": "Elegancia junto al Támesis",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-02",
+          "title": "Retrato clásico de invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-03",
+          "title": "Caballero londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-04",
+          "title": "Sobre el puente",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-05",
+          "title": "Estilo británico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-06",
+          "title": "Postal de Londres",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-07",
+          "title": "Tower Bridge de noche",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-08",
+          "title": "Navidad entre hermanos",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P22-09",
+          "title": "Navidad junto al Támesis",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "opt-3-6",
+      "name": "St Paul's Cathedral",
+      "c": [
+        51.514,
+        -0.098
+      ],
+      "status": "alternativo",
+      "precision": "Referencia aproximada del inventario",
+      "spots": [
+        {
+          "id": "PS-D03-P23-01",
+          "title": "Elegancia sobre Millennium Bridge",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-02",
+          "title": "Simetría londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-03",
+          "title": "Caminando hacia la historia",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-04",
+          "title": "Caballero frente a la cúpula",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-05",
+          "title": "Retrato junto a la catedral",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-06",
+          "title": "Explorador londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-07",
+          "title": "Navidad entre hermanos",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P23-08",
+          "title": "Postal navideña nocturna",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "extra-d3-pdf-1",
+      "name": "Palacio de Westminster y Parlamento",
+      "c": [
+        51.4995,
+        -0.1248
+      ],
+      "status": "documentary_reference",
+      "precision": "Referencia general añadida; no posición de cámara",
+      "spots": [
+        {
+          "id": "PS-D03-P24-01",
+          "title": "Elegancia frente al Parlamento",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P24-02",
+          "title": "Caballero británico",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P24-03",
+          "title": "Retrato ejecutivo",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P24-04",
+          "title": "Atardecer en Westminster",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P24-05",
+          "title": "Retrato en los jardines",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P24-06",
+          "title": "Paseo navideño entre hermanos",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "extra-d3-pdf-2",
+      "name": "Río Támesis",
+      "c": [
+        51.503,
+        -0.1195
+      ],
+      "status": "documentary_reference",
+      "precision": "Referencia general añadida; no posición de cámara",
+      "spots": [
+        {
+          "id": "PS-D03-P25-01",
+          "title": "Atardecer junto al Támesis",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P25-02",
+          "title": "Invierno junto al río",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P25-03",
+          "title": "Brindis navideño entre hermanos",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P25-04",
+          "title": "Una bebida en invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P25-05",
+          "title": "Compras navideñas entre hermanos",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "extra-d3-pdf-3",
+      "name": "City de Londres",
+      "c": [
+        51.513,
+        -0.09
+      ],
+      "status": "documentary_reference",
+      "precision": "Referencia general añadida; no posición de cámara",
+      "spots": [
+        {
+          "id": "PS-D03-P26-01",
+          "title": "Elegancia navideña británica",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-02",
+          "title": "Caballero victoriano",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-03",
+          "title": "Estilo londinense",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-04",
+          "title": "Retrato entre arcos góticos",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-05",
+          "title": "Explorador entre ruinas",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-06",
+          "title": "Postal bajo el árbol victoriano",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-07",
+          "title": "Caminata navideña",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P26-08",
+          "title": "Navidad bajo la nieve",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "extra-d3-proposal-1",
+      "name": "Westminster Bridge",
+      "c": [
+        51.5008,
+        -0.1219
+      ],
+      "status": "proposed_extra",
+      "precision": "Referencia general añadida; no posición de cámara",
+      "spots": [
+        {
+          "id": "PS-D03-P27-01",
+          "title": "Elegancia británica",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P27-02",
+          "title": "Caballero sobre Westminster Bridge",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "extra-d3-proposal-2",
+      "name": "London Eye",
+      "c": [
+        51.5033,
+        -0.1196
+      ],
+      "status": "proposed_extra",
+      "precision": "Referencia general añadida; no posición de cámara",
+      "spots": [
+        {
+          "id": "PS-D03-P28-01",
+          "title": "Caballero junto a la farola",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P28-02",
+          "title": "Postal de invierno",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P28-03",
+          "title": "Elegancia nocturna",
+          "status": "approved"
+        },
+        {
+          "id": "PS-D03-P28-04",
+          "title": "Invierno bajo las luces",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "pp-royal",
+      "name": "Park Plaza London Park Royal",
+      "c": [
+        51.527,
+        -0.284
+      ],
+      "status": "hotel confirmado; GPS aproximado",
+      "precision": "Referencia del catálogo del hotel",
+      "spots": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "DISC-BAT-001",
+      "p": "Batman Begins",
+      "l": "Senate House, Malet Street",
+      "c": [
+        51.521,
+        -0.1287
+      ],
+      "t": "00:25:23–00:25:42",
+      "pointId": "opt-3-0",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "approximate building pin reused from BAT-002; interior camera unknown",
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+    },
+    {
+      "id": "DISC-BAT-002",
+      "p": "The Dark Knight Rises",
+      "l": "Senate House, Crush Hall",
+      "c": [
+        51.521,
+        -0.1287
+      ],
+      "t": "00:33:40",
+      "pointId": "opt-3-0",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference, interior camera unknown",
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+    },
+    {
+      "id": "DISC-BAT-003",
+      "p": "The Dark Knight Rises",
+      "l": "Senate House, Crush Hall",
+      "c": [
+        51.521,
+        -0.1287
+      ],
+      "t": "02:04:24",
+      "pointId": "opt-3-0",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "approximate building pin reused from BAT-002; interior camera unknown",
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+    },
+    {
+      "id": "DISC-BAT-004",
+      "p": "The Batman",
+      "l": "Lethaby Building, Southampton Row, London",
+      "c": [
+        51.5189,
+        -0.1205
+      ],
+      "t": "01:12:24",
+      "pointId": "opt-3-1",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "listed building reference; not film camera",
+      "maps": "https://www.google.com/maps?q=51.5189,-0.1205"
+    },
+    {
+      "id": "DISC-BAT-005",
+      "p": "The Batman Part II",
+      "l": "St Paul's Cathedral, London, United Kingdom",
+      "c": [
+        51.5138,
+        -0.0985
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published reference of building or sector, not camera",
+      "maps": "https://www.google.com/maps?q=51.5138,-0.0985"
+    },
+    {
+      "id": "DISC-BAT-006",
+      "p": "The Batman Part II",
+      "l": "Bank Junction, London, United Kingdom",
+      "c": [
+        51.513433,
+        -0.089045
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published reference of building or sector, not camera",
+      "maps": "https://www.google.com/maps?q=51.513433,-0.089045"
+    },
+    {
+      "id": "DISC-BAT-007",
+      "p": "The Batman Part II",
+      "l": "Canary Wharf, London, United Kingdom",
+      "c": [
+        51.504805,
+        -0.023854
+      ],
+      "t": "",
+      "pointId": "opt-3-5",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published reference of building or sector, not camera",
+      "maps": "https://www.google.com/maps?q=51.504805,-0.023854"
+    },
+    {
+      "id": "DISC-BAT-008",
+      "p": "Batman Begins",
+      "l": "CityPoint, Ropemaker Street",
+      "c": [
+        51.5197,
+        -0.0897
+      ],
+      "t": "01:09:54",
+      "pointId": "opt-3-6",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5197,-0.0897"
+    },
+    {
+      "id": "DISC-BAT-009",
+      "p": "Batman Begins",
+      "l": "Farmiloe Building, 28–36 St John Street",
+      "c": [
+        51.5208,
+        -0.1013
+      ],
+      "t": "01:06:10",
+      "pointId": "opt-3-6",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "listed building reference; not film camera",
+      "maps": "https://www.google.com/maps?q=51.5208,-0.1013"
+    },
+    {
+      "id": "DISC-BAT-011",
+      "p": "Batman Begins",
+      "l": "Garrick Theatre, Charing Cross Road",
+      "c": [
+        51.51,
+        -0.12778
+      ],
+      "t": "00:13:19",
+      "pointId": "d3-11",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not cinematic camera",
+      "maps": "https://www.google.com/maps?q=51.51,-0.12778"
+    },
+    {
+      "id": "DISC-BAT-012",
+      "p": "The Batman",
+      "l": "Somerset House, London",
+      "c": [
+        51.5117,
+        -0.1176
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "01-Batman",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published approximate place reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.5117,-0.1176"
+    },
+    {
+      "id": "DISC-BAT-013",
+      "p": "The Batman Part II",
+      "l": "Freemasons' Hall, London, United Kingdom",
+      "c": [
+        51.5151,
+        -0.1211
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published reference of building or sector, not camera",
+      "maps": "https://www.google.com/maps?q=51.5151,-0.1211"
+    },
+    {
+      "id": "DISC-BAT-014",
+      "p": "The Batman",
+      "l": "Two Temple Place, London",
+      "c": [
+        51.511616,
+        -0.112355
+      ],
+      "t": "00:00–00:01",
+      "pointId": "opt-3-1",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building pin corroborated by coordinator audit 079; not camera position",
+      "maps": "https://www.google.com/maps?q=51.511616,-0.112355"
+    },
+    {
+      "id": "DISC-BAT-015",
+      "p": "The Batman",
+      "l": "Kingsway Tram Tunnel, London",
+      "c": [
+        51.518621,
+        -0.12098
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "01-Batman",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published approximate place reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.518621,-0.12098"
+    },
+    {
+      "id": "DISC-BAT-016",
+      "p": "Batman Begins",
+      "l": "Former Guinness factory, Park Royal, London",
+      "c": null,
+      "t": "",
+      "pointId": "pp-royal",
+      "category": "01-Batman",
+      "status": "reserve_unresolved_evidence",
+      "precision": "",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Former%20Guinness%20factory%2C%20Park%20Royal%2C%20London"
+    },
+    {
+      "id": "DISC-BAT-017",
+      "p": "The Dark Knight",
+      "l": "University of Westminster, 309 Regent Street, London",
+      "c": [
+        51.5169,
+        -0.1433
+      ],
+      "t": "",
+      "pointId": "d3-9",
+      "category": "01-Batman",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published approximate place reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.5169,-0.1433"
+    },
+    {
+      "id": "DISC-BAT-018",
+      "p": "The Batman",
+      "l": "Two Temple Place, London",
+      "c": [
+        51.51151,
+        -0.1123
+      ],
+      "t": "00:17:29",
+      "pointId": "opt-3-1",
+      "category": "01-Batman",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not cinematic camera",
+      "maps": "https://www.google.com/maps?q=51.51151,-0.1123"
+    },
+    {
+      "id": "DISC-BAT-019",
+      "p": "The Batman Part II",
+      "l": "Central Hall Westminster, London, United Kingdom",
+      "c": [
+        51.5,
+        -0.1301
+      ],
+      "t": "",
+      "pointId": "d3-13",
+      "category": "01-Batman",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published reference of building or sector, not camera",
+      "maps": "https://www.google.com/maps?q=51.5,-0.1301"
+    },
+    {
+      "id": "DISC-007-003",
+      "p": "GoldenEye",
+      "l": "Somerset House, Strand, London",
+      "c": [
+        51.5114,
+        -0.1174
+      ],
+      "t": "00:55:48",
+      "pointId": "opt-3-1",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not exact camera",
+      "maps": "https://www.google.com/maps?q=51.5114,-0.1174"
+    },
+    {
+      "id": "DISC-007-004",
+      "p": "Tomorrow Never Dies",
+      "l": "Somerset House, Strand, London",
+      "c": [
+        51.5114,
+        -0.1174
+      ],
+      "t": "00:24:02",
+      "pointId": "opt-3-1",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not exact camera",
+      "maps": "https://www.google.com/maps?q=51.5114,-0.1174"
+    },
+    {
+      "id": "DISC-007-005",
+      "p": "Tomorrow Never Dies",
+      "l": "Bank Junction, London",
+      "c": [
+        51.513433,
+        -0.089045
+      ],
+      "t": "00:26:00",
+      "pointId": "opt-3-6",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published junction reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.513433,-0.089045"
+    },
+    {
+      "id": "DISC-007-006",
+      "p": "Spectre",
+      "l": "35 Maiden Lane, London, UK",
+      "c": [
+        51.5107,
+        -0.1236
+      ],
+      "t": "01:30:47",
+      "pointId": "opt-3-1",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "venue facade; corroborates prior approximate pin",
+      "maps": "https://www.google.com/maps?q=51.5107,-0.1236"
+    },
+    {
+      "id": "DISC-007-007",
+      "p": "Spectre",
+      "l": "35 Spring Gardens, London, UK",
+      "c": [
+        51.5065,
+        -0.1279
+      ],
+      "t": "01:59:41",
+      "pointId": "d3-11",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "street reference not camera or rooftop",
+      "maps": "https://www.google.com/maps?q=51.5065,-0.1279"
+    },
+    {
+      "id": "DISC-007-008",
+      "p": "No Time to Die",
+      "l": "Horse Guards Avenue, London, UK",
+      "c": [
+        51.505,
+        -0.1235
+      ],
+      "t": "01:05:06",
+      "pointId": "d3-12",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published intersection pin, not camera",
+      "maps": "https://www.google.com/maps?q=51.505,-0.1235"
+    },
+    {
+      "id": "DISC-007-009",
+      "p": "Spectre",
+      "l": "Westminster Bridge, London, UK",
+      "c": [
+        51.5007,
+        -0.1218
+      ],
+      "t": "02:17:11",
+      "pointId": "d3-14",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "bridge reference, not exact camera",
+      "maps": "https://www.google.com/maps?q=51.5007,-0.1218"
+    },
+    {
+      "id": "DISC-007-011",
+      "p": "Skyfall",
+      "l": "82 Cadogan Square, London",
+      "c": [
+        51.4941,
+        -0.1609
+      ],
+      "t": "00:25:05",
+      "pointId": "d3-8",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference, private residence; not camera",
+      "maps": "https://www.google.com/maps?q=51.4941,-0.1609"
+    },
+    {
+      "id": "DISC-007-012",
+      "p": "Skyfall",
+      "l": "Whitehall Place / Northumberland Avenue, London",
+      "c": [
+        51.5065,
+        -0.1235
+      ],
+      "t": "01:38:52",
+      "pointId": "d3-11",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "vicinity only; source explicitly allows 1–2 km error; not sufficient for exact shot",
+      "maps": "https://www.google.com/maps?q=51.5065,-0.1235"
+    },
+    {
+      "id": "DISC-007-013",
+      "p": "Skyfall",
+      "l": "Trinity Square, London",
+      "c": [
+        51.5099,
+        -0.0784
+      ],
+      "t": "01:41:07",
+      "pointId": "opt-3-4",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference, not exact running position",
+      "maps": "https://www.google.com/maps?q=51.5099,-0.0784"
+    },
+    {
+      "id": "DISC-007-014",
+      "p": "Spectre",
+      "l": "Admiralty Place, London",
+      "c": [
+        51.506345,
+        -0.128718
+      ],
+      "t": "02:00:55",
+      "pointId": "d3-11",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "street reference only, exact camera unverified",
+      "maps": "https://www.google.com/maps?q=51.506345,-0.128718"
+    },
+    {
+      "id": "DISC-007-015",
+      "p": "GoldenEye",
+      "l": "The Langham, Portland Place, London",
+      "c": [
+        51.517658,
+        -0.143566
+      ],
+      "t": "01:03:43",
+      "pointId": "d3-9",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published hotel pin, not camera",
+      "maps": "https://www.google.com/maps?q=51.517658,-0.143566"
+    },
+    {
+      "id": "DISC-007-016",
+      "p": "The Living Daylights",
+      "l": "Malaysia House, Trafalgar Square, London",
+      "c": [
+        51.5076,
+        -0.1283
+      ],
+      "t": "00:22:24",
+      "pointId": "d3-11",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference; private, exterior only",
+      "maps": "https://www.google.com/maps?q=51.5076,-0.1283"
+    },
+    {
+      "id": "DISC-007-017",
+      "p": "A View to a Kill",
+      "l": "Old War Office, Whitehall, London",
+      "c": [
+        51.5051,
+        -0.1261
+      ],
+      "t": "00:09:37",
+      "pointId": "d3-12",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not camera",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Old%20War%20Office%2C%20Whitehall%2C%20London"
+    },
+    {
+      "id": "DISC-007-018",
+      "p": "Octopussy",
+      "l": "34–35 New Bond Street, London",
+      "c": [
+        51.513,
+        -0.1449
+      ],
+      "t": "00:23:54",
+      "pointId": "d3-9",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference; Mayfair origin is a district pin",
+      "maps": "https://www.google.com/maps?q=51.513,-0.1449"
+    },
+    {
+      "id": "DISC-007-019",
+      "p": "On Her Majesty's Secret Service",
+      "l": "College of Arms, Queen Victoria Street, London",
+      "c": [
+        51.5118,
+        -0.1003
+      ],
+      "t": "00:45:30",
+      "pointId": "opt-3-6",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference; photo from public street; exact frame not inspected",
+      "maps": "https://www.google.com/maps?q=51.5118,-0.1003"
+    },
+    {
+      "id": "DISC-007-021",
+      "p": "Quantum of Solace",
+      "l": "Barbican Estate, London",
+      "c": [
+        51.5202,
+        -0.0937
+      ],
+      "t": "00:22:33",
+      "pointId": "opt-3-6",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "vicinity only; Frobisher Crescent scene, exact camera unresolved",
+      "maps": "https://www.google.com/maps?q=51.5202,-0.0937"
+    },
+    {
+      "id": "DISC-007-022",
+      "p": "Quantum of Solace",
+      "l": "The Water Gardens, Burwood Place, London",
+      "c": [
+        51.5172,
+        -0.1683
+      ],
+      "t": "00:15:35",
+      "pointId": "d3-6",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5172,-0.1683"
+    },
+    {
+      "id": "DISC-007-023",
+      "p": "The World Is Not Enough",
+      "l": "St Saviour's Dock, London, UK",
+      "c": [
+        51.5022,
+        -0.071
+      ],
+      "t": "00:09:10",
+      "pointId": "opt-3-5",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "dock reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5022,-0.071"
+    },
+    {
+      "id": "DISC-007-024",
+      "p": "Spectre",
+      "l": "1 Stanley Gardens, Notting Hill, London, UK",
+      "c": [
+        51.5123,
+        -0.2043
+      ],
+      "t": "00:19:25",
+      "pointId": "pp-royal",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published building pin not camera",
+      "maps": "https://www.google.com/maps?q=51.5123,-0.2043"
+    },
+    {
+      "id": "DISC-007-025",
+      "p": "No Time to Die",
+      "l": "The Mall near Carlton House Terrace, London, UK",
+      "c": [
+        51.50546,
+        -0.13104
+      ],
+      "t": "01:13:13",
+      "pointId": "d3-11",
+      "category": "02-James-Bond",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "memorial where actor left park, not exact crossing camera",
+      "maps": "https://www.google.com/maps?q=51.50546,-0.13104"
+    },
+    {
+      "id": "DISC-007-029",
+      "p": "Spectre",
+      "l": "Former City Hall, London, UK",
+      "c": [
+        51.5049,
+        -0.0787
+      ],
+      "t": "",
+      "pointId": "opt-3-5",
+      "category": "02-James-Bond",
+      "status": "reserve_unresolved_evidence",
+      "precision": "building, not interior camera",
+      "maps": "https://www.google.com/maps?q=51.5049,-0.0787"
+    },
+    {
+      "id": "DISC-DC-001",
+      "p": "Justice League",
+      "l": "Old Bailey, London, UK",
+      "c": [
+        51.51583,
+        -0.101806
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building coordinates, not camera",
+      "maps": "https://www.google.com/maps?q=51.51583,-0.101806"
+    },
+    {
+      "id": "DISC-DC-002",
+      "p": "Zack Snyder's Justice League",
+      "l": "Old Bailey, London, UK",
+      "c": [
+        51.51583,
+        -0.101806
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building coordinates, not camera",
+      "maps": "https://www.google.com/maps?q=51.51583,-0.101806"
+    },
+    {
+      "id": "DISC-DC-003",
+      "p": "Justice League",
+      "l": "British Museum, Great Russell Street, London, UK",
+      "c": [
+        51.5194,
+        -0.127
+      ],
+      "t": "",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "approximate museum reference, room unknown",
+      "maps": "https://www.google.com/maps?q=51.5194,-0.127"
+    },
+    {
+      "id": "DISC-DC-004",
+      "p": "The Flash",
+      "l": "St Paul's Churchyard, London, UK",
+      "c": [
+        51.513344,
+        -0.098818
+      ],
+      "t": "02:11:43",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "churchyard reference, not entrance",
+      "maps": "https://www.google.com/maps?q=51.513344,-0.098818"
+    },
+    {
+      "id": "DISC-DC-005",
+      "p": "Wonder Woman",
+      "l": "Trafalgar Square, London, UK",
+      "c": [
+        51.507923,
+        -0.128188
+      ],
+      "t": "",
+      "pointId": "d3-11",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "square reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.507923,-0.128188"
+    },
+    {
+      "id": "DISC-DC-008",
+      "p": "The Flash",
+      "l": "Senate House, southwest side of Russell Square, London, UK",
+      "c": [
+        51.521,
+        -0.1287
+      ],
+      "t": "00:16:26",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference, not digitally altered entrance",
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+    },
+    {
+      "id": "DISC-DC-009",
+      "p": "The Flash",
+      "l": "Smithfield Street / Cowcross Street, London, UK",
+      "c": [
+        51.5178,
+        -0.1022
+      ],
+      "t": "00:52:48",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "street reference, not exact walking shot",
+      "maps": "https://www.google.com/maps?q=51.5178,-0.1022"
+    },
+    {
+      "id": "DISC-DC-010",
+      "p": "The Flash",
+      "l": "Queen Anne statue, St Paul's Churchyard, London, UK",
+      "c": [
+        51.5137,
+        -0.0999
+      ],
+      "t": "02:13:24",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "listed statue reference; digitally modified in film, camera unresolved",
+      "maps": "https://www.google.com/maps?q=51.5137,-0.0999"
+    },
+    {
+      "id": "DISC-DC-011",
+      "p": "Wonder Woman",
+      "l": "Sicilian Avenue, London WC1A 2QH, UK",
+      "c": [
+        51.5186,
+        -0.1213
+      ],
+      "t": "",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5186,-0.1213"
+    },
+    {
+      "id": "DISC-DC-012",
+      "p": "Wonder Woman",
+      "l": "Bloomsbury Square / Victoria House, London, UK",
+      "c": [
+        51.519379,
+        -0.122256
+      ],
+      "t": "00:51:45",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "building reference",
+      "maps": "https://www.google.com/maps?q=51.519379,-0.122256"
+    },
+    {
+      "id": "DISC-DC-013",
+      "p": "Wonder Woman 1984",
+      "l": "Torrington Square, Bloomsbury, London, UK",
+      "c": [
+        51.523021,
+        -0.130609
+      ],
+      "t": "",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.523021,-0.130609"
+    },
+    {
+      "id": "DISC-DC-014",
+      "p": "Wonder Woman",
+      "l": "British Museum, Great Russell Street, London WC1B 3DG, UK",
+      "c": [
+        51.518997,
+        -0.124179
+      ],
+      "t": "00:00:49",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.518997,-0.124179"
+    },
+    {
+      "id": "DISC-DC-015",
+      "p": "Superman IV",
+      "l": "Aldwych Underground Station, London, UK",
+      "c": [
+        51.5119,
+        -0.1158
+      ],
+      "t": "00:13:42",
+      "pointId": "opt-3-1",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5119,-0.1158"
+    },
+    {
+      "id": "DISC-DC-016",
+      "p": "Aquaman and the Lost Kingdom",
+      "l": "Piccadilly, London, UK",
+      "c": null,
+      "t": "",
+      "pointId": null,
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Piccadilly%2C%20London"
+    },
+    {
+      "id": "DISC-DC-017",
+      "p": "Wonder Woman",
+      "l": "Stone Buildings, Lincoln's Inn, London WC2A, UK",
+      "c": [
+        51.517347,
+        -0.113778
+      ],
+      "t": "00:48:14",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location reference; source not independently certified",
+      "maps": "https://www.google.com/maps?q=51.517347,-0.113778"
+    },
+    {
+      "id": "DISC-DC-018",
+      "p": "Wonder Woman",
+      "l": "11 Old Square, Lincoln's Inn, London WC2A 3UE, UK",
+      "c": [
+        51.517003,
+        -0.113452
+      ],
+      "t": "00:47:54",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "8–10 Old Square vicinity, not verified number 11",
+      "maps": "https://www.google.com/maps?q=51.517003,-0.113452"
+    },
+    {
+      "id": "DISC-DC-019",
+      "p": "Superman",
+      "l": "Cineworld Leicester Square, London, UK",
+      "c": null,
+      "t": "",
+      "pointId": null,
+      "category": "03-DC",
+      "status": "closed_homage_not_filming",
+      "precision": "",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cineworld%20Leicester%20Square%2C%20London"
+    },
+    {
+      "id": "DISC-DC-020",
+      "p": "The Flash",
+      "l": "Flight Club, 2A Worship Street, London, UK",
+      "c": [
+        51.52198,
+        -0.08654
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "venue reference, not interior camera",
+      "maps": "https://www.google.com/maps?q=51.52198,-0.08654"
+    },
+    {
+      "id": "DISC-DC-021",
+      "p": "The Flash",
+      "l": "City Road at Worship Street, London, UK",
+      "c": [
+        51.52198,
+        -0.08654
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "nearby Flight Club reference only; junction not independently pinpointed",
+      "maps": "https://www.google.com/maps?q=51.52198,-0.08654"
+    },
+    {
+      "id": "DISC-DC-022",
+      "p": "The Flash",
+      "l": "Goodenough College, Great Hall, London, UK",
+      "c": [
+        51.52444444444444,
+        -0.11805555555555555
+      ],
+      "t": "",
+      "pointId": "opt-3-0",
+      "category": "03-DC",
+      "status": "reserve_unresolved_evidence",
+      "precision": "college reference, not Great Hall camera",
+      "maps": "https://www.google.com/maps?q=51.52444444444444,-0.11805555555555555"
+    },
+    {
+      "id": "DISC-MV-001",
+      "p": "Spider-Man: Far From Home",
+      "l": "Tower Bridge, London, UK",
+      "c": [
+        51.5056,
+        -0.0753
+      ],
+      "t": "",
+      "pointId": "opt-3-5",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.5056,-0.0753"
+    },
+    {
+      "id": "DISC-MV-002",
+      "p": "Spider-Man: Far From Home",
+      "l": "Tower Bridge Wharf, London, UK",
+      "c": [
+        51.5056,
+        -0.0753
+      ],
+      "t": "",
+      "pointId": "opt-3-5",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "Tower Bridge vicinity only; Wharf exact coordinates unresolved",
+      "maps": "https://www.google.com/maps?q=51.5056,-0.0753"
+    },
+    {
+      "id": "DISC-MV-003",
+      "p": "Avengers: Age of Ultron",
+      "l": "St Bartholomew-the-Great, West Smithfield, London",
+      "c": [
+        51.5189,
+        -0.0995
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.5189,-0.0995"
+    },
+    {
+      "id": "DISC-MV-004",
+      "p": "Captain America: The First Avenger",
+      "l": "Trafalgar Square, London, UK",
+      "c": [
+        51.50806,
+        -0.12806
+      ],
+      "t": "",
+      "pointId": "d3-11",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.50806,-0.12806"
+    },
+    {
+      "id": "DISC-MV-005",
+      "p": "Captain America: The First Avenger",
+      "l": "King Charles Street, London, UK",
+      "c": [
+        51.502221,
+        -0.127659
+      ],
+      "t": "",
+      "pointId": "d3-12",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark/street reference; not camera",
+      "maps": "https://www.google.com/maps?q=51.502221,-0.127659"
+    },
+    {
+      "id": "DISC-MV-007",
+      "p": "Doctor Strange",
+      "l": "National Liberal Club, Whitehall Court, London",
+      "c": [
+        51.5061,
+        -0.1239
+      ],
+      "t": "",
+      "pointId": "d3-11",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5061,-0.1239"
+    },
+    {
+      "id": "DISC-MV-008",
+      "p": "Doctor Strange",
+      "l": "CityPoint, Ropemaker Street, London",
+      "c": [
+        51.519348,
+        -0.089631
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "postal building vicinity, not fall camera",
+      "maps": "https://www.google.com/maps?q=51.519348,-0.089631"
+    },
+    {
+      "id": "DISC-MV-009",
+      "p": "Thor: The Dark World",
+      "l": "Ironmonger Lane, London, UK",
+      "c": [
+        51.5144,
+        -0.0918
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published landmark reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5144,-0.0918"
+    },
+    {
+      "id": "DISC-MV-010",
+      "p": "Loki",
+      "l": "Noël Coward Theatre, London",
+      "c": [
+        51.5109484318641,
+        -0.1286289730904116
+      ],
+      "t": "00:03:56",
+      "pointId": "opt-3-1",
+      "category": "04-Marvel",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "map center, not camera",
+      "maps": "https://www.google.com/maps?q=51.5109484318641,-0.1286289730904116"
+    },
+    {
+      "id": "DISC-MV-011",
+      "p": "Loki",
+      "l": "Brydges Place, London",
+      "c": [
+        51.50980556,
+        -0.12572222
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published map marker from DMS",
+      "maps": "https://www.google.com/maps?q=51.50980556,-0.12572222"
+    },
+    {
+      "id": "DISC-MV-012",
+      "p": "Loki",
+      "l": "Surrey Steps / Strand Lane, London",
+      "c": [
+        51.51161111,
+        -0.11569444
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published map marker from DMS",
+      "maps": "https://www.google.com/maps?q=51.51161111,-0.11569444"
+    },
+    {
+      "id": "DISC-MV-013",
+      "p": "Loki",
+      "l": "Somerset House lower levels, London",
+      "c": [
+        51.51061188369007,
+        -0.1173123182524023
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published Street View reference",
+      "maps": "https://www.google.com/maps?q=51.51061188369007,-0.1173123182524023"
+    },
+    {
+      "id": "DISC-MV-014",
+      "p": "X-Men: First Class",
+      "l": "Somerset House, London, UK",
+      "c": [
+        51.51098,
+        -0.11679
+      ],
+      "t": "00:13:23",
+      "pointId": "opt-3-1",
+      "category": "04-Marvel",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "community-published scene reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.51098,-0.11679"
+    },
+    {
+      "id": "DISC-MV-015",
+      "p": "Eternals",
+      "l": "Piccadilly Circus, London, UK",
+      "c": [
+        51.51,
+        -0.13389
+      ],
+      "t": "",
+      "pointId": "d3-9",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "tube station reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.51,-0.13389"
+    },
+    {
+      "id": "DISC-MV-016",
+      "p": "Secret Invasion",
+      "l": "Senate House, London, UK",
+      "c": [
+        51.521,
+        -0.1287
+      ],
+      "t": "",
+      "pointId": "opt-3-0",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.521,-0.1287"
+    },
+    {
+      "id": "DISC-MV-017",
+      "p": "Secret Invasion",
+      "l": "Trinity House, Trinity Square, London, UK",
+      "c": [
+        51.51022228523853,
+        -0.07754306595829191
+      ],
+      "t": "",
+      "pointId": "opt-3-4",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "source embedded map center, not camera",
+      "maps": "https://www.google.com/maps?q=51.51022228523853,-0.07754306595829191"
+    },
+    {
+      "id": "DISC-MV-018",
+      "p": "Doctor Strange",
+      "l": "Northumberland Avenue / Great Scotland Yard, London",
+      "c": [
+        51.5064,
+        -0.1256
+      ],
+      "t": "",
+      "pointId": "d3-11",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5064,-0.1256"
+    },
+    {
+      "id": "DISC-MV-019",
+      "p": "X-Men: First Class",
+      "l": "Australia House, Strand, London, UK",
+      "c": [
+        51.5129,
+        -0.1157
+      ],
+      "t": "",
+      "pointId": "opt-3-1",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5129,-0.1157"
+    },
+    {
+      "id": "DISC-MV-020",
+      "p": "X-Men: First Class",
+      "l": "Former Café de Paris, Coventry Street, London, UK",
+      "c": [
+        51.5106,
+        -0.132
+      ],
+      "t": "",
+      "pointId": "d3-9",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building/street reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5106,-0.132"
+    },
+    {
+      "id": "DISC-MV-025",
+      "p": "Ant-Man and the Wasp: Quantumania",
+      "l": "Design Museum, London",
+      "c": [
+        51.500306163592235,
+        -0.20040869373141482
+      ],
+      "t": "",
+      "pointId": "d3-1",
+      "category": "04-Marvel",
+      "status": "reserve_unresolved_evidence",
+      "precision": "embedded map center; not camera",
+      "maps": "https://www.google.com/maps?q=51.500306163592235,-0.20040869373141482"
+    },
+    {
+      "id": "DISC-MI-006",
+      "p": "Mission: Impossible – Rogue Nation",
+      "l": "Air Street, London, UK",
+      "c": [
+        51.50962,
+        -0.13601
+      ],
+      "t": "00:06:15",
+      "pointId": "d3-10",
+      "category": "05-Mission-Impossible",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published approach pin at 1 Air Street; exact shop entrance unresolved",
+      "maps": "https://www.google.com/maps?q=51.50962,-0.13601"
+    },
+    {
+      "id": "DISC-MI-007",
+      "p": "Mission: Impossible – Rogue Nation",
+      "l": "17 Great Windmill Street, London, UK",
+      "c": [
+        51.51105,
+        -0.134
+      ],
+      "t": "00:19:11",
+      "pointId": "d3-10",
+      "category": "05-Mission-Impossible",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published functional scene pin, not camera",
+      "maps": "https://www.google.com/maps?q=51.51105,-0.134"
+    },
+    {
+      "id": "DISC-MI-008",
+      "p": "Mission: Impossible – Rogue Nation",
+      "l": "23 Austin Friars, London, UK",
+      "c": [
+        51.5156,
+        -0.0862
+      ],
+      "t": "01:58:20",
+      "pointId": "opt-3-6",
+      "category": "05-Mission-Impossible",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark/building reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5156,-0.0862"
+    },
+    {
+      "id": "DISC-MI-009",
+      "p": "Mission: Impossible – The Final Reckoning",
+      "l": "Trafalgar Square, London, UK",
+      "c": [
+        51.50806,
+        -0.12806
+      ],
+      "t": "00:06:03",
+      "pointId": "d3-11",
+      "category": "05-Mission-Impossible",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published landmark/building reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.50806,-0.12806"
+    },
+    {
+      "id": "DISC-MI-010",
+      "p": "Mission: Impossible – The Final Reckoning",
+      "l": "Westminster Bridge, London, UK",
+      "c": [
+        51.5008,
+        -0.1219
+      ],
+      "t": "00:32:45",
+      "pointId": "extra-d3-proposal-1",
+      "category": "05-Mission-Impossible",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "functional bridge midpoint; not camera",
+      "maps": "https://www.google.com/maps?q=51.5008,-0.1219"
+    },
+    {
+      "id": "DISC-MI-011",
+      "p": "Mission: Impossible – The Final Reckoning",
+      "l": "King Charles Street, London, UK",
+      "c": [
+        51.502221,
+        -0.127659
+      ],
+      "t": "00:39:02",
+      "pointId": "d3-12",
+      "category": "05-Mission-Impossible",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published street reference; exact film camera not verified",
+      "maps": "https://www.google.com/maps?q=51.502221,-0.127659"
+    },
+    {
+      "id": "DISC-HP-001",
+      "p": "Harry Potter and the Philosopher's Stone",
+      "l": "Leadenhall Market / Bull's Head Passage, UK",
+      "c": [
+        51.5128,
+        -0.0836
+      ],
+      "t": "00:18:35",
+      "pointId": "opt-3-4",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published representative planning pin, not entrance",
+      "maps": "https://www.google.com/maps?q=51.5128,-0.0836"
+    },
+    {
+      "id": "DISC-HP-002",
+      "p": "Harry Potter and the Philosopher's Stone",
+      "l": "King's Cross Station, UK",
+      "c": [
+        51.530972222222,
+        -0.12333333333333
+      ],
+      "t": "00:31:46",
+      "pointId": null,
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "status": "reserve_unresolved_evidence",
+      "precision": "station reference, not platform camera",
+      "maps": "https://www.google.com/maps?q=51.530972222222,-0.12333333333333"
+    },
+    {
+      "id": "DISC-HP-006",
+      "p": "Fantastic Beasts: The Crimes of Grindelwald",
+      "l": "Lothbury, London, UK",
+      "c": [
+        51.51486,
+        -0.08881
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "status": "reserve_unresolved_evidence",
+      "precision": "St Margaret Lothbury street vicinity, not crossing camera",
+      "maps": "https://www.google.com/maps?q=51.51486,-0.08881"
+    },
+    {
+      "id": "DISC-HP-007",
+      "p": "Harry Potter and the Order of the Phoenix",
+      "l": "Great Scotland Yard / Scotland Place, London, UK",
+      "c": [
+        51.506,
+        -0.1263
+      ],
+      "t": "00:18:17",
+      "pointId": "d3-11",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published representative planning point, not camera",
+      "maps": "https://www.google.com/maps?q=51.506,-0.1263"
+    },
+    {
+      "id": "DISC-HP-008",
+      "p": "Harry Potter and the Deathly Hallows: Part 1",
+      "l": "Piccadilly Circus, London, UK",
+      "c": [
+        51.5101,
+        -0.134
+      ],
+      "t": "",
+      "pointId": "d3-10",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published representative planning point, not camera",
+      "maps": "https://www.google.com/maps?q=51.5101,-0.134"
+    },
+    {
+      "id": "DISC-HP-009",
+      "p": "Harry Potter and the Half-Blood Prince",
+      "l": "Millennium Bridge, London, UK",
+      "c": [
+        51.5095,
+        -0.0985
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "06-Harry-Potter-Fantastic-Beasts",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published representative planning point, not camera",
+      "maps": "https://www.google.com/maps?q=51.5095,-0.0985"
+    },
+    {
+      "id": "DISC-ACT-005",
+      "p": "The Bourne Ultimatum",
+      "l": "Waterloo Station, London, UK",
+      "c": [
+        51.5031,
+        -0.1132
+      ],
+      "t": "00:21:17",
+      "pointId": "d3-14",
+      "category": "07-Action",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "station reference, not interior camera",
+      "maps": "https://www.google.com/maps?q=51.5031,-0.1132"
+    },
+    {
+      "id": "DISC-ACT-010",
+      "p": "Fast & Furious 6",
+      "l": "Lambeth Palace Road, London, UK",
+      "c": [
+        51.49477,
+        -0.121
+      ],
+      "t": "00:04:30",
+      "pointId": "d3-14",
+      "category": "07-Action",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "community source scene pin; not camera",
+      "maps": "https://www.google.com/maps?q=51.49477,-0.121"
+    },
+    {
+      "id": "DISC-ACT-011",
+      "p": "Fast & Furious 6",
+      "l": "Grant's Quay Wharf, London, UK",
+      "c": [
+        51.50853,
+        -0.08407
+      ],
+      "t": "00:36:46",
+      "pointId": "opt-3-4",
+      "category": "07-Action",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "community source scene pin; not camera",
+      "maps": "https://www.google.com/maps?q=51.50853,-0.08407"
+    },
+    {
+      "id": "DISC-ACT-012",
+      "p": "Fast & Furious 6",
+      "l": "King Charles Street, London, UK",
+      "c": [
+        51.5022,
+        -0.12771
+      ],
+      "t": "01:07:46",
+      "pointId": "d3-12",
+      "category": "07-Action",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "community source scene pin; not camera",
+      "maps": "https://www.google.com/maps?q=51.5022,-0.12771"
+    },
+    {
+      "id": "DISC-ACT-013",
+      "p": "Kingsman: The Secret Service",
+      "l": "Savile Row, London, UK",
+      "c": [
+        51.5108827,
+        -0.1401665
+      ],
+      "t": "",
+      "pointId": "d3-9",
+      "category": "07-Action",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.5108827,-0.1401665"
+    },
+    {
+      "id": "DISC-ADV-001",
+      "p": "Transformers: The Last Knight",
+      "l": "The Mall, London, UK",
+      "c": [
+        51.50678,
+        -0.12869
+      ],
+      "t": "",
+      "pointId": "d3-15",
+      "category": "08-Adventure",
+      "status": "reserve_unresolved_evidence",
+      "precision": "adjacent Admiralty Arch contextual reference only",
+      "maps": "https://www.google.com/maps?q=51.50678,-0.12869"
+    },
+    {
+      "id": "DISC-ADV-002",
+      "p": "Indiana Jones and the Last Crusade",
+      "l": "Lawrence Hall, Westminster, London, UK",
+      "c": [
+        51.4984,
+        -0.128
+      ],
+      "t": "",
+      "pointId": "d3-13",
+      "category": "08-Adventure",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building reference, not camera",
+      "maps": "https://www.google.com/maps?q=51.4984,-0.128"
+    },
+    {
+      "id": "DISC-ADV-004",
+      "p": "Andor",
+      "l": "Barbican Centre, London, UK",
+      "c": [
+        51.5202,
+        -0.095
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "08-Adventure",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building reference, not exact camera",
+      "maps": "https://www.google.com/maps?q=51.5202,-0.095"
+    },
+    {
+      "id": "DISC-ADV-005",
+      "p": "Jurassic World: Rebirth",
+      "l": "Painted Hall, Old Royal Naval College, Greenwich, UK",
+      "c": [
+        51.4829,
+        -0.00611
+      ],
+      "t": "",
+      "pointId": "opt-3-5",
+      "category": "08-Adventure",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published building reference, not exact camera",
+      "maps": "https://www.google.com/maps?q=51.4829,-0.00611"
+    },
+    {
+      "id": "DISC-NH-001",
+      "p": "Notting Hill",
+      "l": "280 Westbourne Park Road, London, United Kingdom",
+      "c": [
+        51.516941,
+        -0.205993
+      ],
+      "t": "01:23:28",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.516941,-0.205993"
+    },
+    {
+      "id": "DISC-NH-002",
+      "p": "Notting Hill",
+      "l": "142 Portobello Road, London, United Kingdom",
+      "c": [
+        51.514679,
+        -0.20418
+      ],
+      "t": "00:05:19",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.514679,-0.20418"
+    },
+    {
+      "id": "DISC-NH-003",
+      "p": "Notting Hill",
+      "l": "13 Blenheim Crescent, London, United Kingdom",
+      "c": [
+        51.51567,
+        -0.20556
+      ],
+      "t": "",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "closed_homage_not_filming",
+      "precision": "published shop reference; inspiration only",
+      "maps": "https://www.google.com/maps?q=51.51567,-0.20556"
+    },
+    {
+      "id": "DISC-NH-004",
+      "p": "Notting Hill",
+      "l": "Portobello Road Market, London, United Kingdom",
+      "c": [
+        51.515091,
+        -0.20452
+      ],
+      "t": "00:02:35",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.515091,-0.20452"
+    },
+    {
+      "id": "DISC-NH-005",
+      "p": "Notting Hill",
+      "l": "Coronet Cinema, London, United Kingdom",
+      "c": [
+        51.508541,
+        -0.198181
+      ],
+      "t": "~00:56:00",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.508541,-0.198181"
+    },
+    {
+      "id": "DISC-NH-006",
+      "p": "Notting Hill",
+      "l": "The Ritz, London, United Kingdom",
+      "c": [
+        51.507065,
+        -0.14157
+      ],
+      "t": "00:23:18",
+      "pointId": "d3-9",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.507065,-0.14157"
+    },
+    {
+      "id": "DISC-NH-007",
+      "p": "Notting Hill",
+      "l": "Empire Cinema, London, United Kingdom",
+      "c": [
+        51.510906,
+        -0.130355
+      ],
+      "t": "",
+      "pointId": "opt-3-3",
+      "category": "10-International-Hits",
+      "status": "reserve_unresolved_evidence",
+      "precision": "Empire/Cineworld pin only; final scene venue disputed; do not use as confirmed",
+      "maps": "https://www.google.com/maps?q=51.510906,-0.130355"
+    },
+    {
+      "id": "DISC-NH-008",
+      "p": "Notting Hill",
+      "l": "The Savoy, London, United Kingdom",
+      "c": [
+        51.509907,
+        -0.120293
+      ],
+      "t": "01:52:42",
+      "pointId": "opt-3-1",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.509907,-0.120293"
+    },
+    {
+      "id": "DISC-NH-009",
+      "p": "Notting Hill",
+      "l": "Westbourne Park / Portobello Road, London, United Kingdom",
+      "c": [
+        51.516769,
+        -0.20568
+      ],
+      "t": "00:11:32",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.516769,-0.20568"
+    },
+    {
+      "id": "DISC-NH-010",
+      "p": "Notting Hill",
+      "l": "201 Portobello Road, London, United Kingdom",
+      "c": [
+        51.515991,
+        -0.205195
+      ],
+      "t": "~00:02:00",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.515991,-0.205195"
+    },
+    {
+      "id": "DISC-NH-011",
+      "p": "Notting Hill",
+      "l": "91 Lansdowne Road, London, United Kingdom",
+      "c": [
+        51.512798,
+        -0.2085
+      ],
+      "t": "00:45:18",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.512798,-0.2085"
+    },
+    {
+      "id": "DISC-NH-012",
+      "p": "Notting Hill",
+      "l": "Rosmead Road, London, United Kingdom",
+      "c": [
+        51.512535,
+        -0.2093
+      ],
+      "t": "00:47:43",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "recovery_saved_conditioned_pending_coordinator",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.512535,-0.2093"
+    },
+    {
+      "id": "DISC-NH-013",
+      "p": "Notting Hill",
+      "l": "105 Golborne Road, London, United Kingdom",
+      "c": [
+        51.521236,
+        -0.209143
+      ],
+      "t": "~00:03:00",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.521236,-0.209143"
+    },
+    {
+      "id": "DISC-NH-014",
+      "p": "Notting Hill",
+      "l": "Portobello Road cuatro estaciones, London, United Kingdom",
+      "c": [
+        51.515091,
+        -0.20452
+      ],
+      "t": "",
+      "pointId": "pp-royal",
+      "category": "10-International-Hits",
+      "status": "reserve_unresolved_evidence",
+      "precision": "published location or street reference; not exact camera",
+      "maps": "https://www.google.com/maps?q=51.515091,-0.20452"
+    },
+    {
+      "id": "CIN-D03-P03-01-S01",
+      "p": "Argylle",
+      "l": "Albert Memorial, Kensington Gardens, London",
+      "c": [
+        51.5026,
+        -0.1775
+      ],
+      "t": "",
+      "pointId": "d3-2",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "monument_reference",
+      "maps": "https://www.google.com/maps?q=51.5026,-0.1775"
+    },
+    {
+      "id": "CIN-D03-V4-WB-01",
+      "p": "Die Another Day",
+      "l": "Westminster Bridge, extremo oriental, London",
+      "c": [
+        51.5009,
+        -0.1198
+      ],
+      "t": "",
+      "pointId": "extra-d3-proposal-1",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "published monument location rounded to four decimals, not camera or door GPS",
+      "maps": "https://www.google.com/maps?q=51.500900,-0.119800"
+    },
+    {
+      "id": "CIN-D03-V4-BB-02",
+      "p": "Skyfall",
+      "l": "Exterior Westminster Station, 5 Parliament Street, London",
+      "c": [
+        51.5014,
+        -0.1249
+      ],
+      "t": "",
+      "pointId": "d3-14",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "secondary published station reference; not extracted from director link",
+      "maps": "https://maps.app.goo.gl/p9Tk4SdWerL7xDvA6?g_st=ac"
+    },
+    {
+      "id": "CIN-D03-V4-SP-01",
+      "p": "Mission: Impossible — Fallout",
+      "l": "Canon Alley, St Paul's Cathedral, London",
+      "c": [
+        51.5145,
+        -0.0984388889
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "published alley reference, not exact frame",
+      "maps": "https://www.google.com/maps?q=51.514500,-0.098439"
+    },
+    {
+      "id": "CIN-D03-V4-SP-02",
+      "p": "Mission: Impossible — Fallout",
+      "l": "St Paul's Cathedral, Canon Alley side, London",
+      "c": [
+        51.514,
+        -0.098
+      ],
+      "t": "",
+      "pointId": "opt-3-6",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "contextual cathedral reference; actual entrance pin not established",
+      "maps": "https://www.google.com/maps?q=51.514,-0.098"
+    },
+    {
+      "id": "CIN-D03-V4-PIC-01",
+      "p": "The Dark Knight",
+      "l": "Criterion Restaurant, 224 Piccadilly, London",
+      "c": [
+        51.51,
+        -0.13417
+      ],
+      "t": "",
+      "pointId": "d3-10",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "building_reference",
+      "maps": "https://www.google.com/maps?q=51.51,-0.13417"
+    },
+    {
+      "id": "CIN-D03-V4-TR-01",
+      "p": "Skyfall",
+      "l": "National Gallery, Sackler room, Trafalgar Square, London",
+      "c": [
+        51.5088,
+        -0.1283
+      ],
+      "t": "",
+      "pointId": "d3-11",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "historical_venue_reference",
+      "maps": "https://www.google.com/maps?q=51.5088,-0.1283"
+    },
+    {
+      "id": "CIN-D03-V4-BP-01",
+      "p": "Die Another Day",
+      "l": "Buckingham Palace, London",
+      "c": [
+        51.50094,
+        -0.14289
+      ],
+      "t": "",
+      "pointId": "d3-15",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "palace_reference",
+      "maps": "https://www.google.com/maps?q=51.50094,-0.14289"
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "p": "Kingsman: The Secret Service",
+      "l": "11 Stanhope Mews South, London SW7",
+      "c": [
+        51.493255,
+        -0.181014
+      ],
+      "t": "",
+      "pointId": "d3-0",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "postcode_reference",
+      "maps": "https://www.google.com/maps/search/?api=1&query=11%20Stanhope%20Mews%20South%2C%20London%20SW7"
+    },
+    {
+      "id": "CIN-D03-P01-09-S01",
+      "p": "You",
+      "l": "Cornwall Gardens, London SW7; no. 21 historical candidate",
+      "c": [
+        51.497257,
+        -0.185681
+      ],
+      "t": "",
+      "pointId": "d3-0",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "postcode reference only; disputed frame location",
+      "maps": "https://www.google.com/maps?q=51.497257,-0.185681"
+    },
+    {
+      "id": "CIN-D03-P02-02-E02",
+      "p": "Skyfall",
+      "l": "Royal Albert Hall, London",
+      "c": [
+        51.501032,
+        -0.17743413
+      ],
+      "t": "",
+      "pointId": "d3-1",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "venue_reference",
+      "maps": "https://www.google.com/maps?q=51.501032,-0.17743413"
+    },
+    {
+      "id": "CIN-D03-P04-01-S01",
+      "p": "Mission: Impossible – The Final Reckoning",
+      "l": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "c": [
+        51.49611,
+        -0.17639
+      ],
+      "t": "",
+      "pointId": "d3-3",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "building_reference",
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+    },
+    {
+      "id": "CIN-D03-P04-01-S02",
+      "p": "Mission: Impossible – The Final Reckoning",
+      "l": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "c": [
+        51.49611,
+        -0.17639
+      ],
+      "t": "",
+      "pointId": "d3-3",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "building_reference",
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+    },
+    {
+      "id": "CIN-D03-P04-02-S01",
+      "p": "Eternals",
+      "l": "Hintze Hall, Charles Darwin statue, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "c": [
+        51.49611,
+        -0.17639
+      ],
+      "t": "",
+      "pointId": "d3-3",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "building_reference",
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+    },
+    {
+      "id": "CIN-D03-P04-03-S01",
+      "p": "The Mummy",
+      "l": "Minerals Gallery, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "c": [
+        51.49611,
+        -0.17639
+      ],
+      "t": "",
+      "pointId": "d3-3",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "building_reference",
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+    },
+    {
+      "id": "CIN-D03-P04-05-S01",
+      "p": "Paddington",
+      "l": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
+      "c": [
+        51.49611,
+        -0.17639
+      ],
+      "t": "",
+      "pointId": "d3-3",
+      "category": "Cine original",
+      "status": "documentary_complete_with_exception_pending_coordinator",
+      "precision": "building_reference",
+      "maps": "https://www.google.com/maps?q=51.49611,-0.17639"
+    }
+  ],
+  "segments": [
+    {
+      "id": "D03-TR-IDA",
+      "label": "Hotel → inicio panorámica (hipótesis)",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "pp-royal",
+        "d3-0"
+      ]
+    },
+    {
+      "id": "D03-PAN-AM",
+      "label": "Panorámica diurna estimada",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "d3-0",
+        "d3-1",
+        "d3-2",
+        "d3-3",
+        "d3-4",
+        "d3-5",
+        "d3-6",
+        "d3-7",
+        "d3-8",
+        "d3-9",
+        "d3-10",
+        "d3-11",
+        "d3-12",
+        "d3-13",
+        "extra-d3-pdf-1",
+        "d3-14",
+        "d3-15"
+      ]
+    },
+    {
+      "id": "D03-PIE-BOND",
+      "label": "A pie opcional: Buckingham → Westminster Bridge",
+      "mode": "foot",
+      "color": "#16a34a",
+      "ids": [
+        "d3-15",
+        "d3-14",
+        "extra-d3-proposal-1"
+      ],
+      "optional": true
+    },
+    {
+      "id": "D03-PIE-TARDE",
+      "label": "Tarde libre propuesta a pie",
+      "mode": "foot",
+      "color": "#a855f7",
+      "ids": [
+        "opt-3-0",
+        "opt-3-1",
+        "opt-3-2",
+        "opt-3-3",
+        "d3-10"
+      ],
+      "optional": true
+    },
+    {
+      "id": "D03-PAN-PM",
+      "label": "Panorámica nocturna según plan interno; inclusión pendiente",
+      "mode": "car",
+      "color": "#2979ff",
+      "ids": [
+        "d3-10",
+        "opt-3-2",
+        "opt-3-4",
+        "opt-3-5",
+        "opt-3-6",
+        "extra-d3-pdf-3"
+      ],
+      "optional": true
+    },
+    {
+      "id": "D03-TR-REG",
+      "label": "Regreso hipotético desde City al hotel",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "extra-d3-pdf-3",
+        "pp-royal"
+      ],
+      "optional": true
+    },
+    {
+      "id": "D03-TR-REG-ALT",
+      "label": "Regreso alternativo desde Buckingham al hotel",
+      "mode": "car",
+      "color": "#f97316",
+      "ids": [
+        "d3-15",
+        "pp-royal"
+      ],
+      "optional": true
+    }
+  ]
+}
