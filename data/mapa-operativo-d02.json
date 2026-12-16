@@ -65,21 +65,6 @@
   ],
   "scenes": [
     {
-      "id": "CIN-D02-P01-03-S01",
-      "p": "Edge of Tomorrow",
-      "l": "Heathrow Airport, real aerial plate digitally modified",
-      "c": [
-        51.47,
-        -0.454
-      ],
-      "t": "00:10:27–00:10:37",
-      "pointId": "lhr",
-      "category": "Cine original",
-      "status": "documentary_complete_with_historical_exception_pending_coordinator",
-      "precision": "contextual airport itinerary pin only; not tower or camera position",
-      "maps": "https://www.google.com/maps?q=51.47,-0.454"
-    },
-    {
       "id": "CIN-D02-P01-04-S01",
       "p": "The Counselor",
       "l": "Terminal 5",
