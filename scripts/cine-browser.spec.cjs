@@ -1,7 +1,9 @@
 const {test,expect}=require('@playwright/test');
 const {spawn}=require('node:child_process');
 const catalog=require('../data/cine-unified.json').records;
-const countDay=d=>catalog.filter(r=>d===null?(r.planningDay??r.day)!==99:(r.planningDay??r.day)===d).length;
+require('../js/cine-unified-model.js');
+const displayDay=globalThis.europaCineModel.displayDay;
+const countDay=d=>catalog.filter(r=>d===null?displayDay(r)!==99:displayDay(r)===d).length;
 let server;
 test.beforeAll(async()=>{server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});for(let i=0;i<50;i++){try{if((await fetch('http://127.0.0.1:8765/')).ok)return}catch{}await new Promise(r=>setTimeout(r,200))}throw Error('Server unavailable')});
 test.afterAll(()=>server?.kill());
@@ -25,6 +27,14 @@ for(const viewport of [{width:1366,height:900},{width:390,height:844}]){
   await expect(page.locator('.cu-heading')).toContainText('Reserva (original D');
   await dayFilter.selectOption('3');
   await expect(page.locator('.cu-chooser option')).toHaveCount(countDay(3));
+  await expect(dayFilter.locator('option[value="3.5"]')).toContainText('Día 03.5');
+  const nearIds=await page.locator('.cu-chooser option').evaluateAll(nodes=>nodes.map(n=>n.value));
+  expect(nearIds.sort()).toEqual(catalog.filter(r=>displayDay(r)===3).map(r=>r.id).sort());
+  await dayFilter.selectOption('3.5');
+  await expect(page.locator('.cu-chooser option')).toHaveCount(countDay(3.5));
+  const farIds=await page.locator('.cu-chooser option').evaluateAll(nodes=>nodes.map(n=>n.value));
+  expect(farIds.sort()).toEqual(catalog.filter(r=>displayDay(r)===3.5).map(r=>r.id).sort());
+  expect(nearIds.filter(id=>farIds.includes(id))).toHaveLength(0);
   await dayFilter.selectOption('');
   await expect(page.locator('.cu-chooser option')).toHaveCount(countDay(null));
   await page.locator('.cu-chooser').selectOption('DISC-007-005');
@@ -39,7 +49,7 @@ for(const viewport of [{width:1366,height:900},{width:390,height:844}]){
 
   // Simulate a tall portrait and a wide frame with no dependence on external hosts.
   await page.route('https://upload.wikimedia.org/**',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="1600"><rect width="200" height="1600" fill="green"/></svg>'}));
-  await dayFilter.selectOption(String(catalog.find(r=>r.id==='DISC-BAT-015').planningDay));
+  await dayFilter.selectOption(String(displayDay(catalog.find(r=>r.id==='DISC-BAT-015'))));
   await page.locator('.cu-chooser').selectOption('DISC-BAT-015');
   const photo=page.locator('.cu-inline-photo').first();
   await expect(photo).toBeVisible();
