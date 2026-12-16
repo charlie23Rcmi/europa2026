@@ -1,5 +1,5 @@
 {
-  "version": "D10-V1",
+  "version": "D10-V2",
   "day": 10,
   "points": [
     {
@@ -715,7 +715,42 @@
         "novotel-paris-defense"
       ],
       "phase": "day"
+    },
+    {
+      "id": "D10-AGUA",
+      "label": "Sena · Bateaux Mouches → Île de la Cité (referencia ilustrativa)",
+      "mode": "water",
+      "color": "#0891b2",
+      "ids": [],
+      "schematicCoordinates": [
+        [
+          48.864,
+          2.306
+        ],
+        [
+          48.8637,
+          2.3136
+        ],
+        [
+          48.8616,
+          2.3202
+        ],
+        [
+          48.8592,
+          2.3285
+        ],
+        [
+          48.857,
+          2.3412
+        ],
+        [
+          48.8527,
+          2.3502
+        ]
+      ],
+      "phase": "day",
+      "optional": false
     }
   ],
-  "note": "Paseo por el Sena y Barrio Latino contemplados según paquete; confirmar ejecución y horarios. No se dibuja ruta fluvial sin trazado acreditado. Panorámica y paseos personales hipotéticos; no garantizan paradas. Se preservan las 24 escenas del inventario D10, incluso Montmartre, sin reasignación. GPS de spots de referencia, no de cámara."
+  "note": "Paseo por el Sena y Barrio Latino contemplados según paquete; confirmar ejecución y horarios. Línea fluvial ilustrativa, no circuito acreditado ni desembarque. Panorámica y paseos personales hipotéticos; no garantizan paradas. Se preservan las 24 escenas D10 sin reasignación. GPS de spots de referencia, no de cámara."
 }
