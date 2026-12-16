@@ -1506,44 +1506,6 @@
       "release": ""
     },
     {
-      "id": "DISC-DC-001",
-      "p": "Justice League",
-      "l": "Old Bailey, London, UK",
-      "c": [
-        51.51583,
-        -0.101806
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building coordinates, not camera",
-      "maps": "https://www.google.com/maps?q=51.51583,-0.101806",
-      "a": false,
-      "b": false,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-002",
-      "p": "Zack Snyder's Justice League",
-      "l": "Old Bailey, London, UK",
-      "c": [
-        51.51583,
-        -0.101806
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building coordinates, not camera",
-      "maps": "https://www.google.com/maps?q=51.51583,-0.101806",
-      "a": false,
-      "b": false,
-      "v": true,
-      "release": ""
-    },
-    {
       "id": "DISC-DC-003",
       "p": "Justice League",
       "l": "British Museum, Great Russell Street, London, UK",
@@ -1601,44 +1563,6 @@
       "release": ""
     },
     {
-      "id": "DISC-DC-008",
-      "p": "The Flash",
-      "l": "Senate House, southwest side of Russell Square, London, UK",
-      "c": [
-        51.521,
-        -0.1287
-      ],
-      "t": "00:16:26",
-      "pointId": "opt-3-0",
-      "category": "03-DC",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "building reference, not digitally altered entrance",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
-      "a": false,
-      "b": true,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-009",
-      "p": "The Flash",
-      "l": "Smithfield Street / Cowcross Street, London, UK",
-      "c": [
-        51.5178,
-        -0.1022
-      ],
-      "t": "00:52:48",
-      "pointId": "opt-3-6",
-      "category": "03-DC",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "street reference, not exact walking shot",
-      "maps": "https://www.google.com/maps?q=51.5178,-0.1022",
-      "a": false,
-      "b": true,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-DC-010",
       "p": "The Flash",
       "l": "Queen Anne statue, St Paul's Churchyard, London, UK",
@@ -1652,44 +1576,6 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "listed statue reference; digitally modified in film, camera unresolved",
       "maps": "https://www.google.com/maps?q=51.5137,-0.0999",
-      "a": false,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-011",
-      "p": "Wonder Woman",
-      "l": "Sicilian Avenue, London WC1A 2QH, UK",
-      "c": [
-        51.5186,
-        -0.1213
-      ],
-      "t": "",
-      "pointId": "opt-3-0",
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published landmark/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5186,-0.1213",
-      "a": true,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-012",
-      "p": "Wonder Woman",
-      "l": "Bloomsbury Square / Victoria House, London, UK",
-      "c": [
-        51.519379,
-        -0.122256
-      ],
-      "t": "00:51:45",
-      "pointId": "opt-3-0",
-      "category": "03-DC",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "building reference",
-      "maps": "https://www.google.com/maps?q=51.519379,-0.122256",
       "a": false,
       "b": true,
       "v": true,
