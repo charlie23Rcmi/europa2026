@@ -5,7 +5,7 @@
   "year": 2001,
   "day": 3,
   "pointId": "opt-3-4",
-  "sceneDescription": "Harry and Hagrid approach Leaky Cauldron",
+  "sceneDescription": "Harry y Hagrid caminan por Leadenhall Market y llegan a la puerta del Caldero Chorreante, Bull's Head Passage.",
   "location": {
     "address": "Leadenhall Market / Bull's Head Passage, UK",
     "coordinates": [
@@ -26,7 +26,15 @@
     "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
     "verification": "Ext.Street named scene entry directly read 2026-12-14; independent playback not performed"
   },
-  "primaryFilmStill": null,
+  "primaryFilmStill": {
+    "id": "DISC-HP-001-A01",
+    "url": "https://storage.googleapis.com/moviemaps/img/ovo.dvfa78.940.jpg",
+    "source": "https://moviemaps.org/images/ovo",
+    "description": "Harry y Hagrid ante la puerta",
+    "verification": "URL directa e imagen inspeccionadas 2026-12-15",
+    "referenceType": "film_still",
+    "redistributionAuthorized": false
+  },
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
@@ -48,10 +56,13 @@
     "https://wherewasthemovie.com/en/locations/leadenhall-market/",
     "https://magicinlondon.co.uk/locations",
     "https://www.cityoflondon.gov.uk/things-to-do/walks-and-itineraries/self-guided-walks-and-trails/the-city-on-screen-self-guided-walk",
-    "https://www.londonxlondon.com/leadenhall-market/"
+    "https://www.londonxlondon.com/leadenhall-market/",
+    "https://findthatlocation.com/film-title/harry-potter-and-the-philosophers-stone/location/630",
+    "https://moviemaps.org/images/ovo"
   ],
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15"
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
@@ -60,8 +71,21 @@
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
-    "Market planning pin; exact door number disputed",
-    "No verified image or walking distance; no full duplicate audit.",
-    "2026-12-14: published timing rechecked; walking, media playback, panorama, and exhaustive dedup not certified."
-  ]
+    "GPS de referencia, no cámara exacta; minuto publicado por Ext.Street, sin reproducción independiente; foto B, video y distancia a pie pendientes.",
+    "Número de puerta discrepante entre fuentes."
+  ],
+  "additionalFilmStills": [
+    {
+      "id": "DISC-HP-001-A02",
+      "url": "https://findthatlocation.com/images/uploads/up-5956d0e9926de.jpg",
+      "source": "https://findthatlocation.com/film-title/harry-potter-and-the-philosophers-stone/location/630",
+      "description": "Vista amplia del mercado",
+      "verification": "URL directa e imagen inspeccionadas 2026-12-15",
+      "referenceType": "film_still",
+      "redistributionAuthorized": false
+    }
+  ],
+  "access": {
+    "public": "Mercado y pasaje peatonal; exterior únicamente; verificar puerta in situ."
+  }
 }
