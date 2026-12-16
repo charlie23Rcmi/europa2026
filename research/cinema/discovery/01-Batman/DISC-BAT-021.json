@@ -1,0 +1,76 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-021",
+  "production": "The Batman Part II (candidata sin confirmar)",
+  "year": 2028,
+  "day": 3,
+  "pointId": "opt-3-2",
+  "sceneDescription": "Cierre de vías para filmación el 7 de diciembre de 2026. Reportes de ambientación estadounidense y especulación de Batman en Reddit. Producción sin identificar; oportunidad fotográfica aprobada, no locación Batman confirmada.",
+  "location": {
+    "address": "Clipstone Street / Great Titchfield Street, Fitzrovia, London, United Kingdom",
+    "coordinates": [
+      51.520811,
+      -0.142209
+    ],
+    "precision": "postcode reference near reported filming closure, not film camera",
+    "source": "https://www.destabilizes.com/news/filming-clipstone-street-w1t-w1w-camden-westminster-224470cf/",
+    "coordinateSource": "https://www.getthedata.com/postcode/W1W-6BB",
+    "mapsUrl": "https://www.google.com/maps?q=51.520811,-0.142209",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.520811,-0.142209",
+      "verified": false
+    }
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [],
+  "videoEvidence": null,
+  "distance": {
+    "origin": "Soho Londres",
+    "originCoordinates": [
+      51.514,
+      -0.133
+    ],
+    "originSource": "data/mapa-operativo-d03.json#opt-3-2",
+    "straightLineMeters": 990,
+    "walkingMeters": null,
+    "method": "Haversine approximate itinerary and location pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.133&destination=51.520811,-0.142209&travelmode=walking"
+  },
+  "sourceUrls": [
+    "https://www.destabilizes.com/news/filming-clipstone-street-w1t-w1w-camden-westminster-224470cf/",
+    "https://www.getthedata.com/postcode/W1W-6BB",
+    "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+    "https://www.uktrafficupdates.uk/london/incident.php?id=7253164",
+    "https://commons.wikimedia.org/wiki/Category:Clipstone_Street"
+  ],
+  "access": {
+    "public": "photograph only from public pavement; no private access assumed"
+  },
+  "userApproval": {
+    "planning": "director_keep_new_candidate",
+    "planningDate": "2026-12-15",
+    "scene": "pending_final_film_verification"
+  },
+  "technicalCertification": "pending",
+  "status": "director_approved_photo_opportunity",
+  "exceptions": {
+    "timestampStatus": "unreleased or production not identified",
+    "releaseStatus": "unreleased candidate; do not claim final cut",
+    "productionEvidence": {
+      "status": "filming closure documented; Batman attribution speculative",
+      "sources": [
+        "https://www.destabilizes.com/news/filming-clipstone-street-w1t-w1w-camden-westminster-224470cf/",
+        "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+        "https://www.uktrafficupdates.uk/london/incident.php?id=7253164",
+        "https://commons.wikimedia.org/wiki/Category:Clipstone_Street"
+      ],
+      "finalSceneVerified": false
+    }
+  },
+  "limitations": [
+    "No final film frame, timestamp or video certified; exterior contextual photo opportunity only.",
+    "No access to private interiors assumed; walking distance and Street View panorama not verified.",
+    "filming closure documented; Batman attribution speculative"
+  ]
+}
