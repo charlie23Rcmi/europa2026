@@ -4,6 +4,9 @@ on:
     branches: [main, desarrollo/cine-unificado-v0769]
     paths:
       - 'research/cinema/catalog-additions/**'
+      - 'research/cinema/catalog-planning-overrides.json'
+      - 'research/cinema/catalog-evidence-overrides.json'
+      - 'research/cinema/catalog-media-supplements.json'
       - 'research/cinema/unified/ORDER02-MASTER-190-v4.2.json'
       - 'scripts/build_cine_catalog.py'
       - 'scripts/test_cine_preferences.cjs'
