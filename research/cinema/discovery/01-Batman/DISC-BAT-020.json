@@ -1,0 +1,84 @@
+{
+  "version": "4.2",
+  "sceneId": "DISC-BAT-020",
+  "production": "The Batman Part II",
+  "year": 2028,
+  "day": 3,
+  "pointId": "d3-1",
+  "sceneDescription": "Rodaje interior reportado por MovieWalks; policías de Gotham y equipo de especialistas observados. Fotografía anticipada de fachada desde Bremner Road; aparición exterior en montaje final no confirmada.",
+  "location": {
+    "address": "Queen Alexandra's House, Bremner Road, London, United Kingdom",
+    "coordinates": [
+      51.5007,
+      -0.1787
+    ],
+    "precision": "listed building reference, not film camera",
+    "source": "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
+    "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps",
+    "mapsUrl": "https://www.google.com/maps?q=51.5007,-0.1787",
+    "streetView": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5007,-0.1787",
+      "verified": false
+    }
+  },
+  "filmTimestamp": null,
+  "primaryFilmStill": null,
+  "realPhotos": [
+    {
+      "id": "B01",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_-_Kensington_Gore%2C_Queen_Alexandra%27s_House_from_Bremner_Road.jpg/500px-London_-_Kensington_Gore%2C_Queen_Alexandra%27s_House_from_Bremner_Road.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_-_Kensington_Gore,_Queen_Alexandra%27s_House_from_Bremner_Road.jpg",
+      "author": "Romainbehar",
+      "license": "CC0",
+      "cameraCoordinates": [
+        51.500652,
+        -0.178616
+      ],
+      "verification": "Direct image visually inspected 2026-12-15; embedding not tested",
+      "match": "contextual exterior from Bremner Road"
+    }
+  ],
+  "videoEvidence": null,
+  "distance": {
+    "origin": "Royal Albert Hall",
+    "originCoordinates": [
+      51.501,
+      -0.178
+    ],
+    "originSource": "data/mapa-operativo-d03.json#d3-1",
+    "straightLineMeters": 59,
+    "walkingMeters": null,
+    "method": "Haversine approximate itinerary and location pins",
+    "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.178&destination=51.5007,-0.1787&travelmode=walking"
+  },
+  "sourceUrls": [
+    "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
+    "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps"
+  ],
+  "access": {
+    "public": "photograph only from public pavement; no private access assumed"
+  },
+  "userApproval": {
+    "planning": "director_keep_new_candidate",
+    "planningDate": "2026-12-15",
+    "scene": "pending_final_film_verification"
+  },
+  "technicalCertification": "pending",
+  "status": "director_approved_photo_opportunity",
+  "exceptions": {
+    "timestampStatus": "unreleased or production not identified",
+    "releaseStatus": "unreleased candidate; do not claim final cut",
+    "productionEvidence": {
+      "status": "reported interior filming; final exterior appearance unconfirmed",
+      "sources": [
+        "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/"
+      ],
+      "finalSceneVerified": false
+    }
+  },
+  "limitations": [
+    "No final film frame, timestamp or video certified; exterior contextual photo opportunity only.",
+    "No access to private interiors assumed; walking distance and Street View panorama not verified.",
+    "reported interior filming; final exterior appearance unconfirmed"
+  ]
+}
