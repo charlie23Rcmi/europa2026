@@ -23337,12 +23337,26 @@
           "verified": false
         }
       },
-      "status": "documentary_closed_director_withdrawal_pending_coordinator",
+      "status": "documentary_complete_with_exception_pending_coordinator",
       "certification": "pending",
       "approval": {
         "status": "approved",
         "approvedAt": "2026-12-04",
-        "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+        "comments": "Aprobación visual y de escena; no equivale a certificación técnica.",
+        "latestReview": {
+          "date": "2026-12-15",
+          "status": "approved",
+          "frameIds": [
+            "CIN-D02-P01-05-S02-A",
+            "CIN-D02-P01-05-S02-A02"
+          ],
+          "videoIds": [
+            "V01"
+          ],
+          "scope": "Personal external references; supersedes prior audiovisual withdrawal; no technical or rights certification"
+        },
+        "CIN-D02-P01-05-S02-A": "approved",
+        "CIN-D02-P01-05-S02-A02": "approved"
       },
       "approvalOriginal": {
         "status": "approved",
@@ -23370,22 +23384,33 @@
         "streetView": "not recovered; stop rule per director withdrawal",
         "distance": "contextual straight-line distance calculated",
         "time": "missing; stop rule per director withdrawal, no invented minute",
-        "A": "historical direct image retained; not newly reopened",
-        "B": "historical evidence retained; no further recovery per withdrawal",
-        "video": "historical candidates retained only; not active audiovisual presentation",
+        "A": "Two director-approved film still references; original retained; second supplied by director.",
+        "B": "Exact real-place image URL still pending.",
+        "video": "V01 director approved for external reference 2026-12-15; technical certification pending.",
         "access": "Solo si ya está en T5; no buscar en T2 por ficción.",
         "replication": "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
         "duplicates": "pending global reconciliation"
       },
       "media": {
-        "A": {
-          "id": "CIN-D02-P01-05-S02-A",
-          "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
-          "source": "https://moviemaps.org/images/1r53",
-          "verification": "direct_image_observed_current_review",
-          "approval": "approved",
-          "referenceType": "film_still"
-        },
+        "A": [
+          {
+            "id": "CIN-D02-P01-05-S02-A",
+            "url": "https://storage.googleapis.com/moviemaps/img/1r53.g895iq.940.jpg",
+            "source": "https://moviemaps.org/images/1r53",
+            "verification": "direct_image_observed_current_review",
+            "approval": "approved",
+            "referenceType": "film_still"
+          },
+          {
+            "id": "CIN-D02-P01-05-S02-A02",
+            "url": "https://storage.googleapis.com/moviemaps/img/1r59.c8ir29.940.jpg",
+            "source": "https://moviemaps.org/images/1r59",
+            "verification": "Director supplied and visually selected 2026-12-15; independent frame and camera verification pending",
+            "approval": "approved",
+            "referenceType": "film_still",
+            "redistributionAuthorized": false
+          }
+        ],
         "B": [
           {
             "id": "CIN-D02-P01-05-S02-B",
@@ -23406,7 +23431,7 @@
         "V": [
           {
             "videoId": "V01",
-            "role": "complementary",
+            "role": "primary",
             "videoUrl": "https://clip.cafe/mi-5-2015/holloway-s2/",
             "provider": "Clip.Cafe",
             "durationSeconds": null,
@@ -23419,6 +23444,10 @@
               {
                 "frameId": "CIN-D02-P01-05-S02-A",
                 "status": "pending"
+              },
+              {
+                "frameId": "CIN-D02-P01-05-S02-A02",
+                "status": "pending"
               }
             ],
             "accessStatus": "pending",
@@ -23430,10 +23459,10 @@
               }
             ],
             "directorApproval": {
-              "status": "pending",
-              "date": null,
-              "evidence": "Director authorized research, not individual video approval.",
-              "scope": "candidate links"
+              "status": "approved",
+              "date": "2026-12-15",
+              "evidence": "Charlie confirmó que el video está bien.",
+              "scope": "Personal external video reference; no independent frame/time/rights certification"
             },
             "technicalCertification": {
               "visual": "pending",
@@ -23478,7 +23507,12 @@
         },
         "videoClosure": null,
         "referenceType": null,
-        "displaySuppression": null
+        "displaySuppression": null,
+        "reactivation": {
+          "date": "2026-12-15",
+          "previousStatus": "documentary_closed_director_withdrawal_pending_coordinator",
+          "reason": "Director explicitly approved both stills and V01 for display as external references; prior withdrawal superseded."
+        }
       },
       "limitations": [
         "No buscar en T2; escalera exacta pendiente.",
@@ -23488,9 +23522,8 @@
         "Identidad exacta de imágenes A/B mostradas y coordenadas de cámara pendientes.",
         "Do not mistake arrival T2 for filming location; photograph safely from landing, no running. B missing.",
         "T5 represents T2; candidate contextual only; no exact escalator match.",
-        "No portal publication or navigation permission.",
         "T5 representa T2; escalera y B pendientes",
-        "Order 02: explicit audiovisual dossier withdrawal of 2026-12-09 retained; no new external research, no active audiovisual presentation, no deletion. Coordinator to reconcile scope; temporal and visual gaps remain."
+        "Previous withdrawal dated 2026-12-09 superseded by director approval 2026-12-15. Exact camera, minute, B and independent video matching remain pending."
       ],
       "priorDuplicateControl": {
         "status": "pending_cross_inventory"
@@ -23503,7 +23536,9 @@
         "https://moviemaps.org/images/1r53",
         "https://moviemaps.org/locations/byl",
         "https://www.subtitlecat.com/subs/606/Spooks.The.Greater.Good.2015-eng.html",
-        "https://clip.cafe/mi-5-2015/holloway-s2/"
+        "https://clip.cafe/mi-5-2015/holloway-s2/",
+        "https://moviemaps.org/images/1r59",
+        "https://storage.googleapis.com/moviemaps/img/1r59.c8ir29.940.jpg"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot03-v4.2.json",
@@ -23512,11 +23547,11 @@
       "provenance": {
         "original": {
           "path": "research/cinema/v4/recovery/CIN-D02-P01-05-S02.json",
-          "sha": "b8d7c81bce84d40da0cfe6f84961568f88c3782b"
+          "sha": "688b87b0340602cf546012824aeb657583c6ad15"
         },
         "video": {
           "path": "research/cinema/video/CIN-D02-P01-05-S02.json",
-          "sha": "3268fb7cfa910dba92616979cf213f5250e4ba3e"
+          "sha": "634ef9ce109b71a402be9a56bca6a9f1da2641ce"
         },
         "closure": {
           "path": "research/cinema/v4/recovery/order05-documentary-closure-matrix-v4.2.json",
