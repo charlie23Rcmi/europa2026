@@ -7,7 +7,7 @@
   "pointId": "d3-10",
   "sceneDescription": "Record shop",
   "location": {
-    "address": "Air Street, London, UK",
+    "address": "5 Air Street, London, UK",
     "coordinates": [
       51.50962,
       -0.13601
@@ -20,16 +20,36 @@
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50962,-0.13601",
       "verified": false
     },
-    "addressNote": "Movieloci marks 1 Air Street approach; Cinetrotter lists shop at 5 Air Street; exact entrance not certified."
+    "addressNote": "MovieMaps confirms 5 Air Street; coordinate remains published approach pin, not exact entrance."
   },
   "filmTimestamp": {
     "value": "00:06:15",
     "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
     "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
   },
-  "primaryFilmStill": null,
-  "realPhotos": [],
-  "videoEvidence": null,
+  "primaryFilmStill": {
+    "url": "https://storage.googleapis.com/moviemaps/img/uma.8loyh1.940.jpg",
+    "source": "https://moviemaps.org/images/uma",
+    "match": "Exterior of The Vinyl Offer; facade and street visible",
+    "credit": "Paramount Pictures",
+    "verification": "direct image opened and visually inspected 2026-12-15",
+    "portalEmbedding": "untested"
+  },
+  "realPhotos": [
+    {
+      "url": "https://storage.googleapis.com/moviemaps/img/1fu2.3w3d74.940.jpg",
+      "source": "https://moviemaps.org/images/1fu2",
+      "match": "Same facade, different angle and signage",
+      "credit": "Jeff Hitchcock, CC BY",
+      "verification": "direct image opened and visually inspected 2026-12-15",
+      "portalEmbedding": "untested"
+    }
+  ],
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=KEtSFl-3KJQ",
+    "type": "scene clip, record shop sequence",
+    "status": "indexed title matches; playback and exterior offset unverified"
+  },
   "distance": {
     "straightLineMeters": 145,
     "walkingMeters": null,
@@ -53,7 +73,9 @@
     "public": "Exterior proposed; exact position, temporary props and public access unverified"
   },
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15",
+    "planning": "director_keep_filter_3D"
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
@@ -63,6 +85,23 @@
   },
   "limitations": [
     "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
-    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
-  ]
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+    "MovieMaps confirms 5 Air Street; GPS remains approach pin, not exact entrance. Video scene listing found; playback unverified."
+  ],
+  "contextFilmStills": [
+    {
+      "url": "https://www.extstreet.com/stills/39343664288800368512061473146140434470241929908341627593.jpg",
+      "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+      "match": "Exterior at published 00:06:15",
+      "credit": "Paramount Pictures",
+      "verification": "direct image opened and visually inspected 2026-12-15",
+      "portalEmbedding": "untested"
+    }
+  ],
+  "evidenceReview": {
+    "date": "2026-12-15",
+    "notes": "MovieMaps confirms 5 Air Street; GPS remains approach pin, not exact entrance. Video scene listing found; playback unverified.",
+    "videoPlaybackVerified": false,
+    "portalEmbeddingVerified": false
+  }
 }
