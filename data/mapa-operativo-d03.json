@@ -1202,25 +1202,6 @@
       "release": ""
     },
     {
-      "id": "DISC-BAT-012",
-      "p": "The Batman",
-      "l": "Somerset House, London",
-      "c": [
-        51.5117,
-        -0.1176
-      ],
-      "t": "",
-      "pointId": "opt-3-1",
-      "category": "01-Batman",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published approximate place reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.5117,-0.1176",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-BAT-013",
       "p": "The Batman Part II",
       "l": "Freemasons' Hall, London, United Kingdom",
@@ -1274,41 +1255,6 @@
       "maps": "https://www.google.com/maps?q=51.518621,-0.12098",
       "a": false,
       "b": true,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-016",
-      "p": "Batman Begins",
-      "l": "Former Guinness factory, Park Royal, London",
-      "c": null,
-      "t": "",
-      "pointId": "pp-royal",
-      "category": "01-Batman",
-      "status": "reserve_unresolved_evidence",
-      "precision": "",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Former%20Guinness%20factory%2C%20Park%20Royal%2C%20London",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-017",
-      "p": "The Dark Knight",
-      "l": "University of Westminster, 309 Regent Street, London",
-      "c": [
-        51.5169,
-        -0.1433
-      ],
-      "t": "",
-      "pointId": "d3-9",
-      "category": "01-Batman",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published approximate place reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.5169,-0.1433",
-      "a": false,
-      "b": false,
       "v": false,
       "release": ""
     },
@@ -2016,22 +1962,6 @@
       "release": ""
     },
     {
-      "id": "DISC-DC-016",
-      "p": "Aquaman and the Lost Kingdom",
-      "l": "Piccadilly, London, UK",
-      "c": null,
-      "t": "",
-      "pointId": null,
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Piccadilly%2C%20London",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-DC-017",
       "p": "Wonder Woman",
       "l": "Stone Buildings, Lincoln's Inn, London WC2A, UK",
@@ -2083,63 +2013,6 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-020",
-      "p": "The Flash",
-      "l": "Flight Club, 2A Worship Street, London, UK",
-      "c": [
-        51.52198,
-        -0.08654
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "venue reference, not interior camera",
-      "maps": "https://www.google.com/maps?q=51.52198,-0.08654",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-021",
-      "p": "The Flash",
-      "l": "City Road at Worship Street, London, UK",
-      "c": [
-        51.52198,
-        -0.08654
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "nearby Flight Club reference only; junction not independently pinpointed",
-      "maps": "https://www.google.com/maps?q=51.52198,-0.08654",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-022",
-      "p": "The Flash",
-      "l": "Goodenough College, Great Hall, London, UK",
-      "c": [
-        51.52444444444444,
-        -0.11805555555555555
-      ],
-      "t": "",
-      "pointId": "opt-3-0",
-      "category": "03-DC",
-      "status": "reserve_unresolved_evidence",
-      "precision": "college reference, not Great Hall camera",
-      "maps": "https://www.google.com/maps?q=51.52444444444444,-0.11805555555555555",
-      "a": false,
-      "b": false,
-      "v": false,
       "release": ""
     },
     {
@@ -2409,25 +2282,6 @@
       "release": ""
     },
     {
-      "id": "DISC-MV-016",
-      "p": "Secret Invasion",
-      "l": "Senate House, London, UK",
-      "c": [
-        51.521,
-        -0.1287
-      ],
-      "t": "",
-      "pointId": "opt-3-0",
-      "category": "04-Marvel",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-MV-017",
       "p": "Secret Invasion",
       "l": "Trinity House, Trinity Square, London, UK",
@@ -2463,63 +2317,6 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-MV-019",
-      "p": "X-Men: First Class",
-      "l": "Australia House, Strand, London, UK",
-      "c": [
-        51.5129,
-        -0.1157
-      ],
-      "t": "",
-      "pointId": "opt-3-1",
-      "category": "04-Marvel",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5129,-0.1157",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-MV-020",
-      "p": "X-Men: First Class",
-      "l": "Former Café de Paris, Coventry Street, London, UK",
-      "c": [
-        51.5106,
-        -0.132
-      ],
-      "t": "",
-      "pointId": "d3-9",
-      "category": "04-Marvel",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5106,-0.132",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-MV-025",
-      "p": "Ant-Man and the Wasp: Quantumania",
-      "l": "Design Museum, London",
-      "c": [
-        51.500306163592235,
-        -0.20040869373141482
-      ],
-      "t": "",
-      "pointId": "d3-1",
-      "category": "04-Marvel",
-      "status": "reserve_unresolved_evidence",
-      "precision": "embedded map center; not camera",
-      "maps": "https://www.google.com/maps?q=51.500306163592235,-0.20040869373141482",
-      "a": false,
-      "b": false,
-      "v": false,
       "release": ""
     },
     {
@@ -2675,25 +2472,6 @@
       "release": ""
     },
     {
-      "id": "DISC-HP-006",
-      "p": "Fantastic Beasts: The Crimes of Grindelwald",
-      "l": "Lothbury, London, UK",
-      "c": [
-        51.51486,
-        -0.08881
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "06-Harry-Potter-Fantastic-Beasts",
-      "status": "reserve_unresolved_evidence",
-      "precision": "St Margaret Lothbury street vicinity, not crossing camera",
-      "maps": "https://www.google.com/maps?q=51.51486,-0.08881",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-HP-007",
       "p": "Harry Potter and the Order of the Phoenix",
       "l": "Great Scotland Yard / Scotland Place, London, UK",
@@ -2729,25 +2507,6 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-HP-009",
-      "p": "Harry Potter and the Half-Blood Prince",
-      "l": "Millennium Bridge, London, UK",
-      "c": [
-        51.5095,
-        -0.0985
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "06-Harry-Potter-Fantastic-Beasts",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published representative planning point, not camera",
-      "maps": "https://www.google.com/maps?q=51.5095,-0.0985",
-      "a": false,
-      "b": false,
-      "v": false,
       "release": ""
     },
     {
@@ -2846,25 +2605,6 @@
       "release": ""
     },
     {
-      "id": "DISC-ADV-001",
-      "p": "Transformers: The Last Knight",
-      "l": "The Mall, London, UK",
-      "c": [
-        51.50678,
-        -0.12869
-      ],
-      "t": "",
-      "pointId": "d3-15",
-      "category": "08-Adventure",
-      "status": "reserve_unresolved_evidence",
-      "precision": "adjacent Admiralty Arch contextual reference only",
-      "maps": "https://www.google.com/maps?q=51.50678,-0.12869",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-ADV-002",
       "p": "Indiana Jones and the Last Crusade",
       "l": "Lawrence Hall, Westminster, London, UK",
@@ -2878,44 +2618,6 @@
       "status": "reserve_unresolved_evidence",
       "precision": "published building reference, not camera",
       "maps": "https://www.google.com/maps?q=51.4984,-0.128",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-ADV-004",
-      "p": "Andor",
-      "l": "Barbican Centre, London, UK",
-      "c": [
-        51.5202,
-        -0.095
-      ],
-      "t": "",
-      "pointId": "opt-3-6",
-      "category": "08-Adventure",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.5202,-0.095",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-ADV-005",
-      "p": "Jurassic World: Rebirth",
-      "l": "Painted Hall, Old Royal Naval College, Greenwich, UK",
-      "c": [
-        51.4829,
-        -0.00611
-      ],
-      "t": "",
-      "pointId": "opt-3-5",
-      "category": "08-Adventure",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published building reference, not exact camera",
-      "maps": "https://www.google.com/maps?q=51.4829,-0.00611",
       "a": false,
       "b": false,
       "v": false,
