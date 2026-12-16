@@ -1,4 +1,224 @@
 {
+  "DISC-BAT-001": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-002": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-003": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-004": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-008": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-009": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-012": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-015": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-016": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-BAT-017": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-007-015": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-007-021": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-007-022": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-007-029": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-001": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+  },
+  "DISC-DC-002": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+  },
+  "DISC-DC-008": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+  },
+  "DISC-DC-009": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+  },
+  "DISC-DC-011": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+  },
+  "DISC-DC-012": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+  },
+  "DISC-DC-015": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-016": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-017": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-018": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-020": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-021": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-DC-022": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-MV-010": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+  },
+  "DISC-MV-011": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+  },
+  "DISC-MV-012": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+  },
+  "DISC-MV-016": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-MV-017": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+  },
+  "DISC-MV-019": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-MV-020": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-MV-025": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-MI-008": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-HP-006": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-HP-009": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-ACT-005": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-ACT-010": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-ACT-011": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-ADV-001": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-ADV-004": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
+  "DISC-ADV-005": {
+    "planningDay": 99,
+    "originalDay": 3,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+  },
   "CIN-D02-P01-01-S01": {
     "planningDay": 99,
     "originalDay": 2,
@@ -13,6 +233,11 @@
     "planningDay": 99,
     "originalDay": 2,
     "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "CIN-D02-P01-03-S01": {
+    "planningDay": 99,
+    "originalDay": 2,
+    "reason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
   },
   "CIN-D02-P01-05-S01": {
     "planningDay": 99,
