@@ -76,7 +76,9 @@
     "source": "https://www.movie-locations.com/movies/m/Mission-Impossible-Rogue-Nation.php"
   },
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15",
+    "planning": "director_keep_filter_3D"
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
@@ -86,7 +88,8 @@
   },
   "limitations": [
     "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending.",
-    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+    "New direct still inspected; existing video is a search listing, not a certified individual clip."
   ],
   "characters": [
     {
@@ -101,5 +104,21 @@
   "photoOpportunity": {
     "instructions": "Use public pavement beside red booths facing theatre; compare night frame with daylight reference; avoid obstructing pedestrians.",
     "exactMatch": false
+  },
+  "contextFilmStills": [
+    {
+      "url": "https://www.extstreet.com/stills/1219653592952811423873905667530353468577499827158590390084.jpg",
+      "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+      "match": "Night view of phone box and street; published 00:19:11",
+      "credit": "Paramount Pictures",
+      "verification": "direct image opened and visually inspected 2026-12-15",
+      "portalEmbedding": "untested"
+    }
+  ],
+  "evidenceReview": {
+    "date": "2026-12-15",
+    "notes": "New direct still inspected; existing video is a search listing, not a certified individual clip.",
+    "videoPlaybackVerified": false,
+    "portalEmbeddingVerified": false
   }
 }
