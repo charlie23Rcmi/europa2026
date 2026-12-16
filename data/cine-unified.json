@@ -5443,7 +5443,15 @@
         ],
         "precision": "published building reference, not camera",
         "source": "https://www.jamesbondlocations.co.uk/location/old-war-office-building/",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20War%20Office%2C%20Whitehall%2C%20London"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20War%20Office%2C%20Whitehall%2C%20London",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5051,-0.1261",
+          "verified": false,
+          "scope": "Referencia exterior del Old War Office; no posición de cámara certificada.",
+          "kind": "exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified."
+        }
       },
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
@@ -5458,7 +5466,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -5474,7 +5482,7 @@
         "gps": true,
         "gpsPrecision": "published building reference, not camera",
         "maps": true,
-        "streetView": false,
+        "streetView": "Referencia exterior del Old War Office; no posición de cámara certificada.",
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -5539,7 +5547,9 @@
         "status": "pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5051,-0.1261"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/02-James-Bond/DISC-007-017.json",
         "sha": "6926ceed3964b69506606d749c5b13d5c5d4a63f"
@@ -26427,11 +26437,23 @@
         "source": "https://en.wikipedia.org/wiki/Criterion_Restaurant",
         "mapsUrl": "https://www.google.com/maps?q=51.51,-0.13417",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51,-0.13417",
           "verified": false,
-          "reason": "interior dining scene"
+          "reason": "interior dining scene",
+          "scope": "Street View exterior del Criterion; la escena es interior. El recorrido 360 histórico de 2011 muestra el comedor; no certifica la mesa ni la distribución actual.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://www.eyerevolution.co.uk/wp-content/virtual-tours/criterionrestaurant/",
+            "label": "Recorrido 360 interior (2011)",
+            "source": "https://www.eyerevolution.co.uk/virtual-tours/criterion-restaurant-piccadilly/",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
         },
-        "currentVenueHistorical": "Masala Zone Piccadilly Circus"
+        "currentVenueHistorical": "Masala Zone Piccadilly Circus",
+        "interiorGuide": "https://www.masalazone.com/locations/piccadilly-circus/"
       },
       "status": "documentary_complete_with_exception_pending_coordinator",
       "certification": "pending",
@@ -26446,7 +26468,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -26461,7 +26483,7 @@
       "componentDetail": {
         "gps": "historical building reference, not table",
         "maps": "coordinate link retained",
-        "streetView": "indoor exception; exterior is not equivalent",
+        "streetView": "Street View exterior del Criterion; la escena es interior. El recorrido 360 histórico de 2011 muestra el comedor; no certifica la mesa ni la distribución actual.",
         "distance": "calculated straight-line contextual distance",
         "time": "historical reported dialogue anchor",
         "A": "two historically inspected candidates retained",
@@ -26469,7 +26491,8 @@
         "video": "four historically approved links retained; no independent playback",
         "access": "historical venue operator and conditional customer access; permission and visit-day hours unconfirmed",
         "replication": "with staff permission, compare historic dining room and sit at a permitted table; exact table and angle unknown",
-        "duplicates": "pending global reconciliation"
+        "duplicates": "pending global reconciliation",
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -26767,7 +26790,10 @@
         "https://www.youtube.com/watch?v=LqALEp2Q46M",
         "https://en.wikipedia.org/wiki/Criterion_Restaurant",
         "https://www.masalazone.com/locations/piccadilly-circus/",
-        "https://www.masalazone.com/locations/piccadilly-circus/menu/lunch/"
+        "https://www.masalazone.com/locations/piccadilly-circus/menu/lunch/",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51,-0.13417",
+        "https://www.eyerevolution.co.uk/wp-content/virtual-tours/criterionrestaurant/",
+        "https://www.eyerevolution.co.uk/virtual-tours/criterion-restaurant-piccadilly/"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot10-v4.2.json",
@@ -26818,10 +26844,22 @@
         "source": "historical master CIN-D03-V4-TR-01.json",
         "mapsUrl": "https://www.google.com/maps?q=51.5088,-0.1283",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5088,-0.1283",
           "verified": false,
-          "reason": "interior scene"
-        }
+          "reason": "interior scene",
+          "scope": "Street View exterior de la National Gallery; la escena es interior. Recorrido virtual oficial de la galería; la pintura está catalogada en sala 40, no se certifica la sala exacta del rodaje.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://www.nationalgallery.org.uk/visiting/virtual-tours/google-street-view-virtual-tour",
+            "label": "Street View interior — National Gallery",
+            "source": "https://www.nationalgallery.org.uk/visiting/virtual-tours/google-street-view-virtual-tour",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
+        },
+        "interiorGuide": "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40"
       },
       "status": "documentary_complete_with_exception_pending_coordinator",
       "certification": "pending",
@@ -26838,7 +26876,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -26853,7 +26891,7 @@
       "componentDetail": {
         "gps": "historical gallery reference; not interior camera",
         "maps": "coordinate link retained",
-        "streetView": "indoor exception",
+        "streetView": "Street View exterior de la National Gallery; la escena es interior. Recorrido virtual oficial de la galería; la pintura está catalogada en sala 40, no se certifica la sala exacta del rodaje.",
         "distance": "calculated contextual straight line",
         "time": "historical reported timestamp",
         "A": "two historical frames retained",
@@ -26861,7 +26899,8 @@
         "video": "historically approved official V01 retained; no playback certified",
         "access": "historical gallery information; room 40 listed for painting, room 34 historic filming; visit-day access not independently verified",
         "replication": "compare painting and permitted seating, do not promise original set equivalence",
-        "duplicates": "pending global reconciliation"
+        "duplicates": "pending global reconciliation",
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -27000,7 +27039,9 @@
         "https://www.cultjer.com/video/every-now-and-then-a-trigger-has-to-be-pulled-007-meets-q-in-skyfall",
         "https://www.nationalgallery.org.uk/visiting/plan-your-visit",
         "https://www.nationalgallery.org.uk/visiting/floorplans/level-2/room-40",
-        "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire/"
+        "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire/",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5088,-0.1283",
+        "https://www.nationalgallery.org.uk/visiting/virtual-tours/google-street-view-virtual-tour"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot11-v4.2.json",
@@ -28033,9 +28074,20 @@
         "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
           "verified": false,
-          "reason": "interior scene"
+          "reason": "interior scene",
+          "scope": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. Encuadre exacto no verificado.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+            "label": "Street View interior — Hintze Hall",
+            "source": "https://artsandculture.google.com/partner/natural-history-museum",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
         },
         "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
       },
@@ -28050,7 +28102,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -28065,7 +28117,7 @@
       "componentDetail": {
         "gps": "historical building reference; Hintze Hall identified, exact interior position unknown",
         "maps": "coordinate link and museum guide",
-        "streetView": "indoor exception",
+        "streetView": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. Encuadre exacto no verificado.",
         "distance": "calculated contextual pin separation only",
         "time": "historically reported additional frame time, no exact approved frame certification",
         "A": "protected approved original URL retained; alternative not substituted",
@@ -28073,7 +28125,8 @@
         "video": "no independent clip in retrieved dossier; unresolved, not an authorized no-video closure",
         "access": "historical general admission and photography policy retained; visit-day conditions not rechecked",
         "replication": "Suggested: stand in public Hintze Hall with hall arches in background; exact frame geometry pending.",
-        "duplicates": "shared hall does not establish duplication; global reconciliation pending"
+        "duplicates": "shared hall does not establish duplication; global reconciliation pending",
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -28158,7 +28211,10 @@
         "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
-        "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+        "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
+        "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+        "https://artsandculture.google.com/partner/natural-history-museum"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot16-v4.2.json",
@@ -28205,9 +28261,20 @@
         "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
           "verified": false,
-          "reason": "interior scene"
+          "reason": "interior scene",
+          "scope": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. Encuadre exacto del reencuentro no verificado.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+            "label": "Street View interior — Hintze Hall",
+            "source": "https://artsandculture.google.com/partner/natural-history-museum",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
         },
         "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
       },
@@ -28222,7 +28289,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -28237,7 +28304,7 @@
       "componentDetail": {
         "gps": "historical building reference; exact interior position unknown",
         "maps": "coordinate link and interior guide",
-        "streetView": "indoor exception",
+        "streetView": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. Encuadre exacto del reencuentro no verificado.",
         "distance": "contextual pin separation",
         "time": true,
         "A": "exact still absent; preserve clip source",
@@ -28252,7 +28319,8 @@
           "source": "https://www.scribd.com/document/947587241/Mission",
           "precision": "Timed subtitles: Ethan recognizes Grace at 00:12:26.920; their exchange runs through 00:13:45.085. Scene-level reference; exact still and edition offset not independently verified.",
           "classification": "reference"
-        }
+        },
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -28368,7 +28436,10 @@
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
         "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
         "https://www.scribd.com/document/947587241/Mission",
-        "https://www.subtitlecat.com/subs/1175/Mission.Impossible.The.Final.Reckoning.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264%20%28SDH%29.html"
+        "https://www.subtitlecat.com/subs/1175/Mission.Impossible.The.Final.Reckoning.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264%20%28SDH%29.html",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
+        "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+        "https://artsandculture.google.com/partner/natural-history-museum"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot17-v4.2.json",
@@ -28415,9 +28486,20 @@
         "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
           "verified": false,
-          "reason": "interior scene"
+          "reason": "interior scene",
+          "scope": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall para orientar la visita a la estatua de Darwin. Plano exacto no verificado.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+            "label": "Street View interior — Hintze Hall",
+            "source": "https://artsandculture.google.com/partner/natural-history-museum",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
         },
         "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
         "landmark": "Darwin statue, staircase toward middle balcony of Hintze Hall, floor 1, per historical museum guide"
@@ -28435,7 +28517,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -28450,7 +28532,7 @@
       "componentDetail": {
         "gps": "historical building reference and specific interior statue",
         "maps": "coordinate link and interior guide",
-        "streetView": "indoor exception",
+        "streetView": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall para orientar la visita a la estatua de Darwin. Plano exacto no verificado.",
         "distance": "contextual pin separation",
         "time": true,
         "A": "exact still absent",
@@ -28465,7 +28547,8 @@
           "source": "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/",
           "precision": "Intervalo entre inicio de canción y presentación en aula; la fuente musical describe que se atenúa junto a la estatua, CineTrotter y museo confirman la secuencia. Fotograma exacto no cotejado.",
           "classification": "reference"
-        }
+        },
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -28563,7 +28646,10 @@
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
         "https://subtitlecat.com/subs/629/Eternals.%5B2021%5D.en.html",
         "https://big5.lwltv.com/subtitles/1701017054317932544",
-        "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/"
+        "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
+        "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+        "https://artsandculture.google.com/partner/natural-history-museum"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot18-v4.2.json",
@@ -28610,11 +28696,22 @@
         "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
           "verified": false,
-          "reason": "interior scene"
+          "reason": "interior scene",
+          "scope": "Street View exterior del museo; recorrido 360 general y guía oficial de la galería Minerals. No se ha verificado un panorama específico de esa galería.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://artsandculture.google.com/streetview/the-natural-history-museum/JQF3coVswSVUVw",
+            "label": "Recorrido 360 general del museo",
+            "source": "https://artsandculture.google.com/partner/natural-history-museum",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
         },
-        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
         "landmark": "Minerals Gallery first floor, near Vault, per historical museum guide"
       },
       "status": "documentary_complete_with_exception_pending_coordinator",
@@ -28628,7 +28725,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -28643,7 +28740,7 @@
       "componentDetail": {
         "gps": "historical building reference and gallery identified",
         "maps": "coordinate link and interior guide",
-        "streetView": "indoor exception",
+        "streetView": "Street View exterior del museo; recorrido 360 general y guía oficial de la galería Minerals. No se ha verificado un panorama específico de esa galería.",
         "distance": "contextual pin separation",
         "time": true,
         "A": "historical behind-the-scenes reference retained, not theatrical still",
@@ -28658,7 +28755,8 @@
           "source": "https://clip.cafe/the-mummy-2017/wait-wait-way-out-i-dont-know/",
           "precision": "Published clip metadata places the escape dialogue at 01:17:00 (29-second clip per related index). Universal production notes explicitly identify the mineral room glass-shattering escape. Corrects the previous Jekyll 00:58:51 lead; exact gallery frame remains unverified.",
           "classification": "reference"
-        }
+        },
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -28756,7 +28854,10 @@
         "https://clip.cafe/the-mummy-2017/who-are-you-s84/",
         "https://clip.cafe/the-mummy-2017/wait-wait-way-out-i-dont-know/",
         "https://paperzz.com/doc/7306717/press-kit---cinemart.sk",
-        "https://clip.cafe/the-mummy-2017/welcome-a-new-world-of-gods-monsters/"
+        "https://clip.cafe/the-mummy-2017/welcome-a-new-world-of-gods-monsters/",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
+        "https://artsandculture.google.com/streetview/the-natural-history-museum/JQF3coVswSVUVw",
+        "https://artsandculture.google.com/partner/natural-history-museum"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot19-v4.2.json",
@@ -28803,9 +28904,20 @@
         "source": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "mapsUrl": "https://www.google.com/maps?q=51.49611,-0.17639",
         "streetView": {
-          "url": null,
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
           "verified": false,
-          "reason": "interior scene"
+          "reason": "interior scene",
+          "scope": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. El montaje histórico de Dippy y el encuadre pueden diferir.",
+          "kind": "interior_scene_exterior_reference",
+          "reviewDate": "2026-12-16",
+          "verification": "Google Maps URL generated from documented GPS; panorama playback and exact camera not independently verified.",
+          "interiorTour": {
+            "url": "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+            "label": "Street View interior — Hintze Hall",
+            "source": "https://artsandculture.google.com/partner/natural-history-museum",
+            "verified": false,
+            "verification": "Tour provider page retrieved; interactive panorama not visually inspected."
+          }
         },
         "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
       },
@@ -28820,7 +28932,7 @@
       "components": {
         "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
@@ -28835,7 +28947,7 @@
       "componentDetail": {
         "gps": "historical building reference; interior arches identified",
         "maps": "coordinate link and museum guide",
-        "streetView": "indoor exception",
+        "streetView": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. El montaje histórico de Dippy y el encuadre pueden diferir.",
         "distance": "contextual pin separation only",
         "time": true,
         "A": "historical still retained; separate candidate not substituted",
@@ -28850,7 +28962,8 @@
           "source": "https://clip.cafe/paddington-2014/geographers-turn-backs/",
           "precision": "Clip de 114 s de Millicent mostrando el museo a Paddington. Buscar los arcos al inicio de la secuencia; fotograma exacto sin cotejar.",
           "classification": "reference"
-        }
+        },
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -28956,7 +29069,10 @@
         "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
-        "https://clip.cafe/paddington-2014/geographers-turn-backs/"
+        "https://clip.cafe/paddington-2014/geographers-turn-backs/",
+        "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
+        "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
+        "https://artsandculture.google.com/partner/natural-history-museum"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot20-v4.2.json",
