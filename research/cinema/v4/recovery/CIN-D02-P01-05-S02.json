@@ -15,7 +15,17 @@
     "approval": "approved",
     "referenceType": "film_still"
   },
-  "contextFilmStills": [],
+  "contextFilmStills": [
+    {
+      "id": "CIN-D02-P01-05-S02-A02",
+      "url": "https://storage.googleapis.com/moviemaps/img/1r59.c8ir29.940.jpg",
+      "source": "https://moviemaps.org/images/1r59",
+      "verification": "Director supplied and visually selected 2026-12-15; independent frame and camera verification pending",
+      "approval": "approved",
+      "referenceType": "film_still",
+      "redistributionAuthorized": false
+    }
+  ],
   "realPhotos": [
     {
       "id": "CIN-D02-P01-05-S02-B",
@@ -64,7 +74,9 @@
   },
   "sourceUrls": [
     "https://moviemaps.org/images/1r53",
-    "https://moviemaps.org/locations/byl"
+    "https://moviemaps.org/locations/byl",
+    "https://moviemaps.org/images/1r59",
+    "https://storage.googleapis.com/moviemaps/img/1r59.c8ir29.940.jpg"
   ],
   "independentReview": {
     "finding": "MovieMaps entry and direct image reopened; actual T5 represents T2, rear view of escalators.",
@@ -74,7 +86,19 @@
   "userApproval": {
     "status": "approved",
     "approvedAt": "2026-12-04",
-    "comments": "Aprobación visual y de escena; no equivale a certificación técnica."
+    "comments": "Aprobación visual y de escena; no equivale a certificación técnica.",
+    "latestReview": {
+      "date": "2026-12-15",
+      "status": "approved",
+      "frameIds": [
+        "CIN-D02-P01-05-S02-A",
+        "CIN-D02-P01-05-S02-A02"
+      ],
+      "videoIds": [
+        "V01"
+      ],
+      "scope": "Personal external references; supersedes prior audiovisual withdrawal; no technical or rights certification"
+    }
   },
   "technicalCertification": "pending",
   "feasibility": "conditional",
@@ -127,8 +151,8 @@
   },
   "coordinatorHandoff": {
     "status": "pending_audit",
-    "portalStatus": "not_authorized_for_publication",
-    "videoAssignment": "pending coordinator; no new assignment"
+    "portalStatus": "director_authorized_external_references",
+    "videoAssignment": "V01 approved by director 2026-12-15"
   },
   "lotReference": {
     "path": "research/cinema/v4/recovery/order05-lot01-day02-v4.2.json",
@@ -136,7 +160,7 @@
   },
   "order": "05",
   "assignmentDisposition": "ready_limited",
-  "publicationStatus": "pending_coordinator_audit",
+  "publicationStatus": "director_authorized_external_references",
   "consolidationSource": {
     "path": "research/cinema/v4/recovery/order05-assignment-gate-v4.2.json",
     "blobSha": "03a910ce85bcae402ec0c7ae99e691180221756c"
