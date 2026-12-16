@@ -10016,13 +10016,22 @@
       "year": 2025,
       "day": 3,
       "country": "United Kingdom",
-      "pointId": null,
+      "pointId": "opt-3-3",
       "scene": "UK premiere 2025-07-02, not a movie scene",
       "location": {
         "address": "Cineworld Leicester Square, London, UK",
-        "coordinates": null,
+        "coordinates": [
+          51.51093,
+          -0.13041
+        ],
         "source": "https://royist.com/global-calendar/superman-fan-premiere-2025/",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cineworld%20Leicester%20Square%2C%20London"
+        "mapsUrl": "https://www.google.com/maps?q=51.51093,-0.13041",
+        "coordinateSource": "https://mapcarta.com/N26573168",
+        "precision": "venue pin; premiere/homage, not a filming location",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51093,-0.13041",
+          "verified": false
+        }
       },
       "status": "closed_homage_not_filming",
       "certification": "pending",
@@ -10034,11 +10043,11 @@
         "scene": "pending"
       },
       "components": {
-        "gps": false,
+        "gps": true,
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
-        "distance": false,
+        "distance": true,
         "walking": false,
         "time": false,
         "temporalLead": false,
@@ -10049,12 +10058,12 @@
         "source": true
       },
       "componentDetail": {
-        "gps": false,
-        "gpsPrecision": null,
+        "gps": true,
+        "gpsPrecision": "venue pin; premiere/homage, not a filming location",
         "maps": true,
-        "streetView": false,
+        "streetView": true,
         "panoramaVerified": false,
-        "distance": false,
+        "distance": "Estimated straight-line distance: 107 m from Leicester Square; exact camera and walking route unverified",
         "walking": false,
         "time": false,
         "temporalLead": false,
@@ -10078,8 +10087,17 @@
       },
       "time": null,
       "distance": {
-        "straightLineMeters": null,
-        "walkingMeters": null
+        "straightLineMeters": 107,
+        "walkingMeters": null,
+        "origin": "Leicester Square",
+        "originPointId": "opt-3-3",
+        "originCoordinates": [
+          51.51,
+          -0.13
+        ],
+        "originSource": "data/mapa-operativo-d03.json#opt-3-3",
+        "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.13&destination=51.51093,-0.13041&travelmode=walking"
       },
       "access": {
         "public": "visit conditions not verified; no restricted access"
@@ -14972,7 +14990,7 @@
       "year": 2025,
       "day": 3,
       "country": "United Kingdom",
-      "pointId": "extra-d3-proposal-1",
+      "pointId": "d3-14",
       "scene": "Hunt runs across bridge",
       "location": {
         "address": "Westminster Bridge, London, UK",
@@ -14986,7 +15004,8 @@
         "streetView": {
           "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5008,-0.1219",
           "verified": false
-        }
+        },
+        "coordinateSource": "https://en.wikipedia.org/wiki/Westminster_Bridge"
       },
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
@@ -15019,7 +15038,7 @@
         "maps": true,
         "streetView": true,
         "panoramaVerified": false,
-        "distance": true,
+        "distance": "Estimated straight-line distance: 147 m from Big Ben; exact camera and walking route unverified",
         "walking": false,
         "time": true,
         "temporalLead": false,
@@ -15079,10 +15098,9 @@
         "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
       },
       "distance": {
-        "straightLineMeters": null,
+        "straightLineMeters": 147,
         "walkingMeters": null,
-        "originPointId": "extra-d3-proposal-1",
-        "reason": "assigned extra has no inventory coordinates",
+        "originPointId": "d3-14",
         "alternateOriginDistance": {
           "origin": "Big Ben",
           "originPointId": "d3-14",
@@ -15095,7 +15113,15 @@
           "walkingMeters": null,
           "method": "Haversine approximate pins",
           "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5008,-0.1219&travelmode=walking"
-        }
+        },
+        "origin": "Big Ben",
+        "originCoordinates": [
+          51.501,
+          -0.124
+        ],
+        "originSource": "data/mapa-operativo-d03.json#d3-14",
+        "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5008,-0.1219&travelmode=walking"
       },
       "access": {
         "public": "public bridge pavement; no guaranteed itinerary stop",
@@ -15434,7 +15460,7 @@
       "year": 2001,
       "day": 3,
       "country": "United Kingdom",
-      "pointId": null,
+      "pointId": "opt-3-0",
       "scene": "Station sequence",
       "location": {
         "address": "King's Cross Station, UK",
@@ -15464,7 +15490,7 @@
         "maps": true,
         "streetView": true,
         "panoramaVerified": false,
-        "distance": false,
+        "distance": true,
         "walking": false,
         "time": true,
         "temporalLead": false,
@@ -15480,7 +15506,7 @@
         "maps": true,
         "streetView": true,
         "panoramaVerified": false,
-        "distance": false,
+        "distance": "Estimated straight-line distance: 1355 m from British Museum; exact camera and walking route unverified",
         "walking": false,
         "time": true,
         "temporalLead": false,
@@ -15506,8 +15532,17 @@
         "verification": "Ext.Street named scene entry directly read 2026-12-14; independent playback not performed"
       },
       "distance": {
-        "straightLineMeters": null,
-        "walkingMeters": null
+        "straightLineMeters": 1355,
+        "walkingMeters": null,
+        "origin": "British Museum",
+        "originPointId": "opt-3-0",
+        "originCoordinates": [
+          51.519,
+          -0.127
+        ],
+        "originSource": "data/mapa-operativo-d03.json#opt-3-0",
+        "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.519,-0.127&destination=51.530972222222,-0.12333333333333&travelmode=walking"
       },
       "access": {
         "public": "Real filming platforms 4–5, not tourist trolley; platform access subject to station rules."
@@ -15546,7 +15581,8 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 99,
+      "planningReason": "Director autorizó traslado a Día 99 el 2026-12-16; King's Cross fuera del umbral de proximidad."
     },
     {
       "id": "DISC-HP-003",
@@ -25834,16 +25870,17 @@
       "location": {
         "address": "St Paul's Cathedral, Canon Alley side, London",
         "coordinates": [
-          51.514,
-          -0.098
+          51.51451,
+          -0.098433
         ],
-        "precision": "contextual cathedral reference; actual entrance pin not established",
+        "precision": "Canon Alley street reference; exact north entrance and camera not certified",
         "source": "research/inventory.json",
-        "mapsUrl": "https://www.google.com/maps?q=51.514,-0.098",
+        "mapsUrl": "https://www.google.com/maps?q=51.51451,-0.098433",
         "streetView": {
-          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.514,-0.098",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51451,-0.098433",
           "verified": false
-        }
+        },
+        "coordinateSource": "https://www.streetlist.co.uk/ec/ec4m/ec4m-7/canon-alley"
       },
       "status": "documentary_complete_with_exception_pending_coordinator",
       "certification": "pending",
@@ -25860,7 +25897,7 @@
         "maps": true,
         "streetView": true,
         "panoramaVerified": false,
-        "distance": false,
+        "distance": true,
         "walking": false,
         "time": true,
         "temporalLead": false,
@@ -25871,17 +25908,20 @@
         "source": true
       },
       "componentDetail": {
-        "gps": "functional cathedral reference; precise doorway unresolved",
-        "maps": "historical coordinate link retained",
-        "streetView": "historical link, panorama not verified",
-        "distance": "same itinerary landmark; actual doorway distance unknown, no false zero",
+        "gps": true,
+        "maps": true,
+        "streetView": true,
+        "distance": "Estimated straight-line distance: 64 m from St Paul's Cathedral; exact camera and walking route unverified",
         "time": "historical reported time",
         "A": "historical candidate retained",
         "B": "historical oblique perspective retained",
         "video": "historically approved V01 shared with SP-01; no playback certified",
         "access": "public exterior where permitted; interior ticket required",
         "replication": "Outside steps only where permitted",
-        "duplicates": "distinct framing and historical time from SP-01; shared video not proof of duplication; global reconciliation pending"
+        "duplicates": "distinct framing and historical time from SP-01; shared video not proof of duplication; global reconciliation pending",
+        "gpsPrecision": "Canon Alley street reference; exact north entrance and camera not certified",
+        "walking": false,
+        "panoramaVerified": false
       },
       "media": {
         "A": {
@@ -25973,10 +26013,12 @@
           51.514,
           -0.098
         ],
-        "originSource": "research/inventory.json#opt-3-6",
-        "straightLineMeters": null,
+        "originSource": "data/mapa-operativo-d03.json#opt-3-6",
+        "straightLineMeters": 64,
         "walkingMeters": null,
-        "method": "same contextual pin as itinerary; actual doorway distance cannot be inferred; no measured route"
+        "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+        "originPointId": "opt-3-6",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.51451,-0.098433&travelmode=walking"
       },
       "access": {
         "date": "2026-12-22",

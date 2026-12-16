@@ -86,7 +86,7 @@ def build():
     evidence = ROOT / "research/cinema/catalog-evidence-overrides.json"
     if evidence.exists():
         patches = json.loads(evidence.read_text(encoding="utf-8"))
-        allowed = {"approval", "captureReview", "components", "componentDetail", "media", "sourceUrls", "limitations", "evidenceReview"}
+        allowed = {"approval", "captureReview", "components", "componentDetail", "media", "sourceUrls", "limitations", "evidenceReview", "location", "distance", "pointId"}
         if not isinstance(patches, dict) or set(patches) - seen:
             raise ValueError("Invalid evidence override IDs")
         for r in records:

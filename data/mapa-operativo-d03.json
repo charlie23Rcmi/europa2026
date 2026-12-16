@@ -1,5 +1,5 @@
 {
-  "version": "D03-V7",
+  "version": "D03-V8",
   "day": 3,
   "points": [
     {
@@ -1028,7 +1028,9 @@
       "a": false,
       "b": true,
       "v": true,
-      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+      "referenceDistance": 41,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-BAT-006",
@@ -1047,7 +1049,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+      "referenceDistance": 623,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-BAT-007",
@@ -1066,7 +1070,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+      "referenceDistance": 3540,
+      "referenceOrigin": "Tower Bridge"
     },
     {
       "id": "DISC-BAT-011",
@@ -1085,7 +1091,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 223,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-BAT-013",
@@ -1104,7 +1112,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+      "referenceDistance": 399,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-BAT-014",
@@ -1123,7 +1133,9 @@
       "a": false,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 807,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-BAT-018",
@@ -1142,7 +1154,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 812,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-BAT-019",
@@ -1161,7 +1175,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
+      "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
+      "referenceDistance": 183,
+      "referenceOrigin": "Westminster Abbey"
     },
     {
       "id": "DISC-007-003",
@@ -1180,7 +1196,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 462,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-007-004",
@@ -1199,7 +1217,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 462,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-007-005",
@@ -1218,7 +1238,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 623,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-007-006",
@@ -1237,7 +1259,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 147,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-007-007",
@@ -1256,7 +1280,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 167,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-007-008",
@@ -1275,7 +1301,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 329,
+      "referenceOrigin": "Downing Street"
     },
     {
       "id": "DISC-007-009",
@@ -1294,7 +1322,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 156,
+      "referenceOrigin": "Big Ben"
     },
     {
       "id": "DISC-007-011",
@@ -1313,7 +1343,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 698,
+      "referenceOrigin": "Belgravia"
     },
     {
       "id": "DISC-007-012",
@@ -1332,7 +1364,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 353,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-007-013",
@@ -1351,7 +1385,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 269,
+      "referenceOrigin": "Tower of London"
     },
     {
       "id": "DISC-007-014",
@@ -1370,7 +1406,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 191,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-007-016",
@@ -1389,7 +1427,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 49,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-007-017",
@@ -1408,7 +1448,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 242,
+      "referenceOrigin": "Downing Street"
     },
     {
       "id": "DISC-007-018",
@@ -1427,7 +1469,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 397,
+      "referenceOrigin": "Mayfair"
     },
     {
       "id": "DISC-007-019",
@@ -1446,7 +1490,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 292,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-007-023",
@@ -1465,7 +1511,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 417,
+      "referenceOrigin": "Tower Bridge"
     },
     {
       "id": "DISC-007-024",
@@ -1484,7 +1532,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5752,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-007-025",
@@ -1503,7 +1553,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 352,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-DC-003",
@@ -1522,7 +1574,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 44,
+      "referenceOrigin": "British Museum"
     },
     {
       "id": "DISC-DC-004",
@@ -1541,7 +1595,9 @@
       "a": false,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 92,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-DC-005",
@@ -1560,7 +1616,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 16,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-DC-010",
@@ -1579,7 +1637,9 @@
       "a": false,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 136,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-DC-013",
@@ -1598,7 +1658,9 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 512,
+      "referenceOrigin": "British Museum"
     },
     {
       "id": "DISC-DC-014",
@@ -1617,23 +1679,30 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 195,
+      "referenceOrigin": "British Museum"
     },
     {
       "id": "DISC-DC-019",
       "p": "Superman",
       "l": "Cineworld Leicester Square, London, UK",
-      "c": null,
+      "c": [
+        51.51093,
+        -0.13041
+      ],
       "t": "",
-      "pointId": null,
+      "pointId": "opt-3-3",
       "category": "03-DC",
       "status": "closed_homage_not_filming",
-      "precision": "",
-      "maps": "https://www.google.com/maps/search/?api=1&query=Cineworld%20Leicester%20Square%2C%20London",
+      "precision": "venue pin; premiere/homage, not a filming location",
+      "maps": "https://www.google.com/maps?q=51.51093,-0.13041",
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 107,
+      "referenceOrigin": "Leicester Square"
     },
     {
       "id": "DISC-MV-001",
@@ -1652,7 +1721,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 70,
+      "referenceOrigin": "Tower Bridge"
     },
     {
       "id": "DISC-MV-002",
@@ -1671,7 +1742,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 70,
+      "referenceOrigin": "Tower Bridge"
     },
     {
       "id": "DISC-MV-003",
@@ -1690,7 +1763,9 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 555,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-MV-004",
@@ -1709,7 +1784,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 8,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-MV-005",
@@ -1728,7 +1805,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 98,
+      "referenceOrigin": "Downing Street"
     },
     {
       "id": "DISC-MV-007",
@@ -1747,7 +1826,9 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 354,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-MV-008",
@@ -1766,7 +1847,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 830,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-MV-009",
@@ -1785,7 +1868,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 431,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "DISC-MV-013",
@@ -1804,7 +1889,9 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 488,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-MV-014",
@@ -1823,7 +1910,9 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 512,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-MV-015",
@@ -1842,7 +1931,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 976,
+      "referenceOrigin": "Mayfair"
     },
     {
       "id": "DISC-MV-018",
@@ -1861,12 +1952,14 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 243,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-MI-006",
       "p": "Mission: Impossible – Rogue Nation",
-      "l": "5 Air Street, London, UK",
+      "l": "Air Street, London, UK",
       "c": [
         51.50962,
         -0.13601
@@ -1880,7 +1973,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 145,
+      "referenceOrigin": "Piccadilly Circus"
     },
     {
       "id": "DISC-MI-007",
@@ -1899,7 +1994,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 117,
+      "referenceOrigin": "Piccadilly Circus"
     },
     {
       "id": "DISC-MI-009",
@@ -1918,7 +2015,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 8,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-MI-010",
@@ -1929,7 +2028,7 @@
         -0.1219
       ],
       "t": "00:32:45",
-      "pointId": "extra-d3-proposal-1",
+      "pointId": "d3-14",
       "category": "05-Mission-Impossible",
       "status": "recovery_saved_conditioned_pending_coordinator",
       "precision": "functional bridge midpoint; not camera",
@@ -1937,7 +2036,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 147,
+      "referenceOrigin": "Big Ben"
     },
     {
       "id": "DISC-MI-011",
@@ -1956,7 +2057,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 98,
+      "referenceOrigin": "Downing Street"
     },
     {
       "id": "DISC-HP-001",
@@ -1975,26 +2078,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-HP-002",
-      "p": "Harry Potter and the Philosopher's Stone",
-      "l": "King's Cross Station, UK",
-      "c": [
-        51.530972222222,
-        -0.12333333333333
-      ],
-      "t": "00:31:46",
-      "pointId": null,
-      "category": "06-Harry-Potter-Fantastic-Beasts",
-      "status": "reserve_unresolved_evidence",
-      "precision": "station reference, not platform camera",
-      "maps": "https://www.google.com/maps?q=51.530972222222,-0.12333333333333",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 749,
+      "referenceOrigin": "Tower of London"
     },
     {
       "id": "DISC-HP-007",
@@ -2013,7 +2099,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 252,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "DISC-HP-008",
@@ -2032,7 +2120,9 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 11,
+      "referenceOrigin": "Piccadilly Circus"
     },
     {
       "id": "DISC-ACT-012",
@@ -2051,7 +2141,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 102,
+      "referenceOrigin": "Downing Street"
     },
     {
       "id": "DISC-ACT-013",
@@ -2070,7 +2162,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 551,
+      "referenceOrigin": "Mayfair"
     },
     {
       "id": "DISC-ADV-002",
@@ -2089,7 +2183,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 67,
+      "referenceOrigin": "Westminster Abbey"
     },
     {
       "id": "DISC-NH-001",
@@ -2108,7 +2204,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5512,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-002",
@@ -2127,7 +2225,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5690,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-003",
@@ -2146,7 +2246,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5571,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-004",
@@ -2165,7 +2267,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5656,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-005",
@@ -2184,7 +2288,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 6283,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-006",
@@ -2203,7 +2309,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 552,
+      "referenceOrigin": "Mayfair"
     },
     {
       "id": "DISC-NH-007",
@@ -2222,7 +2330,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 104,
+      "referenceOrigin": "Leicester Square"
     },
     {
       "id": "DISC-NH-008",
@@ -2241,7 +2351,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 346,
+      "referenceOrigin": "Covent Garden"
     },
     {
       "id": "DISC-NH-009",
@@ -2260,7 +2372,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5537,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-010",
@@ -2279,7 +2393,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5588,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-011",
@@ -2298,7 +2414,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5457,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-012",
@@ -2317,7 +2435,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5413,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-013",
@@ -2336,7 +2456,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5218,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "DISC-NH-014",
@@ -2355,7 +2477,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 5656,
+      "referenceOrigin": "Park Plaza London Park Royal"
     },
     {
       "id": "CIN-D03-P03-01-S01",
@@ -2374,7 +2498,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 75,
+      "referenceOrigin": "Albert Memorial"
     },
     {
       "id": "CIN-D03-V4-WB-01",
@@ -2393,7 +2519,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 291,
+      "referenceOrigin": "Big Ben"
     },
     {
       "id": "CIN-D03-V4-BB-02",
@@ -2412,7 +2540,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 77,
+      "referenceOrigin": "Big Ben"
     },
     {
       "id": "CIN-D03-V4-SP-01",
@@ -2431,26 +2561,30 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 63,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "CIN-D03-V4-SP-02",
       "p": "Mission: Impossible — Fallout",
       "l": "St Paul's Cathedral, Canon Alley side, London",
       "c": [
-        51.514,
-        -0.098
+        51.51451,
+        -0.098433
       ],
       "t": "01:32:13",
       "pointId": "opt-3-6",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
-      "precision": "contextual cathedral reference; actual entrance pin not established",
-      "maps": "https://www.google.com/maps?q=51.514,-0.098",
+      "precision": "Canon Alley street reference; exact north entrance and camera not certified",
+      "maps": "https://www.google.com/maps?q=51.51451,-0.098433",
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 64,
+      "referenceOrigin": "St Paul's Cathedral"
     },
     {
       "id": "CIN-D03-V4-PIC-01",
@@ -2469,7 +2603,9 @@
       "a": true,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 12,
+      "referenceOrigin": "Piccadilly Circus"
     },
     {
       "id": "CIN-D03-V4-TR-01",
@@ -2488,7 +2624,9 @@
       "a": true,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 91,
+      "referenceOrigin": "Trafalgar Square"
     },
     {
       "id": "CIN-D03-V4-BP-01",
@@ -2507,7 +2645,9 @@
       "a": true,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 62,
+      "referenceOrigin": "Buckingham Palace"
     },
     {
       "id": "CIN-D03-P01-V4-01",
@@ -2526,7 +2666,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 493,
+      "referenceOrigin": "South Kensington"
     },
     {
       "id": "CIN-D03-P01-09-S01",
@@ -2545,7 +2687,9 @@
       "a": true,
       "b": false,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 886,
+      "referenceOrigin": "South Kensington"
     },
     {
       "id": "CIN-D03-P02-02-E02",
@@ -2564,7 +2708,9 @@
       "a": true,
       "b": false,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 39,
+      "referenceOrigin": "Royal Albert Hall"
     },
     {
       "id": "CIN-D03-P04-01-S01",
@@ -2583,7 +2729,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 30,
+      "referenceOrigin": "Natural History Museum"
     },
     {
       "id": "CIN-D03-P04-01-S02",
@@ -2602,7 +2750,9 @@
       "a": false,
       "b": true,
       "v": true,
-      "release": ""
+      "release": "",
+      "referenceDistance": 30,
+      "referenceOrigin": "Natural History Museum"
     },
     {
       "id": "CIN-D03-P04-02-S01",
@@ -2621,7 +2771,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 30,
+      "referenceOrigin": "Natural History Museum"
     },
     {
       "id": "CIN-D03-P04-03-S01",
@@ -2640,7 +2792,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 30,
+      "referenceOrigin": "Natural History Museum"
     },
     {
       "id": "CIN-D03-P04-05-S01",
@@ -2659,7 +2813,9 @@
       "a": true,
       "b": true,
       "v": false,
-      "release": ""
+      "release": "",
+      "referenceDistance": 30,
+      "referenceOrigin": "Natural History Museum"
     },
     {
       "id": "DISC-BAT-020",
@@ -2678,7 +2834,9 @@
       "a": false,
       "b": true,
       "v": false,
-      "release": "unreleased candidate; do not claim final cut"
+      "release": "unreleased candidate; do not claim final cut",
+      "referenceDistance": 59,
+      "referenceOrigin": "Royal Albert Hall"
     },
     {
       "id": "DISC-BAT-021",
@@ -2697,7 +2855,9 @@
       "a": false,
       "b": false,
       "v": false,
-      "release": "unreleased candidate; do not claim final cut"
+      "release": "unreleased candidate; do not claim final cut",
+      "referenceDistance": 990,
+      "referenceOrigin": "Soho Londres"
     }
   ],
   "segments": [

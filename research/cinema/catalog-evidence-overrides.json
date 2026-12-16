@@ -488,6 +488,67 @@
     "approval": {
       "scene": "pending",
       "planning": "director_keep_filter_3C"
+    },
+    "location": {
+      "address": "Cineworld Leicester Square, London, UK",
+      "coordinates": [
+        51.51093,
+        -0.13041
+      ],
+      "source": "https://royist.com/global-calendar/superman-fan-premiere-2025/",
+      "mapsUrl": "https://www.google.com/maps?q=51.51093,-0.13041",
+      "coordinateSource": "https://mapcarta.com/N26573168",
+      "precision": "venue pin; premiere/homage, not a filming location",
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51093,-0.13041",
+        "verified": false
+      }
+    },
+    "distance": {
+      "straightLineMeters": 107,
+      "walkingMeters": null,
+      "origin": "Leicester Square",
+      "originPointId": "opt-3-3",
+      "originCoordinates": [
+        51.51,
+        -0.13
+      ],
+      "originSource": "data/mapa-operativo-d03.json#opt-3-3",
+      "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+      "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.13&destination=51.51093,-0.13041&travelmode=walking"
+    },
+    "pointId": "opt-3-3",
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": false,
+      "temporalLead": false,
+      "A": false,
+      "B": false,
+      "video": true,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "venue pin; premiere/homage, not a filming location",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": "Estimated straight-line distance: 107 m from Leicester Square; exact camera and walking route unverified",
+      "walking": false,
+      "time": false,
+      "temporalLead": false,
+      "timeDetail": null,
+      "A": false,
+      "B": false,
+      "video": true,
+      "access": true,
+      "source": true
     }
   },
   "DISC-MV-001": {
@@ -812,6 +873,84 @@
       "notes": "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point.",
       "videoPlaybackVerified": false,
       "portalEmbeddingVerified": false
+    },
+    "location": {
+      "address": "Westminster Bridge, London, UK",
+      "coordinates": [
+        51.5008,
+        -0.1219
+      ],
+      "source": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+      "mapsUrl": "https://www.google.com/maps?q=51.5008,-0.1219",
+      "precision": "functional bridge midpoint; not camera",
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5008,-0.1219",
+        "verified": false
+      },
+      "coordinateSource": "https://en.wikipedia.org/wiki/Westminster_Bridge"
+    },
+    "distance": {
+      "straightLineMeters": 147,
+      "walkingMeters": null,
+      "originPointId": "d3-14",
+      "alternateOriginDistance": {
+        "origin": "Big Ben",
+        "originPointId": "d3-14",
+        "originCoordinates": [
+          51.501,
+          -0.124
+        ],
+        "originSource": "research/inventory.json#d3-14",
+        "straightLineMeters": 147,
+        "walkingMeters": null,
+        "method": "Haversine approximate pins",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5008,-0.1219&travelmode=walking"
+      },
+      "origin": "Big Ben",
+      "originCoordinates": [
+        51.501,
+        -0.124
+      ],
+      "originSource": "data/mapa-operativo-d03.json#d3-14",
+      "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+      "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.124&destination=51.5008,-0.1219&travelmode=walking"
+    },
+    "pointId": "d3-14",
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": true,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "functional bridge midpoint; not camera",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": "Estimated straight-line distance: 147 m from Big Ben; exact camera and walking route unverified",
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "00:32:45",
+        "source": "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+        "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
+      },
+      "A": true,
+      "B": true,
+      "video": true,
+      "access": true,
+      "source": true
     }
   },
   "DISC-MI-011": {
@@ -1378,6 +1517,135 @@
       "status": "approved",
       "scene": "approved",
       "date": "2026-12-15"
+    }
+  },
+  "CIN-D03-V4-SP-02": {
+    "location": {
+      "address": "St Paul's Cathedral, Canon Alley side, London",
+      "coordinates": [
+        51.51451,
+        -0.098433
+      ],
+      "precision": "Canon Alley street reference; exact north entrance and camera not certified",
+      "source": "research/inventory.json",
+      "mapsUrl": "https://www.google.com/maps?q=51.51451,-0.098433",
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.51451,-0.098433",
+        "verified": false
+      },
+      "coordinateSource": "https://www.streetlist.co.uk/ec/ec4m/ec4m-7/canon-alley"
+    },
+    "distance": {
+      "origin": "St Paul's Cathedral",
+      "originCoordinates": [
+        51.514,
+        -0.098
+      ],
+      "originSource": "data/mapa-operativo-d03.json#opt-3-6",
+      "straightLineMeters": 64,
+      "walkingMeters": null,
+      "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+      "originPointId": "opt-3-6",
+      "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.098&destination=51.51451,-0.098433&travelmode=walking"
+    },
+    "pointId": "opt-3-6",
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": true,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "distance": "Estimated straight-line distance: 64 m from St Paul's Cathedral; exact camera and walking route unverified",
+      "time": "historical reported time",
+      "A": "historical candidate retained",
+      "B": "historical oblique perspective retained",
+      "video": "historically approved V01 shared with SP-01; no playback certified",
+      "access": "public exterior where permitted; interior ticket required",
+      "replication": "Outside steps only where permitted",
+      "duplicates": "distinct framing and historical time from SP-01; shared video not proof of duplication; global reconciliation pending",
+      "gpsPrecision": "Canon Alley street reference; exact north entrance and camera not certified",
+      "walking": false,
+      "panoramaVerified": false
+    }
+  },
+  "DISC-HP-002": {
+    "location": {
+      "address": "King's Cross Station, UK",
+      "coordinates": [
+        51.530972222222,
+        -0.12333333333333
+      ],
+      "precision": "station reference, not platform camera",
+      "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
+      "mapsUrl": "https://www.google.com/maps?q=51.530972222222,-0.12333333333333",
+      "coordinateSource": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_King%27s_Cross",
+      "streetView": {
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.530972222222,-0.12333333333333",
+        "verified": false
+      }
+    },
+    "distance": {
+      "straightLineMeters": 1355,
+      "walkingMeters": null,
+      "origin": "British Museum",
+      "originPointId": "opt-3-0",
+      "originCoordinates": [
+        51.519,
+        -0.127
+      ],
+      "originSource": "data/mapa-operativo-d03.json#opt-3-0",
+      "method": "Haversine; approximate reference pins, not measured walking route or camera position",
+      "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.519,-0.127&destination=51.530972222222,-0.12333333333333&travelmode=walking"
+    },
+    "pointId": "opt-3-0",
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": false,
+      "B": false,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "station reference, not platform camera",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": "Estimated straight-line distance: 1355 m from British Museum; exact camera and walking route unverified",
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "00:31:46",
+        "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
+        "verification": "Ext.Street named scene entry directly read 2026-12-14; independent playback not performed"
+      },
+      "A": false,
+      "B": false,
+      "video": false,
+      "access": true,
+      "source": true
     }
   }
 }

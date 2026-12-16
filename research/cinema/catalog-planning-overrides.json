@@ -253,5 +253,10 @@
     "planningDay": 99,
     "originalDay": 2,
     "reason": "Reserva cinematográfica autorizada por el director; fuera del recorrido previsto en Heathrow T2."
+  },
+  "DISC-HP-002": {
+    "originalDay": 3,
+    "planningDay": 99,
+    "reason": "Director autorizó traslado a Día 99 el 2026-12-16; King's Cross fuera del umbral de proximidad."
   }
 }
