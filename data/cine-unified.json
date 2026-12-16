@@ -693,7 +693,12 @@
         "walking": false,
         "time": false,
         "temporalLead": false,
-        "timeDetail": null,
+        "timeDetail": {
+          "value": null,
+          "source": "https://www.productionlist.com/production/batman-part-ii",
+          "precision": "Película en posproducción, estreno previsto 18/02/2028 según fuente del 14/12/2026. No existe minuto de montaje final público.",
+          "classification": "unreleased"
+        },
         "A": false,
         "B": true,
         "video": true,
@@ -727,7 +732,18 @@
           }
         ]
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "unreleased",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": null,
+          "description": "Película en posproducción, estreno previsto 18/02/2028 según fuente del 14/12/2026. No existe minuto de montaje final público.",
+          "sources": [
+            "https://www.productionlist.com/production/batman-part-ii"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "origin": "St Paul's Cathedral",
         "originCoordinates": [
@@ -793,7 +809,9 @@
         "result": "No title match for Part II in six reviewed files; other selections and individual historical dossiers not exhaustively checked."
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.productionlist.com/production/batman-part-ii"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-005.json",
         "sha": "f427c81282c295a2412b4d9447e15735581f652a"
@@ -2663,7 +2681,12 @@
         "walking": false,
         "time": false,
         "temporalLead": false,
-        "timeDetail": null,
+        "timeDetail": {
+          "value": null,
+          "source": "https://www.productionlist.com/production/batman-part-ii",
+          "precision": "Película aún no estrenada; no existe minuto público ni escena final confirmada.",
+          "classification": "unreleased"
+        },
         "A": false,
         "B": false,
         "video": false,
@@ -2675,7 +2698,18 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "unreleased",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": null,
+          "description": "Película aún no estrenada; no existe minuto público ni escena final confirmada.",
+          "sources": [
+            "https://www.productionlist.com/production/batman-part-ii"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "origin": "Westminster Abbey",
         "originCoordinates": [
@@ -2749,7 +2783,9 @@
         "result": "No title match for Part II in six reviewed files; other selections and individual historical dossiers not exhaustively checked."
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.productionlist.com/production/batman-part-ii"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-019.json",
         "sha": "a7f08313f567ae094ae6a5faf4022e3af88cc2cc"
@@ -7819,8 +7855,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": false,
         "B": false,
         "video": false,
@@ -7835,9 +7871,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:47:46–01:48:26",
+          "source": "https://clip.cafe/justice-league-2017/it-shows-us-new-possibilities-and-challenges-us-to-pursue-them/",
+          "precision": "Intervalo publicado del montaje final con diálogo del ladrón; Movie-Locations identifica entrevista exterior del British Museum. Fotograma exacto no reproducido.",
+          "classification": "reference"
+        },
         "A": false,
         "B": false,
         "video": false,
@@ -7849,7 +7890,25 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:47:46–01:48:26",
+          "description": "Intervalo publicado del montaje final con diálogo del ladrón; Movie-Locations identifica entrevista exterior del British Museum. Fotograma exacto no reproducido.",
+          "sources": [
+            "https://clip.cafe/justice-league-2017/it-shows-us-new-possibilities-and-challenges-us-to-pursue-them/",
+            "https://www.movie-locations.com/movies/j/Justice-League-film-locations.php",
+            "https://www.atlasofwonders.com/2017/11/justice-league-filming-locations.html"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "01:47:46–01:48:26",
+          "source": "https://clip.cafe/justice-league-2017/it-shows-us-new-possibilities-and-challenges-us-to-pursue-them/",
+          "precision": "Intervalo publicado del montaje final con diálogo del ladrón; Movie-Locations identifica entrevista exterior del British Museum. Fotograma exacto no reproducido.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "origin": "British Museum",
         "originCoordinates": [
@@ -7883,7 +7942,11 @@
         "status": "pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://clip.cafe/justice-league-2017/it-shows-us-new-possibilities-and-challenges-us-to-pursue-them/",
+        "https://www.movie-locations.com/movies/j/Justice-League-film-locations.php",
+        "https://www.atlasofwonders.com/2017/11/justice-league-filming-locations.html"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/03-DC/DISC-DC-003.json",
         "sha": "27f68461e93c31d9a7d18e5abdb9d3242aabee35"
@@ -8091,8 +8154,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": true,
         "B": false,
         "video": false,
@@ -8107,9 +8170,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "02:09:26–02:10:23",
+          "source": "https://clip.cafe/wonder-woman-2017/i-used-want-save-the-world-s1/",
+          "precision": "Intervalo del epílogo de 57 s; buscar celebración del armisticio dentro del montaje o inmediatamente antes. Fotograma de Trafalgar no cotejado.",
+          "classification": "reference"
+        },
         "A": true,
         "B": false,
         "video": false,
@@ -8128,7 +8196,24 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "02:09:26–02:10:23",
+          "description": "Intervalo del epílogo de 57 s; buscar celebración del armisticio dentro del montaje o inmediatamente antes. Fotograma de Trafalgar no cotejado.",
+          "sources": [
+            "https://clip.cafe/wonder-woman-2017/i-used-want-save-the-world-s1/",
+            "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "02:09:26–02:10:23",
+          "source": "https://clip.cafe/wonder-woman-2017/i-used-want-save-the-world-s1/",
+          "precision": "Intervalo del epílogo de 57 s; buscar celebración del armisticio dentro del montaje o inmediatamente antes. Fotograma de Trafalgar no cotejado.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "origin": "Trafalgar Square",
         "originCoordinates": [
@@ -8162,7 +8247,10 @@
         "status": "pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://clip.cafe/wonder-woman-2017/i-used-want-save-the-world-s1/",
+        "https://www.sceen-it.com/sceen/2782/Wonder-Woman/Trafalgar-Square"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/03-DC/DISC-DC-005.json",
         "sha": "b7ef815e67463885900bfb23ce5346520e401a81"
@@ -10067,7 +10155,12 @@
         "walking": false,
         "time": false,
         "temporalLead": false,
-        "timeDetail": null,
+        "timeDetail": {
+          "value": null,
+          "source": "https://royist.com/global-calendar/superman-fan-premiere-2025/",
+          "precision": "Premiere real, 02/07/2025, no escena dentro de la película.",
+          "classification": "event"
+        },
         "A": false,
         "B": false,
         "video": true,
@@ -10085,7 +10178,19 @@
           }
         ]
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "event",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": null,
+          "description": "Premiere real, 02/07/2025, no escena dentro de la película.",
+          "sources": [
+            "https://royist.com/global-calendar/superman-fan-premiere-2025/",
+            "https://www.youtube.com/watch?v=jM5rIlULr7k"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "straightLineMeters": 107,
         "walkingMeters": null,
@@ -10120,7 +10225,10 @@
         "status": "pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://royist.com/global-calendar/superman-fan-premiere-2025/",
+        "https://www.youtube.com/watch?v=jM5rIlULr7k"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/03-DC/DISC-DC-019.json",
         "sha": "f9e86c1d7d5d06ccbf048c8a3db76d867c52e1d5"
@@ -10531,8 +10639,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": true,
         "B": false,
         "video": false,
@@ -10547,9 +10655,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:34:15–01:34:41",
+          "source": "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+          "precision": "Diálogo de los alumnos en el piso superior del autobús; MovieMaps identifica a Ned y MJ en el autobús. Intervalo de secuencia, no segundo de fotograma.",
+          "classification": "reference"
+        },
         "A": true,
         "B": false,
         "video": false,
@@ -10569,7 +10682,25 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:34:15–01:34:41",
+          "description": "Diálogo de los alumnos en el piso superior del autobús; MovieMaps identifica a Ned y MJ en el autobús. Intervalo de secuencia, no segundo de fotograma.",
+          "sources": [
+            "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+            "https://moviemaps.org/images/1p6n",
+            "https://clip.cafe/spider-man-far-from-home-2019/sir-is-it-still-safe-on-the-top-or-should-we-all-come-down/"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "01:34:15–01:34:41",
+          "source": "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+          "precision": "Diálogo de los alumnos en el piso superior del autobús; MovieMaps identifica a Ned y MJ en el autobús. Intervalo de secuencia, no segundo de fotograma.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "origin": "Tower Bridge",
         "originCoordinates": [
@@ -10601,7 +10732,11 @@
         "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+        "https://moviemaps.org/images/1p6n",
+        "https://clip.cafe/spider-man-far-from-home-2019/sir-is-it-still-safe-on-the-top-or-should-we-all-come-down/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-001.json",
         "sha": "ceb6a7f3b00711cf9b1832691656cf8d111f91db"
@@ -10658,7 +10793,7 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
+        "temporalLead": true,
         "A": false,
         "B": false,
         "video": false,
@@ -10674,8 +10809,13 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:34:44–01:35:30",
+          "source": "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+          "precision": "Pista de inicio de batalla y evacuación del puente. No se ha identificado la toma del muelle ni si corresponde a rodaje real, decorado o CGI.",
+          "classification": "lead"
+        },
         "A": false,
         "B": false,
         "video": false,
@@ -10687,7 +10827,19 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "lead",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:34:44–01:35:30",
+          "description": "Pista de inicio de batalla y evacuación del puente. No se ha identificado la toma del muelle ni si corresponde a rodaje real, decorado o CGI.",
+          "sources": [
+            "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+            "https://mapsofmovies.com/es/f/spider-man-far-from-home/"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "origin": "Tower Bridge",
         "originCoordinates": [
@@ -10720,7 +10872,10 @@
         "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
+        "https://mapsofmovies.com/es/f/spider-man-far-from-home/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-002.json",
         "sha": "e4da55a6c744f57b4435dcf2ecfb70411bfcc934"
@@ -10900,7 +11055,7 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
+        "temporalLead": true,
         "A": true,
         "B": false,
         "video": false,
@@ -10916,8 +11071,13 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:48:04–01:52:56",
+          "source": "https://clip.cafe/captain-america-the-first-avenger-2011/the-107th/",
+          "precision": "Buscar montaje de victoria después de la despedida de Peggy (clip de 126 s iniciado a 01:45:58) y antes del encuentro con Fury a 01:52:56. No hay segundo de Trafalgar cotejado.",
+          "classification": "lead"
+        },
         "A": true,
         "B": false,
         "video": false,
@@ -10936,7 +11096,20 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "lead",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:48:04–01:52:56",
+          "description": "Buscar montaje de victoria después de la despedida de Peggy (clip de 126 s iniciado a 01:45:58) y antes del encuentro con Fury a 01:52:56. No hay segundo de Trafalgar cotejado.",
+          "sources": [
+            "https://clip.cafe/captain-america-the-first-avenger-2011/the-107th/",
+            "https://www.moviemaps.org/movies/ke",
+            "https://clip.cafe/captain-america-the-first-avenger-2011/look-im-sorry-about-little-show-back-there/"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "origin": "Trafalgar Square",
         "originCoordinates": [
@@ -10968,7 +11141,11 @@
         "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://clip.cafe/captain-america-the-first-avenger-2011/the-107th/",
+        "https://www.moviemaps.org/movies/ke",
+        "https://clip.cafe/captain-america-the-first-avenger-2011/look-im-sorry-about-little-show-back-there/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-004.json",
         "sha": "403ee44d480cb5a8e2c9a29fc90cfd93a5847cc6"
@@ -11025,7 +11202,7 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
+        "temporalLead": true,
         "A": false,
         "B": false,
         "video": false,
@@ -11041,8 +11218,13 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:12:55",
+          "source": "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
+          "precision": "Ancla del diálogo de planificación en el cuartel aliado después del rescate. Buscar antes de este momento; toma de vendedores de periódicos no localizada.",
+          "classification": "lead"
+        },
         "A": false,
         "B": false,
         "video": false,
@@ -11054,7 +11236,19 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "lead",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:12:55",
+          "description": "Ancla del diálogo de planificación en el cuartel aliado después del rescate. Buscar antes de este momento; toma de vendedores de periódicos no localizada.",
+          "sources": [
+            "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
+            "https://www.moviemaps.org/movies/ke"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "origin": "Downing Street",
         "originCoordinates": [
@@ -11086,7 +11280,10 @@
         "note": "closure matrix did not return matching titles; full portal scene comparison outstanding"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
+        "https://www.moviemaps.org/movies/ke"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-005.json",
         "sha": "527508640cccd759bd3c5013b29976ea7d935249"
@@ -12628,7 +12825,7 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
+        "time": true,
         "temporalLead": true,
         "A": false,
         "B": false,
@@ -12644,9 +12841,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
+        "time": true,
         "temporalLead": true,
-        "timeDetail": null,
+        "timeDetail": {
+          "value": "00:02:26",
+          "source": "https://www.azsubtitles.com/doctor-strange/english-1118626",
+          "precision": "Ancla publicada de la confrontación inicial entre Ancient One y Kaecilius; revisar la secuencia posterior para el plano exterior de Londres. Segundo de cámara no certificado.",
+          "classification": "reference"
+        },
         "A": false,
         "B": false,
         "video": true,
@@ -12663,7 +12865,24 @@
           }
         ]
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "00:02:26",
+          "description": "Ancla publicada de la confrontación inicial entre Ancient One y Kaecilius; revisar la secuencia posterior para el plano exterior de Londres. Segundo de cámara no certificado.",
+          "sources": [
+            "https://www.azsubtitles.com/doctor-strange/english-1118626",
+            "https://moviemaps.org/movies/39o"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "00:02:26",
+          "source": "https://www.azsubtitles.com/doctor-strange/english-1118626",
+          "precision": "Ancla publicada de la confrontación inicial entre Ancient One y Kaecilius; revisar la secuencia posterior para el plano exterior de Londres. Segundo de cámara no certificado.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "straightLineMeters": 243,
         "walkingMeters": null,
@@ -12694,7 +12913,10 @@
         "status": "pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.azsubtitles.com/doctor-strange/english-1118626",
+        "https://moviemaps.org/movies/39o"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-018.json",
         "sha": "6ccb20b4311a4c1e6bf5a8f2b5d7de54e563ba36"
@@ -16314,8 +16536,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": false,
         "B": false,
         "video": true,
@@ -16330,9 +16552,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "00:36:19",
+          "source": "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
+          "precision": "Timestamp publicado de la llegada a Shaftesbury Avenue/Piccadilly, clip de 18 s. El instante exacto de aparición puede preceder unos segundos.",
+          "classification": "reference"
+        },
         "A": false,
         "B": false,
         "video": true,
@@ -16349,7 +16576,23 @@
           }
         ]
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "00:36:19",
+          "description": "Timestamp publicado de la llegada a Shaftesbury Avenue/Piccadilly, clip de 18 s. El instante exacto de aparición puede preceder unos segundos.",
+          "sources": [
+            "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "00:36:19",
+          "source": "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
+          "precision": "Timestamp publicado de la llegada a Shaftesbury Avenue/Piccadilly, clip de 18 s. El instante exacto de aparición puede preceder unos segundos.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "origin": "Piccadilly Circus",
         "originCoordinates": [
@@ -16378,7 +16621,9 @@
         "status": "possible overlap retained; full historical audit pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-008.json",
         "sha": "e381a9f58f94e7847420c54ef7bd145fa5b6e3d8"
@@ -18300,8 +18545,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": false,
         "B": false,
         "video": false,
@@ -18316,9 +18561,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:11:06–01:11:41",
+          "source": "https://www.subtitlecat.com/subs/1216/03%20Indiana%20Jones%20And%20The%20Last%20Crusade%20-%201989%20Eng%20Subs%201080p%20%5BH264-mp4%5D.html",
+          "precision": "Intervalo de búsqueda de salida de Alemania, diálogo sobre el vuelo antes de estar a bordo. Lawrence Hall representa el aeropuerto; segundo de interior no cotejado.",
+          "classification": "reference"
+        },
         "A": false,
         "B": false,
         "video": false,
@@ -18330,7 +18580,24 @@
         "B": [],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:11:06–01:11:41",
+          "description": "Intervalo de búsqueda de salida de Alemania, diálogo sobre el vuelo antes de estar a bordo. Lawrence Hall representa el aeropuerto; segundo de interior no cotejado.",
+          "sources": [
+            "https://www.subtitlecat.com/subs/1216/03%20Indiana%20Jones%20And%20The%20Last%20Crusade%20-%201989%20Eng%20Subs%201080p%20%5BH264-mp4%5D.html",
+            "https://moviemaps.org/movies/3"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "01:11:06–01:11:41",
+          "source": "https://www.subtitlecat.com/subs/1216/03%20Indiana%20Jones%20And%20The%20Last%20Crusade%20-%201989%20Eng%20Subs%201080p%20%5BH264-mp4%5D.html",
+          "precision": "Intervalo de búsqueda de salida de Alemania, diálogo sobre el vuelo antes de estar a bordo. Lawrence Hall representa el aeropuerto; segundo de interior no cotejado.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "straightLineMeters": 67,
         "walkingMeters": null,
@@ -18364,7 +18631,10 @@
         "status": "pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.subtitlecat.com/subs/1216/03%20Indiana%20Jones%20And%20The%20Last%20Crusade%20-%201989%20Eng%20Subs%201080p%20%5BH264-mp4%5D.html",
+        "https://moviemaps.org/movies/3"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/08-Adventure/DISC-ADV-002.json",
         "sha": "599b5921f225b3320749066eefa0ca6b7e5b3304"
@@ -20793,8 +21063,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": true,
         "B": true,
         "video": false,
@@ -20809,9 +21079,14 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "time": true,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:58:00 aprox.",
+          "source": "https://www.scribd.com/document/1076798861/Notting-Hill-Beat-Sheet",
+          "precision": "Guía de escenas sitúa montaje de boda a 01:58:00, seguido del estreno en pareja. Fuente secundaria; la fachada Empire/Odeon sigue sin certificarse.",
+          "classification": "reference"
+        },
         "A": true,
         "B": true,
         "video": false,
@@ -20843,7 +21118,26 @@
         ],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": "01:58:00 aprox.",
+          "description": "Guía de escenas sitúa montaje de boda a 01:58:00, seguido del estreno en pareja. Fuente secundaria; la fachada Empire/Odeon sigue sin certificarse.",
+          "sources": [
+            "https://www.scribd.com/document/1076798861/Notting-Hill-Beat-Sheet",
+            "https://www.reelstreets.com/films/notting-hill/",
+            "https://www.filmaps.com/films/notting-hill-filming-locations",
+            "https://www.youtube.com/watch?v=4-tdBRKA_Ko"
+          ]
+        },
+        "filmTimestamp": {
+          "value": "01:58:00 aprox.",
+          "source": "https://www.scribd.com/document/1076798861/Notting-Hill-Beat-Sheet",
+          "precision": "Guía de escenas sitúa montaje de boda a 01:58:00, seguido del estreno en pareja. Fuente secundaria; la fachada Empire/Odeon sigue sin certificarse.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        }
+      },
       "distance": {
         "origin": "Leicester Square",
         "originCoordinates": [
@@ -20922,7 +21216,12 @@
         "result": "title text search in 14 listed files across iterations; no matching titles; individual dossiers not exhaustively scanned; no blanket duplicate certification"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.scribd.com/document/1076798861/Notting-Hill-Beat-Sheet",
+        "https://www.reelstreets.com/films/notting-hill/",
+        "https://www.filmaps.com/films/notting-hill-filming-locations",
+        "https://www.youtube.com/watch?v=4-tdBRKA_Ko"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/10-International-Hits/DISC-NH-007.json",
         "sha": "9ed9e20993eecb27b946ff97eefb10d54d547ac6"
@@ -27589,13 +27888,20 @@
         "maps": "coordinate link",
         "streetView": "historical link, panorama not verified",
         "distance": "calculated contextual pin separation",
-        "time": "not applicable, premiere event not theatrical scene",
+        "time": false,
         "A": "original approved event photograph preserved",
         "B": "two historical rejections preserved; no new B required",
         "video": "not applicable to theatrical scene",
         "access": "public exterior only; original red carpet absent; visit-day access not checked",
         "replication": "Full-length vertical portrait, formal stance, arms relaxed; public exterior alternative, no claim of same red carpet.",
-        "duplicates": "pending global reconciliation"
+        "duplicates": "pending global reconciliation",
+        "temporalLead": false,
+        "timeDetail": {
+          "value": null,
+          "source": "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg",
+          "precision": "Foto de alfombra roja del estreno mundial de Skyfall, no escena dentro de la película.",
+          "classification": "event"
+        }
       },
       "media": {
         "A": {
@@ -27609,8 +27915,16 @@
       },
       "time": {
         "filmTimestamp": null,
-        "temporalLead": null,
-        "filmTimeReferences": []
+        "temporalLead": {
+          "anchor": null,
+          "description": "Foto de alfombra roja del estreno mundial de Skyfall, no escena dentro de la película.",
+          "sources": [
+            "https://www.wearemoviegeeks.com/wp-content/uploads/SKYFALL_LondonPremiere10.jpg"
+          ]
+        },
+        "filmTimeReferences": [],
+        "temporalStatus": "event",
+        "reviewDate": "2026-12-16"
       },
       "distance": {
         "origin": "Royal Albert Hall",
@@ -27912,13 +28226,20 @@
         "maps": "coordinate link and interior guide",
         "streetView": "indoor exception",
         "distance": "contextual pin separation",
-        "time": "no exact timestamp; companion scene anchor not assigned to reunion",
+        "time": false,
         "A": "exact still absent; preserve clip source",
         "B": "shared orientation image retained in evidence, display suppression preserved",
         "video": "historical clip anchor; exact match not verified",
         "access": "historical admission and photography policy; current access not rechecked",
         "replication": "Suggested two-person conversation in permitted area; exact composition pending.",
-        "duplicates": "shared B image suppressed, not a duplicate scene; global reconciliation pending"
+        "duplicates": "shared B image suppressed, not a duplicate scene; global reconciliation pending",
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "00:11:27",
+          "source": "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+          "precision": "Ancla de la secuencia de embajada, no segundo del reencuentro. Paramount confirma el encuentro mediante su clip oficial, pero falta alinear el plano con la película completa.",
+          "classification": "lead"
+        }
       },
       "media": {
         "A": {
@@ -27953,10 +28274,17 @@
       "time": {
         "filmTimestamp": null,
         "temporalLead": {
-          "description": "Embassy sequence; companion reception record has reported time 00:11:27, not transferable to reunion.",
-          "relatedSceneId": "CIN-D03-P04-01-S01"
+          "description": "Ancla de la secuencia de embajada, no segundo del reencuentro. Paramount confirma el encuentro mediante su clip oficial, pero falta alinear el plano con la película completa.",
+          "relatedSceneId": "CIN-D03-P04-01-S01",
+          "anchor": "00:11:27",
+          "sources": [
+            "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+            "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+          ]
         },
-        "filmTimeReferences": []
+        "filmTimeReferences": [],
+        "temporalStatus": "lead",
+        "reviewDate": "2026-12-16"
       },
       "distance": {
         "origin": "Natural History Museum",
@@ -28017,7 +28345,8 @@
         "https://www.nhm.ac.uk/visit/visual-guide.html",
         "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
-        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot17-v4.2.json",
@@ -28088,7 +28417,7 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
+        "time": true,
         "temporalLead": true,
         "A": false,
         "B": true,
@@ -28101,13 +28430,20 @@
         "maps": "coordinate link and interior guide",
         "streetView": "indoor exception",
         "distance": "contextual pin separation",
-        "time": "new numerical dialogue anchor after target scene; exact timestamp unresolved",
+        "time": true,
         "A": "exact still absent",
         "B": "historical unapproved candidate retained",
         "video": "no matching theatrical clip found; deleted museum scene excluded",
         "access": "historical admission and photography policy; visit-day access not rechecked",
         "replication": "Suggested walking portrait near Darwin statue, without touching plinth or blocking stairs; not exact camera match.",
-        "duplicates": "global reconciliation pending"
+        "duplicates": "global reconciliation pending",
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "00:06:00–00:08:30",
+          "source": "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/",
+          "precision": "Intervalo entre inicio de canción y presentación en aula; la fuente musical describe que se atenúa junto a la estatua, CineTrotter y museo confirman la secuencia. Fotograma exacto no cotejado.",
+          "classification": "reference"
+        }
       },
       "media": {
         "A": {
@@ -28133,17 +28469,25 @@
         "V": []
       },
       "time": {
-        "filmTimestamp": null,
+        "filmTimestamp": {
+          "value": "00:06:00–00:08:30",
+          "source": "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/",
+          "precision": "Intervalo entre inicio de canción y presentación en aula; la fuente musical describe que se atenúa junto a la estatua, CineTrotter y museo confirman la secuencia. Fotograma exacto no cotejado.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        },
         "temporalLead": {
-          "description": "Search immediately before classroom introduction at 00:08:30.911, reported by IMAX WEB-DL subtitle index. Statue greeting precedes late arrival to class per CineTrotter; exact frame time not verified.",
-          "anchor": "00:08:30.911",
+          "description": "Intervalo entre inicio de canción y presentación en aula; la fuente musical describe que se atenúa junto a la estatua, CineTrotter y museo confirman la secuencia. Fotograma exacto no cotejado.",
+          "anchor": "00:06:00–00:08:30",
           "sources": [
-            "https://subtitlecat.com/subs/629/Eternals.%5B2021%5D.en.html",
+            "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/",
             "https://big5.lwltv.com/subtitles/1701017054317932544",
-            "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq"
+            "https://cinetrotter.com/en/movies/eternals-2021-24vq5z5poc2yzqztypfq",
+            "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html"
           ]
         },
-        "filmTimeReferences": []
+        "filmTimeReferences": [],
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16"
       },
       "distance": {
         "origin": "Natural History Museum",
@@ -28196,7 +28540,8 @@
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
         "https://subtitlecat.com/subs/629/Eternals.%5B2021%5D.en.html",
-        "https://big5.lwltv.com/subtitles/1701017054317932544"
+        "https://big5.lwltv.com/subtitles/1701017054317932544",
+        "https://vaguevisages.com/2022/01/13/eternals-soundtrack-mcu-disney-songs/"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot18-v4.2.json",
@@ -28266,7 +28611,7 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
+        "temporalLead": true,
         "A": true,
         "B": true,
         "video": false,
@@ -28278,13 +28623,20 @@
         "maps": "coordinate link and interior guide",
         "streetView": "indoor exception",
         "distance": "contextual pin separation",
-        "time": "theatrical time unresolved; behind-the-scenes image is not a film frame",
+        "time": false,
         "A": "historical behind-the-scenes reference retained, not theatrical still",
         "B": "historical unapproved candidate retained",
         "video": "no theatrical clip established in retrieved records",
         "access": "historical free admission and photography policy; visit-day access not rechecked",
         "replication": "Suggested portrait beside oak display cabinets, without touching glass; no exact camera match.",
-        "duplicates": "pending global reconciliation"
+        "duplicates": "pending global reconciliation",
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "00:58:51",
+          "source": "https://clip.cafe/the-mummy-2017/who-are-you-s84/",
+          "precision": "Ancla del encuentro con Jekyll; el museo confirma rodaje en galería Minerals, pero no se verificó que este plano ocurra allí ni el minuto del fotograma.",
+          "classification": "lead"
+        }
       },
       "media": {
         "A": {
@@ -28310,8 +28662,17 @@
       },
       "time": {
         "filmTimestamp": null,
-        "temporalLead": null,
-        "filmTimeReferences": []
+        "temporalLead": {
+          "anchor": "00:58:51",
+          "description": "Ancla del encuentro con Jekyll; el museo confirma rodaje en galería Minerals, pero no se verificó que este plano ocurra allí ni el minuto del fotograma.",
+          "sources": [
+            "https://clip.cafe/the-mummy-2017/who-are-you-s84/",
+            "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html"
+          ]
+        },
+        "filmTimeReferences": [],
+        "temporalStatus": "lead",
+        "reviewDate": "2026-12-16"
       },
       "distance": {
         "origin": "Natural History Museum",
@@ -28361,7 +28722,8 @@
         "https://www.nhm.ac.uk/visit/visual-guide.html",
         "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
-        "https://www.nhm.ac.uk/visit/exhibits-impact-adults-self-guided-tour.html"
+        "https://www.nhm.ac.uk/visit/exhibits-impact-adults-self-guided-tour.html",
+        "https://clip.cafe/the-mummy-2017/who-are-you-s84/"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot19-v4.2.json",
@@ -28429,8 +28791,8 @@
         "panoramaVerified": false,
         "distance": true,
         "walking": false,
-        "time": false,
-        "temporalLead": false,
+        "time": true,
+        "temporalLead": true,
         "A": true,
         "B": true,
         "video": false,
@@ -28442,13 +28804,20 @@
         "maps": "coordinate link and museum guide",
         "streetView": "indoor exception",
         "distance": "contextual pin separation only",
-        "time": "not recovered in retrieved evidence",
+        "time": true,
         "A": "historical still retained; separate candidate not substituted",
         "B": "shared contextual image retained with historical display suppression",
         "video": "no audiovisual record retrieved in this pass; unresolved",
         "access": "historical admission and photography policy; current conditions not checked",
         "replication": "Suggested horizontal portrait from low handheld perspective below arches, only where no obstruction; historic Dippy arrangement and nighttime light differ.",
-        "duplicates": "shared B not duplicate scene; global reconciliation pending"
+        "duplicates": "shared B not duplicate scene; global reconciliation pending",
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "01:11:23",
+          "source": "https://clip.cafe/paddington-2014/geographers-turn-backs/",
+          "precision": "Clip de 114 s de Millicent mostrando el museo a Paddington. Buscar los arcos al inicio de la secuencia; fotograma exacto sin cotejar.",
+          "classification": "reference"
+        }
       },
       "media": {
         "A": {
@@ -28473,9 +28842,24 @@
         "V": []
       },
       "time": {
-        "filmTimestamp": null,
-        "temporalLead": null,
-        "filmTimeReferences": []
+        "filmTimestamp": {
+          "value": "01:11:23",
+          "source": "https://clip.cafe/paddington-2014/geographers-turn-backs/",
+          "precision": "Clip de 114 s de Millicent mostrando el museo a Paddington. Buscar los arcos al inicio de la secuencia; fotograma exacto sin cotejar.",
+          "verification": "source metadata or subtitles; no independent frame playback"
+        },
+        "temporalLead": {
+          "anchor": "01:11:23",
+          "description": "Clip de 114 s de Millicent mostrando el museo a Paddington. Buscar los arcos al inicio de la secuencia; fotograma exacto sin cotejar.",
+          "sources": [
+            "https://clip.cafe/paddington-2014/geographers-turn-backs/",
+            "https://moviemaps.org/images/1pqm",
+            "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html"
+          ]
+        },
+        "filmTimeReferences": [],
+        "temporalStatus": "reference",
+        "reviewDate": "2026-12-16"
       },
       "distance": {
         "origin": "Natural History Museum",
@@ -28538,7 +28922,8 @@
         "https://www.nhm.ac.uk/visit/visual-guide.html",
         "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
         "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
-        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+        "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
+        "https://clip.cafe/paddington-2014/geographers-turn-backs/"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot20-v4.2.json",
@@ -30772,7 +31157,12 @@
         "access": true,
         "source": true,
         "gpsPrecision": "listed building reference, not film camera",
-        "timeDetail": null
+        "timeDetail": {
+          "value": null,
+          "source": "https://www.productionlist.com/production/batman-part-ii",
+          "precision": "Oportunidad de foto anticipada, no existe minuto de montaje final público.",
+          "classification": "unreleased"
+        }
       },
       "media": {
         "A": [],
@@ -30793,7 +31183,18 @@
         ],
         "V": []
       },
-      "time": null,
+      "time": {
+        "temporalStatus": "unreleased",
+        "reviewDate": "2026-12-16",
+        "temporalLead": {
+          "anchor": null,
+          "description": "Oportunidad de foto anticipada, no existe minuto de montaje final público.",
+          "sources": [
+            "https://www.productionlist.com/production/batman-part-ii"
+          ]
+        },
+        "filmTimestamp": null
+      },
       "distance": {
         "origin": "Royal Albert Hall",
         "originCoordinates": [
@@ -30828,7 +31229,8 @@
       "disposition": "incomplete_pending_technical_certification",
       "sourceUrls": [
         "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
-        "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps"
+        "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps",
+        "https://www.productionlist.com/production/batman-part-ii"
       ],
       "sourceDocument": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-020.json",

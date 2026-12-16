@@ -1030,7 +1030,8 @@
       "v": true,
       "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
       "referenceDistance": 41,
-      "referenceOrigin": "St Paul's Cathedral"
+      "referenceOrigin": "St Paul's Cathedral",
+      "temporalStatus": "unreleased"
     },
     {
       "id": "DISC-BAT-006",
@@ -1177,7 +1178,8 @@
       "v": false,
       "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11",
       "referenceDistance": 183,
-      "referenceOrigin": "Westminster Abbey"
+      "referenceOrigin": "Westminster Abbey",
+      "temporalStatus": "unreleased"
     },
     {
       "id": "DISC-007-003",
@@ -1565,7 +1567,7 @@
         51.5194,
         -0.127
       ],
-      "t": "",
+      "t": "01:47:46–01:48:26",
       "pointId": "opt-3-0",
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
@@ -1576,7 +1578,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 44,
-      "referenceOrigin": "British Museum"
+      "referenceOrigin": "British Museum",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-DC-004",
@@ -1607,7 +1610,7 @@
         51.507923,
         -0.128188
       ],
-      "t": "",
+      "t": "02:09:26–02:10:23",
       "pointId": "d3-11",
       "category": "03-DC",
       "status": "reserve_unresolved_evidence",
@@ -1618,7 +1621,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 16,
-      "referenceOrigin": "Trafalgar Square"
+      "referenceOrigin": "Trafalgar Square",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-DC-010",
@@ -1702,7 +1706,8 @@
       "v": true,
       "release": "",
       "referenceDistance": 107,
-      "referenceOrigin": "Leicester Square"
+      "referenceOrigin": "Leicester Square",
+      "temporalStatus": "event"
     },
     {
       "id": "DISC-MV-001",
@@ -1712,7 +1717,7 @@
         51.5056,
         -0.0753
       ],
-      "t": "",
+      "t": "01:34:15–01:34:41",
       "pointId": "opt-3-5",
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
@@ -1723,7 +1728,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 70,
-      "referenceOrigin": "Tower Bridge"
+      "referenceOrigin": "Tower Bridge",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-MV-002",
@@ -1744,7 +1750,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 70,
-      "referenceOrigin": "Tower Bridge"
+      "referenceOrigin": "Tower Bridge",
+      "temporalStatus": "lead"
     },
     {
       "id": "DISC-MV-003",
@@ -1786,7 +1793,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 8,
-      "referenceOrigin": "Trafalgar Square"
+      "referenceOrigin": "Trafalgar Square",
+      "temporalStatus": "lead"
     },
     {
       "id": "DISC-MV-005",
@@ -1807,7 +1815,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 98,
-      "referenceOrigin": "Downing Street"
+      "referenceOrigin": "Downing Street",
+      "temporalStatus": "lead"
     },
     {
       "id": "DISC-MV-007",
@@ -1943,7 +1952,7 @@
         51.5064,
         -0.1256
       ],
-      "t": "",
+      "t": "00:02:26",
       "pointId": "d3-11",
       "category": "04-Marvel",
       "status": "reserve_unresolved_evidence",
@@ -1954,7 +1963,8 @@
       "v": true,
       "release": "",
       "referenceDistance": 243,
-      "referenceOrigin": "Trafalgar Square"
+      "referenceOrigin": "Trafalgar Square",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-MI-006",
@@ -2111,7 +2121,7 @@
         51.5101,
         -0.134
       ],
-      "t": "",
+      "t": "00:36:19",
       "pointId": "d3-10",
       "category": "06-Harry-Potter-Fantastic-Beasts",
       "status": "reserve_unresolved_evidence",
@@ -2122,7 +2132,8 @@
       "v": true,
       "release": "",
       "referenceDistance": 11,
-      "referenceOrigin": "Piccadilly Circus"
+      "referenceOrigin": "Piccadilly Circus",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-ACT-012",
@@ -2174,7 +2185,7 @@
         51.4984,
         -0.128
       ],
-      "t": "",
+      "t": "01:11:06–01:11:41",
       "pointId": "d3-13",
       "category": "08-Adventure",
       "status": "reserve_unresolved_evidence",
@@ -2185,7 +2196,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 67,
-      "referenceOrigin": "Westminster Abbey"
+      "referenceOrigin": "Westminster Abbey",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-NH-001",
@@ -2321,7 +2333,7 @@
         51.510906,
         -0.130355
       ],
-      "t": "",
+      "t": "01:58:00 aprox.",
       "pointId": "opt-3-3",
       "category": "10-International-Hits",
       "status": "reserve_unresolved_evidence",
@@ -2332,7 +2344,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 104,
-      "referenceOrigin": "Leicester Square"
+      "referenceOrigin": "Leicester Square",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-NH-008",
@@ -2710,7 +2723,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 39,
-      "referenceOrigin": "Royal Albert Hall"
+      "referenceOrigin": "Royal Albert Hall",
+      "temporalStatus": "event"
     },
     {
       "id": "CIN-D03-P04-01-S01",
@@ -2752,7 +2766,8 @@
       "v": true,
       "release": "",
       "referenceDistance": 30,
-      "referenceOrigin": "Natural History Museum"
+      "referenceOrigin": "Natural History Museum",
+      "temporalStatus": "lead"
     },
     {
       "id": "CIN-D03-P04-02-S01",
@@ -2762,7 +2777,7 @@
         51.49611,
         -0.17639
       ],
-      "t": "",
+      "t": "00:06:00–00:08:30",
       "pointId": "d3-3",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
@@ -2773,7 +2788,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 30,
-      "referenceOrigin": "Natural History Museum"
+      "referenceOrigin": "Natural History Museum",
+      "temporalStatus": "reference"
     },
     {
       "id": "CIN-D03-P04-03-S01",
@@ -2794,7 +2810,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 30,
-      "referenceOrigin": "Natural History Museum"
+      "referenceOrigin": "Natural History Museum",
+      "temporalStatus": "lead"
     },
     {
       "id": "CIN-D03-P04-05-S01",
@@ -2804,7 +2821,7 @@
         51.49611,
         -0.17639
       ],
-      "t": "",
+      "t": "01:11:23",
       "pointId": "d3-3",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
@@ -2815,7 +2832,8 @@
       "v": false,
       "release": "",
       "referenceDistance": 30,
-      "referenceOrigin": "Natural History Museum"
+      "referenceOrigin": "Natural History Museum",
+      "temporalStatus": "reference"
     },
     {
       "id": "DISC-BAT-020",
@@ -2836,7 +2854,8 @@
       "v": false,
       "release": "unreleased candidate; do not claim final cut",
       "referenceDistance": 59,
-      "referenceOrigin": "Royal Albert Hall"
+      "referenceOrigin": "Royal Albert Hall",
+      "temporalStatus": "unreleased"
     },
     {
       "id": "DISC-BAT-021",
