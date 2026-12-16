@@ -1696,25 +1696,6 @@
       "release": ""
     },
     {
-      "id": "DISC-007-029",
-      "p": "Spectre",
-      "l": "Former City Hall, London, UK",
-      "c": [
-        51.5049,
-        -0.0787
-      ],
-      "t": "",
-      "pointId": "opt-3-5",
-      "category": "02-James-Bond",
-      "status": "reserve_unresolved_evidence",
-      "precision": "building, not interior camera",
-      "maps": "https://www.google.com/maps?q=51.5049,-0.0787",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-DC-001",
       "p": "Justice League",
       "l": "Old Bailey, London, UK",
