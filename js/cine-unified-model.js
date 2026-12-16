@@ -21,6 +21,6 @@ function parse(data){
  return data.records.map(normalize).sort((a,b)=>a.planningDay-b.planningDay||a.production.localeCompare(b.production,"es")||a.id.localeCompare(b.id));
 }
 let pending;
-async function load(){if(!pending)pending=fetch("data/cine-unified.json?v=0769o",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(parse).catch(e=>{pending=null;throw e});return pending}
+async function load(){if(!pending)pending=fetch("data/cine-unified.json?v=0771a",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(parse).catch(e=>{pending=null;throw e});return pending}
 root.europaCineModel=Object.freeze({parse,normalize,load,url,labels});
 })(globalThis);
