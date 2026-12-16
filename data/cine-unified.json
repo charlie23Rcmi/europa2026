@@ -17647,9 +17647,9 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
+        "temporalLead": true,
         "A": true,
-        "B": false,
+        "B": true,
         "video": false,
         "access": true,
         "source": true
@@ -17663,10 +17663,15 @@
         "distance": true,
         "walking": false,
         "time": false,
-        "temporalLead": false,
-        "timeDetail": null,
+        "temporalLead": true,
+        "timeDetail": {
+          "value": "00:26:01–00:26:20",
+          "source": "https://www.subtitlecat.com/subs/635/Kingsman.The.Secret.Service.2014.UNCUT.1080p.BluRay.H264.AAC-RARBG.html",
+          "edition": "UNCUT 1080p BluRay RARBG",
+          "precision": "Dialogue upon first arrival at tailor; candidate sequence only; exact exterior still not verified against playback."
+        },
         "A": "Direct pixels inspected 2026-12-15: Harry and Eggsy walking past Dege & Skinner, visible number 10.",
-        "B": false,
+        "B": "Direct pixels inspected 2026-12-15; number 10, storefront and railing match location; 2017 photo from opposite sidewalk, not exact camera angle.",
         "video": false,
         "access": true,
         "source": true
@@ -17683,10 +17688,31 @@
             "redistributionAuthorized": false
           }
         ],
-        "B": [],
+        "B": [
+          {
+            "id": "DISC-ACT-013-B01",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Dege_%26_Skinner_2017.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Dege_&_Skinner_2017.jpg",
+            "author": "Toxophilus",
+            "license": "CC BY-SA 4.0",
+            "verification": "Direct pixels inspected 2026-12-15; number 10, storefront and railing match location; 2017 photo from opposite sidewalk, not exact camera angle.",
+            "match": "same storefront contextual comparison",
+            "approvalStatus": "candidate",
+            "redistributionAuthorized": true
+          }
+        ],
         "V": []
       },
-      "time": null,
+      "time": {
+        "filmTimestamp": null,
+        "temporalLead": {
+          "value": "00:26:01–00:26:20",
+          "source": "https://www.subtitlecat.com/subs/635/Kingsman.The.Secret.Service.2014.UNCUT.1080p.BluRay.H264.AAC-RARBG.html",
+          "edition": "UNCUT 1080p BluRay RARBG",
+          "precision": "Dialogue upon first arrival at tailor; candidate sequence only; exact exterior still not verified against playback."
+        },
+        "filmTimeReferences": []
+      },
       "distance": {
         "origin": "Mayfair",
         "originCoordinates": [
@@ -17712,7 +17738,8 @@
         "productionEvidence": null
       },
       "limitations": [
-        "Exact film timestamp, video, real-location photo B, camera coordinates and walking distance remain unverified."
+        "Exact film timestamp and video of the exterior walk remain unverified; subtitle interval is search lead only.",
+        "B is a 2017 contextual photograph from opposite sidewalk, not exact framing; camera coordinates and walking distance unverified."
       ],
       "priorDuplicateControl": {
         "status": "pending historical check"
@@ -17722,15 +17749,18 @@
         "https://www.sceen-it.com/sceen/1589/Kingsman-The-Secret-Service/Savile-Row",
         "https://www.huntsmansavilerow.com/pages/kingsman",
         "https://www.londinium.com/node/5660578705",
-        "https://www.sceen-it.com/Service/sceenit/sceen/thumb/17368.jpg/w/600/h/340/crop/true/nos/207703_01_Kingsman_SavileRow_01.jpg"
+        "https://www.sceen-it.com/Service/sceenit/sceen/thumb/17368.jpg/w/600/h/340/crop/true/nos/207703_01_Kingsman_SavileRow_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Dege_&_Skinner_2017.jpg",
+        "https://www.subtitlecat.com/subs/635/Kingsman.The.Secret.Service.2014.UNCUT.1080p.BluRay.H264.AAC-RARBG.html",
+        "https://dege-skinner.co.uk/"
       ],
       "sourceDocument": {
         "path": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
-        "sha": "619d906d35c21be72773d1406f5ed2e4e7dff4b1"
+        "sha": "511a74467996e0e0329e8a8c99bef7e5977bce38"
       },
       "provenance": {
         "path": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
-        "sha": "619d906d35c21be72773d1406f5ed2e4e7dff4b1"
+        "sha": "511a74467996e0e0329e8a8c99bef7e5977bce38"
       },
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
