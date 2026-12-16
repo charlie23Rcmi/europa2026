@@ -72,7 +72,9 @@
     "public": "Exterior street reference; public access at visit date not independently confirmed; respect closures"
   },
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15",
+    "planning": "director_keep_filter_3D"
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
@@ -86,7 +88,8 @@
     "Published time not independently played.",
     "Street-level GPS, not film camera; B01 same street only; panorama not inspected.",
     "Walking route source unavailable; straight-line distance from approximate itinerary pin.",
-    "Historical deduplication remains partial."
+    "Historical deduplication remains partial.",
+    "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links."
   ],
   "characters": [
     "Ethan Hunt"
@@ -107,5 +110,15 @@
     "source": "https://www.sceen-it.com/movie/1483/Mission-Impossible-The-Final-Reckoning",
     "status": "image opened 2026-12-13",
     "role": "Westminster Bridge scene thumbnail, not production poster"
-  }
+  },
+  "evidenceReview": {
+    "date": "2026-12-15",
+    "notes": "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links.",
+    "videoPlaybackVerified": false,
+    "portalEmbeddingVerified": false
+  },
+  "mediaCandidates": [
+    "https://www.sceen-it.com/sceen/7909/Mission-Impossible-The-Final-Reckoning/King-Charles-Street",
+    "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+  ]
 }
