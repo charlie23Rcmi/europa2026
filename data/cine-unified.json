@@ -660,7 +660,9 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3E",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -835,7 +837,9 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3E",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -995,7 +999,9 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3E",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -1779,7 +1785,9 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3E",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -2457,7 +2465,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3E",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -2620,7 +2630,9 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3E",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "pending",
