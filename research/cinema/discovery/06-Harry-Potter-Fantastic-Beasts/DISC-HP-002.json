@@ -5,7 +5,7 @@
   "year": 2001,
   "day": 3,
   "pointId": null,
-  "sceneDescription": "Station sequence",
+  "sceneDescription": "Harry llega a King's Cross y accede al andén ficticio 9¾; la toma del Hogwarts Express corresponde a los andenes reales 4–5.",
   "location": {
     "address": "King's Cross Station, UK",
     "coordinates": [
@@ -26,7 +26,15 @@
     "source": "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
     "verification": "Ext.Street named scene entry directly read 2026-12-14; independent playback not performed"
   },
-  "primaryFilmStill": null,
+  "primaryFilmStill": {
+    "id": "DISC-HP-002-A01",
+    "url": "https://storage.googleapis.com/moviemaps/img/ovy.bzwf5e.940.jpg",
+    "source": "https://www.moviemaps.org/images/ovy",
+    "description": "Harry ante Hogwarts Express",
+    "verification": "URL directa e imagen inspeccionadas 2026-12-15",
+    "referenceType": "film_still",
+    "redistributionAuthorized": false
+  },
   "realPhotos": [],
   "videoEvidence": null,
   "distance": {
@@ -36,27 +44,40 @@
   "sourceUrls": [
     "https://extstreet.com/Harry_Potter_and_the_Philosopher%27s_Stone.html",
     "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_King%27s_Cross",
-    "https://wherewasthemovie.com/en/locations/kings-cross-station/"
+    "https://wherewasthemovie.com/en/locations/kings-cross-station/",
+    "https://findthatlocation.com/film-title/harry-potter-and-the-philosophers-stone/location/112",
+    "https://www.moviemaps.org/images/ovy"
   ],
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15"
   },
   "technicalCertification": "pending",
-  "status": "reserve_unresolved_evidence",
+  "status": "recovery_saved_conditioned_pending_coordinator",
   "duplicateControl": {
     "status": "partial",
     "note": "No Potter/Beasts titles in order05 closure matrix; full historical corpus not checked"
   },
   "limitations": [
-    "No itinerary anchor established; not staged trolley",
-    "No verified image or walking distance; no full duplicate audit.",
-    "2026-12-14: published timing rechecked; walking, media playback, panorama, and exhaustive dedup not certified."
+    "GPS de referencia, no cámara exacta; minuto publicado por Ext.Street, sin reproducción independiente; foto B, video y distancia a pie pendientes.",
+    "Sin anclaje confirmado en itinerario."
   ],
   "access": {
-    "public": "Real filming platforms 4–5, not tourist trolley; platform access subject to station rules."
+    "public": "Andenes sujetos a autorización y billete; carrito turístico en vestíbulo es alternativa, no punto exacto de rodaje."
   },
   "strategicReview": {
-    "classification": "reserve",
-    "note": "No existing itinerary anchor assigned; no detour recommended."
-  }
+    "classification": "keep",
+    "note": "Director conserva Día 03; visita opcional."
+  },
+  "additionalFilmStills": [
+    {
+      "id": "DISC-HP-002-A02",
+      "url": "https://findthatlocation.com/images/uploads/up-5952c492087a0.jpg",
+      "source": "https://findthatlocation.com/film-title/harry-potter-and-the-philosophers-stone/location/112",
+      "description": "Vista interior de la estación",
+      "verification": "URL directa e imagen inspeccionadas 2026-12-15",
+      "referenceType": "film_still",
+      "redistributionAuthorized": false
+    }
+  ]
 }
