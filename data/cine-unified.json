@@ -22917,7 +22917,8 @@
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
       },
       "originalDay": 2,
-      "planningDay": 2
+      "planningDay": 99,
+      "planningReason": "Reserva cinematográfica autorizada por Charlie el 2026-12-15: escena aérea VFX no realizable durante el viaje."
     },
     {
       "id": "CIN-D02-P01-04-S01",
