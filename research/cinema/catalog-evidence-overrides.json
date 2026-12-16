@@ -873,15 +873,16 @@
       "temporalStatus": "lead",
       "reviewDate": "2026-12-16",
       "temporalLead": {
-        "anchor": "01:48:04–01:52:56",
-        "description": "Buscar montaje de victoria después de la despedida de Peggy (clip de 126 s iniciado a 01:45:58) y antes del encuentro con Fury a 01:52:56. No hay segundo de Trafalgar cotejado.",
+        "anchor": "Antes de 01:49:01 (revisar desde 01:48:04)",
+        "description": "MovieMaps confirms VE Day crowd; memorial toast published at 01:49:01 is an adjacent montage anchor, not Trafalgar Square. Start of search window inherited from iteration 1, not newly verified. Exact shot not established.",
         "sources": [
-          "https://clip.cafe/captain-america-the-first-avenger-2011/the-107th/",
+          "https://clip.cafe/captain-america-the-first-avenger-2011/to-the-captain/",
           "https://www.moviemaps.org/movies/ke",
-          "https://clip.cafe/captain-america-the-first-avenger-2011/look-im-sorry-about-little-show-back-there/"
+          "https://www.comingsoon.net/movies/news/69003-captain-america-scene-filmed-in-trafalgar-square"
         ]
       },
-      "filmTimestamp": null
+      "filmTimestamp": null,
+      "reviewIteration": 2
     },
     "components": {
       "gps": true,
@@ -909,9 +910,9 @@
       "time": false,
       "temporalLead": true,
       "timeDetail": {
-        "value": "01:48:04–01:52:56",
-        "source": "https://clip.cafe/captain-america-the-first-avenger-2011/the-107th/",
-        "precision": "Buscar montaje de victoria después de la despedida de Peggy (clip de 126 s iniciado a 01:45:58) y antes del encuentro con Fury a 01:52:56. No hay segundo de Trafalgar cotejado.",
+        "value": "Antes de 01:49:01 (revisar desde 01:48:04)",
+        "source": "https://clip.cafe/captain-america-the-first-avenger-2011/to-the-captain/",
+        "precision": "MovieMaps confirms VE Day crowd; memorial toast published at 01:49:01 is an adjacent montage anchor, not Trafalgar Square. Start of search window inherited from iteration 1, not newly verified. Exact shot not established.",
         "classification": "lead"
       },
       "A": true,
@@ -923,7 +924,9 @@
     "sourceUrls": [
       "https://clip.cafe/captain-america-the-first-avenger-2011/the-107th/",
       "https://www.moviemaps.org/movies/ke",
-      "https://clip.cafe/captain-america-the-first-avenger-2011/look-im-sorry-about-little-show-back-there/"
+      "https://clip.cafe/captain-america-the-first-avenger-2011/look-im-sorry-about-little-show-back-there/",
+      "https://clip.cafe/captain-america-the-first-avenger-2011/to-the-captain/",
+      "https://www.comingsoon.net/movies/news/69003-captain-america-scene-filmed-in-trafalgar-square"
     ]
   },
   "DISC-MV-007": {
@@ -2318,14 +2321,17 @@
       "temporalStatus": "lead",
       "reviewDate": "2026-12-16",
       "temporalLead": {
-        "anchor": "01:34:44–01:35:30",
-        "description": "Pista de inicio de batalla y evacuación del puente. No se ha identificado la toma del muelle ni si corresponde a rodaje real, decorado o CGI.",
+        "anchor": "01:35:05–01:35:32",
+        "description": "Published scene-level anchors 01:35:05 and 01:35:32 for opening of London battle. Exact Tower Bridge Wharf exterior shot unresolved; production used real location plates and extensive CGI. Do not certify a specific frame.",
         "sources": [
-          "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
-          "https://mapsofmovies.com/es/f/spider-man-far-from-home/"
+          "https://clip.cafe/spider-man-far-from-home-2019/now-that-an-avengers-level-threat/",
+          "https://clip.cafe/spider-man-far-from-home-2019/its-not-real-its-not-real-it-looks-real-me/",
+          "https://findthatlocation.com/blog/spider-man-far-from-home-filming-locations",
+          "https://www.artofvfx.com/spider-man-far-from-home-theo-bialek-vfx-supervisor-sony-pictures-imageworks/"
         ]
       },
-      "filmTimestamp": null
+      "filmTimestamp": null,
+      "reviewIteration": 2
     },
     "components": {
       "gps": true,
@@ -2353,9 +2359,9 @@
       "time": false,
       "temporalLead": true,
       "timeDetail": {
-        "value": "01:34:44–01:35:30",
-        "source": "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
-        "precision": "Pista de inicio de batalla y evacuación del puente. No se ha identificado la toma del muelle ni si corresponde a rodaje real, decorado o CGI.",
+        "value": "01:35:05–01:35:32",
+        "source": "https://clip.cafe/spider-man-far-from-home-2019/now-that-an-avengers-level-threat/",
+        "precision": "Published scene-level anchors 01:35:05 and 01:35:32 for opening of London battle. Exact Tower Bridge Wharf exterior shot unresolved; production used real location plates and extensive CGI. Do not certify a specific frame.",
         "classification": "lead"
       },
       "A": false,
@@ -2366,7 +2372,11 @@
     },
     "sourceUrls": [
       "https://subtitlecat.com/subs/349/Spider.Man.Far.From.Home.2019.1080p.WEB-DL.DD5.1.H264-FGT.html",
-      "https://mapsofmovies.com/es/f/spider-man-far-from-home/"
+      "https://mapsofmovies.com/es/f/spider-man-far-from-home/",
+      "https://clip.cafe/spider-man-far-from-home-2019/now-that-an-avengers-level-threat/",
+      "https://clip.cafe/spider-man-far-from-home-2019/its-not-real-its-not-real-it-looks-real-me/",
+      "https://findthatlocation.com/blog/spider-man-far-from-home-filming-locations",
+      "https://www.artofvfx.com/spider-man-far-from-home-theo-bialek-vfx-supervisor-sony-pictures-imageworks/"
     ]
   },
   "DISC-MV-005": {
@@ -2374,14 +2384,16 @@
       "temporalStatus": "lead",
       "reviewDate": "2026-12-16",
       "temporalLead": {
-        "anchor": "01:12:55",
-        "description": "Ancla del diálogo de planificación en el cuartel aliado después del rescate. Buscar antes de este momento; toma de vendedores de periódicos no localizada.",
+        "anchor": "01:12:20–01:12:55 (buscar transición)",
+        "description": "Published award ceremony dialogue at 01:12:20 and Allied briefing dialogue at 01:12:55 bracket a candidate transition to the bunker; MovieMaps confirms street newspaper shot above bunker. Exact shot and ordering within interval not verified.",
         "sources": [
+          "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/",
           "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
           "https://www.moviemaps.org/movies/ke"
         ]
       },
-      "filmTimestamp": null
+      "filmTimestamp": null,
+      "reviewIteration": 2
     },
     "components": {
       "gps": true,
@@ -2409,9 +2421,9 @@
       "time": false,
       "temporalLead": true,
       "timeDetail": {
-        "value": "01:12:55",
-        "source": "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
-        "precision": "Ancla del diálogo de planificación en el cuartel aliado después del rescate. Buscar antes de este momento; toma de vendedores de periódicos no localizada.",
+        "value": "01:12:20–01:12:55 (buscar transición)",
+        "source": "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/",
+        "precision": "Published award ceremony dialogue at 01:12:20 and Allied briefing dialogue at 01:12:55 bracket a candidate transition to the bunker; MovieMaps confirms street newspaper shot above bunker. Exact shot and ordering within interval not verified.",
         "classification": "lead"
       },
       "A": false,
@@ -2422,7 +2434,8 @@
     },
     "sourceUrls": [
       "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
-      "https://www.moviemaps.org/movies/ke"
+      "https://www.moviemaps.org/movies/ke",
+      "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/"
     ]
   },
   "DISC-HP-008": {
@@ -2486,19 +2499,26 @@
   },
   "CIN-D03-P04-01-S02": {
     "time": {
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "00:12:26–00:13:45",
+        "source": "https://www.scribd.com/document/947587241/Mission",
+        "precision": "Timed subtitles: Ethan recognizes Grace at 00:12:26.920; their exchange runs through 00:13:45.085. Scene-level reference; exact still and edition offset not independently verified.",
+        "verification": "published temporal metadata cross-checked with scene descriptions; no independent frame playback"
+      },
       "temporalLead": {
-        "description": "Ancla de la secuencia de embajada, no segundo del reencuentro. Paramount confirma el encuentro mediante su clip oficial, pero falta alinear el plano con la película completa.",
+        "description": "Timed subtitles: Ethan recognizes Grace at 00:12:26.920; their exchange runs through 00:13:45.085. Scene-level reference; exact still and edition offset not independently verified.",
         "relatedSceneId": "CIN-D03-P04-01-S01",
-        "anchor": "00:11:27",
+        "anchor": "00:12:26–00:13:45",
         "sources": [
-          "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-          "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+          "https://www.scribd.com/document/947587241/Mission",
+          "https://www.youtube.com/watch?v=H0pe-7mB3gQ",
+          "https://www.subtitlecat.com/subs/1175/Mission.Impossible.The.Final.Reckoning.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264%20%28SDH%29.html"
         ]
       },
       "filmTimeReferences": [],
-      "temporalStatus": "lead",
-      "reviewDate": "2026-12-16"
+      "temporalStatus": "reference",
+      "reviewDate": "2026-12-16",
+      "reviewIteration": 2
     },
     "components": {
       "gps": true,
@@ -2507,7 +2527,7 @@
       "panoramaVerified": false,
       "distance": true,
       "walking": false,
-      "time": false,
+      "time": true,
       "temporalLead": true,
       "A": false,
       "B": true,
@@ -2520,7 +2540,7 @@
       "maps": "coordinate link and interior guide",
       "streetView": "indoor exception",
       "distance": "contextual pin separation",
-      "time": false,
+      "time": true,
       "A": "exact still absent; preserve clip source",
       "B": "shared orientation image retained in evidence, display suppression preserved",
       "video": "historical clip anchor; exact match not verified",
@@ -2529,10 +2549,10 @@
       "duplicates": "shared B image suppressed, not a duplicate scene; global reconciliation pending",
       "temporalLead": true,
       "timeDetail": {
-        "value": "00:11:27",
-        "source": "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-        "precision": "Ancla de la secuencia de embajada, no segundo del reencuentro. Paramount confirma el encuentro mediante su clip oficial, pero falta alinear el plano con la película completa.",
-        "classification": "lead"
+        "value": "00:12:26–00:13:45",
+        "source": "https://www.scribd.com/document/947587241/Mission",
+        "precision": "Timed subtitles: Ethan recognizes Grace at 00:12:26.920; their exchange runs through 00:13:45.085. Scene-level reference; exact still and edition offset not independently verified.",
+        "classification": "reference"
       }
     },
     "sourceUrls": [
@@ -2543,23 +2563,33 @@
       "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
       "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
       "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
-      "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+      "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+      "https://www.scribd.com/document/947587241/Mission",
+      "https://www.subtitlecat.com/subs/1175/Mission.Impossible.The.Final.Reckoning.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264%20%28SDH%29.html"
     ]
   },
   "CIN-D03-P04-03-S01": {
     "time": {
-      "filmTimestamp": null,
+      "filmTimestamp": {
+        "value": "01:17:00 aprox.",
+        "source": "https://clip.cafe/the-mummy-2017/wait-wait-way-out-i-dont-know/",
+        "precision": "Published clip metadata places the escape dialogue at 01:17:00 (29-second clip per related index). Universal production notes explicitly identify the mineral room glass-shattering escape. Corrects the previous Jekyll 00:58:51 lead; exact gallery frame remains unverified.",
+        "verification": "published temporal metadata cross-checked with scene descriptions; no independent frame playback"
+      },
       "temporalLead": {
-        "anchor": "00:58:51",
-        "description": "Ancla del encuentro con Jekyll; el museo confirma rodaje en galería Minerals, pero no se verificó que este plano ocurra allí ni el minuto del fotograma.",
+        "anchor": "01:17:00 aprox.",
+        "description": "Published clip metadata places the escape dialogue at 01:17:00 (29-second clip per related index). Universal production notes explicitly identify the mineral room glass-shattering escape. Corrects the previous Jekyll 00:58:51 lead; exact gallery frame remains unverified.",
         "sources": [
-          "https://clip.cafe/the-mummy-2017/who-are-you-s84/",
-          "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html"
+          "https://clip.cafe/the-mummy-2017/wait-wait-way-out-i-dont-know/",
+          "https://paperzz.com/doc/7306717/press-kit---cinemart.sk",
+          "https://www.nhm.ac.uk/visit/museum-on-screen-movies-tv.html",
+          "https://clip.cafe/the-mummy-2017/welcome-a-new-world-of-gods-monsters/"
         ]
       },
       "filmTimeReferences": [],
-      "temporalStatus": "lead",
-      "reviewDate": "2026-12-16"
+      "temporalStatus": "reference",
+      "reviewDate": "2026-12-16",
+      "reviewIteration": 2
     },
     "components": {
       "gps": true,
@@ -2568,7 +2598,7 @@
       "panoramaVerified": false,
       "distance": true,
       "walking": false,
-      "time": false,
+      "time": true,
       "temporalLead": true,
       "A": true,
       "B": true,
@@ -2581,7 +2611,7 @@
       "maps": "coordinate link and interior guide",
       "streetView": "indoor exception",
       "distance": "contextual pin separation",
-      "time": false,
+      "time": true,
       "A": "historical behind-the-scenes reference retained, not theatrical still",
       "B": "historical unapproved candidate retained",
       "video": "no theatrical clip established in retrieved records",
@@ -2590,10 +2620,10 @@
       "duplicates": "pending global reconciliation",
       "temporalLead": true,
       "timeDetail": {
-        "value": "00:58:51",
-        "source": "https://clip.cafe/the-mummy-2017/who-are-you-s84/",
-        "precision": "Ancla del encuentro con Jekyll; el museo confirma rodaje en galería Minerals, pero no se verificó que este plano ocurra allí ni el minuto del fotograma.",
-        "classification": "lead"
+        "value": "01:17:00 aprox.",
+        "source": "https://clip.cafe/the-mummy-2017/wait-wait-way-out-i-dont-know/",
+        "precision": "Published clip metadata places the escape dialogue at 01:17:00 (29-second clip per related index). Universal production notes explicitly identify the mineral room glass-shattering escape. Corrects the previous Jekyll 00:58:51 lead; exact gallery frame remains unverified.",
+        "classification": "reference"
       }
     },
     "sourceUrls": [
@@ -2604,7 +2634,10 @@
       "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
       "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html",
       "https://www.nhm.ac.uk/visit/exhibits-impact-adults-self-guided-tour.html",
-      "https://clip.cafe/the-mummy-2017/who-are-you-s84/"
+      "https://clip.cafe/the-mummy-2017/who-are-you-s84/",
+      "https://clip.cafe/the-mummy-2017/wait-wait-way-out-i-dont-know/",
+      "https://paperzz.com/doc/7306717/press-kit---cinemart.sk",
+      "https://clip.cafe/the-mummy-2017/welcome-a-new-world-of-gods-monsters/"
     ]
   },
   "CIN-D03-P04-05-S01": {

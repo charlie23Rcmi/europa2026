@@ -2755,7 +2755,7 @@
         51.49611,
         -0.17639
       ],
-      "t": "",
+      "t": "00:12:26–00:13:45",
       "pointId": "d3-3",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
@@ -2767,7 +2767,7 @@
       "release": "",
       "referenceDistance": 30,
       "referenceOrigin": "Natural History Museum",
-      "temporalStatus": "lead"
+      "temporalStatus": "reference"
     },
     {
       "id": "CIN-D03-P04-02-S01",
@@ -2799,7 +2799,7 @@
         51.49611,
         -0.17639
       ],
-      "t": "",
+      "t": "01:17:00 aprox.",
       "pointId": "d3-3",
       "category": "Cine original",
       "status": "documentary_complete_with_exception_pending_coordinator",
@@ -2811,7 +2811,7 @@
       "release": "",
       "referenceDistance": 30,
       "referenceOrigin": "Natural History Museum",
-      "temporalStatus": "lead"
+      "temporalStatus": "reference"
     },
     {
       "id": "CIN-D03-P04-05-S01",
