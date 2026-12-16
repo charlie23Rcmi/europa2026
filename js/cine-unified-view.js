@@ -116,7 +116,7 @@ async function route(){
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  await loadPreviewIndex();if(gen!==generation||!routes.has(location.hash))return;externalPreview=sessionPreview();
- p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.71a · Depuración cinematográfica",bar);
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.71b · Mapas Cine prioritario y complementario",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
  if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day=all.find(x=>x.id===selected)?.planningDay===99?"99":"";country="";origin="";multimedia="";proximityColor="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");

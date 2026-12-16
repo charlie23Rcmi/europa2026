@@ -60,7 +60,7 @@ async function visit(page,hash,selector,initial=false){
   assert.equal(await page.locator('#app .hotel-country').count(),5);
   assert.equal(await page.locator('#app .hoteloption').count(),13);
  }
- if(hash==='#cine-gaming'||hash==='#cine-accion'){await page.waitForFunction(()=>document.querySelectorAll('#app .cu-chooser option').length===190);assert.equal(await page.locator('#app .cu-heading h1').count(),1);assert.equal(await page.locator('#app [data-cine-preference]').count(),1);}
+ if(hash==='#cine-gaming'||hash==='#cine-accion'){await page.waitForFunction(async()=>{const d=await fetch('/data/cine-unified.json').then(r=>r.json());return document.querySelectorAll('#app .cu-chooser option').length===d.records.filter(r=>(r.planningDay??r.day)!==99).length});assert.equal(await page.locator('#app .cu-heading h1').count(),1);assert.equal(await page.locator('#app [data-cine-preference]').count(),1);}
  if(hash==='#panoramica'){await page.locator('html[data-explorer-ready=true]').waitFor();assert.equal(await page.locator('#app .pan-day').count(),1);assert.equal(await page.locator('.explorer-day').count(),10);}
  if(hash==='#photo-spots')await page.locator('.psg[data-gallery-ready=true]').waitFor({timeout:30000});
  console.log('PASS',hash,selector);

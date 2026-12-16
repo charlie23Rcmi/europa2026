@@ -17,6 +17,8 @@ on:
       - 'css/cine-unified.css'
       - 'data/cine-unified.json'
       - 'js/cine-*.js'
+      - 'js/mapas-operativos.js'
+      - 'data/mapa-operativo-d03.json'
       - '.github/workflows/cine-catalog.yml'
   workflow_dispatch:
 permissions:
