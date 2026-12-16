@@ -26,9 +26,29 @@
     "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
     "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
   },
-  "primaryFilmStill": null,
-  "realPhotos": [],
-  "videoEvidence": null,
+  "primaryFilmStill": {
+    "url": "https://www.extstreet.com/stills/1126375705817373358987453236009988068050550262433559751963700521.jpg",
+    "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+    "match": "Aerial view of protest at fountain; published 00:06:03; aerial angle not replicable from pavement",
+    "credit": "Paramount Pictures",
+    "verification": "direct image opened and visually inspected 2026-12-15",
+    "portalEmbedding": "untested"
+  },
+  "realPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/National_Gallery_and_fountain.jpg/960px-National_Gallery_and_fountain.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Gallery_and_fountain.jpg",
+      "match": "Same square and fountain, ground-level contextual reference",
+      "credit": "Tristan Surtel, CC BY-SA 4.0",
+      "verification": "direct image opened and visually inspected 2026-12-15",
+      "portalEmbedding": "untested"
+    }
+  ],
+  "videoEvidence": {
+    "url": "https://www.youtube.com/watch?v=8fMKs1LaRzA",
+    "type": "behind the scenes, not finished film",
+    "status": "indexed title/description matches filming; playback unverified"
+  },
   "distance": {
     "straightLineMeters": 8,
     "walkingMeters": null,
@@ -51,7 +71,9 @@
     "public": "Exterior proposed; exact position, temporary props and public access unverified"
   },
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15",
+    "planning": "director_keep_filter_3D"
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
@@ -61,6 +83,13 @@
   },
   "limitations": [
     "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
-    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
-  ]
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+    "Film London confirms martial-law scene; still is aerial; video is behind the scenes only."
+  ],
+  "evidenceReview": {
+    "date": "2026-12-15",
+    "notes": "Film London confirms martial-law scene; still is aerial; video is behind the scenes only.",
+    "videoPlaybackVerified": false,
+    "portalEmbeddingVerified": false
+  }
 }
