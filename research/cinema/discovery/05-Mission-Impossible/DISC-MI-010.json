@@ -84,7 +84,9 @@
     "source": "https://en.wikipedia.org/wiki/Westminster_Bridge"
   },
   "userApproval": {
-    "scene": "pending"
+    "scene": "approved",
+    "date": "2026-12-15",
+    "planning": "director_keep_filter_3D"
   },
   "technicalCertification": "pending",
   "status": "recovery_saved_conditioned_pending_coordinator",
@@ -97,7 +99,8 @@
     "Image A visually inspected, figure blurred, source may be trailer rather than theatrical frame. B context only, not matched camera angle.",
     "Trailer offset published by filming vendor; video playback unavailable. Street View and walking route not verified. Assigned itinerary extra lacks coordinates; alternate Big Ben distance only.",
     "Historical duplicate comparison remains partial.",
-    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
+    "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+    "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point."
   ],
   "characters": [
     {
@@ -110,10 +113,24 @@
       "url": "https://extstreet.com/stills/34917646880338574128611050316309630109567058135440352310874659598.jpg",
       "source": "https://extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
       "status": "opened; night bridge/London Eye, not actor frame"
+    },
+    {
+      "url": "https://www.extstreet.com/stills/34917646880338574128611050316309630109567058135440352310874659598.jpg",
+      "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+      "match": "Night wide shot of bridge and London Eye; published 00:32:45",
+      "credit": "Paramount Pictures",
+      "verification": "direct image opened and visually inspected 2026-12-15",
+      "portalEmbedding": "untested"
     }
   ],
   "geometry": {
     "exactMatch": false,
     "notes": "For a safe approximation use public pedestrian pavement, Parliament and Big Ben behind subject; original roadway/drone angle not required or advised."
+  },
+  "evidenceReview": {
+    "date": "2026-12-15",
+    "notes": "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point.",
+    "videoPlaybackVerified": false,
+    "portalEmbeddingVerified": false
   }
 }
