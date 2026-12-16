@@ -1012,82 +1012,6 @@
   ],
   "scenes": [
     {
-      "id": "DISC-BAT-001",
-      "p": "Batman Begins",
-      "l": "Senate House, Malet Street",
-      "c": [
-        51.521,
-        -0.1287
-      ],
-      "t": "00:25:23–00:25:42",
-      "pointId": "opt-3-0",
-      "category": "01-Batman",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "approximate building pin reused from BAT-002; interior camera unknown",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
-      "a": true,
-      "b": true,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-002",
-      "p": "The Dark Knight Rises",
-      "l": "Senate House, Crush Hall",
-      "c": [
-        51.521,
-        -0.1287
-      ],
-      "t": "00:33:40",
-      "pointId": "opt-3-0",
-      "category": "01-Batman",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "building reference, interior camera unknown",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
-      "a": true,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-003",
-      "p": "The Dark Knight Rises",
-      "l": "Senate House, Crush Hall",
-      "c": [
-        51.521,
-        -0.1287
-      ],
-      "t": "02:04:24",
-      "pointId": "opt-3-0",
-      "category": "01-Batman",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "approximate building pin reused from BAT-002; interior camera unknown",
-      "maps": "https://www.google.com/maps?q=51.521,-0.1287",
-      "a": true,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-004",
-      "p": "The Batman",
-      "l": "Lethaby Building, Southampton Row, London",
-      "c": [
-        51.5189,
-        -0.1205
-      ],
-      "t": "01:12:24",
-      "pointId": "opt-3-1",
-      "category": "01-Batman",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "listed building reference; not film camera",
-      "maps": "https://www.google.com/maps?q=51.5189,-0.1205",
-      "a": false,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
       "id": "DISC-BAT-005",
       "p": "The Batman Part II",
       "l": "St Paul's Cathedral, London, United Kingdom",
@@ -1145,44 +1069,6 @@
       "release": "unreleased; scheduled 2028-02-18 as of 2026-12-11"
     },
     {
-      "id": "DISC-BAT-008",
-      "p": "Batman Begins",
-      "l": "CityPoint, Ropemaker Street",
-      "c": [
-        51.5197,
-        -0.0897
-      ],
-      "t": "01:09:54",
-      "pointId": "opt-3-6",
-      "category": "01-Batman",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5197,-0.0897",
-      "a": true,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-009",
-      "p": "Batman Begins",
-      "l": "Farmiloe Building, 28–36 St John Street",
-      "c": [
-        51.5208,
-        -0.1013
-      ],
-      "t": "01:06:10",
-      "pointId": "opt-3-6",
-      "category": "01-Batman",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "listed building reference; not film camera",
-      "maps": "https://www.google.com/maps?q=51.5208,-0.1013",
-      "a": true,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
       "id": "DISC-BAT-011",
       "p": "Batman Begins",
       "l": "Garrick Theatre, Charing Cross Road",
@@ -1237,25 +1123,6 @@
       "a": false,
       "b": true,
       "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-BAT-015",
-      "p": "The Batman",
-      "l": "Kingsway Tram Tunnel, London",
-      "c": [
-        51.518621,
-        -0.12098
-      ],
-      "t": "",
-      "pointId": "opt-3-1",
-      "category": "01-Batman",
-      "status": "reserve_unresolved_evidence",
-      "precision": "published approximate place reference; not camera",
-      "maps": "https://www.google.com/maps?q=51.518621,-0.12098",
-      "a": false,
-      "b": true,
-      "v": false,
       "release": ""
     },
     {
@@ -1506,25 +1373,6 @@
       "release": ""
     },
     {
-      "id": "DISC-007-015",
-      "p": "GoldenEye",
-      "l": "The Langham, Portland Place, London",
-      "c": [
-        51.517658,
-        -0.143566
-      ],
-      "t": "01:03:43",
-      "pointId": "d3-9",
-      "category": "02-James-Bond",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "published hotel pin, not camera",
-      "maps": "https://www.google.com/maps?q=51.517658,-0.143566",
-      "a": true,
-      "b": true,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-007-016",
       "p": "The Living Daylights",
       "l": "Malaysia House, Trafalgar Square, London",
@@ -1596,44 +1444,6 @@
       "precision": "building reference; photo from public street; exact frame not inspected",
       "maps": "https://www.google.com/maps?q=51.5118,-0.1003",
       "a": true,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-007-021",
-      "p": "Quantum of Solace",
-      "l": "Barbican Estate, London",
-      "c": [
-        51.5202,
-        -0.0937
-      ],
-      "t": "00:22:33",
-      "pointId": "opt-3-6",
-      "category": "02-James-Bond",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "vicinity only; Frobisher Crescent scene, exact camera unresolved",
-      "maps": "https://www.google.com/maps?q=51.5202,-0.0937",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-007-022",
-      "p": "Quantum of Solace",
-      "l": "The Water Gardens, Burwood Place, London",
-      "c": [
-        51.5172,
-        -0.1683
-      ],
-      "t": "00:15:35",
-      "pointId": "d3-6",
-      "category": "02-James-Bond",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "published building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5172,-0.1683",
-      "a": false,
       "b": false,
       "v": false,
       "release": ""
@@ -1918,63 +1728,6 @@
       "status": "reserve_unresolved_evidence",
       "precision": "published landmark/street reference, not camera",
       "maps": "https://www.google.com/maps?q=51.518997,-0.124179",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-015",
-      "p": "Superman IV",
-      "l": "Aldwych Underground Station, London, UK",
-      "c": [
-        51.5119,
-        -0.1158
-      ],
-      "t": "00:13:42",
-      "pointId": "opt-3-1",
-      "category": "03-DC",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "published landmark/street reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5119,-0.1158",
-      "a": true,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-017",
-      "p": "Wonder Woman",
-      "l": "Stone Buildings, Lincoln's Inn, London WC2A, UK",
-      "c": [
-        51.517347,
-        -0.113778
-      ],
-      "t": "00:48:14",
-      "pointId": "opt-3-0",
-      "category": "03-DC",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "published location reference; source not independently certified",
-      "maps": "https://www.google.com/maps?q=51.517347,-0.113778",
-      "a": false,
-      "b": true,
-      "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-DC-018",
-      "p": "Wonder Woman",
-      "l": "11 Old Square, Lincoln's Inn, London WC2A 3UE, UK",
-      "c": [
-        51.517003,
-        -0.113452
-      ],
-      "t": "00:47:54",
-      "pointId": "opt-3-0",
-      "category": "03-DC",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "8–10 Old Square vicinity, not verified number 11",
-      "maps": "https://www.google.com/maps?q=51.517003,-0.113452",
       "a": false,
       "b": false,
       "v": false,
@@ -2339,25 +2092,6 @@
       "release": ""
     },
     {
-      "id": "DISC-MI-008",
-      "p": "Mission: Impossible – Rogue Nation",
-      "l": "23 Austin Friars, London, UK",
-      "c": [
-        51.5156,
-        -0.0862
-      ],
-      "t": "01:58:20",
-      "pointId": "opt-3-6",
-      "category": "05-Mission-Impossible",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "published landmark/building reference, not camera",
-      "maps": "https://www.google.com/maps?q=51.5156,-0.0862",
-      "a": true,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
       "id": "DISC-MI-009",
       "p": "Mission: Impossible – The Final Reckoning",
       "l": "Trafalgar Square, London, UK",
@@ -2488,63 +2222,6 @@
       "a": false,
       "b": false,
       "v": true,
-      "release": ""
-    },
-    {
-      "id": "DISC-ACT-005",
-      "p": "The Bourne Ultimatum",
-      "l": "Waterloo Station, London, UK",
-      "c": [
-        51.5031,
-        -0.1132
-      ],
-      "t": "00:21:17",
-      "pointId": "d3-14",
-      "category": "07-Action",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "station reference, not interior camera",
-      "maps": "https://www.google.com/maps?q=51.5031,-0.1132",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-ACT-010",
-      "p": "Fast & Furious 6",
-      "l": "Lambeth Palace Road, London, UK",
-      "c": [
-        51.49477,
-        -0.121
-      ],
-      "t": "00:04:30",
-      "pointId": "d3-14",
-      "category": "07-Action",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "community source scene pin; not camera",
-      "maps": "https://www.google.com/maps?q=51.49477,-0.121",
-      "a": false,
-      "b": false,
-      "v": false,
-      "release": ""
-    },
-    {
-      "id": "DISC-ACT-011",
-      "p": "Fast & Furious 6",
-      "l": "Grant's Quay Wharf, London, UK",
-      "c": [
-        51.50853,
-        -0.08407
-      ],
-      "t": "00:36:46",
-      "pointId": "opt-3-4",
-      "category": "07-Action",
-      "status": "recovery_saved_conditioned_pending_coordinator",
-      "precision": "community source scene pin; not camera",
-      "maps": "https://www.google.com/maps?q=51.50853,-0.08407",
-      "a": false,
-      "b": false,
-      "v": false,
       "release": ""
     },
     {
