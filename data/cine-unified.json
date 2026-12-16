@@ -10256,7 +10256,8 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -10623,7 +10624,8 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -10983,7 +10985,8 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -11443,7 +11446,8 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 99,
+      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
     },
     {
       "id": "DISC-MV-011",
@@ -11564,7 +11568,8 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 99,
+      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
     },
     {
       "id": "DISC-MV-012",
@@ -11685,7 +11690,8 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 99,
+      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
     },
     {
       "id": "DISC-MV-013",
@@ -11835,7 +11841,8 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -11965,7 +11972,8 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -12313,7 +12321,8 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 99,
+      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
     },
     {
       "id": "DISC-MV-018",
@@ -12343,7 +12352,8 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -27317,7 +27327,9 @@
       "status": "documentary_complete_with_exception_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "status": "approved"
+        "status": "approved",
+        "scene": "approved",
+        "date": "2026-12-15"
       },
       "approvalOriginal": {
         "status": "approved"
