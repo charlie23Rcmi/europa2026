@@ -2660,6 +2660,44 @@
       "b": true,
       "v": false,
       "release": ""
+    },
+    {
+      "id": "DISC-BAT-020",
+      "p": "The Batman Part II",
+      "l": "Queen Alexandra's House, Bremner Road, London, United Kingdom",
+      "c": [
+        51.5007,
+        -0.1787
+      ],
+      "t": "",
+      "pointId": "d3-1",
+      "category": "01-Batman",
+      "status": "director_approved_photo_opportunity",
+      "precision": "listed building reference, not film camera",
+      "maps": "https://www.google.com/maps?q=51.5007,-0.1787",
+      "a": false,
+      "b": true,
+      "v": false,
+      "release": "unreleased candidate; do not claim final cut"
+    },
+    {
+      "id": "DISC-BAT-021",
+      "p": "The Batman Part II (candidata sin confirmar)",
+      "l": "Clipstone Street / Great Titchfield Street, Fitzrovia, London, United Kingdom",
+      "c": [
+        51.520811,
+        -0.142209
+      ],
+      "t": "",
+      "pointId": "opt-3-2",
+      "category": "01-Batman",
+      "status": "director_approved_photo_opportunity",
+      "precision": "postcode reference near reported filming closure, not film camera",
+      "maps": "https://www.google.com/maps?q=51.520811,-0.142209",
+      "a": false,
+      "b": false,
+      "v": false,
+      "release": "unreleased candidate; do not claim final cut"
     }
   ],
   "segments": [
