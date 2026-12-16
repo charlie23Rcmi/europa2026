@@ -158,8 +158,7 @@
       },
       "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-002",
@@ -317,8 +316,7 @@
       },
       "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-003",
@@ -476,8 +474,7 @@
       },
       "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-004",
@@ -629,8 +626,7 @@
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-005",
@@ -660,9 +656,7 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending",
-        "planning": "director_keep_filter_3E",
-        "planningDate": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -837,9 +831,7 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending",
-        "planning": "director_keep_filter_3E",
-        "planningDate": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -999,9 +991,7 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending",
-        "planning": "director_keep_filter_3E",
-        "planningDate": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -1296,8 +1286,7 @@
       },
       "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-009",
@@ -1458,8 +1447,7 @@
       },
       "countryBasis": "Existing dossier location and geographic context: London (Senate House, CityPoint, Farmiloe Building or Garrick Theatre); no external search.",
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-011",
@@ -1754,8 +1742,7 @@
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-013",
@@ -1785,9 +1772,7 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending",
-        "planning": "director_keep_filter_3E",
-        "planningDate": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -2214,8 +2199,7 @@
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-016",
@@ -2317,8 +2301,7 @@
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-017",
@@ -2434,8 +2417,7 @@
         "sha": "a7f41e4fc0211c407cfbb1742f7b9a6f0cbf1eca"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-BAT-018",
@@ -2465,9 +2447,7 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending",
-        "planning": "director_keep_filter_3E",
-        "planningDate": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -2630,9 +2610,7 @@
       "certification": "pending",
       "approval": {
         "production": "pending",
-        "scene": "pending",
-        "planning": "director_keep_filter_3E",
-        "planningDate": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "production": "pending",
@@ -5098,8 +5076,7 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-007-016",
@@ -5936,8 +5913,7 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-007-022",
@@ -6064,8 +6040,7 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-007-023",
@@ -7208,8 +7183,7 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-007-030",
@@ -7443,8 +7417,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-002",
@@ -7575,8 +7548,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-003",
@@ -7607,8 +7579,7 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved",
-        "planning": "director_keep_filter_3C"
+        "scene": "candidate_approved"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -7729,8 +7700,7 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved",
-        "planning": "director_keep_filter_3C"
+        "scene": "candidate_approved"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -7879,8 +7849,7 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved",
-        "planning": "director_keep_filter_3C"
+        "scene": "candidate_approved"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -8394,8 +8363,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-009",
@@ -8560,8 +8528,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-010",
@@ -8592,8 +8559,7 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved",
-        "planning": "director_keep_filter_3C"
+        "scene": "candidate_approved"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -8873,8 +8839,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-012",
@@ -9025,8 +8990,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; filtro 3C DC y Justice League."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-013",
@@ -9057,8 +9021,7 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved",
-        "planning": "director_keep_filter_3C"
+        "scene": "candidate_approved"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -9187,8 +9150,7 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved",
-        "planning": "director_keep_filter_3C"
+        "scene": "candidate_approved"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -9422,8 +9384,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-016",
@@ -9523,8 +9484,7 @@
         "sha": "b6963f875293c6b76fce9e239e18005f5ccb83b9"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-017",
@@ -9674,8 +9634,7 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-018",
@@ -9807,8 +9766,7 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-019",
@@ -9829,8 +9787,7 @@
       "status": "closed_homage_not_filming",
       "certification": "pending",
       "approval": {
-        "scene": "pending",
-        "planning": "director_keep_filter_3C"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -10035,8 +9992,7 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-021",
@@ -10153,8 +10109,7 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-DC-022",
@@ -10271,8 +10226,7 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-001",
@@ -10302,8 +10256,7 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -10670,8 +10623,7 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -11031,8 +10983,7 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -11492,8 +11443,7 @@
         "sha": "b7e738825238a4c5e777dcbfb794850dc288c315"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-011",
@@ -11614,8 +11564,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-012",
@@ -11736,8 +11685,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-013",
@@ -11887,8 +11835,7 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -12018,8 +11965,7 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -12229,8 +12175,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-017",
@@ -12368,8 +12313,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Director autorizó traslado a reserva 2026-12-15, filtro 3B; conservar expediente histórico."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-018",
@@ -12399,8 +12343,7 @@
       "status": "reserve_unresolved_evidence",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -12609,8 +12552,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-020",
@@ -12727,8 +12669,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-MV-021",
@@ -13407,8 +13348,7 @@
         "sha": "41cd21647d75a94dd3b50dee3025830a020de1fa"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-001",
@@ -14144,7 +14084,7 @@
       "pointId": "d3-10",
       "scene": "Record shop",
       "location": {
-        "address": "5 Air Street, London, UK",
+        "address": "Air Street, London, UK",
         "coordinates": [
           51.50962,
           -0.13601
@@ -14157,14 +14097,12 @@
           "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50962,-0.13601",
           "verified": false
         },
-        "addressNote": "MovieMaps confirms 5 Air Street; coordinate remains published approach pin, not exact entrance."
+        "addressNote": "Movieloci marks 1 Air Street approach; Cinetrotter lists shop at 5 Air Street; exact entrance not certified."
       },
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15",
-        "planning": "director_keep_filter_3D"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14178,9 +14116,9 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": true,
-        "B": true,
-        "video": true,
+        "A": false,
+        "B": false,
+        "video": false,
         "access": true,
         "source": true
       },
@@ -14199,48 +14137,16 @@
           "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
           "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
         },
-        "A": true,
-        "B": true,
-        "video": true,
+        "A": false,
+        "B": false,
+        "video": false,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [
-          {
-            "url": "https://storage.googleapis.com/moviemaps/img/uma.8loyh1.940.jpg",
-            "source": "https://moviemaps.org/images/uma",
-            "match": "Exterior of The Vinyl Offer; facade and street visible",
-            "credit": "Paramount Pictures",
-            "verification": "direct image opened and visually inspected 2026-12-15",
-            "portalEmbedding": "untested"
-          },
-          {
-            "url": "https://www.extstreet.com/stills/39343664288800368512061473146140434470241929908341627593.jpg",
-            "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-            "match": "Exterior at published 00:06:15",
-            "credit": "Paramount Pictures",
-            "verification": "direct image opened and visually inspected 2026-12-15",
-            "portalEmbedding": "untested"
-          }
-        ],
-        "B": [
-          {
-            "url": "https://storage.googleapis.com/moviemaps/img/1fu2.3w3d74.940.jpg",
-            "source": "https://moviemaps.org/images/1fu2",
-            "match": "Same facade, different angle and signage",
-            "credit": "Jeff Hitchcock, CC BY",
-            "verification": "direct image opened and visually inspected 2026-12-15",
-            "portalEmbedding": "untested"
-          }
-        ],
-        "V": [
-          {
-            "url": "https://www.youtube.com/watch?v=KEtSFl-3KJQ",
-            "type": "scene clip, record shop sequence",
-            "status": "indexed title matches; playback and exterior offset unverified"
-          }
-        ]
+        "A": [],
+        "B": [],
+        "V": []
       },
       "time": {
         "value": "00:06:15",
@@ -14272,8 +14178,7 @@
       },
       "limitations": [
         "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
-        "MovieMaps confirms 5 Air Street; GPS remains approach pin, not exact entrance. Video scene listing found; playback unverified."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14294,13 +14199,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3,
-      "evidenceReview": {
-        "date": "2026-12-15",
-        "notes": "MovieMaps confirms 5 Air Street; GPS remains approach pin, not exact entrance. Video scene listing found; playback unverified.",
-        "videoPlaybackVerified": false,
-        "portalEmbeddingVerified": false
-      }
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-007",
@@ -14329,9 +14228,7 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15",
-        "planning": "director_keep_filter_3D"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14380,14 +14277,6 @@
             "source": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
             "status": "pixels inspected 2026-12-13",
             "match": "night exterior, red booth and theatre; actor not clearly identifiable",
-            "portalEmbedding": "untested"
-          },
-          {
-            "url": "https://www.extstreet.com/stills/1219653592952811423873905667530353468577499827158590390084.jpg",
-            "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
-            "match": "Night view of phone box and street; published 00:19:11",
-            "credit": "Paramount Pictures",
-            "verification": "direct image opened and visually inspected 2026-12-15",
             "portalEmbedding": "untested"
           }
         ],
@@ -14441,8 +14330,7 @@
       },
       "limitations": [
         "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
-        "New direct still inspected; existing video is a search listing, not a certified individual clip."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14463,13 +14351,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3,
-      "evidenceReview": {
-        "date": "2026-12-15",
-        "notes": "New direct still inspected; existing video is a search listing, not a certified individual clip.",
-        "videoPlaybackVerified": false,
-        "portalEmbeddingVerified": false
-      }
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-008",
@@ -14603,8 +14485,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-009",
@@ -14634,9 +14515,7 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15",
-        "planning": "director_keep_filter_3D"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14650,9 +14529,9 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": true,
-        "B": true,
-        "video": true,
+        "A": false,
+        "B": false,
+        "video": false,
         "access": true,
         "source": true
       },
@@ -14671,40 +14550,16 @@
           "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
           "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
         },
-        "A": true,
-        "B": true,
-        "video": true,
+        "A": false,
+        "B": false,
+        "video": false,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [
-          {
-            "url": "https://www.extstreet.com/stills/1126375705817373358987453236009988068050550262433559751963700521.jpg",
-            "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-            "match": "Aerial view of protest at fountain; published 00:06:03; aerial angle not replicable from pavement",
-            "credit": "Paramount Pictures",
-            "verification": "direct image opened and visually inspected 2026-12-15",
-            "portalEmbedding": "untested"
-          }
-        ],
-        "B": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/National_Gallery_and_fountain.jpg/960px-National_Gallery_and_fountain.jpg",
-            "source": "https://commons.wikimedia.org/wiki/File:National_Gallery_and_fountain.jpg",
-            "match": "Same square and fountain, ground-level contextual reference",
-            "credit": "Tristan Surtel, CC BY-SA 4.0",
-            "verification": "direct image opened and visually inspected 2026-12-15",
-            "portalEmbedding": "untested"
-          }
-        ],
-        "V": [
-          {
-            "url": "https://www.youtube.com/watch?v=8fMKs1LaRzA",
-            "type": "behind the scenes, not finished film",
-            "status": "indexed title/description matches filming; playback unverified"
-          }
-        ]
+        "A": [],
+        "B": [],
+        "V": []
       },
       "time": {
         "value": "00:06:03",
@@ -14736,8 +14591,7 @@
       },
       "limitations": [
         "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
-        "Film London confirms martial-law scene; still is aerial; video is behind the scenes only."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14758,13 +14612,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3,
-      "evidenceReview": {
-        "date": "2026-12-15",
-        "notes": "Film London confirms martial-law scene; still is aerial; video is behind the scenes only.",
-        "videoPlaybackVerified": false,
-        "portalEmbeddingVerified": false
-      }
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-010",
@@ -14793,9 +14641,7 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15",
-        "planning": "director_keep_filter_3D"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14844,14 +14690,6 @@
             "credit": "Paramount Pictures, Skydance Media, TC Productions",
             "status": "image opened and inspected 2026-12-13",
             "match": "blurred running figure, Parliament and Big Ben visible; scene attributed by source, final-film frame vs trailer not independently confirmed",
-            "portalEmbedding": "untested"
-          },
-          {
-            "url": "https://www.extstreet.com/stills/34917646880338574128611050316309630109567058135440352310874659598.jpg",
-            "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
-            "match": "Night wide shot of bridge and London Eye; published 00:32:45",
-            "credit": "Paramount Pictures",
-            "verification": "direct image opened and visually inspected 2026-12-15",
             "portalEmbedding": "untested"
           }
         ],
@@ -14915,8 +14753,7 @@
         "Image A visually inspected, figure blurred, source may be trailer rather than theatrical frame. B context only, not matched camera angle.",
         "Trailer offset published by filming vendor; video playback unavailable. Street View and walking route not verified. Assigned itinerary extra lacks coordinates; alternate Big Ben distance only.",
         "Historical duplicate comparison remains partial.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
-        "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14937,13 +14774,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3,
-      "evidenceReview": {
-        "date": "2026-12-15",
-        "notes": "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point.",
-        "videoPlaybackVerified": false,
-        "portalEmbeddingVerified": false
-      }
+      "planningDay": 3
     },
     {
       "id": "DISC-MI-011",
@@ -14972,9 +14803,7 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "approved",
-        "date": "2026-12-15",
-        "planning": "director_keep_filter_3D"
+        "scene": "pending"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -15072,8 +14901,7 @@
         "Published time not independently played.",
         "Street-level GPS, not film camera; B01 same street only; panorama not inspected.",
         "Walking route source unavailable; straight-line distance from approximate itinerary pin.",
-        "Historical deduplication remains partial.",
-        "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links."
+        "Historical deduplication remains partial."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -15094,17 +14922,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3,
-      "mediaCandidates": [
-        "https://www.sceen-it.com/sceen/7909/Mission-Impossible-The-Final-Reckoning/King-Charles-Street",
-        "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
-      ],
-      "evidenceReview": {
-        "date": "2026-12-15",
-        "notes": "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links.",
-        "videoPlaybackVerified": false,
-        "portalEmbeddingVerified": false
-      }
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-001",
@@ -15866,8 +15684,7 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-HP-007",
@@ -16276,8 +16093,7 @@
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-001",
@@ -16907,8 +16723,7 @@
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-006",
@@ -17523,8 +17338,7 @@
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-011",
@@ -17649,8 +17463,7 @@
         "sha": "0d31b1d2bcb2c6a7b6589b7f56d35013b051ddde"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-ACT-012",
@@ -18013,8 +17826,7 @@
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-ADV-002",
@@ -18376,8 +18188,7 @@
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-ADV-005",
@@ -18498,8 +18309,7 @@
         "sha": "fd9f3a699d69a31982ef000d59dce93b4d18d28d"
       },
       "originalDay": 3,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 3
     },
     {
       "id": "DISC-XMAS-001",
@@ -23107,8 +22917,7 @@
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
       },
       "originalDay": 2,
-      "planningDay": 99,
-      "planningReason": "Traslado autorizado por director 2026-12-15; reconciliación acumulada filtros 1, 2 y 3B."
+      "planningDay": 2
     },
     {
       "id": "CIN-D02-P01-04-S01",
@@ -27508,9 +27317,7 @@
       "status": "documentary_complete_with_exception_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "status": "approved",
-        "scene": "approved",
-        "date": "2026-12-15"
+        "status": "approved"
       },
       "approvalOriginal": {
         "status": "approved"
