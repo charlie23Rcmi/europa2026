@@ -2,12 +2,12 @@
   "version": "4.2",
   "schemaVersion": 1,
   "baselineCount": 190,
-  "recordCount": 190,
+  "recordCount": 192,
   "countryCounts": {
     "Belgium": 4,
     "France": 24,
     "Netherlands": 7,
-    "United Kingdom": 155
+    "United Kingdom": 157
   },
   "records": [
     {
@@ -29943,6 +29943,270 @@
       },
       "originalDay": 4,
       "planningDay": 4
+    },
+    {
+      "id": "DISC-BAT-020",
+      "origin": "Discovery",
+      "category": "01-Batman",
+      "production": "The Batman Part II",
+      "year": 2028,
+      "day": 3,
+      "originalDay": 3,
+      "planningDay": 3,
+      "country": "United Kingdom",
+      "pointId": "d3-1",
+      "scene": "Rodaje interior reportado por MovieWalks; policías de Gotham y equipo de especialistas observados. Fotografía anticipada de fachada desde Bremner Road; aparición exterior en montaje final no confirmada.",
+      "location": {
+        "address": "Queen Alexandra's House, Bremner Road, London, United Kingdom",
+        "coordinates": [
+          51.5007,
+          -0.1787
+        ],
+        "precision": "listed building reference, not film camera",
+        "source": "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
+        "coordinateSource": "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps",
+        "mapsUrl": "https://www.google.com/maps?q=51.5007,-0.1787",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5007,-0.1787",
+          "verified": false
+        }
+      },
+      "status": "director_approved_photo_opportunity",
+      "certification": "pending",
+      "approval": {
+        "planning": "director_keep_new_candidate",
+        "planningDate": "2026-12-15",
+        "scene": "pending_final_film_verification"
+      },
+      "approvalOriginal": {
+        "planning": "director_keep_new_candidate",
+        "planningDate": "2026-12-15",
+        "scene": "pending_final_film_verification"
+      },
+      "components": {
+        "gps": true,
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "A": false,
+        "B": true,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "componentDetail": {
+        "gps": true,
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "A": false,
+        "B": true,
+        "video": false,
+        "access": true,
+        "source": true,
+        "gpsPrecision": "listed building reference, not film camera",
+        "timeDetail": null
+      },
+      "media": {
+        "A": [],
+        "B": [
+          {
+            "id": "B01",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_-_Kensington_Gore%2C_Queen_Alexandra%27s_House_from_Bremner_Road.jpg/500px-London_-_Kensington_Gore%2C_Queen_Alexandra%27s_House_from_Bremner_Road.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:London_-_Kensington_Gore,_Queen_Alexandra%27s_House_from_Bremner_Road.jpg",
+            "author": "Romainbehar",
+            "license": "CC0",
+            "cameraCoordinates": [
+              51.500652,
+              -0.178616
+            ],
+            "verification": "Direct image visually inspected 2026-12-15; embedding not tested",
+            "match": "contextual exterior from Bremner Road"
+          }
+        ],
+        "V": []
+      },
+      "time": null,
+      "distance": {
+        "origin": "Royal Albert Hall",
+        "originCoordinates": [
+          51.501,
+          -0.178
+        ],
+        "originSource": "data/mapa-operativo-d03.json#d3-1",
+        "straightLineMeters": 59,
+        "walkingMeters": null,
+        "method": "Haversine approximate itinerary and location pins",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.501,-0.178&destination=51.5007,-0.1787&travelmode=walking"
+      },
+      "access": {
+        "public": "photograph only from public pavement; no private access assumed"
+      },
+      "exceptions": {
+        "timestampStatus": "unreleased or production not identified",
+        "releaseStatus": "unreleased candidate; do not claim final cut",
+        "productionEvidence": {
+          "status": "reported interior filming; final exterior appearance unconfirmed",
+          "sources": [
+            "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/"
+          ],
+          "finalSceneVerified": false
+        }
+      },
+      "limitations": [
+        "No final film frame, timestamp or video certified; exterior contextual photo opportunity only.",
+        "No access to private interiors assumed; walking distance and Street View panorama not verified.",
+        "reported interior filming; final exterior appearance unconfirmed"
+      ],
+      "disposition": "incomplete_pending_technical_certification",
+      "sourceUrls": [
+        "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
+        "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps"
+      ],
+      "sourceDocument": {
+        "path": "research/cinema/discovery/01-Batman/DISC-BAT-020.json",
+        "sha": "5f136a4a7a0835f44f78bd455c3c37fbd6788934"
+      },
+      "provenance": {
+        "path": "research/cinema/discovery/01-Batman/DISC-BAT-020.json",
+        "sha": "5f136a4a7a0835f44f78bd455c3c37fbd6788934"
+      }
+    },
+    {
+      "id": "DISC-BAT-021",
+      "origin": "Discovery",
+      "category": "01-Batman",
+      "production": "The Batman Part II (candidata sin confirmar)",
+      "year": 2028,
+      "day": 3,
+      "originalDay": 3,
+      "planningDay": 3,
+      "country": "United Kingdom",
+      "pointId": "opt-3-2",
+      "scene": "Cierre de vías para filmación el 7 de diciembre de 2026. Reportes de ambientación estadounidense y especulación de Batman en Reddit. Producción sin identificar; oportunidad fotográfica aprobada, no locación Batman confirmada.",
+      "location": {
+        "address": "Clipstone Street / Great Titchfield Street, Fitzrovia, London, United Kingdom",
+        "coordinates": [
+          51.520811,
+          -0.142209
+        ],
+        "precision": "postcode reference near reported filming closure, not film camera",
+        "source": "https://www.destabilizes.com/news/filming-clipstone-street-w1t-w1w-camden-westminster-224470cf/",
+        "coordinateSource": "https://www.getthedata.com/postcode/W1W-6BB",
+        "mapsUrl": "https://www.google.com/maps?q=51.520811,-0.142209",
+        "streetView": {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.520811,-0.142209",
+          "verified": false
+        }
+      },
+      "status": "director_approved_photo_opportunity",
+      "certification": "pending",
+      "approval": {
+        "planning": "director_keep_new_candidate",
+        "planningDate": "2026-12-15",
+        "scene": "pending_final_film_verification"
+      },
+      "approvalOriginal": {
+        "planning": "director_keep_new_candidate",
+        "planningDate": "2026-12-15",
+        "scene": "pending_final_film_verification"
+      },
+      "components": {
+        "gps": true,
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true
+      },
+      "componentDetail": {
+        "gps": true,
+        "maps": true,
+        "streetView": true,
+        "panoramaVerified": false,
+        "distance": true,
+        "walking": false,
+        "time": false,
+        "temporalLead": false,
+        "A": false,
+        "B": false,
+        "video": false,
+        "access": true,
+        "source": true,
+        "gpsPrecision": "postcode reference near reported filming closure, not film camera",
+        "timeDetail": null
+      },
+      "media": {
+        "A": [],
+        "B": [],
+        "V": []
+      },
+      "time": null,
+      "distance": {
+        "origin": "Soho Londres",
+        "originCoordinates": [
+          51.514,
+          -0.133
+        ],
+        "originSource": "data/mapa-operativo-d03.json#opt-3-2",
+        "straightLineMeters": 990,
+        "walkingMeters": null,
+        "method": "Haversine approximate itinerary and location pins",
+        "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.514,-0.133&destination=51.520811,-0.142209&travelmode=walking"
+      },
+      "access": {
+        "public": "photograph only from public pavement; no private access assumed"
+      },
+      "exceptions": {
+        "timestampStatus": "unreleased or production not identified",
+        "releaseStatus": "unreleased candidate; do not claim final cut",
+        "productionEvidence": {
+          "status": "filming closure documented; Batman attribution speculative",
+          "sources": [
+            "https://www.destabilizes.com/news/filming-clipstone-street-w1t-w1w-camden-westminster-224470cf/",
+            "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+            "https://www.uktrafficupdates.uk/london/incident.php?id=7253164",
+            "https://commons.wikimedia.org/wiki/Category:Clipstone_Street"
+          ],
+          "finalSceneVerified": false
+        }
+      },
+      "limitations": [
+        "No final film frame, timestamp or video certified; exterior contextual photo opportunity only.",
+        "No access to private interiors assumed; walking distance and Street View panorama not verified.",
+        "filming closure documented; Batman attribution speculative"
+      ],
+      "disposition": "incomplete_pending_technical_certification",
+      "sourceUrls": [
+        "https://www.destabilizes.com/news/filming-clipstone-street-w1t-w1w-camden-westminster-224470cf/",
+        "https://www.getthedata.com/postcode/W1W-6BB",
+        "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+        "https://www.uktrafficupdates.uk/london/incident.php?id=7253164",
+        "https://commons.wikimedia.org/wiki/Category:Clipstone_Street"
+      ],
+      "sourceDocument": {
+        "path": "research/cinema/discovery/01-Batman/DISC-BAT-021.json",
+        "sha": "53d00b6f9521cf7364709f63cdd56859783e0a86"
+      },
+      "provenance": {
+        "path": "research/cinema/discovery/01-Batman/DISC-BAT-021.json",
+        "sha": "53d00b6f9521cf7364709f63cdd56859783e0a86"
+      }
     }
   ]
 }
