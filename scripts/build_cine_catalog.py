@@ -83,6 +83,18 @@ def build():
                 raise ValueError("Invalid planning override: " + r["id"])
             r["planningDay"] = entry["planningDay"]
             r["planningReason"] = entry.get("reason", "")
+    evidence = ROOT / "research/cinema/catalog-evidence-overrides.json"
+    if evidence.exists():
+        patches = json.loads(evidence.read_text(encoding="utf-8"))
+        allowed = {"approval", "captureReview", "components", "componentDetail", "media", "sourceUrls", "limitations", "evidenceReview"}
+        if not isinstance(patches, dict) or set(patches) - seen:
+            raise ValueError("Invalid evidence override IDs")
+        for r in records:
+            patch = patches.get(r["id"], {})
+            if not isinstance(patch, dict) or set(patch) - allowed:
+                raise ValueError("Invalid evidence override fields: " + r["id"])
+            r.update(patch)
+            validate(r)
     data={"version":"4.2","schemaVersion":1,"baselineCount":190,"recordCount":len(records),"countryCounts":dict(sorted(Counter(r["country"] for r in records).items())),"records":records}
     OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Cinema catalog: {len(records)} unique records")
