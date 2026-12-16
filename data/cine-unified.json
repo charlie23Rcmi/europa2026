@@ -14132,7 +14132,7 @@
       "pointId": "d3-10",
       "scene": "Record shop",
       "location": {
-        "address": "Air Street, London, UK",
+        "address": "5 Air Street, London, UK",
         "coordinates": [
           51.50962,
           -0.13601
@@ -14145,12 +14145,14 @@
           "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.50962,-0.13601",
           "verified": false
         },
-        "addressNote": "Movieloci marks 1 Air Street approach; Cinetrotter lists shop at 5 Air Street; exact entrance not certified."
+        "addressNote": "MovieMaps confirms 5 Air Street; coordinate remains published approach pin, not exact entrance."
       },
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15",
+        "planning": "director_keep_filter_3D"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14164,9 +14166,9 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": false,
-        "B": false,
-        "video": false,
+        "A": true,
+        "B": true,
+        "video": true,
         "access": true,
         "source": true
       },
@@ -14185,16 +14187,48 @@
           "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
           "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
         },
-        "A": false,
-        "B": false,
-        "video": false,
+        "A": true,
+        "B": true,
+        "video": true,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
-        "B": [],
-        "V": []
+        "A": [
+          {
+            "url": "https://storage.googleapis.com/moviemaps/img/uma.8loyh1.940.jpg",
+            "source": "https://moviemaps.org/images/uma",
+            "match": "Exterior of The Vinyl Offer; facade and street visible",
+            "credit": "Paramount Pictures",
+            "verification": "direct image opened and visually inspected 2026-12-15",
+            "portalEmbedding": "untested"
+          },
+          {
+            "url": "https://www.extstreet.com/stills/39343664288800368512061473146140434470241929908341627593.jpg",
+            "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+            "match": "Exterior at published 00:06:15",
+            "credit": "Paramount Pictures",
+            "verification": "direct image opened and visually inspected 2026-12-15",
+            "portalEmbedding": "untested"
+          }
+        ],
+        "B": [
+          {
+            "url": "https://storage.googleapis.com/moviemaps/img/1fu2.3w3d74.940.jpg",
+            "source": "https://moviemaps.org/images/1fu2",
+            "match": "Same facade, different angle and signage",
+            "credit": "Jeff Hitchcock, CC BY",
+            "verification": "direct image opened and visually inspected 2026-12-15",
+            "portalEmbedding": "untested"
+          }
+        ],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=KEtSFl-3KJQ",
+            "type": "scene clip, record shop sequence",
+            "status": "indexed title matches; playback and exterior offset unverified"
+          }
+        ]
       },
       "time": {
         "value": "00:06:15",
@@ -14226,7 +14260,8 @@
       },
       "limitations": [
         "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+        "MovieMaps confirms 5 Air Street; GPS remains approach pin, not exact entrance. Video scene listing found; playback unverified."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14247,7 +14282,13 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "evidenceReview": {
+        "date": "2026-12-15",
+        "notes": "MovieMaps confirms 5 Air Street; GPS remains approach pin, not exact entrance. Video scene listing found; playback unverified.",
+        "videoPlaybackVerified": false,
+        "portalEmbeddingVerified": false
+      }
     },
     {
       "id": "DISC-MI-007",
@@ -14276,7 +14317,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15",
+        "planning": "director_keep_filter_3D"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14325,6 +14368,14 @@
             "source": "https://movieloci.com/3550-Mission-Impossible-Rogue-Nation",
             "status": "pixels inspected 2026-12-13",
             "match": "night exterior, red booth and theatre; actor not clearly identifiable",
+            "portalEmbedding": "untested"
+          },
+          {
+            "url": "https://www.extstreet.com/stills/1219653592952811423873905667530353468577499827158590390084.jpg",
+            "source": "https://www.extstreet.com/Mission_Impossible_-_Rogue_Nation.html",
+            "match": "Night view of phone box and street; published 00:19:11",
+            "credit": "Paramount Pictures",
+            "verification": "direct image opened and visually inspected 2026-12-15",
             "portalEmbedding": "untested"
           }
         ],
@@ -14378,7 +14429,8 @@
       },
       "limitations": [
         "Actor-specific A not yet recovered; contextual A and B visually inspected. Street View URL and walking route provided but panorama and walking distance not verified. Matching clip listing found, individual playback not established. Historical dedup remains pending.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+        "New direct still inspected; existing video is a search listing, not a certified individual clip."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14399,7 +14451,13 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "evidenceReview": {
+        "date": "2026-12-15",
+        "notes": "New direct still inspected; existing video is a search listing, not a certified individual clip.",
+        "videoPlaybackVerified": false,
+        "portalEmbeddingVerified": false
+      }
     },
     {
       "id": "DISC-MI-008",
@@ -14564,7 +14622,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15",
+        "planning": "director_keep_filter_3D"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14578,9 +14638,9 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": false,
-        "B": false,
-        "video": false,
+        "A": true,
+        "B": true,
+        "video": true,
         "access": true,
         "source": true
       },
@@ -14599,16 +14659,40 @@
           "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
           "verification": "Ext.Street full page read 2026-12-14; scene and published time match, independent playback not performed"
         },
-        "A": false,
-        "B": false,
-        "video": false,
+        "A": true,
+        "B": true,
+        "video": true,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
-        "B": [],
-        "V": []
+        "A": [
+          {
+            "url": "https://www.extstreet.com/stills/1126375705817373358987453236009988068050550262433559751963700521.jpg",
+            "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+            "match": "Aerial view of protest at fountain; published 00:06:03; aerial angle not replicable from pavement",
+            "credit": "Paramount Pictures",
+            "verification": "direct image opened and visually inspected 2026-12-15",
+            "portalEmbedding": "untested"
+          }
+        ],
+        "B": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/National_Gallery_and_fountain.jpg/960px-National_Gallery_and_fountain.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:National_Gallery_and_fountain.jpg",
+            "match": "Same square and fountain, ground-level contextual reference",
+            "credit": "Tristan Surtel, CC BY-SA 4.0",
+            "verification": "direct image opened and visually inspected 2026-12-15",
+            "portalEmbedding": "untested"
+          }
+        ],
+        "V": [
+          {
+            "url": "https://www.youtube.com/watch?v=8fMKs1LaRzA",
+            "type": "behind the scenes, not finished film",
+            "status": "indexed title/description matches filming; playback unverified"
+          }
+        ]
       },
       "time": {
         "value": "00:06:03",
@@ -14640,7 +14724,8 @@
       },
       "limitations": [
         "No image pixels inspected; linked scene page contains image listing only. No verified GPS, distance, independent playback or exhaustive duplicate check.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+        "Film London confirms martial-law scene; still is aerial; video is behind the scenes only."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14661,7 +14746,13 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "evidenceReview": {
+        "date": "2026-12-15",
+        "notes": "Film London confirms martial-law scene; still is aerial; video is behind the scenes only.",
+        "videoPlaybackVerified": false,
+        "portalEmbeddingVerified": false
+      }
     },
     {
       "id": "DISC-MI-010",
@@ -14690,7 +14781,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15",
+        "planning": "director_keep_filter_3D"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14739,6 +14832,14 @@
             "credit": "Paramount Pictures, Skydance Media, TC Productions",
             "status": "image opened and inspected 2026-12-13",
             "match": "blurred running figure, Parliament and Big Ben visible; scene attributed by source, final-film frame vs trailer not independently confirmed",
+            "portalEmbedding": "untested"
+          },
+          {
+            "url": "https://www.extstreet.com/stills/34917646880338574128611050316309630109567058135440352310874659598.jpg",
+            "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+            "match": "Night wide shot of bridge and London Eye; published 00:32:45",
+            "credit": "Paramount Pictures",
+            "verification": "direct image opened and visually inspected 2026-12-15",
             "portalEmbedding": "untested"
           }
         ],
@@ -14802,7 +14903,8 @@
         "Image A visually inspected, figure blurred, source may be trailer rather than theatrical frame. B context only, not matched camera angle.",
         "Trailer offset published by filming vendor; video playback unavailable. Street View and walking route not verified. Assigned itinerary extra lacks coordinates; alternate Big Ben distance only.",
         "Historical duplicate comparison remains partial.",
-        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified."
+        "Current recovery: published timestamp rechecked, no media reopened, camera and walking/panorama unverified.",
+        "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14823,7 +14925,13 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "evidenceReview": {
+        "date": "2026-12-15",
+        "notes": "Film London confirms bridge running scene. Existing trailer is not verified playback; 147 m alternate origin Big Ben, not assigned point.",
+        "videoPlaybackVerified": false,
+        "portalEmbeddingVerified": false
+      }
     },
     {
       "id": "DISC-MI-011",
@@ -14852,7 +14960,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15",
+        "planning": "director_keep_filter_3D"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -14950,7 +15060,8 @@
         "Published time not independently played.",
         "Street-level GPS, not film camera; B01 same street only; panorama not inspected.",
         "Walking route source unavailable; straight-line distance from approximate itinerary pin.",
-        "Historical deduplication remains partial."
+        "Historical deduplication remains partial.",
+        "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links."
       ],
       "priorDuplicateControl": {
         "status": "partial",
@@ -14971,7 +15082,17 @@
         "sha": "53c7d8be4b07612967b86872eafb0dd0ea26d29c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "mediaCandidates": [
+        "https://www.sceen-it.com/sceen/7909/Mission-Impossible-The-Final-Reckoning/King-Charles-Street",
+        "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+      ],
+      "evidenceReview": {
+        "date": "2026-12-15",
+        "notes": "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links.",
+        "videoPlaybackVerified": false,
+        "portalEmbeddingVerified": false
+      }
     },
     {
       "id": "DISC-HP-001",
