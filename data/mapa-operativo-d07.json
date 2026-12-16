@@ -1,5 +1,5 @@
 {
-  "version": "D07-V1",
+  "version": "D07-V2",
   "day": 7,
   "points": [
     {
@@ -510,7 +510,42 @@
       ],
       "phase": "day",
       "optional": true
+    },
+    {
+      "id": "D07-AGUA",
+      "label": "Canales de Ámsterdam · referencia de paseo opcional",
+      "mode": "water",
+      "color": "#0891b2",
+      "ids": [],
+      "schematicCoordinates": [
+        [
+          52.37381,
+          4.91219
+        ],
+        [
+          52.3709,
+          4.909
+        ],
+        [
+          52.3678,
+          4.907
+        ],
+        [
+          52.3634,
+          4.9025
+        ],
+        [
+          52.3644,
+          4.8955
+        ],
+        [
+          52.367,
+          4.891
+        ]
+      ],
+      "phase": "day",
+      "optional": true
     }
   ],
-  "note": "Crucero opcional por canales: embarcadero y trazado no confirmados; sin línea marítima inventada. Retornos alternativos, no acumulativos. Solo molino tiene parada explícita."
+  "note": "Crucero opcional por canales: línea ilustrativa por referencias de agua; embarcadero, circuito y retorno sin confirmar. Retornos alternativos, no acumulativos. Solo molino tiene parada explícita."
 }
