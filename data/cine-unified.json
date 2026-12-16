@@ -17613,9 +17613,9 @@
       "day": 3,
       "country": "United Kingdom",
       "pointId": "d3-9",
-      "scene": "Harry and Eggsy walking toward tailor shop",
+      "scene": "Harry Hart y Eggsy caminan juntos por Savile Row frente a Dege & Skinner (n.º 10), camino a la sastrería Kingsman (Huntsman, n.º 11).",
       "location": {
-        "address": "Savile Row, London, UK",
+        "address": "10 Savile Row, Dege & Skinner, London, UK",
         "coordinates": [
           51.5108827,
           -0.1401665
@@ -17629,10 +17629,12 @@
           "verified": false
         }
       },
-      "status": "reserve_unresolved_evidence",
+      "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "approved",
+        "date": "2026-12-15",
+        "comments": "Conservar Día 03 y documentar fotograma."
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -17646,7 +17648,7 @@
         "walking": false,
         "time": false,
         "temporalLead": false,
-        "A": false,
+        "A": true,
         "B": false,
         "video": false,
         "access": true,
@@ -17663,14 +17665,24 @@
         "time": false,
         "temporalLead": false,
         "timeDetail": null,
-        "A": false,
+        "A": "Direct pixels inspected 2026-12-15: Harry and Eggsy walking past Dege & Skinner, visible number 10.",
         "B": false,
         "video": false,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
+        "A": [
+          {
+            "id": "DISC-ACT-013-A01",
+            "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/17368.jpg/w/600/h/340/crop/true/nos/207703_01_Kingsman_SavileRow_01.jpg",
+            "source": "https://www.sceen-it.com/sceen/1589/Kingsman-The-Secret-Service/Savile-Row",
+            "verification": "Direct pixels inspected 2026-12-15: Harry and Eggsy walking past Dege & Skinner, visible number 10.",
+            "approval": "approved",
+            "referenceType": "film_still",
+            "redistributionAuthorized": false
+          }
+        ],
         "B": [],
         "V": []
       },
@@ -17689,7 +17701,8 @@
         "walkingRouteUrl": "https://www.google.com/maps/dir/?api=1&origin=51.51,-0.148&destination=51.5108827,-0.1401665&travelmode=walking"
       },
       "access": {
-        "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed."
+        "public": "Public exterior only; no unsafe roadway posing; shop entry not assumed.",
+        "replication": "Durante tiempo libre en Mayfair, caminar juntos por la acera frente al número 10; no entrar a la calzada ni asumir acceso a tienda."
       },
       "exceptions": {
         "timestampStatus": null,
@@ -17699,21 +17712,25 @@
         "productionEvidence": null
       },
       "limitations": [
-        "No image pixels inspected, no playback or walking route. Kingsman exact timestamp and GPS withheld by source or absent.",
-        "2026-12-14: exact camera, walking, panorama, direct media and historical dedup not certified; exact timestamp unresolved"
+        "Exact film timestamp, video, real-location photo B, camera coordinates and walking distance remain unverified."
       ],
       "priorDuplicateControl": {
         "status": "pending historical check"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.sceen-it.com/sceen/1589/Kingsman-The-Secret-Service/Savile-Row",
+        "https://www.huntsmansavilerow.com/pages/kingsman",
+        "https://www.londinium.com/node/5660578705",
+        "https://www.sceen-it.com/Service/sceenit/sceen/thumb/17368.jpg/w/600/h/340/crop/true/nos/207703_01_Kingsman_SavileRow_01.jpg"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
-        "sha": "7e4825b56a5e328830717e17fe38294f3f4112a1"
+        "sha": "619d906d35c21be72773d1406f5ed2e4e7dff4b1"
       },
       "provenance": {
         "path": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
-        "sha": "7e4825b56a5e328830717e17fe38294f3f4112a1"
+        "sha": "619d906d35c21be72773d1406f5ed2e4e7dff4b1"
       },
       "indexSource": {
         "path": "research/cinema/unified/order02-discovery-geo-part08.json",
