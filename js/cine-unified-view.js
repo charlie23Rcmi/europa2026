@@ -6,7 +6,7 @@ let generation=0,selected=null,search="",day="",country="",origin="",tab="summar
 let multimedia="",proximityColor="";
 const sceneColor=x=>{const meters=x.distance?.straightLineMeters;return Number.isFinite(meters)&&meters>=0?(meters<250?"green":meters<500?"amber":"normal"):"normal";};
 let externalPreview=true,previewUrls=new Set(),previewReady=false;
-async function loadPreviewIndex(){if(previewReady)return;try{const response=await fetch("data/cine-external-preview.json",{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();if(!Array.isArray(data.urls))throw Error("Invalid index");previewUrls=new Set(data.urls.map(europaCineModel.url).filter(Boolean));previewReady=true}catch(e){previewReady=false}}
+async function loadPreviewIndex(){if(previewReady)return;try{const response=await fetch("data/cine-external-preview.json?v=0771a",{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();if(!Array.isArray(data.urls))throw Error("Invalid index");previewUrls=new Set(data.urls.map(europaCineModel.url).filter(Boolean));previewReady=true}catch(e){previewReady=false}}
 function sessionPreview(){try{return sessionStorage.getItem("europa.cine.externalPreview")!=="no"}catch{return externalPreview}}
 const el=(tag,text,parent,cls)=>{const n=document.createElement(tag);if(text!==null&&text!==undefined)n.textContent=String(text);if(cls)n.className=cls;if(parent)parent.append(n);return n};
 const asText=v=>v===null||v===undefined||v===""?"Sin información":typeof v==="object"?JSON.stringify(v):String(v);
@@ -85,7 +85,7 @@ function drawScene(parent,r,rows,render){
     const visible=unique.filter(a=>canPreview(r,a)||(externalPreview&&instagramPost(a)));
     const primary=visible.find(a=>/^(approved_primary|approved_primary_replication)$/.test(r.approval?.[a.id]||a.approvalStatus||a.approval||""))||visible[0];
     if(primary&&instagramPost(primary)){instagramEmbed(tile,primary)}else if(primary){
-     const im=el("img",null,tile,"cu-inline-photo");im.alt=label;im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=()=>{im.remove();el("small","Imagen no accesible · abrir fuente",tile)};im.src=primary.url;
+     const im=el("img",null,tile,"cu-inline-photo");im.alt=label;im.loading="lazy";im.referrerPolicy="no-referrer";const fallback=visible.filter(a=>a!==primary&&!instagramPost(a));im.onerror=()=>{const next=fallback.shift();if(next){im.src=next.url;return}im.remove();el("small","Imagen no accesible · abrir fuente",tile)};im.src=primary.url;
      el("small",primary.match||primary.note||"Referencia; coincidencia por validar",tile);previewCredit(tile,r,primary);link(tile,"Abrir imagen completa ↗",primary.url);
     }else el("small","Vista directa no disponible; consultá la referencia externa.",tile);
     for(const a of unique.filter(x=>x!==primary)){instagramEmbed(tile,a);link(tile,"Abrir imagen "+(a.id||"")+" ↗",a.url);link(tile,"Fuente",a.source||a.sourcePageUrl)}
@@ -116,7 +116,7 @@ async function route(){
  const gen=++generation,root=document.getElementById("app");root.replaceChildren();const p=el("section",null,root,"cu-page");el("p","Cargando catálogo cinematográfico…",p);
  let all;try{all=await europaCineModel.load()}catch(e){if(gen===generation){p.replaceChildren();el("p","No se pudo cargar el inventario: "+e.message,p);btn(p,"Reintentar",route)}return}if(gen!==generation||!routes.has(location.hash))return;
  await loadPreviewIndex();if(gen!==generation||!routes.has(location.hash))return;externalPreview=sessionPreview();
- p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.69o · Reserva cinematográfica",bar);
+ p.replaceChildren();const bar=el("div",null,p,"cu-top");el("a","← Inicio",bar).href="#inicio";el("strong","Cine · "+all.length+" escenas",bar);el("small","V0.7.71a · Depuración cinematográfica",bar);
  el("a","Planificación familiar",bar,"cu-link").href="#cine-familia";
  if(window.europaCineOpenScene){selected=window.europaCineOpenScene;delete window.europaCineOpenScene;search="";day=all.find(x=>x.id===selected)?.planningDay===99?"99":"";country="";origin="";multimedia="";proximityColor="";tab="summary";}
  const filters=el("div",null,p,"cu-filters"),q=el("input",null,filters);q.type="search";q.placeholder="Película, escena o lugar";q.value=search;q.setAttribute("aria-label","Buscar escena");
