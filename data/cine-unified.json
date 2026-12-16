@@ -3081,7 +3081,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -3226,7 +3228,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 1,
+        "status": "pending_director_review",
+        "reference": "00:55:48",
+        "referenceType": "adjacent_shot",
+        "source": "https://extstreet.com/GoldenEye.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-004",
@@ -3256,7 +3267,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -3380,7 +3393,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 2,
+        "status": "pending_director_review",
+        "reference": "00:24:02",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Tomorrow_Never_Dies.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-005",
@@ -3410,7 +3432,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -3555,7 +3579,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 3,
+        "status": "pending_director_review",
+        "reference": "00:26:00",
+        "referenceType": "approximate",
+        "source": "https://clip.cafe/tomorrow-never-dies-1997/howd-get-the-paper-out-fast-s1/",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-006",
@@ -3586,7 +3619,9 @@
       "approval": {
         "production": "candidate_approved",
         "scene": "candidate_approved",
-        "technical": "pending"
+        "technical": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -3728,7 +3763,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 4,
+        "status": "pending_director_review",
+        "reference": "01:30:47",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-007",
@@ -3759,7 +3803,9 @@
       "approval": {
         "production": "candidate_approved",
         "scene": "candidate_approved",
-        "technical": "pending"
+        "technical": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -3891,7 +3937,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 5,
+        "status": "pending_director_review",
+        "reference": "01:59:41",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-008",
@@ -3922,7 +3977,9 @@
       "approval": {
         "production": "candidate_approved",
         "scene": "candidate_approved",
-        "technical": "pending"
+        "technical": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -4054,7 +4111,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 6,
+        "status": "pending_director_review",
+        "reference": "01:05:06",
+        "referenceType": "published_timestamp",
+        "source": "https://extstreet.com/No_Time_To_Die.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-009",
@@ -4085,7 +4151,9 @@
       "approval": {
         "production": "candidate_approved",
         "scene": "candidate_approved",
-        "technical": "pending"
+        "technical": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -4226,7 +4294,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 7,
+        "status": "pending_director_review",
+        "reference": "02:17:11",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-010",
@@ -4392,7 +4469,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -4505,7 +4584,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 8,
+        "status": "pending_director_review",
+        "reference": "00:25:05",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Skyfall.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-012",
@@ -4535,7 +4623,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -4655,7 +4745,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 9,
+        "status": "pending_director_review",
+        "reference": "01:38:52",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Skyfall.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-013",
@@ -4685,7 +4784,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -4811,7 +4912,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 10,
+        "status": "pending_director_review",
+        "reference": "01:41:07",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Skyfall.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-014",
@@ -4841,7 +4951,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -4957,7 +5069,16 @@
         "sha": "299aba8054ad5a5263e0ce6965ac2ce0aefccaf8"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 11,
+        "status": "pending_director_review",
+        "reference": "02:00:55",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-015",
@@ -5129,7 +5250,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -5255,7 +5378,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 12,
+        "status": "pending_director_review",
+        "reference": "00:22:24",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/The_Living_Daylights.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-017",
@@ -5280,7 +5412,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -5383,7 +5517,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 13,
+        "status": "pending_director_review",
+        "reference": "00:09:37",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/A_View_to_a_Kill.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-018",
@@ -5413,7 +5556,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -5526,7 +5671,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 14,
+        "status": "pending_director_review",
+        "reference": "00:23:54",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Octopussy.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-019",
@@ -5556,7 +5710,9 @@
       "certification": "pending",
       "approval": {
         "production": "candidate_approved",
-        "scene": "candidate_approved"
+        "scene": "candidate_approved",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -5669,7 +5825,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 15,
+        "status": "pending_director_review",
+        "reference": "00:45:30",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/On_Her_Majesty%27s_Secret_Service.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-020",
@@ -6095,7 +6260,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -6197,7 +6364,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 16,
+        "status": "pending_director_review",
+        "reference": "00:09:10",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/The_World_Is_Not_Enough.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-024",
@@ -6226,7 +6402,9 @@
       "status": "recovery_saved_conditioned_pending_coordinator",
       "certification": "pending",
       "approval": {
-        "scene": "pending"
+        "scene": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "scene": "pending"
@@ -6336,7 +6514,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 17,
+        "status": "pending_director_review",
+        "reference": "00:19:25",
+        "referenceType": "published_timestamp",
+        "source": "https://extstreet.com/Spectre.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-025",
@@ -6367,7 +6554,9 @@
       "approval": {
         "production": "candidate_approved",
         "scene": "candidate_approved",
-        "technical": "pending"
+        "technical": "pending",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "production": "candidate_approved",
@@ -6497,7 +6686,16 @@
         "sha": "5494ce9a3f1ee7063b80faaaf02aafce42f3ee2c"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 18,
+        "status": "pending_director_review",
+        "reference": "01:13:13",
+        "referenceType": "published_timestamp",
+        "source": "https://extstreet.com/No_Time_To_Die.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "DISC-007-026",
@@ -24869,7 +25067,9 @@
       "certification": "pending",
       "approval": {
         "status": "pending",
-        "scope": "autonomous preselection only"
+        "scope": "autonomous preselection only",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "status": "pending",
@@ -25031,7 +25231,16 @@
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 19,
+        "status": "pending_director_review",
+        "reference": "01:00:24",
+        "referenceType": "published_timestamp",
+        "source": "https://extstreet.com/Die_Another_Day.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "CIN-D03-V4-BB-02",
@@ -25063,7 +25272,9 @@
       "certification": "pending",
       "approval": {
         "status": "pending",
-        "scope": "autonomous preselection only"
+        "scope": "autonomous preselection only",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "status": "pending",
@@ -25268,7 +25479,16 @@
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 20,
+        "status": "pending_director_review",
+        "reference": "01:40:14–01:40:32",
+        "referenceType": "approximate",
+        "source": "https://clip.cafe/skyfall-2012/chairman-ministerstoday-ive-repeatedly-heard-howirrelevant-my-department-has-becomewhy-do-we-need/",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "CIN-D03-V4-SP-01",
@@ -26151,7 +26371,9 @@
       "certification": "pending",
       "approval": {
         "status": "pending",
-        "scope": "autonomous preselection only"
+        "scope": "autonomous preselection only",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "status": "pending",
@@ -26351,7 +26573,16 @@
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 21,
+        "status": "pending_director_review",
+        "reference": "00:38:46",
+        "referenceType": "published_timestamp",
+        "source": "https://www.extstreet.com/Skyfall.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "CIN-D03-V4-BP-01",
@@ -26381,7 +26612,9 @@
       "certification": "pending",
       "approval": {
         "status": "pending",
-        "scope": "autonomous preselection only"
+        "scope": "autonomous preselection only",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": {
         "status": "pending",
@@ -26666,7 +26899,16 @@
         "sha": "7db871e2675bd772feef0f6c63ad27afb15fc4e5"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 22,
+        "status": "pending_director_review",
+        "reference": "00:51:26",
+        "referenceType": "published_timestamp",
+        "source": "https://extstreet.com/Die_Another_Day.html",
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "CIN-D03-P01-V4-01",
@@ -27178,7 +27420,9 @@
         "33": "c",
         "34": "t",
         "35": "e",
-        "36": "d"
+        "36": "d",
+        "planning": "director_keep_filter_3F",
+        "planningDate": "2026-12-15"
       },
       "approvalOriginal": "Original A approved; B01/B02 rejected",
       "components": {
@@ -27287,7 +27531,16 @@
         "sha": "b5f2c2fc482544f5818d2eff385bd61463297014"
       },
       "originalDay": 3,
-      "planningDay": 3
+      "planningDay": 3,
+      "captureReview": {
+        "group": "3F",
+        "galleryNumber": 23,
+        "status": "pending_director_review",
+        "reference": null,
+        "referenceType": "premiere_not_film",
+        "source": null,
+        "independentPlaybackVerified": false
+      }
     },
     {
       "id": "CIN-D03-P04-01-S01",
