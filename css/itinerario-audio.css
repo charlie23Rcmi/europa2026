@@ -1,4 +1,4 @@
-/* V0.7.71f — compact audio cards, scoped to the itinerary. */
+/* V0.7.72a — compact audio cards, scoped to the itinerary. */
 .itaudio{display:grid;gap:12px;min-width:0}
 .itaudio h2,.itaudio h3,.itaudio p{margin:0}
 .itaudio .itaudio-note,.itaudio .itaudio-description,.itaudio .itaudio-meta,.itaudio .itaudio-status{font-size:.86rem;line-height:1.5;overflow-wrap:anywhere}
@@ -11,3 +11,11 @@
 .itaudio-actions button:focus-visible,.itaudio-transcript summary:focus-visible{outline:3px solid #2d91e7;outline-offset:2px}
 .itaudio-transcript summary{cursor:pointer;font-weight:600;padding:7px 0}
 .itaudio-transcript p{margin:10px 0;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.itaudio-speed{display:grid;gap:8px;min-width:0}
+.itaudio-speeds{display:flex;flex-wrap:wrap;gap:6px}
+.itaudio-speeds button{min-height:44px;min-width:48px;flex:1 1 48px;border-radius:9px;font:inherit;cursor:pointer;padding:6px}
+.itaudio-speeds button[aria-pressed="true"]{background:#245e96;border:1px solid #245e96;color:#fff;font-weight:700}
+.itaudio-speeds button:disabled{opacity:.55;cursor:default}
+.itaudio-speeds button:focus-visible{outline:3px solid #2d91e7;outline-offset:2px}
+.itaudio-speed-hint{font-size:.82rem;line-height:1.4;overflow-wrap:anywhere}
