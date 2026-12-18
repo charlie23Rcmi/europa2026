@@ -1,3 +1,7 @@
+## V0.7.72b — Referencia Messi, Westminster Bridge (2026-12-18)
+- Nuevo Photo Spot PS-D03-P27-06 en Día 03: publicación de Instagram aportada por Charlie, vista incrustada y enlace directo de contingencia, GPS orientativo y guía de encuadre. No se almacenan imágenes de terceros.
+- Catálogos de Photo Spots y Panorámica sincronizados (167 aprobadas; 132 referencias Día 03). Posición y autenticidad de la fotografía sin certificar; si Instagram impide la incrustación se conserva el acceso directo.
+
 ## V0.7.68a — Panorámica Explorer, producción (2026-12-13)
 - Diseño revisión 3 aprobado por Charlie: selector de jornadas, tarjetas contraíbles, Galería original (Google Imágenes), Photo Spots y Cine dentro de cada tarjeta, imágenes de ancho completo sin recortes y sin controles de aprobación en Panorámica.
 - Integración con routeRead, panoramaActivities, panoramaCinema, decisiones Photo Spots y navegación existentes. Sin cambios al módulo Firebase, claves de selección, expedientes originales ni catálogos de investigación.

@@ -14,6 +14,89 @@
   },
   "spots": [
     {
+      "id": "PS-D03-P27-06",
+      "title": "Messi con el Big Ben",
+      "description": "Referencia visual: Messi con gafas de sol y mate, con el Parlamento y el Big Ben detrás. Inspiración para recrear el encuadre durante el viaje.",
+      "relationshipToItinerary": "Día 03 — Westminster Bridge; realizar si el itinerario y la circulación lo permiten.",
+      "subjectLocation": {
+        "name": "Westminster Bridge, vista hacia Big Ben y Parlamento",
+        "latitude": null,
+        "longitude": null
+      },
+      "cameraLocation": {
+        "latitude": 51.5009,
+        "longitude": -0.1223,
+        "accuracy": "Aproximada; zona propuesta, no ubicación original certificada.",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=51.5009,-0.1223",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.5009,-0.1223&heading=285"
+      },
+      "personLocation": {
+        "latitude": null,
+        "longitude": null
+      },
+      "photography": {
+        "instructions": "Desde la acera del puente, mirar hacia el Parlamento y Big Ben. Retrato vertical, gafas de sol y mate opcionales; posar mirando el mate. Probar 1x y ajustar hacia el borde de la acera sin ocupar la calzada. Comparar el encuadre con la publicación.",
+        "orientation": "Vertical",
+        "bearingDegrees": null,
+        "cameraDirection": "Hacia el oeste-noroeste, aproximada"
+      },
+      "images": {
+        "target": {
+          "id": "PS-D03-P27-06-A",
+          "sourcePageUrl": "https://tn.com.ar/musica/noticias/2026/07/16/asi-festejo-la-hija-del-cantante-de-metallica-el-triunfo-de-argentina-a-pura-cumbia-y-con-una-foto-de-messi-en-londres/",
+          "directUrl": null,
+          "instagramUrl": "https://www.instagram.com/p/DhG5pBOvrBS/",
+          "mediaType": "instagram",
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "public_instagram_post_verified_2026-12-18",
+          "approvalStatus": "approved"
+        },
+        "realLocation": {
+          "id": "PS-D03-P27-06-B",
+          "sourcePageUrl": null,
+          "directUrl": null,
+          "author": null,
+          "license": null,
+          "repositoryFile": null,
+          "retrievalStatus": "pending",
+          "approvalStatus": "pending"
+        }
+      },
+      "logistics": {
+        "distanceMeters": null,
+        "walkingMinutes": null,
+        "photoMinutes": null,
+        "additionalMinutes": null,
+        "access": "Acera pública; respetar el paso peatonal. Acceso sujeto al itinerario y posibles restricciones.",
+        "entryCost": 0,
+        "currency": "GBP",
+        "winterConditions": "Abrigo y viento posibles; ajustar pose al clima.",
+        "hotelDependency": null
+      },
+      "verification": {
+        "sources": [
+          "https://www.instagram.com/p/DhG5pBOvrBS/",
+          "https://tn.com.ar/musica/noticias/2026/07/16/asi-festejo-la-hija-del-cantante-de-metallica-el-triunfo-de-argentina-a-pura-cumbia-y-con-una-foto-de-messi-en-londres/"
+        ],
+        "confidence": "partial",
+        "verifiedAt": "2026-12-18",
+        "pendingIssues": [
+          "Publicación pública de Instagram verificada; la disponibilidad del embed depende de Instagram.",
+          "La fotografía de referencia podría estar editada o generada: no se certifica que Messi haya posado en esta ubicación. GPS orientativo, no posición exacta; ajustar el encuadre en el lugar. Autoría y licencia sin confirmar."
+        ]
+      },
+      "feasibility": "conditional",
+      "userApproval": {
+        "status": "approved",
+        "approvedAt": "2026-12-18",
+        "decidedAt": "2026-12-18",
+        "comments": "Referencia seleccionada por el usuario, quien proporcionó la publicación de Instagram para incorporarla al portal."
+      },
+      "integrationStatus": "published_reference"
+    },
+    {
       "id": "PS-D03-P27-01",
       "title": "Elegancia británica",
       "relationshipToItinerary": "Punto adicional; acceso condicionado al itinerario y tiempo",
