@@ -1,0 +1,13 @@
+/* V0.7.71f — compact audio cards, scoped to the itinerary. */
+.itaudio{display:grid;gap:12px;min-width:0}
+.itaudio h2,.itaudio h3,.itaudio p{margin:0}
+.itaudio .itaudio-note,.itaudio .itaudio-description,.itaudio .itaudio-meta,.itaudio .itaudio-status{font-size:.86rem;line-height:1.5;overflow-wrap:anywhere}
+.itaudio-card{display:grid;gap:8px;min-width:0;border:1px solid rgba(127,141,165,.45);border-radius:12px;padding:14px}
+.itaudio-card h3{font-size:1.05rem;line-height:1.3}
+.itaudio-actions{display:flex;flex-wrap:wrap;gap:8px}
+.itaudio-actions button{min-height:44px;padding:8px 14px;flex:1 1 114px;font:inherit;border-radius:9px;cursor:pointer}
+.itaudio-actions button:first-child{background:#245e96;border:1px solid #245e96;color:#fff;font-weight:700}
+.itaudio-actions button:disabled{opacity:.55;cursor:default}
+.itaudio-actions button:focus-visible,.itaudio-transcript summary:focus-visible{outline:3px solid #2d91e7;outline-offset:2px}
+.itaudio-transcript summary{cursor:pointer;font-weight:600;padding:7px 0}
+.itaudio-transcript p{margin:10px 0;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
