@@ -3721,7 +3721,7 @@
           "seconds": 5447,
           "precision": "published window shot A01"
         },
-        "A": true,
+        "A": "Foto aportada por Charlie mediante Instagram; referencia histórica conservada; validación independiente pendiente.",
         "B": true,
         "video": false,
         "access": true,
@@ -3729,6 +3729,15 @@
       },
       "media": {
         "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhHUvmHvUfW/",
+            "source": "https://www.instagram.com/p/DhHUvmHvUfW/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para la escena de Rules Restaurant en Spectre; contenido y visualización no verificados de forma independiente."
+          },
           {
             "url": "https://www.extstreet.com/stills/2203460084213950933.jpg",
             "source": "https://www.extstreet.com/Spectre.html",
@@ -3810,7 +3819,9 @@
         "note": "Internal image URL duplicates removed where present; distinct productions at shared location; exhaustive historical scene comparison pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DhHUvmHvUfW/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/02-James-Bond/DISC-007-006.json",
         "sha": "a79da24bd6b1af5daaed2e0211bfbcb81529c450"

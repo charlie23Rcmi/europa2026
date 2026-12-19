@@ -359,7 +359,93 @@
       "referenceType": "published_timestamp",
       "source": "https://www.extstreet.com/Spectre.html",
       "independentPlaybackVerified": false
-    }
+    },
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHUvmHvUfW/",
+          "source": "https://www.instagram.com/p/DhHUvmHvUfW/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para la escena de Rules Restaurant en Spectre; contenido y visualización no verificados de forma independiente."
+        },
+        {
+          "url": "https://www.extstreet.com/stills/2203460084213950933.jpg",
+          "source": "https://www.extstreet.com/Spectre.html",
+          "status": "source image opened and visually inspected; match to source caption, not independent playback",
+          "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
+          "id": "A01",
+          "verification": "Direct image URL returned pixels; visually inspected 2026-12-13"
+        }
+      ],
+      "B": [
+        {
+          "url": "https://licencetolocate.com/photos/spectre-rules-1.webp",
+          "source": "https://licencetolocate.com/locations/spectre-rules",
+          "credit": "Ewan-M, CC BY-SA 2.0",
+          "match": "facade context",
+          "verified": "image opened and visually inspected 2026-12-10",
+          "approval": "candidate only",
+          "id": "B01",
+          "verification": "Direct image URL returned pixels; visually inspected 2026-12-13",
+          "frameId": "A01"
+        },
+        {
+          "url": "https://www.007travelers.com/wp-content/uploads/2019/02/COPY2IMG_20171111_154236-576x1024.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-rules-restaurant-spectre-2015/",
+          "credit": "007 Travelers, rights reserved",
+          "match": "male portrait outside window, contextual",
+          "verified": "image opened and visually inspected 2026-12-10",
+          "approval": "candidate only",
+          "id": "B02",
+          "verification": "Historical candidate; not retested"
+        }
+      ],
+      "V": []
+    },
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "venue facade; corroborates prior approximate pin",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "01:30:47",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "verification": "Ext.Street source entry and associated image opened 2026-12-13; published timestamp, not independent playback",
+        "seconds": 5447,
+        "precision": "published window shot A01"
+      },
+      "A": "Foto aportada por Charlie mediante Instagram; referencia histórica conservada; validación independiente pendiente.",
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "sourceUrls": [
+      "https://www.instagram.com/p/DhHUvmHvUfW/"
+    ]
   },
   "DISC-007-007": {
     "approval": {
