@@ -28,7 +28,8 @@
     "DISC-NH-013",
     "DISC-NH-011",
     "DISC-NH-012",
-    "CIN-D02-P02-01-S01"
+    "CIN-D02-P02-01-S01",
+    "CIN-D03-P01-V4-01"
   ],
   "spotIds": [
     "PS-D03-P01-01",
@@ -79,6 +80,14 @@
       "coordinates": [
         51.49611,
         -0.17639
+      ]
+    },
+    {
+      "id": "CIN-D03-P01-V4-01",
+      "name": "Kingsman: The Secret Service · 11 Stanhope Mews South, London SW7",
+      "coordinates": [
+        51.493255,
+        -0.181014
       ]
     },
     {
@@ -286,20 +295,24 @@
     "CIN-D02-P02-01-S01": [
       51.5064,
       -0.241
+    ],
+    "CIN-D03-P01-V4-01": [
+      51.493255,
+      -0.181014
     ]
   },
   "route": {
     "provider": "Mapbox Walking",
-    "calculationDate": "2026-12-18",
-    "distanceMeters": 10832.223,
-    "durationSeconds": 7886.874,
+    "calculationDate": "2026-12-19",
+    "distanceMeters": 11782.671,
+    "durationSeconds": 8566.423,
     "sections": [
       {
         "id": "d03-roja-1",
         "mode": "walking",
         "source": "Mapbox Walking",
-        "distanceMeters": 10832.223,
-        "durationSeconds": 7886.874,
+        "distanceMeters": 11782.671,
+        "durationSeconds": 8566.423,
         "geometry": {
           "type": "LineString",
           "coordinates": [
@@ -576,20 +589,152 @@
               51.495448
             ],
             [
-              -0.178988,
-              51.495444
+              -0.178921,
+              51.495365
             ],
             [
-              -0.179014,
-              51.495442
+              -0.178905,
+              51.49528
             ],
             [
-              -0.179037,
-              51.495551
+              -0.179056,
+              51.495269
             ],
             [
-              -0.179062,
-              51.495549
+              -0.179045,
+              51.495211
+            ],
+            [
+              -0.179105,
+              51.495207
+            ],
+            [
+              -0.179148,
+              51.495203
+            ],
+            [
+              -0.178845,
+              51.493917
+            ],
+            [
+              -0.178892,
+              51.493906
+            ],
+            [
+              -0.178889,
+              51.493883
+            ],
+            [
+              -0.178878,
+              51.493826
+            ],
+            [
+              -0.178866,
+              51.493757
+            ],
+            [
+              -0.178849,
+              51.493731
+            ],
+            [
+              -0.178946,
+              51.493734
+            ],
+            [
+              -0.179269,
+              51.493708
+            ],
+            [
+              -0.181704,
+              51.493332
+            ],
+            [
+              -0.181745,
+              51.493326
+            ],
+            [
+              -0.181591,
+              51.493128
+            ],
+            [
+              -0.181576,
+              51.49311
+            ],
+            [
+              -0.180994,
+              51.493208
+            ],
+            [
+              -0.181576,
+              51.49311
+            ],
+            [
+              -0.181591,
+              51.493128
+            ],
+            [
+              -0.181745,
+              51.493326
+            ],
+            [
+              -0.181704,
+              51.493332
+            ],
+            [
+              -0.179269,
+              51.493708
+            ],
+            [
+              -0.178946,
+              51.493734
+            ],
+            [
+              -0.178849,
+              51.493731
+            ],
+            [
+              -0.178866,
+              51.493757
+            ],
+            [
+              -0.178878,
+              51.493826
+            ],
+            [
+              -0.178889,
+              51.493883
+            ],
+            [
+              -0.178892,
+              51.493906
+            ],
+            [
+              -0.178845,
+              51.493917
+            ],
+            [
+              -0.179148,
+              51.495203
+            ],
+            [
+              -0.179105,
+              51.495207
+            ],
+            [
+              -0.179045,
+              51.495211
+            ],
+            [
+              -0.179056,
+              51.495269
+            ],
+            [
+              -0.179073,
+              51.495353
+            ],
+            [
+              -0.179102,
+              51.495504
             ],
             [
               -0.17911,
@@ -3179,6 +3324,7 @@
     "GPS de referencia, no cámara certificada. GPS idénticos de escenas interiores agrupados; las escenas se distinguen por código/minuto.",
     "Las 21 referencias Photo Spots no tienen GPS de cámara; están organizadas por ubicación. Se incluye V&A y South Kensington como referencias de paso del inventario.",
     "Las escenas de Notting Hill son referencias del barrio, incluidas las de homenaje o evidencia pendiente; no se certifica el encuadre ni el acceso a propiedades privadas.",
-    "The Princess Victoria pertenece al Día 2 en Cine; su inclusión en este mapa no cambia la clasificación."
+    "The Princess Victoria pertenece al Día 2 en Cine; su inclusión en este mapa no cambia la clasificación.",
+    "Kingsman — 11 Stanhope Mews South: incorporación excepcional aprobada (280 m del trazado previo, GPS de referencia postal). A/B históricos; encuadre por confirmar."
   ]
 }
