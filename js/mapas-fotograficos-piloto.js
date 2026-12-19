@@ -1,39 +1,41 @@
 (()=>{'use strict';
-/* Piloto visual: Westminster Bridge (D03), datos siempre leídos del catálogo. */
-const wbSceneIds=['DISC-007-009','DISC-MI-010','CIN-D03-V4-WB-01'];
-const wbPointIds=new Set(['extra-d3-proposal-1','d3-14','extra-d3-pdf-1']);
+/* Ruta fotográfica independiente; alcance y geometría en el manifiesto. */
+const routeConfigPath='data/mapa-fotografico-d03-verde.json';
 let wbDataPromise;
-function loadWestminsterGallery(){
+function loadPhotographicRoute(){
  if(!wbDataPromise)wbDataPromise=Promise.all([
+  fetch(routeConfigPath,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Ruta HTTP '+r.status);return r.json()}),
   fetch('data/cine-unified.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Cine HTTP '+r.status);return r.json()}).then(d=>{if(!Array.isArray(d.records))throw Error('Catálogo Cine inválido');return d.records}),
   fetch('laboratorio/photo-spots/data/day-3.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Photo Spots HTTP '+r.status);return r.json()}),
   fetch('data/cine-external-preview.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
- ]).then(([cine,spots,preview])=>{
+ ]).then(([config,cine,spots,preview])=>{
+  if(config.schemaVersion!==1||!Array.isArray(config.sceneIds)||!Array.isArray(config.spotIds)||!Array.isArray(config.route?.sections))throw Error('Manifiesto de ruta inválido');
+  const selectedSpots=new Set(config.spotIds);
   const previews=new Set((preview.urls||[]).map(europaCineModel.url).filter(Boolean));
   const enabled=(r,a)=>!r.withdrawn&&!r.exceptions?.displaySuppression&&a.url&&!/reject|rechaz|suppress|withdraw|not proposed|not authorized|unrelated|no display/i.test([a.status,a.approval,a.approvalStatus,a.directorApproval?.status,r.approval?.[a.id]].filter(v=>typeof v==='string').join(' '));
   const canPreview=(r,a)=>a.redistributionAuthorized===true||(/^CC BY(-SA)? (2\.0|3\.0|4\.0)$/.test(a.license||'')&&a.author&&europaCineModel.url(a.source||a.sourcePageUrl))||previews.has(a.url)&&!/unrelated|no display|not authorized|protected/i.test([a.status,a.match,a.verification].filter(v=>typeof v==='string').join(' '));
-  const films=wbSceneIds.map(id=>cine.find(r=>r.id===id)).filter(Boolean).map(raw=>{
+  const films=config.sceneIds.map(id=>cine.find(r=>r.id===id)).filter(r=>r&&(r.planningDay??r.day)===config.day).map(raw=>{
    const r=europaCineModel.normalize(raw),media=[];
    for(const [role,label] of [['A','Fotograma A'],['B','Lugar real B']]){
     const refs=r.media[role].filter(a=>enabled(r,a));if(!refs.length&&role==='A')media.push({label,missing:true});
     refs.forEach((a,i)=>media.push({label:label+(refs.length>1?' '+(i+1):''),url:a.url,source:europaCineModel.url(a.source||a.sourcePageUrl),preview:canPreview(r,a),instagram:a.embedType==='instagram',credit:[a.author,a.license].filter(Boolean).join(' · ')}))
    }
-   return {id:r.id,title:r.production,kind:'cine',minute:r.timestamp?.value||'',coords:r.location.coordinates,precision:r.location.precision||'',media}
+   return {id:r.id,title:r.production,kind:'cine',place:r.location.address||'Ubicación de referencia',minute:r.timestamp?.value||'',coords:r.location.coordinates,precision:r.location.precision||'',media}
   });
-  const photos=(spots.points||[]).filter(p=>wbPointIds.has(p.id)).flatMap(p=>(p.spots||[]).filter(s=>s.status==='approved'&&(p.id==='extra-d3-proposal-1'||/Westminster Bridge/i.test(s.subjectLocation?.name||''))).map(s=>{
+  const photos=(spots.points||[]).flatMap(p=>(p.spots||[]).filter(s=>s.status==='approved'&&selectedSpots.has(s.id)).map(s=>{
    const target=s.images?.target||{},ig=europaCineModel.url(target.instagramUrl),url=ig||europaCineModel.url(s.url||target.directUrl);
-   return{id:s.id,title:s.title,kind:'spot',coords:[s.cameraLocation?.latitude,s.cameraLocation?.longitude],precision:s.cameraLocation?.accuracy||'',media:[{label:'Photo Spot',url,preview:true,instagram:!!ig,source:europaCineModel.url(target.sourcePageUrl)}]}
+   return{id:s.id,title:s.title,kind:'spot',place:s.subjectLocation?.name||p.name,area:p.name,placeId:p.id,coords:[s.cameraLocation?.latitude,s.cameraLocation?.longitude],precision:s.cameraLocation?.accuracy||'',media:[{label:'Photo Spot',url,preview:true,instagram:!!ig,source:europaCineModel.url(target.sourcePageUrl)}]}
   }));
-  const messi=photos.find(s=>s.id==='PS-D03-P27-06');return [...(messi?[messi]:[]),...films,...photos.filter(s=>s!==messi)]
+  const orderedPhotos=config.spotIds.map(id=>photos.find(s=>s.id===id)).filter(Boolean);return {config,items:[...films,...orderedPhotos]}
  }).catch(e=>{wbDataPromise=null;throw e});
  return wbDataPromise;
 }
-function westminsterPopup(source,items){
+function photoRoutePopup(source,items){
  const box=document.createElement('div');box.className='wb-pilot-gallery';box.style.cssText='width:min(290px,calc(100vw - 94px));font:14px/1.35 system-ui,sans-serif;color:#17243a';
  const el=(tag,label,parent=box)=>{const n=document.createElement(tag);if(label!=null)n.textContent=label;parent.append(n);return n};
  const button=(p,label,fn)=>{const b=el('button',label,p);b.type='button';b.style.cssText='background:#244e82;color:#fff;border:0;border-radius:6px;padding:8px 10px;margin:0;cursor:pointer;font:inherit';b.onclick=fn;return b};
  const link=(p,label,url)=>{const u=europaCineModel.url(url);if(!u)return;const a=el('a',label,p);a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='display:block;margin-top:4px;color:#1459a6';return a};
- const title=el('strong','Westminster Bridge');title.style.cssText='display:block;font-size:17px;margin-bottom:7px';
+ const title=el('strong',items[0]?.place||'Ubicación fotográfica');title.style.cssText='display:block;font-size:15px;margin-bottom:7px;overflow-wrap:anywhere';
  const notice=el('p','Cargando fotografías…');notice.setAttribute('role','status');let bound=false;const reflow=()=>{const p=source?.getPopup?.();if(!p)return;if(!bound){bound=true;p.setContent(box)}else if(source.isPopupOpen?.())p.update()};
  Promise.resolve(items).then(items=>{
   notice.remove();if(!items.length){el('p','No hay referencias disponibles.');return}
@@ -48,7 +50,7 @@ function westminsterPopup(source,items){
   function draw(){
    const r=items[current];panel.replaceChildren();mediaBox.replaceChildren();footer.replaceChildren();
    const h=el('strong',(r.kind==='cine'?'🎬 ':'📸 ')+r.title,panel);h.style.cssText='font-size:15px;display:block';
-   const code=el('small',r.id+(r.minute?' · '+r.minute:''),panel);code.style.cssText='display:block;color:#536477;margin:3px 0 7px;overflow-wrap:anywhere';
+   title.textContent=r.place||'Ubicación fotográfica';const code=el('small',r.id+(r.minute?' · '+r.minute:''),panel);code.style.cssText='display:block;color:#536477;margin:3px 0 7px;overflow-wrap:anywhere';
    const precision=el('small',validCoord(r.coords)?'GPS de referencia; encuadre por confirmar.':'GPS de cámara pendiente.',panel);precision.style.cssText='display:block;color:#536477;margin:0 0 5px';
    const action=button(footer,r.kind==='cine'?'Ver escena en Cine':'Ver Photo Spot',()=>{
     if(r.kind==='cine'){window.europaCineOpenScene=r.id;location.hash='#cine'}
@@ -85,36 +87,64 @@ function groupByCoordinate(items){
  }
  return {groups:[...groups.values()],pending};
 }
-async function mountPhotoPilot(section){
+
+async function mountPhotoRoute(section){
  const label=section.querySelector('[data-wb-status]'),target=section.querySelector('[data-wb-map]'),pendingBox=section.querySelector('[data-wb-pending]');
+ const routeInfo=section.querySelector('[data-wb-route-info]');
  try{
-  const items=await loadWestminsterGallery();if(!section.isConnected)return;
+  const {config,items}=await loadPhotographicRoute();if(!section.isConnected)return;
   const {groups,pending}=groupByCoordinate(items);if(!groups.length)throw Error('Sin coordenadas disponibles');
+  const waypointOrder=new Map(config.waypoints.map((w,i)=>[w.coordinates.join(','),i]));
+  groups.sort((a,b)=>(waypointOrder.get(a.coords.join(','))??Infinity)-(waypointOrder.get(b.coords.join(','))??Infinity));
   const map=L.map(target,{maxZoom:19,zoomSnap:.25,zoomDelta:.5,scrollWheelZoom:false});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);
+  const geometry=[];
+  for(const part of config.route.sections){
+   const coords=(part.geometry?.coordinates||[]).map(c=>[c[1],c[0]]).filter(validCoord);
+   if(coords.length<2)throw Error('Geometría peatonal incompleta');
+   geometry.push(...coords);
+   L.polyline(coords,{color:'#fff',weight:8,opacity:.78,interactive:false}).addTo(map);
+   L.polyline(coords,{color:config.color,weight:5,opacity:.95,interactive:false}).addTo(map);
+  }
   const markers=[];
   for(const g of groups){
-   const primary=g.items[0],kind=g.items.length>1?'📸🎬':primary.id==='CIN-D03-V4-WB-01'?'⭐':primary.kind==='spot'?'📸':'🎬';
+   const primary=g.items[0],kind=g.items.some(x=>x.id==='CIN-D03-V4-WB-01')?'⭐':g.items.length>1?'🎬'+g.items.length:primary.kind==='spot'?'📸':'🎬';
    const icon=L.divIcon({className:'wb-photo-marker',html:kind,iconSize:[27,27],iconAnchor:[13.5,13.5],popupAnchor:[0,-12]});
-   const marker=L.marker(g.coords,{icon,title:g.items.map(r=>r.title).join(' · '),alt:g.items.map(r=>r.title).join(' · ')}).addTo(map);
-   marker.bindPopup(src=>westminsterPopup(src,g.items),wbPopupOptions);marker.bindTooltip(g.items.map(r=>r.title).join(' · '));markers.push(marker);
+   const marker=L.marker(g.coords,{icon,title:g.items.map(r=>r.title).join(' · '),alt:g.items.map(r=>r.title).join(' · '),zIndexOffset:kind==='⭐'?200:0}).addTo(map);
+   marker.bindPopup(src=>photoRoutePopup(src,g.items),wbPopupOptions);
+   const tip=document.createElement('span');tip.textContent=g.items.map(r=>r.title).join(' · ');marker.bindTooltip(tip);
+   markers.push({marker,group:g});
   }
-  const bounds=L.latLngBounds(groups.map(g=>g.coords));
-  const fit=()=>map.fitBounds(bounds,{padding:[24,24],maxZoom:19});
+  const bounds=L.latLngBounds([...geometry,...groups.map(g=>g.coords)]);
+  const fit=()=>{map.closePopup();map.fitBounds(bounds,{padding:[24,24],maxZoom:19})};
   fit();requestAnimationFrame(()=>{if(section.isConnected){map.invalidateSize();fit()}});
-  section.querySelector('[data-wb-fit]').onclick=()=>fit();
-  label.textContent=groups.length+' puntos de referencia con GPS · '+pending.length+' Photo Spots pendientes de GPS de cámara.';
-  const summary=pendingBox.querySelector('summary');summary.textContent=pending.length+' Photo Spots sin GPS de cámara';
+  section.querySelector('[data-wb-fit]').onclick=fit;
+  const minutes=Math.round(config.route.durationSeconds/60),dist=(config.route.distanceMeters/1000).toLocaleString('es',{maximumFractionDigits:1,minimumFractionDigits:1});
+  routeInfo.textContent=dist+' km · '+Math.floor(minutes/60)+' h '+String(minutes%60).padStart(2,'0')+' min a pie, sin paradas · '+config.start+' → '+config.end;
+  const countFilms=items.filter(r=>r.kind==='cine').length,countSpots=items.filter(r=>r.kind==='spot').length,missing=config.sceneIds.length+config.spotIds.length-items.length;
+  const changed=items.filter(r=>validCoord(r.coords)&&(!config.coordinateSnapshot[r.id]||r.coords.join(',')!==config.coordinateSnapshot[r.id].join(',')));
+  label.textContent=groups.length+' puntos GPS de referencia · '+countFilms+' Cine · '+countSpots+' Photo Spots · '+pending.length+' sin GPS de cámara.'+(missing?' '+missing+' referencias ya no están activas en el catálogo.':'')+(changed.length?' '+changed.length+' GPS nuevos o modificados: trazado por recalcular.':'');
+  const pointBox=section.querySelector('[data-wb-points]'),pointList=pointBox.querySelector('[data-wb-point-list]');
+  pointBox.querySelector('summary').textContent='Ir directamente a un punto ('+groups.length+')';
+  for(const {marker,group:g} of markers){
+   const row=document.createElement('div');row.className='wb-pending-row';
+   const name=document.createElement('span');name.textContent=g.items.map(r=>r.title).join(' · ')+' — '+g.items[0].place;row.append(name);
+   const b=document.createElement('button');b.type='button';b.textContent='Ver punto';b.onclick=()=>{target.scrollIntoView({block:'center'});map.invalidateSize();map.setView(g.coords,19);marker.openPopup()};row.append(b);pointList.append(row);
+  }
+  const summary=pendingBox.querySelector('summary');summary.textContent=pending.length+' referencias sin GPS de cámara';
   const list=pendingBox.querySelector('[data-wb-list]');list.replaceChildren();
+  let previousArea='';
   for(const r of pending){
+   const area=r.area||r.place||'Ubicación pendiente';
+   if(area!==previousArea){const h=document.createElement('h3');h.textContent=area;h.style.cssText='font-size:15px;margin:14px 0 4px';list.append(h);previousArea=area}
    const row=document.createElement('div');row.className='wb-pending-row';
    const name=document.createElement('span');name.textContent=r.title+' · '+r.id;row.append(name);
-   const button=document.createElement('button');button.type='button';button.textContent='Ver foto';button.onclick=()=>{window.europaPhotoSpotOpen={day:3,id:r.id};location.hash='#photo-spots'};row.append(button);list.append(row);
+   const button=document.createElement('button');button.type='button';button.textContent='Ver foto';button.onclick=()=>{if(r.kind==='cine'){window.europaCineOpenScene=r.id;location.hash='#cine'}else{window.europaPhotoSpotOpen={day:config.day,id:r.id};location.hash='#photo-spots'}};row.append(button);list.append(row);
   }
   pendingBox.hidden=!pending.length;
- }catch(e){label.textContent='No se pudo cargar el piloto: '+e.message;console.error(e)}
+ }catch(e){label.textContent='No se pudo cargar la ruta: '+e.message;console.error(e)}
 }
-function renderPhotoPilot(){
+function renderPhotoRoute(){
  if(location.hash!=='#mapas')return;
  const wrap=document.querySelector('.operational-maps');
  if(!wrap||wrap.querySelector('[data-wb-pilot]'))return;
@@ -122,12 +152,11 @@ function renderPhotoPilot(){
  if(!last)return;
  const section=document.createElement('section');
  section.dataset.wbPilot='true';section.className='wb-photo-pilot';
- section.innerHTML='<h2>Día 03 · Ruta fotográfica principal — Piloto Westminster Bridge</h2><div class="wb-pilot-toolbar"><span>📸 Photo Spot</span><span>🎬 Cine</span><span>⭐ 007 prioritario</span><button type="button" data-wb-fit>Ver todos los puntos</button></div><div data-wb-map aria-label="Mapa fotográfico de Westminster Bridge"></div><p data-wb-status role="status">Cargando puntos del puente…</p><details data-wb-pending hidden><summary>Photo Spots sin GPS de cámara</summary><p>No se colocan en una posición inventada.</p><div data-wb-list></div></details>';
+ section.innerHTML='<h2>🟢 Día 03 · Ruta fotográfica principal</h2><p data-wb-route-info>Cargando recorrido a pie…</p><div class="wb-pilot-toolbar"><span>📸 Photo Spot</span><span>🎬 Cine</span><span>⭐ 007 prioritario</span><span><i style="display:inline-block;width:18px;height:4px;background:#16a34a;vertical-align:middle"></i> Recorrido a pie</span><button type="button" data-wb-fit>Ver todos los puntos</button></div><div data-wb-map aria-label="Ruta fotográfica de Buckingham Palace a Piccadilly Circus"></div><p data-wb-status role="status">Cargando puntos fotográficos…</p><details data-wb-points><summary>Ir directamente a un punto</summary><div data-wb-point-list></div></details><details data-wb-pending hidden><summary>Photo Spots sin GPS de cámara</summary><p>Referencias disponibles por ubicación. No se colocan en posiciones inventadas.</p><div data-wb-list></div></details>';
  last.after(section);
- const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();mountPhotoPilot(section)}},{rootMargin:'200px'});
+ const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();mountPhotoRoute(section)}},{rootMargin:'200px'});
  observer.observe(section);
 }
-const separateStyle=document.createElement('style');separateStyle.textContent='.wb-photo-pilot{margin:16px 0 28px;padding:12px;border:2px solid #36a366;border-radius:12px}.wb-photo-pilot h2{margin:0 0 10px;font-size:20px}.wb-photo-pilot [data-wb-map]{height:62dvh;min-height:340px;max-height:540px;border-radius:8px}.wb-pilot-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:8px 0;font-size:12px}.wb-photo-pilot button{padding:7px 10px;border:1px solid #64748b;background:#253b58;color:#fff;border-radius:6px}.wb-photo-marker{background:#203b59;color:#fff;border:2px dashed #f9d66b;border-radius:50%;box-shadow:0 1px 5px #0009;display:grid;place-items:center;font-size:14px}.wb-pending-row{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:7px 0;border-bottom:1px solid #475569}.wb-photo-pilot [data-wb-status]{font-size:13px;color:#e2e8f0;margin:10px 0}.wb-photo-pilot details{margin-top:8px}.wb-photo-pilot summary{cursor:pointer}';document.head.append(separateStyle);
-window.addEventListener('hashchange',()=>queueMicrotask(renderPhotoPilot));queueMicrotask(renderPhotoPilot);
-
+const separateStyle=document.createElement('style');separateStyle.textContent='.wb-photo-pilot{margin:16px 0 28px;padding:12px;border:2px solid #36a366;border-radius:12px}.wb-photo-pilot h2{margin:0 0 10px;font-size:20px}.wb-photo-pilot [data-wb-map]{height:62dvh;min-height:340px;max-height:540px;border-radius:8px}.wb-pilot-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:8px 0;font-size:12px}.wb-photo-pilot button{padding:7px 10px;border:1px solid #64748b;background:#253b58;color:#fff;border-radius:6px}.wb-photo-marker{background:#203b59;color:#fff;border:2px dashed #f9d66b;border-radius:50%;box-shadow:0 1px 5px #0009;display:grid;place-items:center;font-size:14px}.wb-pending-row{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:7px 0;border-bottom:1px solid #475569}.wb-pending-row span{min-width:0;overflow-wrap:anywhere}.wb-pending-row button{flex-shrink:0}.wb-photo-pilot [data-wb-status],.wb-photo-pilot [data-wb-route-info]{font-size:13px;color:#e2e8f0;margin:10px 0}.wb-photo-pilot details{margin-top:8px}.wb-photo-pilot summary{cursor:pointer}';document.head.append(separateStyle);
+window.addEventListener('hashchange',()=>queueMicrotask(renderPhotoRoute));queueMicrotask(renderPhotoRoute);
 })();
