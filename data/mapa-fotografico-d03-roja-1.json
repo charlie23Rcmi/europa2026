@@ -3325,6 +3325,31 @@
     "Las 21 referencias Photo Spots no tienen GPS de cámara; están organizadas por ubicación. Se incluye V&A y South Kensington como referencias de paso del inventario.",
     "Las escenas de Notting Hill son referencias del barrio, incluidas las de homenaje o evidencia pendiente; no se certifica el encuadre ni el acceso a propiedades privadas.",
     "The Princess Victoria pertenece al Día 2 en Cine; su inclusión en este mapa no cambia la clasificación.",
-    "Kingsman — 11 Stanhope Mews South: incorporación excepcional aprobada (280 m del trazado previo, GPS de referencia postal). A/B históricos; encuadre por confirmar."
-  ]
+    "Kingsman — 11 Stanhope Mews South: incorporación excepcional aprobada (280 m del trazado previo, GPS de referencia postal). A/B históricos; encuadre por confirmar.",
+    "Los Photo Spots sin GPS de cámara se agrupan por ubicación referencial en los waypoints del recorrido; no se modifica el GPS del catálogo ni se certifica el encuadre. Al alejar el mapa se agrupan visualmente las paradas próximas; el grupo se expande al acercar."
+  ],
+  "spotWaypointRefs": {
+    "PS-D03-P01-01": "sk",
+    "PS-D03-P01-02": "sk",
+    "PS-D03-P01-03": "sk",
+    "PS-D03-P01-04": "sk",
+    "PS-D03-P01-05": "sk",
+    "PS-D03-P05-01": "va",
+    "PS-D03-P05-02": "va",
+    "PS-D03-P05-03": "va",
+    "PS-D03-P05-04": "va",
+    "PS-D03-P04-01": "CIN-D03-P04-01-S01",
+    "PS-D03-P04-02": "CIN-D03-P04-01-S01",
+    "PS-D03-P04-03": "CIN-D03-P04-01-S01",
+    "PS-D03-P04-04": "CIN-D03-P04-01-S01",
+    "PS-D03-P04-05": "CIN-D03-P04-01-S01",
+    "PS-D03-P02-A": "CIN-D03-P02-02-E02",
+    "PS-D03-P02-B": "CIN-D03-P02-02-E02",
+    "PS-D03-P02-C": "CIN-D03-P02-02-E02",
+    "PS-D03-P02-D": "CIN-D03-P02-02-E02",
+    "PS-D03-P02-E": "CIN-D03-P02-02-E02",
+    "PS-D03-P03-01": "CIN-D03-P03-01-S01",
+    "PS-D03-P03-03": "CIN-D03-P03-01-S01"
+  },
+  "compactMarkers": true
 }
