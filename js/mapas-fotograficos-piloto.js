@@ -56,7 +56,7 @@ function photoRoutePopup(source,items){
    const r=items[current];panel.replaceChildren();mediaBox.replaceChildren();footer.replaceChildren();
    const h=el('strong',(r.kind==='cine'?'🎬 ':'📸 ')+r.title,panel);h.style.cssText='font-size:15px;display:block';
    title.textContent=r.place||'Ubicación fotográfica';const code=el('small',r.id+(r.minute?' · '+r.minute:''),panel);code.style.cssText='display:block;color:#536477;margin:3px 0 7px;overflow-wrap:anywhere';
-   const precision=el('small',validCoord(r.coords)?'GPS de referencia; encuadre por confirmar.':'GPS de cámara pendiente.',panel);precision.style.cssText='display:block;color:#536477;margin:0 0 5px';if(r.note){const note=el('small',r.note,panel);note.style.cssText='display:block;color:#536477;margin:0 0 5px'}
+   const precision=el('small',r.referenceAnchor?'Ubicación referencial del lugar; encuadre por confirmar.':validCoord(r.coords)?'GPS de referencia; encuadre por confirmar.':'GPS de cámara pendiente.',panel);precision.style.cssText='display:block;color:#536477;margin:0 0 5px';if(r.note){const note=el('small',r.note,panel);note.style.cssText='display:block;color:#536477;margin:0 0 5px'}
    const action=button(footer,r.kind==='cine'?'Ver escena en Cine':'Ver Photo Spot',()=>{
     if(r.kind==='cine'){window.europaCineOpenScene=r.id;location.hash='#cine'}
     else{window.europaPhotoSpotOpen={day:3,id:r.id};location.hash='#photo-spots'}
@@ -82,16 +82,53 @@ const wbPopupOptions={className:'wb-pilot-popup',maxWidth:310,minWidth:230,maxHe
 
 
 function validCoord(c){return Array.isArray(c)&&c.length===2&&c.every(Number.isFinite)&&Math.abs(c[0])<=90&&Math.abs(c[1])<=180}
-function groupByCoordinate(items,aliases={}){
- const groups=new Map(),pending=[],byId=new Map(items.map(x=>[x.id,x]));
+function groupByCoordinate(items,aliases={},config={}){
+ const groups=new Map(),pending=[],byId=new Map(items.map(x=>[x.id,x])),waypoints=new Map((config.waypoints||[]).map(w=>[w.id,w]));
  for(const item of items){
-  if(!validCoord(item.coords)){pending.push(item);continue}
-  const anchor=byId.get(aliases[item.id]);const close=validCoord(anchor?.coords)&&Math.hypot((item.coords[0]-anchor.coords[0])*111195,(item.coords[1]-anchor.coords[1])*111195*Math.cos(anchor.coords[0]*Math.PI/180))<=5;
-  const coords=close?anchor.coords:item.coords,key=coords.join(',');
+  let coords=item.coords,reference;
+  if(!validCoord(coords)){
+   // Reference placement does not alter the camera GPS in the source item or catalog.
+   const waypoint=item.kind==='spot'?waypoints.get(config.spotWaypointRefs?.[item.id]):null;
+   if(!validCoord(waypoint?.coordinates)){pending.push(item);continue}
+   coords=waypoint.coordinates;reference=waypoint;
+  }else{
+   const anchor=byId.get(aliases[item.id]);const close=validCoord(anchor?.coords)&&Math.hypot((item.coords[0]-anchor.coords[0])*111195,(item.coords[1]-anchor.coords[1])*111195*Math.cos(anchor.coords[0]*Math.PI/180))<=5;
+   if(close)coords=anchor.coords;
+  }
+  const key=coords.join(',');
   if(!groups.has(key))groups.set(key,{coords,items:[]});
-  groups.get(key).items.push(item);
+  const group=groups.get(key);
+  if(reference){
+   group.referenceName=group.referenceName||reference.name;
+   group.items.push({...item,referenceAnchor:reference.id});
+  }else group.items.push(item);
  }
  return {groups:[...groups.values()],pending};
+}
+function groupName(g){return g.items.find(r=>r.kind==='cine')?.place||g.referenceName||g.items[0].place}
+function groupCounts(g){const films=g.items.filter(r=>r.kind==='cine').length,spots=g.items.length-films;return [films?'🎬 '+films:null,spots?'📸 '+spots:null].filter(Boolean).join(' · ')}
+/* A cluster is only a visual zoom control, never a merger of locations or galleries. */
+function compactMapMarkers(map,markers){
+ const clusters=L.layerGroup().addTo(map);
+ function refresh(){
+  if(!Number.isFinite(map.getZoom()))return;
+  clusters.clearLayers();
+  const zoom=map.getZoom(),points=markers.map(m=>map.project(m.group.coords,zoom)),parent=markers.map((_,i)=>i);
+  function root(i){while(parent[i]!==i){parent[i]=parent[parent[i]];i=parent[i]}return i}
+  if(zoom<19)for(let i=0;i<points.length;i++)for(let j=0;j<i;j++)if(points[i].distanceTo(points[j])<42){const a=root(i),b=root(j);if(a!==b)parent[a]=b}
+  const components=new Map();
+  markers.forEach((m,i)=>{const key=root(i);if(!components.has(key))components.set(key,[]);components.get(key).push(m)});
+  for(const members of components.values()){
+   if(members.length===1){if(!map.hasLayer(members[0].marker))members[0].marker.addTo(map);continue}
+   members.forEach(m=>{if(map.hasLayer(m.marker))map.removeLayer(m.marker)});
+   const bounds=L.latLngBounds(members.map(m=>m.group.coords)),count=members.length;
+   const cluster=L.marker(bounds.getCenter(),{icon:L.divIcon({className:'wb-photo-cluster',html:String(count),iconSize:[34,34],iconAnchor:[17,17]}),title:count+' ubicaciones cercanas · acercar',alt:count+' ubicaciones cercanas · acercar',zIndexOffset:300});
+   cluster.on('click',()=>{map.closePopup();const next=Math.min(19,Math.max(map.getZoom()+1,map.getBoundsZoom(bounds,false,L.point(90,90))));map.setView(bounds.getCenter(),next,{animate:false});refresh()});
+   clusters.addLayer(cluster);
+  }
+ }
+ map.on('zoomend',refresh);
+ return refresh;
 }
 
 async function mountPhotoRoute(section,routeConfigPath){
@@ -99,7 +136,7 @@ async function mountPhotoRoute(section,routeConfigPath){
  const routeInfo=section.querySelector('[data-wb-route-info]');
  try{
   const {config,items}=await loadPhotographicRoute(routeConfigPath);if(!section.isConnected)return;
-  const {groups,pending}=groupByCoordinate(items,config.markerAliases||{});if(!groups.length)throw Error('Sin coordenadas disponibles');
+  const {groups,pending}=groupByCoordinate(items,config.markerAliases||{},config);if(!groups.length)throw Error('Sin coordenadas disponibles');
   const waypointOrder=new Map(config.waypoints.map((w,i)=>[w.coordinates.join(','),i]));
   groups.sort((a,b)=>(waypointOrder.get(a.coords.join(','))??Infinity)-(waypointOrder.get(b.coords.join(','))??Infinity));
   const map=L.map(target,{maxZoom:19,zoomSnap:.25,zoomDelta:.5,scrollWheelZoom:false});
@@ -114,28 +151,36 @@ async function mountPhotoRoute(section,routeConfigPath){
   }
   const markers=[];
   for(const g of groups){
-   const primary=g.items[0],kind=g.items.some(x=>x.id==='CIN-D03-V4-WB-01')?'⭐':g.items.length>1?'🎬'+g.items.length:primary.kind==='spot'?'📸':'🎬';
-   const icon=L.divIcon({className:'wb-photo-marker',html:kind,iconSize:[27,27],iconAnchor:[13.5,13.5],popupAnchor:[0,-12]});
-   const marker=L.marker(g.coords,{icon,title:g.items.map(r=>r.title).join(' · '),alt:g.items.map(r=>r.title).join(' · '),zIndexOffset:kind==='⭐'?200:0}).addTo(map);
+   const primary=g.items[0],hasCine=g.items.some(r=>r.kind==='cine'),hasSpots=g.items.some(r=>r.kind==='spot'),mixed=hasCine&&hasSpots;
+   const kind=g.items.some(x=>x.id==='CIN-D03-V4-WB-01')?'⭐':config.compactMarkers?(hasCine?'🎬':'📸'):g.items.length>1?'🎬'+g.items.length:primary.kind==='spot'?'📸':'🎬';
+   const markerLabel=config.compactMarkers?groupName(g)+' · '+groupCounts(g):g.items.map(r=>r.title).join(' · ');
+   const icon=L.divIcon({className:'wb-photo-marker'+(config.compactMarkers&&mixed?' wb-photo-mixed':''),html:kind+(config.compactMarkers&&mixed?'<span class="wb-photo-mixed-badge">📸</span>':''),iconSize:[27,27],iconAnchor:[13.5,13.5],popupAnchor:[0,-12]});
+   const marker=L.marker(g.coords,{icon,title:markerLabel,alt:markerLabel,zIndexOffset:kind==='⭐'?200:0}).addTo(map);
    marker.bindPopup(src=>photoRoutePopup(src,g.items),wbPopupOptions);
-   const tip=document.createElement('span');tip.textContent=g.items.map(r=>r.title).join(' · ');marker.bindTooltip(tip);
+   const tip=document.createElement('span');tip.textContent=markerLabel;marker.bindTooltip(tip);
    markers.push({marker,group:g});
   }
   const bounds=L.latLngBounds([...geometry,...groups.map(g=>g.coords)]);
-  const fit=()=>{map.closePopup();map.fitBounds(bounds,{padding:[24,24],maxZoom:19})};
+  const refresh=config.compactMarkers?compactMapMarkers(map,markers):()=>{};
+  if(config.compactMarkers){
+   const legend=document.createElement('span');legend.className='wb-compact-help';legend.textContent='🎬📸 Mismo lugar · número = puntos cercanos (tocá para acercar)';
+   section.querySelector('.wb-pilot-toolbar').append(legend);
+  }
+  const fit=()=>{map.closePopup();map.fitBounds(bounds,{padding:[24,24],maxZoom:19});refresh()};
   fit();requestAnimationFrame(()=>{if(section.isConnected){map.invalidateSize();fit()}});
   section.querySelector('[data-wb-fit]').onclick=fit;
   const minutes=Math.round(config.route.durationSeconds/60),dist=(config.route.distanceMeters/1000).toLocaleString('es',{maximumFractionDigits:1,minimumFractionDigits:1});
   routeInfo.textContent=dist+' km · '+Math.floor(minutes/60)+' h '+String(minutes%60).padStart(2,'0')+' min a pie, sin paradas · '+config.start+' → '+config.end;
   const countFilms=items.filter(r=>r.kind==='cine').length,countSpots=items.filter(r=>r.kind==='spot').length,missing=config.sceneIds.length+config.spotIds.length-items.length;
   const changed=items.filter(r=>validCoord(r.coords)&&(!config.coordinateSnapshot[r.id]||r.coords.join(',')!==config.coordinateSnapshot[r.id].join(',')));
-  label.textContent=groups.length+' puntos GPS de referencia · '+countFilms+' Cine · '+countSpots+' Photo Spots · '+pending.length+' sin GPS de cámara.'+(missing?' '+missing+' referencias ya no están activas en el catálogo.':'')+(changed.length?' '+changed.length+' GPS nuevos o modificados: trazado por recalcular.':'');
+  const referenced=groups.reduce((n,g)=>n+g.items.filter(r=>r.referenceAnchor).length,0);
+  label.textContent=groups.length+(config.compactMarkers?' ubicaciones fotográficas':' puntos GPS de referencia')+' · '+countFilms+' Cine · '+countSpots+' Photo Spots · '+(config.compactMarkers?referenced+' con ubicación referencial, '+pending.length+' sin ubicación asignada.':pending.length+' sin GPS de cámara.')+(missing?' '+missing+' referencias ya no están activas en el catálogo.':'')+(changed.length?' '+changed.length+' GPS nuevos o modificados: trazado por recalcular.':'');
   const pointBox=section.querySelector('[data-wb-points]'),pointList=pointBox.querySelector('[data-wb-point-list]');
   pointBox.querySelector('summary').textContent='Ir directamente a un punto ('+groups.length+')';
   for(const {marker,group:g} of markers){
    const row=document.createElement('div');row.className='wb-pending-row';
-   const name=document.createElement('span');name.textContent=g.items.map(r=>r.title).join(' · ')+' — '+g.items[0].place;row.append(name);
-   const b=document.createElement('button');b.type='button';b.textContent='Ver punto';b.onclick=()=>{target.scrollIntoView({block:'center'});map.invalidateSize();map.setView(g.coords,19);marker.openPopup()};row.append(b);pointList.append(row);
+   const name=document.createElement('span');name.textContent=config.compactMarkers?groupName(g)+' · '+groupCounts(g):g.items.map(r=>r.title).join(' · ')+' — '+g.items[0].place;row.append(name);
+   const b=document.createElement('button');b.type='button';b.textContent='Ver punto';b.onclick=()=>{target.scrollIntoView({block:'center'});map.invalidateSize();if(config.compactMarkers){map.setView(g.coords,19,{animate:false});refresh()}else map.setView(g.coords,19);marker.openPopup()};row.append(b);pointList.append(row);
   }
   const summary=pendingBox.querySelector('summary');summary.textContent=pending.length+' referencias sin GPS de cámara';
   const list=pendingBox.querySelector('[data-wb-list]');list.replaceChildren();
@@ -169,6 +214,6 @@ function renderPhotoRoute(){
   observer.observe(section);
  }
 }
-const separateStyle=document.createElement('style');separateStyle.textContent='.wb-photo-pilot{margin:16px 0 28px;padding:12px;border:2px solid #36a366;border-radius:12px}.wb-photo-pilot h2{margin:0 0 10px;font-size:20px}.wb-photo-pilot [data-wb-map]{height:62dvh;min-height:340px;max-height:540px;border-radius:8px}.wb-pilot-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:8px 0;font-size:12px}.wb-photo-pilot button{padding:7px 10px;border:1px solid #64748b;background:#253b58;color:#fff;border-radius:6px}.wb-photo-marker{background:#203b59;color:#fff;border:2px dashed #f9d66b;border-radius:50%;box-shadow:0 1px 5px #0009;display:grid;place-items:center;font-size:14px}.wb-pending-row{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:7px 0;border-bottom:1px solid #475569}.wb-pending-row span{min-width:0;overflow-wrap:anywhere}.wb-pending-row button{flex-shrink:0}.wb-photo-pilot [data-wb-status],.wb-photo-pilot [data-wb-route-info]{font-size:13px;color:#e2e8f0;margin:10px 0}.wb-photo-pilot details{margin-top:8px}.wb-photo-pilot summary{cursor:pointer}';document.head.append(separateStyle);
+const separateStyle=document.createElement('style');separateStyle.textContent='.wb-photo-pilot{margin:16px 0 28px;padding:12px;border:2px solid #36a366;border-radius:12px}.wb-photo-pilot h2{margin:0 0 10px;font-size:20px}.wb-photo-pilot [data-wb-map]{height:62dvh;min-height:340px;max-height:540px;border-radius:8px}.wb-pilot-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:8px 0;font-size:12px}.wb-photo-pilot button{padding:7px 10px;border:1px solid #64748b;background:#253b58;color:#fff;border-radius:6px}.wb-photo-marker{background:#203b59;color:#fff;border:2px dashed #f9d66b;border-radius:50%;box-shadow:0 1px 5px #0009;display:grid;place-items:center;font-size:14px}.wb-photo-cluster{display:grid;place-items:center;border:2px solid #fff;border-radius:50%;background:#166c72;color:#fff;font-weight:800;font-size:15px;box-shadow:0 1px 5px #0009}.wb-photo-mixed{border-color:#7dd3fc}.wb-photo-mixed-badge{position:absolute;bottom:-3px;right:-5px;font-size:10px;padding:1px;border-radius:50%;background:#203b59;line-height:1.1}.wb-compact-help{display:block;flex-basis:100%;color:#cbd5e1}.wb-pending-row{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:7px 0;border-bottom:1px solid #475569}.wb-pending-row span{min-width:0;overflow-wrap:anywhere}.wb-pending-row button{flex-shrink:0}.wb-photo-pilot [data-wb-status],.wb-photo-pilot [data-wb-route-info]{font-size:13px;color:#e2e8f0;margin:10px 0}.wb-photo-pilot details{margin-top:8px}.wb-photo-pilot summary{cursor:pointer}';document.head.append(separateStyle);
 window.addEventListener('hashchange',()=>queueMicrotask(renderPhotoRoute));queueMicrotask(renderPhotoRoute);
 })();
