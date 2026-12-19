@@ -161,13 +161,13 @@ async function mountPhotoRoute(section,routeConfigPath){
    markers.push({marker,group:g});
   }
   const bounds=L.latLngBounds([...geometry,...groups.map(g=>g.coords)]);
-  const refresh=config.compactMarkers?compactMapMarkers(map,markers):()=>{};
+  let refresh=()=>{};
   if(config.compactMarkers){
    const legend=document.createElement('span');legend.className='wb-compact-help';legend.textContent='🎬📸 Mismo lugar · número = puntos cercanos (tocá para acercar)';
    section.querySelector('.wb-pilot-toolbar').append(legend);
   }
   const fit=()=>{map.closePopup();map.fitBounds(bounds,{padding:[24,24],maxZoom:19});refresh()};
-  fit();requestAnimationFrame(()=>{if(section.isConnected){map.invalidateSize();fit()}});
+  fit();if(config.compactMarkers){refresh=compactMapMarkers(map,markers);refresh()}requestAnimationFrame(()=>{if(section.isConnected){map.invalidateSize();fit()}});
   section.querySelector('[data-wb-fit]').onclick=fit;
   const minutes=Math.round(config.route.durationSeconds/60),dist=(config.route.distanceMeters/1000).toLocaleString('es',{maximumFractionDigits:1,minimumFractionDigits:1});
   routeInfo.textContent=dist+' km · '+Math.floor(minutes/60)+' h '+String(minutes%60).padStart(2,'0')+' min a pie, sin paradas · '+config.start+' → '+config.end;
