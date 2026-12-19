@@ -3915,7 +3915,7 @@
           "verification": "Ext.Street source page read 2026-12-13; published scene time confirmed; independent playback not performed",
           "seconds": 7181
         },
-        "A": true,
+        "A": "Foto aportada por Charlie mediante Instagram; referencia histórica conservada; validación independiente pendiente.",
         "B": true,
         "video": false,
         "access": true,
@@ -3923,6 +3923,15 @@
       },
       "media": {
         "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhHV3L_vdLP/",
+            "source": "https://www.instagram.com/p/DhHV3L_vdLP/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para Spring Gardens — Refugio en Spectre; contenido y visualización no verificados de forma independiente."
+          },
           {
             "url": "https://www.extstreet.com/stills/2203460084214007750.jpg",
             "source": "https://www.extstreet.com/Spectre.html",
@@ -3995,7 +4004,9 @@
         "note": "Audit 076 distinguishes related 007-014 farewell; historical comparisons moved out of primary B list; exhaustive crosscheck pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DhHV3L_vdLP/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/02-James-Bond/DISC-007-007.json",
         "sha": "835896c68e5bf09ef8241b3cb21396026cdc123c"
@@ -5061,7 +5072,7 @@
           "verification": "Ext.Street page entry and linked film still opened 2026-12-13; published timestamp, not independent playback",
           "seconds": 7255
         },
-        "A": true,
+        "A": "Foto aportada por Charlie mediante Instagram; referencia histórica conservada; validación independiente pendiente.",
         "B": true,
         "video": false,
         "access": true,
@@ -5069,6 +5080,15 @@
       },
       "media": {
         "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhHV4RxPmGC/",
+            "source": "https://www.instagram.com/p/DhHV4RxPmGC/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para Admiralty Place — Madeleine en Spectre; contenido y visualización no verificados de forma independiente."
+          },
           {
             "id": "A01",
             "url": "https://www.extstreet.com/stills/2203460084214008622.jpg",
@@ -5127,7 +5147,9 @@
         "note": "Distinct farewell shot at 02:00:55 from 007-007 exit at 01:59:41; composite linked to related scene, exhaustive historical review pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DhHV4RxPmGC/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/02-James-Bond/DISC-007-014.json",
         "sha": "ba10ff88a935f74ca45daebd5940b0f32b0604e4"

@@ -463,7 +463,81 @@
       "referenceType": "published_timestamp",
       "source": "https://www.extstreet.com/Spectre.html",
       "independentPlaybackVerified": false
-    }
+    },
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHV3L_vdLP/",
+          "source": "https://www.instagram.com/p/DhHV3L_vdLP/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para Spring Gardens — Refugio en Spectre; contenido y visualización no verificados de forma independiente."
+        },
+        {
+          "url": "https://www.extstreet.com/stills/2203460084214007750.jpg",
+          "source": "https://www.extstreet.com/Spectre.html",
+          "status": "source image opened and visually inspected; match to source caption, not independent playback",
+          "credit": "Film rights holders; linked via Ext.Street, no redistribution authorization established",
+          "id": "A01",
+          "verification": "Source-page click returned image pixels, inspected 2026-12-13; standalone accessibility not certified"
+        }
+      ],
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.reelstreets.com/wp-content/uploads/2018/08/spectre27an.jpg",
+          "source": "https://www.reelstreets.com/films/spectre/",
+          "frameId": "A02",
+          "credit": "Nick, ReelStreets",
+          "match": "Matching gates and street orientation; exact camera not measured",
+          "verification": "Source-page image link returned pixels, inspected 2026-12-13",
+          "currentVerification": "Historical comparison only; belongs to related farewell, not target scene"
+        }
+      ],
+      "V": []
+    },
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "street reference not camera or rooftop",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "01:59:41",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "verification": "Ext.Street source page read 2026-12-13; published scene time confirmed; independent playback not performed",
+        "seconds": 7181
+      },
+      "A": "Foto aportada por Charlie mediante Instagram; referencia histórica conservada; validación independiente pendiente.",
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "sourceUrls": [
+      "https://www.instagram.com/p/DhHV3L_vdLP/"
+    ]
   },
   "DISC-007-008": {
     "approval": {
@@ -565,7 +639,78 @@
       "referenceType": "published_timestamp",
       "source": "https://www.extstreet.com/Spectre.html",
       "independentPlaybackVerified": false
-    }
+    },
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHV4RxPmGC/",
+          "source": "https://www.instagram.com/p/DhHV4RxPmGC/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para Admiralty Place — Madeleine en Spectre; contenido y visualización no verificados de forma independiente."
+        },
+        {
+          "id": "A01",
+          "url": "https://www.extstreet.com/stills/2203460084214008622.jpg",
+          "source": "https://www.extstreet.com/Spectre.html",
+          "verification": "Image pixels returned via source page link and visually inspected 2026-12-13; independent standalone repeat test pending"
+        }
+      ],
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.007travelers.com/wp-content/uploads/2023/03/SPECTRE-Madeleine-leaves-Bond-movie-shot2-scaled.jpg.webp",
+          "source": "https://www.007travelers.com/filming-location/007-filming-location-the-hildebrand-safe-house-madeleine-leaves-bond-spectre-2015/",
+          "credit": "007 Travelers / film rights holders",
+          "verification": "Image pixels returned via source page link and visually inspected 2026-12-13; independent standalone repeat test pending",
+          "match": "Composite of related farewell angle; same street architecture, not exact A01 angle",
+          "type": "composite A/B"
+        }
+      ],
+      "V": []
+    },
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "street reference only, exact camera unverified",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "02:00:55",
+        "source": "https://www.extstreet.com/Spectre.html",
+        "verification": "Ext.Street page entry and linked film still opened 2026-12-13; published timestamp, not independent playback",
+        "seconds": 7255
+      },
+      "A": "Foto aportada por Charlie mediante Instagram; referencia histórica conservada; validación independiente pendiente.",
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "sourceUrls": [
+      "https://www.instagram.com/p/DhHV4RxPmGC/"
+    ]
   },
   "DISC-007-016": {
     "approval": {
