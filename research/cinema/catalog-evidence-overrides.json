@@ -27,7 +27,7 @@
       "walking": false,
       "time": false,
       "temporalLead": false,
-      "A": false,
+      "A": true,
       "B": true,
       "video": true,
       "access": true,
@@ -49,15 +49,67 @@
         "precision": "Película en posproducción, estreno previsto 18/02/2028 según fuente del 14/12/2026. No existe minuto de montaje final público.",
         "classification": "unreleased"
       },
-      "A": false,
+      "A": "Referencia de producción aportada por Charlie; fotograma del montaje final pendiente de estreno y validación independiente.",
       "B": true,
-      "video": true,
+      "video": "Referencias históricas conservadas; video de producción aportado por Charlie, reproducción pendiente de validación.",
       "access": true,
       "source": true
     },
     "sourceUrls": [
-      "https://www.productionlist.com/production/batman-part-ii"
-    ]
+      "https://www.productionlist.com/production/batman-part-ii",
+      "https://www.instagram.com/p/DhHQ8R-vAlq/",
+      "https://www.instagram.com/reel/DhHQ5xoP-IQ/"
+    ],
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHQ8R-vAlq/",
+          "source": "https://www.instagram.com/p/DhHQ8R-vAlq/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "referenceType": "production_reference",
+          "status": "director supplied reference; independent verification pending",
+          "match": "Referencia de producción aportada por Charlie — St Paul's Cathedral; no es un fotograma certificado del montaje final.",
+          "verification": "Contenido y reproducción no verificados de forma independiente; película pendiente de estreno."
+        }
+      ],
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/West_Front%2C_St._Paul%27s_Cathedral_-_geograph.org.uk_-_2474783.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:West_Front,_St._Paul's_Cathedral_-_geograph.org.uk_-_2474783.jpg",
+          "verification": "Original file link opened and image pixels inspected 2026-12-13; future standalone access not guaranteed",
+          "match": "west facade and steps; contextual not final film frame",
+          "author": "nick macneill",
+          "license": "CC BY-SA 2.0",
+          "cameraCoordinates": [
+            51.5137,
+            -0.100285
+          ],
+          "cameraBearing": 90
+        }
+      ],
+      "V": [
+        {
+          "url": "https://www.youtube.com/watch?v=jqoLuQXrE2M",
+          "status": "published set footage listing; playback and offset not verified",
+          "duration": null,
+          "sceneOffset": null
+        },
+        {
+          "videoId": "V-IG01",
+          "url": "https://www.instagram.com/reel/DhHQ5xoP-IQ/",
+          "source": "https://www.instagram.com/reel/DhHQ5xoP-IQ/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "referenceType": "production_reference",
+          "status": "director supplied reference; independent verification pending",
+          "match": "Referencia de producción aportada por Charlie — St Paul's Cathedral; no es un fotograma certificado del montaje final.",
+          "verification": "Contenido y reproducción no verificados de forma independiente; película pendiente de estreno."
+        }
+      ]
+    }
   },
   "DISC-BAT-006": {
     "approval": {
@@ -2985,7 +3037,7 @@
       "walking": false,
       "time": false,
       "temporalLead": false,
-      "A": false,
+      "A": true,
       "B": true,
       "video": false,
       "access": true,
@@ -3000,7 +3052,7 @@
       "walking": false,
       "time": false,
       "temporalLead": false,
-      "A": false,
+      "A": "Referencia de producción aportada por Charlie; fotograma del montaje final pendiente de estreno y validación independiente.",
       "B": true,
       "video": false,
       "access": true,
@@ -3016,8 +3068,40 @@
     "sourceUrls": [
       "https://www.moviewalks.com/news/gotham-was-filmed-in-london-liverpool-and-glasgow-the-filming-locations-of-the-batman-part-ii~J33hKxCt/",
       "https://gb.britishlistedbuildings.co.uk/101217740-queen-alexandras-house-knightsbridge-and-belgravia-ward/maps",
-      "https://www.productionlist.com/production/batman-part-ii"
-    ]
+      "https://www.productionlist.com/production/batman-part-ii",
+      "https://www.instagram.com/p/DhHSBFuv5xa/"
+    ],
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHSBFuv5xa/",
+          "source": "https://www.instagram.com/p/DhHSBFuv5xa/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "referenceType": "production_reference",
+          "status": "director supplied reference; independent verification pending",
+          "match": "Referencia de producción aportada por Charlie — Queen Alexandra's House; no es un fotograma certificado del montaje final.",
+          "verification": "Contenido y reproducción no verificados de forma independiente; película pendiente de estreno."
+        }
+      ],
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_-_Kensington_Gore%2C_Queen_Alexandra%27s_House_from_Bremner_Road.jpg/500px-London_-_Kensington_Gore%2C_Queen_Alexandra%27s_House_from_Bremner_Road.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:London_-_Kensington_Gore,_Queen_Alexandra%27s_House_from_Bremner_Road.jpg",
+          "author": "Romainbehar",
+          "license": "CC0",
+          "cameraCoordinates": [
+            51.500652,
+            -0.178616
+          ],
+          "verification": "Direct image visually inspected 2026-12-15; embedding not tested",
+          "match": "contextual exterior from Bremner Road"
+        }
+      ],
+      "V": []
+    }
   },
   "CIN-D03-V4-PIC-01": {
     "location": {
