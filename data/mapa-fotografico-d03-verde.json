@@ -35,7 +35,8 @@
     "DISC-MI-007",
     "DISC-MI-006",
     "DISC-HP-008",
-    "CIN-D03-V4-PIC-01"
+    "CIN-D03-V4-PIC-01",
+    "DISC-ACT-013"
   ],
   "spotIds": [
     "PS-D03-P16-01",
@@ -328,6 +329,14 @@
       ]
     },
     {
+      "id": "DISC-ACT-013",
+      "name": "Kingsman: The Secret Service · Savile Row, London, UK",
+      "coordinates": [
+        51.5108827,
+        -0.1401665
+      ]
+    },
+    {
       "id": "DISC-MI-006",
       "name": "Mission: Impossible – Rogue Nation · Air Street, London, UK",
       "coordinates": [
@@ -476,13 +485,17 @@
     "PS-D03-P27-06": [
       51.5009,
       -0.1223
+    ],
+    "DISC-ACT-013": [
+      51.5108827,
+      -0.1401665
     ]
   },
   "route": {
     "provider": "Mapbox walking",
-    "calculationDate": "2026-12-18",
-    "distanceMeters": 12289.397,
-    "durationSeconds": 9342.122,
+    "calculationDate": "2026-12-19",
+    "distanceMeters": 12585.463,
+    "durationSeconds": 9527.803,
     "sections": [
       {
         "id": "d03-verde-1",
@@ -2978,8 +2991,8 @@
         "id": "d03-verde-2",
         "mode": "walking",
         "source": "Mapbox Walking",
-        "distanceMeters": 4784.991,
-        "durationSeconds": 3526.023,
+        "distanceMeters": 5081.057,
+        "durationSeconds": 3711.704,
         "geometry": {
           "type": "LineString",
           "coordinates": [
@@ -4608,100 +4621,168 @@
               51.512627
             ],
             [
-              -0.138579,
-              51.512433
+              -0.138909,
+              51.512577
             ],
             [
-              -0.138299,
-              51.512212
+              -0.139046,
+              51.512514
             ],
             [
-              -0.138217,
-              51.512141
+              -0.139092,
+              51.512494
             ],
             [
-              -0.138215,
-              51.512135
+              -0.13902,
+              51.512432
             ],
             [
-              -0.138203,
-              51.512108
+              -0.139664,
+              51.512165
             ],
             [
-              -0.138176,
-              51.512082
+              -0.139559,
+              51.512051
             ],
             [
-              -0.137813,
-              51.511772
+              -0.139577,
+              51.512044
             ],
             [
-              -0.137755,
-              51.511722
+              -0.139609,
+              51.512034
             ],
             [
-              -0.137529,
-              51.511511
+              -0.13967,
+              51.512015
             ],
             [
-              -0.137306,
-              51.511299
+              -0.139691,
+              51.512008
+            ],
+            [
+              -0.139718,
+              51.511999
+            ],
+            [
+              -0.139779,
+              51.511976
+            ],
+            [
+              -0.139785,
+              51.511974
+            ],
+            [
+              -0.139821,
+              51.51198
+            ],
+            [
+              -0.140953,
+              51.511576
+            ],
+            [
+              -0.140261,
+              51.510848
+            ],
+            [
+              -0.139614,
+              51.510168
+            ],
+            [
+              -0.139075,
+              51.510269
+            ],
+            [
+              -0.13907,
+              51.510243
+            ],
+            [
+              -0.139045,
+              51.510247
+            ],
+            [
+              -0.138958,
+              51.510263
+            ],
+            [
+              -0.138874,
+              51.510279
+            ],
+            [
+              -0.138785,
+              51.510296
+            ],
+            [
+              -0.138527,
+              51.510346
+            ],
+            [
+              -0.138462,
+              51.510357
+            ],
+            [
+              -0.138411,
+              51.510366
+            ],
+            [
+              -0.138379,
+              51.510328
+            ],
+            [
+              -0.138376,
+              51.510326
+            ],
+            [
+              -0.138308,
+              51.510277
+            ],
+            [
+              -0.138249,
+              51.510239
+            ],
+            [
+              -0.138145,
+              51.510172
+            ],
+            [
+              -0.137961,
+              51.51007
+            ],
+            [
+              -0.137735,
+              51.509983
+            ],
+            [
+              -0.137676,
+              51.509965
             ],
             [
               -0.137234,
-              51.511229
+              51.509858
             ],
             [
-              -0.136854,
-              51.510858
+              -0.136973,
+              51.509813
             ],
             [
-              -0.136841,
-              51.510827
+              -0.136805,
+              51.509789
             ],
             [
-              -0.136829,
-              51.510798
+              -0.136541,
+              51.509772
             ],
             [
-              -0.136657,
-              51.510552
+              -0.136351,
+              51.509773
             ],
             [
-              -0.136616,
-              51.510472
+              -0.136136,
+              51.509783
             ],
             [
-              -0.136582,
-              51.510429
-            ],
-            [
-              -0.136329,
-              51.510079
-            ],
-            [
-              -0.136265,
-              51.509984
-            ],
-            [
-              -0.13625,
-              51.50996
-            ],
-            [
-              -0.136249,
-              51.509957
-            ],
-            [
-              -0.136243,
-              51.509947
-            ],
-            [
-              -0.136219,
-              51.509912
-            ],
-            [
-              -0.136141,
-              51.509847
+              -0.136127,
+              51.509784
             ],
             [
               -0.136102,
@@ -4983,6 +5064,7 @@
     "Trazado por calles calculadas, no garantía de acceso al interior ni de parada.",
     "Photo Spots sin coordenadas exactas quedan consultables en lista; se insertarán sus propios marcadores al documentar el GPS.",
     "Los cambios de coordenadas requieren recalcular el trazado; imágenes se leen dinámicamente del catálogo.",
-    "King Charles Street: la escena Fast & Furious 6 no es una parada fotográfica replicable; permanece en Cine. El único punto de la ruta corresponde a Captain America y Mission: Impossible (GPS coincidente; 4,2 m del anterior). Se conserva el trazado peatonal por la misma calle."
+    "King Charles Street: la escena Fast & Furious 6 no es una parada fotográfica replicable; permanece en Cine. El único punto de la ruta corresponde a Captain America y Mission: Impossible (GPS coincidente; 4,2 m del anterior). Se conserva el trazado peatonal por la misma calle.",
+    "Kingsman — Savile Row: incorporada por decisión del director (190 m del trazado previo). Fotogramas y minuto exacto pendientes; GPS de referencia de edificio."
   ]
 }
