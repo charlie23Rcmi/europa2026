@@ -4,17 +4,196 @@ const routeDefinitions=[
  {id:'d03-verde',path:'data/mapa-fotografico-d03-verde.json',heading:'🟢 Día 03 · Ruta fotográfica principal',label:'Ruta fotográfica de Buckingham Palace a Piccadilly Circus',color:'#16a34a',border:'#36a366'},
  {id:'d03-roja-1',path:'data/mapa-fotografico-d03-roja-1.json',heading:'🔴 Día 03 · Ruta fotográfica roja 1 — South Kensington y Notting Hill',label:'Ruta fotográfica de South Kensington a The Princess Victoria',color:'#dc2626',border:'#ef4444'},
  {id:'d03-roja-2',path:'data/mapa-fotografico-d03-roja-2.json',heading:'🔴 Día 03 · Ruta fotográfica roja 2 — City de Londres y Tower Bridge',label:'Ruta fotográfica de St Paul’s Cathedral a Hay’s Galleria',color:'#dc2626',border:'#ef4444'}
+,
+ ...[
+  {
+    "id": "d04-oxford",
+    "day": 4,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 04 · Oxford — centro histórico",
+    "label": "Mapa fotográfico de Oxford — centro histórico",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d04-windsor",
+    "day": 4,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 04 · Windsor — centro histórico y Long Walk",
+    "label": "Mapa fotográfico de Windsor — centro histórico y Long Walk",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d04-oxford-extra",
+    "day": 4,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🔴 Día 04 · Oxford — referencia complementaria",
+    "label": "Mapa fotográfico de Oxford — referencia complementaria",
+    "color": "#dc2626",
+    "border": "#dc2626"
+  },
+  {
+    "id": "d05-bruges",
+    "day": 5,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 05 · Brujas — centro medieval y hotel confirmado",
+    "label": "Mapa fotográfico de Brujas — centro medieval y hotel confirmado",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d06-brussels",
+    "day": 6,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 06 · Bruselas — centro histórico",
+    "label": "Mapa fotográfico de Bruselas — centro histórico",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d06-brussels-extra",
+    "day": 6,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🔴 Día 06 · Bruselas — Cincuentenario",
+    "label": "Mapa fotográfico de Bruselas — Cincuentenario",
+    "color": "#dc2626",
+    "border": "#dc2626"
+  },
+  {
+    "id": "d06-hague",
+    "day": 6,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 06 · La Haya — centro",
+    "label": "Mapa fotográfico de La Haya — centro",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d07-amsterdam",
+    "day": 7,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 07 · Ámsterdam — museos, canales y centro",
+    "label": "Mapa fotográfico de Ámsterdam — museos, canales y centro",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d07-outskirts",
+    "day": 7,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🔴 Día 07 · Ámsterdam — molino y excursión opcional Marken / Volendam",
+    "label": "Mapa fotográfico de Ámsterdam — molino y excursión opcional Marken / Volendam",
+    "color": "#dc2626",
+    "border": "#dc2626"
+  },
+  {
+    "id": "d08-cologne",
+    "day": 8,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 08 · Colonia — casco histórico",
+    "label": "Mapa fotográfico de Colonia — casco histórico",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d08-rhine",
+    "day": 8,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "📸 Día 08 · Rin — Boppard y St Goar",
+    "label": "Mapa fotográfico de Rin — Boppard y St Goar",
+    "color": "#0891b2",
+    "border": "#0891b2"
+  },
+  {
+    "id": "d08-frankfurt",
+    "day": 8,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 08 · Frankfurt — Römerberg y río Main",
+    "label": "Mapa fotográfico de Frankfurt — Römerberg y río Main",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d09-reims",
+    "day": 9,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 09 · Reims — catedral y Porte de Mars",
+    "label": "Mapa fotográfico de Reims — catedral y Porte de Mars",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d09-paris-night",
+    "day": 9,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🌙 Día 09 · París — fotos nocturnas de referencia",
+    "label": "Mapa fotográfico de París — fotos nocturnas de referencia",
+    "color": "#9333ea",
+    "border": "#9333ea"
+  },
+  {
+    "id": "d10-west",
+    "day": 10,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 10 · París — Arco del Triunfo, Trocadéro y Torre Eiffel",
+    "label": "Mapa fotográfico de París — Arco del Triunfo, Trocadéro y Torre Eiffel",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d10-center",
+    "day": 10,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 10 · París — Concordia, Sena, Louvre y Barrio Latino",
+    "label": "Mapa fotográfico de París — Concordia, Sena, Louvre y Barrio Latino",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d10-north",
+    "day": 10,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🔴 Día 10 · París — Gare du Nord y Montmartre (alternativas)",
+    "label": "Mapa fotográfico de París — Gare du Nord y Montmartre (alternativas)",
+    "color": "#dc2626",
+    "border": "#dc2626"
+  },
+  {
+    "id": "d11-versailles",
+    "day": 11,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "📸 Día 11 · Versalles — palacio y jardines",
+    "label": "Mapa fotográfico de Versalles — palacio y jardines",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  },
+  {
+    "id": "d11-montmartre",
+    "day": 11,
+    "path": "data/mapas-fotograficos-d04-d11.json",
+    "heading": "🟢 Día 11 · Montmartre — paseo opcional",
+    "label": "Mapa fotográfico de Montmartre — paseo opcional",
+    "color": "#16a34a",
+    "border": "#16a34a"
+  }
+]
 ];
 const wbDataPromises=new Map();
-function loadPhotographicRoute(routeConfigPath){
- if(!wbDataPromises.has(routeConfigPath))wbDataPromises.set(routeConfigPath,Promise.all([
-  fetch(routeConfigPath,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Ruta HTTP '+r.status);return r.json()}),
-  fetch('data/cine-unified.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Cine HTTP '+r.status);return r.json()}).then(d=>{if(!Array.isArray(d.records))throw Error('Catálogo Cine inválido');return d.records}),
-  fetch('laboratorio/photo-spots/data/day-3.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Photo Spots HTTP '+r.status);return r.json()}),
-  fetch('data/cine-external-preview.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
+const wbCatalogPromises=new Map();
+function wbFetch(path){if(!wbCatalogPromises.has(path))wbCatalogPromises.set(path,fetch(path,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(path+' HTTP '+r.status);return r.json()}).catch(e=>{wbCatalogPromises.delete(path);throw e}));return wbCatalogPromises.get(path)}
+function loadPhotographicRoute(routeConfigPath,routeId,day=3){
+ const cacheKey=routeConfigPath+'#'+routeId;
+ if(!wbDataPromises.has(cacheKey))wbDataPromises.set(cacheKey,Promise.all([
+  wbFetch(routeConfigPath).then(d=>Array.isArray(d.routes)?d.routes.find(x=>x.id===routeId):d),
+  wbFetch('data/cine-unified.json').then(d=>{if(!Array.isArray(d.records))throw Error('Catálogo Cine inválido');return d.records}),
+  wbFetch('laboratorio/photo-spots/data/day-'+day+'.json'),
+  wbFetch('data/cine-external-preview.json').catch(()=>({}))
  ]).then(([config,cine,spots,preview])=>{
-  if(config.schemaVersion!==1||!Array.isArray(config.sceneIds)||!Array.isArray(config.spotIds)||!Array.isArray(config.route?.sections))throw Error('Manifiesto de ruta inválido');
+  if(!config||config.schemaVersion!==1||!Array.isArray(config.sceneIds)||!Array.isArray(config.spotIds)||!Array.isArray(config.route?.sections))throw Error('Manifiesto de ruta inválido');
   const selectedSpots=new Set(config.spotIds);
+  const approvedScene=r=>String(r.approval?.status||'').startsWith('approved')||r.approval?.scene==='approved';
+  const isNew=config.day!==3;
   const previews=new Set((preview.urls||[]).map(europaCineModel.url).filter(Boolean));
   const enabled=(r,a)=>!r.withdrawn&&!r.exceptions?.displaySuppression&&a.url&&!/reject|rechaz|suppress|withdraw|not proposed|not authorized|unrelated|no display/i.test([a.status,a.approval,a.approvalStatus,a.directorApproval?.status,r.approval?.[a.id]].filter(v=>typeof v==='string').join(' '));
   const canPreview=(r,a)=>a.redistributionAuthorized===true||(/^CC BY(-SA)? (2\.0|3\.0|4\.0)$/.test(a.license||'')&&a.author&&europaCineModel.url(a.source||a.sourcePageUrl))||previews.has(a.url)&&!/unrelated|no display|not authorized|protected/i.test([a.status,a.match,a.verification].filter(v=>typeof v==='string').join(' '));
@@ -25,15 +204,15 @@ function loadPhotographicRoute(routeConfigPath){
     refs.forEach((a,i)=>media.push({label:label+(refs.length>1?' '+(i+1):''),url:a.url,source:europaCineModel.url(a.source||a.sourcePageUrl),preview:canPreview(r,a),instagram:a.embedType==='instagram',credit:[a.author,a.license].filter(Boolean).join(' · ')}))
    }
    const note=config.id==='d03-roja-2'?(raw.id==='DISC-BAT-005'?'Rodaje reportado; aparición final por confirmar.':raw.id==='DISC-MV-001'?'Escena desde un autobús; adaptación peatonal por confirmar.':raw.id==='DISC-MV-002'?'Batalla: encuadre exacto pendiente.':raw.id==='DISC-DC-010'?'Estatua modificada digitalmente en la película.':''):config.id==='d03-roja-1'?(raw.id==='DISC-NH-003'?'Homenaje: librería inspiradora, no fachada de rodaje.':raw.status==='reserve_unresolved_evidence'?'Referencia con evidencia pendiente.':raw.id==='CIN-D03-P02-02-E02'?'Premiere histórica: alfombra roja no garantizada.':raw.id==='DISC-BAT-020'?'Rodaje reportado; aparición final por confirmar.':raw.id==='CIN-D02-P02-01-S01'?'Pub: escena del Día 2, incluida aquí como alternativa.':raw.id==='CIN-D03-P04-02-S01'?'Homenaje en la estatua de Darwin; fotograma exacto pendiente.':''):'';
-   return {id:r.id,title:r.production,kind:'cine',place:r.location.address||'Ubicación de referencia',minute:r.timestamp?.value||'',coords:r.location.coordinates,precision:r.location.precision||'',media,note,preferAvailable:config.id.startsWith('d03-roja-')}
+   return {id:r.id,title:r.production,kind:'cine',place:r.location.address||'Ubicación de referencia',minute:r.timestamp?.value||'',coords:r.location.coordinates,precision:r.location.precision||'',media,note:[note,isNew&&!approvedScene(raw)?(raw.approval?.scene==='candidate_approved'?'Candidata aceptada; certificación pendiente.':'Escena de referencia pendiente de aprobación.'):null,config.itemNotes?.[r.id]].filter(Boolean).join(' '),candidate:isNew&&!approvedScene(raw),preferAvailable:isNew||config.id.startsWith('d03-roja-')}
   });
-  const photos=(spots.points||[]).flatMap(p=>(p.spots||[]).filter(s=>s.status==='approved'&&selectedSpots.has(s.id)).map(s=>{
+  const photos=(spots.points||[]).flatMap(p=>(p.spots||[]).filter(s=>(s.status==='approved'||config.includePendingSpots&&s.status==='pending')&&selectedSpots.has(s.id)).map(s=>{
    const target=s.images?.target||{},ig=europaCineModel.url(target.instagramUrl),url=ig||europaCineModel.url(s.url||target.directUrl);
-   return{id:s.id,title:s.title,kind:'spot',place:s.subjectLocation?.name||p.name,area:p.name,placeId:p.id,coords:[s.cameraLocation?.latitude,s.cameraLocation?.longitude],precision:s.cameraLocation?.accuracy||'',media:[{label:'Photo Spot',url,preview:true,instagram:!!ig,source:europaCineModel.url(target.sourcePageUrl)}]}
+   return{id:s.id,day:config.day,title:s.title,kind:'spot',place:s.subjectLocation?.name||p.name,area:p.name,placeId:p.id,coords:[s.cameraLocation?.latitude,s.cameraLocation?.longitude],precision:s.cameraLocation?.accuracy||'',candidate:s.status!=='approved',note:[s.status!=='approved'?'Photo Spot propuesto; pendiente de aprobación.':null,config.itemNotes?.[s.id]].filter(Boolean).join(' '),media:[{label:'Photo Spot',url,preview:true,instagram:!!ig,source:europaCineModel.url(target.sourcePageUrl)}]}
   }));
   const orderedPhotos=config.spotIds.map(id=>photos.find(s=>s.id===id)).filter(Boolean);return {config,items:[...films,...orderedPhotos]}
- }).catch(e=>{wbDataPromises.delete(routeConfigPath);throw e}));
- return wbDataPromises.get(routeConfigPath);
+ }).catch(e=>{wbDataPromises.delete(cacheKey);throw e}));
+ return wbDataPromises.get(cacheKey);
 }
 function photoRoutePopup(source,items){
  const box=document.createElement('div');box.className='wb-pilot-gallery';box.style.cssText='width:min(290px,calc(100vw - 94px));font:14px/1.35 system-ui,sans-serif;color:#17243a';
@@ -48,7 +227,7 @@ function photoRoutePopup(source,items){
   const nav=el('div',null);nav.style.cssText=items.length>1?'display:flex;align-items:center;gap:5px;margin-bottom:8px':'display:none';
   const previous=button(nav,'‹',()=>choose(current-1));previous.setAttribute('aria-label','Referencia anterior');
   const menu=el('select',null,nav);menu.setAttribute('aria-label','Elegir escena o Photo Spot');menu.style.cssText='min-width:0;flex:1;font:inherit;padding:6px;color:#17243a;background:white;border:1px solid #a4b5ca;border-radius:6px;margin:0';
-  items.forEach((r,i)=>{const duplicate=items.filter(x=>x.title===r.title).length>1;const op=el('option',(r.kind==='cine'?'🎬 ':'📸 ')+r.title+(duplicate?' · '+(r.minute||r.id):''),menu);op.value=String(i)});
+  items.forEach((r,i)=>{const duplicate=items.filter(x=>x.title===r.title).length>1;const op=el('option',(r.kind==='cine'?'🎬 ':'📸 ')+r.title+(duplicate?' · '+(r.minute||r.id):'')+(r.candidate?' · propuesta':''),menu);op.value=String(i)});
   const next=button(nav,'›',()=>choose(current+1));next.setAttribute('aria-label','Referencia siguiente');
   const panel=el('div',null);const mediaBox=el('div',null);const footer=el('div',null);footer.style.marginTop='8px';
   function choose(i){if(i<0||i>=items.length)return;current=i;photo=items[i].preferAvailable?Math.max(0,items[i].media.findIndex(a=>a.url&&!a.missing)):0;menu.value=String(i);previous.disabled=i===0;next.disabled=i===items.length-1;previous.style.opacity=previous.disabled?'.45':'1';next.style.opacity=next.disabled?'.45':'1';draw();reflow()}
@@ -59,7 +238,7 @@ function photoRoutePopup(source,items){
    const precision=el('small',r.referenceAnchor?'Ubicación referencial del lugar; encuadre por confirmar.':validCoord(r.coords)?'GPS de referencia; encuadre por confirmar.':'GPS de cámara pendiente.',panel);precision.style.cssText='display:block;color:#536477;margin:0 0 5px';if(r.note){const note=el('small',r.note,panel);note.style.cssText='display:block;color:#536477;margin:0 0 5px'}
    const action=button(footer,r.kind==='cine'?'Ver escena en Cine':'Ver Photo Spot',()=>{
     if(r.kind==='cine'){window.europaCineOpenScene=r.id;location.hash='#cine'}
-    else{window.europaPhotoSpotOpen={day:3,id:r.id};location.hash='#photo-spots'}
+    else{window.europaPhotoSpotOpen={day:r.day||3,id:r.id};location.hash='#photo-spots'}
    });action.style.width='100%';
    if(r.media.length>1){const controls=el('div',null,mediaBox);controls.style.cssText='display:flex;gap:4px;flex-wrap:wrap;margin:8px 0';
     r.media.forEach((a,i)=>{const b=button(controls,a.label,()=>{photo=i;draw();reflow()});b.setAttribute('aria-pressed',String(i===photo));b.style.cssText+=';font-size:11px;padding:5px;background:'+(i===photo?'#244e82':'#64748b')})
@@ -131,11 +310,11 @@ function compactMapMarkers(map,markers){
  return refresh;
 }
 
-async function mountPhotoRoute(section,routeConfigPath){
+async function mountPhotoRoute(section,definition){
  const label=section.querySelector('[data-wb-status]'),target=section.querySelector('[data-wb-map]'),pendingBox=section.querySelector('[data-wb-pending]');
  const routeInfo=section.querySelector('[data-wb-route-info]');
  try{
-  const {config,items}=await loadPhotographicRoute(routeConfigPath);if(!section.isConnected)return;
+  const {config,items}=await loadPhotographicRoute(definition.path,definition.id,definition.day||3);if(!section.isConnected)return;
   const {groups,pending}=groupByCoordinate(items,config.markerAliases||{},config);if(!groups.length)throw Error('Sin coordenadas disponibles');
   const waypointOrder=new Map(config.waypoints.map((w,i)=>[w.coordinates.join(','),i]));
   groups.sort((a,b)=>(waypointOrder.get(a.coords.join(','))??Infinity)-(waypointOrder.get(b.coords.join(','))??Infinity));
@@ -166,15 +345,17 @@ async function mountPhotoRoute(section,routeConfigPath){
    const legend=document.createElement('span');legend.className='wb-compact-help';legend.textContent='🎬📸 Mismo lugar · número = puntos cercanos (tocá para acercar)';
    section.querySelector('.wb-pilot-toolbar').append(legend);
   }
-  const fit=()=>{map.closePopup();map.fitBounds(bounds,{padding:[24,24],maxZoom:19});refresh()};
+  const fit=()=>{map.closePopup();map.fitBounds(bounds,{padding:[24,24],maxZoom:config.route.sections.length?19:16});refresh()};
   fit();if(config.compactMarkers){refresh=compactMapMarkers(map,markers);refresh()}requestAnimationFrame(()=>{if(section.isConnected){map.invalidateSize();fit()}});
   section.querySelector('[data-wb-fit]').onclick=fit;
   const minutes=Math.round(config.route.durationSeconds/60),dist=(config.route.distanceMeters/1000).toLocaleString('es',{maximumFractionDigits:1,minimumFractionDigits:1});
-  routeInfo.textContent=dist+' km · '+Math.floor(minutes/60)+' h '+String(minutes%60).padStart(2,'0')+' min a pie, sin paradas · '+config.start+' → '+config.end;
+  routeInfo.textContent=config.route.sections.length?dist+' km · '+Math.floor(minutes/60)+' h '+String(minutes%60).padStart(2,'0')+' min a pie, sin paradas · '+config.start+' → '+config.end:'Referencias independientes · sin recorrido peatonal entre los puntos.';
+  if(!config.route.sections.length)section.querySelector('[data-wb-line]').parentElement.hidden=true;
+  if(config.day!==3&&config.notes){const n=section.querySelector('[data-wb-note]');n.textContent=config.notes;n.hidden=false;}
   const countFilms=items.filter(r=>r.kind==='cine').length,countSpots=items.filter(r=>r.kind==='spot').length,missing=config.sceneIds.length+config.spotIds.length-items.length;
   const changed=items.filter(r=>validCoord(r.coords)&&(!config.coordinateSnapshot[r.id]||r.coords.join(',')!==config.coordinateSnapshot[r.id].join(',')));
   const referenced=groups.reduce((n,g)=>n+g.items.filter(r=>r.referenceAnchor).length,0);
-  label.textContent=groups.length+(config.compactMarkers?' ubicaciones fotográficas':' puntos GPS de referencia')+' · '+countFilms+' Cine · '+countSpots+' Photo Spots · '+(config.compactMarkers?referenced+' con ubicación referencial, '+pending.length+' sin ubicación asignada.':pending.length+' sin GPS de cámara.')+(missing?' '+missing+' referencias ya no están activas en el catálogo.':'')+(changed.length?' '+changed.length+' GPS nuevos o modificados: trazado por recalcular.':'');
+  label.textContent=groups.length+(config.compactMarkers?' ubicaciones fotográficas':' puntos GPS de referencia')+' · '+countFilms+' Cine · '+countSpots+' Photo Spots · '+(config.compactMarkers?referenced+' con ubicación referencial, '+pending.length+' sin ubicación asignada.':pending.length+' sin GPS de cámara.')+(missing?' '+missing+' referencias ya no están activas en el catálogo.':'')+(changed.length?' '+changed.length+' GPS nuevos o modificados: trazado por recalcular.':'')+(config.day!==3&&items.some(r=>r.candidate)?' '+items.filter(r=>r.candidate).length+' referencias pendientes de aprobación.':'');
   const pointBox=section.querySelector('[data-wb-points]'),pointList=pointBox.querySelector('[data-wb-point-list]');
   pointBox.querySelector('summary').textContent='Ir directamente a un punto ('+groups.length+')';
   for(const {marker,group:g} of markers){
@@ -199,18 +380,20 @@ function renderPhotoRoute(){
  if(location.hash!=='#mapas')return;
  const wrap=document.querySelector('.operational-maps');
  if(!wrap||wrap.querySelector('[data-wb-pilot]'))return;
- const last=wrap.querySelector('.operational-day[data-day="3"][data-cine-mode="far"]')||wrap.querySelector('.operational-day[data-day="3"]');
- if(!last)return;
- let anchor=last;
+ const anchors=new Map();
  for(const definition of routeDefinitions){
+  const day=definition.day||3;
+  const last=anchors.get(day)||wrap.querySelector('.operational-day[data-day="'+day+'"][data-cine-mode="far"]')||wrap.querySelector('.operational-day[data-day="'+day+'"]');
+  if(!last)continue;
   const section=document.createElement('section');
   section.dataset.wbPilot='true';section.dataset.wbRoute=definition.id;section.className='wb-photo-pilot';section.style.borderColor=definition.border;
-  section.innerHTML="<h2></h2><p data-wb-route-info>Cargando recorrido a pie…</p><div class=\"wb-pilot-toolbar\"><span>📸 Photo Spot</span><span>🎬 Cine</span><span>⭐ 007 prioritario</span><span><i data-wb-line style=\"display:inline-block;width:18px;height:4px;background:currentColor;vertical-align:middle\"></i> Recorrido a pie</span><button type=\"button\" data-wb-fit>Ver todos los puntos</button></div><div data-wb-map></div><p data-wb-status role=\"status\">Cargando puntos fotográficos…</p><details data-wb-points><summary>Ir directamente a un punto</summary><div data-wb-point-list></div></details><details data-wb-pending hidden><summary>Photo Spots sin GPS de cámara</summary><p>Referencias disponibles por ubicación. No se colocan en posiciones inventadas.</p><div data-wb-list></div></details>";
+  section.innerHTML="<h2></h2><p data-wb-route-info>Cargando recorrido…</p><p data-wb-note hidden style=\"font-size:13px;color:#cbd5e1;margin:6px 0\"></p><div class=\"wb-pilot-toolbar\"><span>📸 Photo Spot</span><span>🎬 Cine</span><span data-wb-priority>⭐ 007 prioritario</span><span><i data-wb-line style=\"display:inline-block;width:18px;height:4px;background:currentColor;vertical-align:middle\"></i> Recorrido a pie</span><button type=\"button\" data-wb-fit>Ver todos los puntos</button></div><div data-wb-map></div><p data-wb-status role=\"status\">Cargando puntos fotográficos…</p><details data-wb-points><summary>Ir directamente a un punto</summary><div data-wb-point-list></div></details><details data-wb-pending hidden><summary>Photo Spots sin GPS de cámara</summary><p>Referencias disponibles por ubicación. No se colocan en posiciones inventadas.</p><div data-wb-list></div></details>";
   section.querySelector('h2').textContent=definition.heading;
+  if(day!==3)section.querySelector('[data-wb-priority]').remove();
   section.querySelector('[data-wb-line]').style.background=definition.color;
   section.querySelector('[data-wb-map]').setAttribute('aria-label',definition.label);
-  anchor.after(section);anchor=section;
-  const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();mountPhotoRoute(section,definition.path)}},{rootMargin:'200px'});
+  last.after(section);anchors.set(day,section);
+  const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();mountPhotoRoute(section,definition)}},{rootMargin:'200px'});
   observer.observe(section);
  }
 }
