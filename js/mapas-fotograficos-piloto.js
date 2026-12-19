@@ -2,7 +2,8 @@
 /* Ruta fotográfica independiente; alcance y geometría en el manifiesto. */
 const routeDefinitions=[
  {id:'d03-verde',path:'data/mapa-fotografico-d03-verde.json',heading:'🟢 Día 03 · Ruta fotográfica principal',label:'Ruta fotográfica de Buckingham Palace a Piccadilly Circus',color:'#16a34a',border:'#36a366'},
- {id:'d03-roja-1',path:'data/mapa-fotografico-d03-roja-1.json',heading:'🔴 Día 03 · Ruta fotográfica roja 1 — South Kensington y Notting Hill',label:'Ruta fotográfica de South Kensington a The Princess Victoria',color:'#dc2626',border:'#ef4444'}
+ {id:'d03-roja-1',path:'data/mapa-fotografico-d03-roja-1.json',heading:'🔴 Día 03 · Ruta fotográfica roja 1 — South Kensington y Notting Hill',label:'Ruta fotográfica de South Kensington a The Princess Victoria',color:'#dc2626',border:'#ef4444'},
+ {id:'d03-roja-2',path:'data/mapa-fotografico-d03-roja-2.json',heading:'🔴 Día 03 · Ruta fotográfica roja 2 — City de Londres y Tower Bridge',label:'Ruta fotográfica de St Paul’s Cathedral a Hay’s Galleria',color:'#dc2626',border:'#ef4444'}
 ];
 const wbDataPromises=new Map();
 function loadPhotographicRoute(routeConfigPath){
@@ -23,8 +24,8 @@ function loadPhotographicRoute(routeConfigPath){
     const refs=r.media[role].filter(a=>enabled(r,a));if(!refs.length&&role==='A')media.push({label,missing:true});
     refs.forEach((a,i)=>media.push({label:label+(refs.length>1?' '+(i+1):''),url:a.url,source:europaCineModel.url(a.source||a.sourcePageUrl),preview:canPreview(r,a),instagram:a.embedType==='instagram',credit:[a.author,a.license].filter(Boolean).join(' · ')}))
    }
-   const note=config.id==='d03-roja-1'?(raw.id==='DISC-NH-003'?'Homenaje: librería inspiradora, no fachada de rodaje.':raw.status==='reserve_unresolved_evidence'?'Referencia con evidencia pendiente.':raw.id==='CIN-D03-P02-02-E02'?'Premiere histórica: alfombra roja no garantizada.':raw.id==='DISC-BAT-020'?'Rodaje reportado; aparición final por confirmar.':raw.id==='CIN-D02-P02-01-S01'?'Pub: escena del Día 2, incluida aquí como alternativa.':raw.id==='CIN-D03-P04-02-S01'?'Homenaje en la estatua de Darwin; fotograma exacto pendiente.':''):'';
-   return {id:r.id,title:r.production,kind:'cine',place:r.location.address||'Ubicación de referencia',minute:r.timestamp?.value||'',coords:r.location.coordinates,precision:r.location.precision||'',media,note,preferAvailable:config.id==='d03-roja-1'}
+   const note=config.id==='d03-roja-2'?(raw.id==='DISC-BAT-005'?'Rodaje reportado; aparición final por confirmar.':raw.id==='DISC-MV-001'?'Escena desde un autobús; adaptación peatonal por confirmar.':raw.id==='DISC-MV-002'?'Batalla: encuadre exacto pendiente.':raw.id==='DISC-DC-010'?'Estatua modificada digitalmente en la película.':''):config.id==='d03-roja-1'?(raw.id==='DISC-NH-003'?'Homenaje: librería inspiradora, no fachada de rodaje.':raw.status==='reserve_unresolved_evidence'?'Referencia con evidencia pendiente.':raw.id==='CIN-D03-P02-02-E02'?'Premiere histórica: alfombra roja no garantizada.':raw.id==='DISC-BAT-020'?'Rodaje reportado; aparición final por confirmar.':raw.id==='CIN-D02-P02-01-S01'?'Pub: escena del Día 2, incluida aquí como alternativa.':raw.id==='CIN-D03-P04-02-S01'?'Homenaje en la estatua de Darwin; fotograma exacto pendiente.':''):'';
+   return {id:r.id,title:r.production,kind:'cine',place:r.location.address||'Ubicación de referencia',minute:r.timestamp?.value||'',coords:r.location.coordinates,precision:r.location.precision||'',media,note,preferAvailable:config.id.startsWith('d03-roja-')}
   });
   const photos=(spots.points||[]).flatMap(p=>(p.spots||[]).filter(s=>s.status==='approved'&&selectedSpots.has(s.id)).map(s=>{
    const target=s.images?.target||{},ig=europaCineModel.url(target.instagramUrl),url=ig||europaCineModel.url(s.url||target.directUrl);
@@ -81,12 +82,13 @@ const wbPopupOptions={className:'wb-pilot-popup',maxWidth:310,minWidth:230,maxHe
 
 
 function validCoord(c){return Array.isArray(c)&&c.length===2&&c.every(Number.isFinite)&&Math.abs(c[0])<=90&&Math.abs(c[1])<=180}
-function groupByCoordinate(items){
- const groups=new Map(),pending=[];
+function groupByCoordinate(items,aliases={}){
+ const groups=new Map(),pending=[],byId=new Map(items.map(x=>[x.id,x]));
  for(const item of items){
   if(!validCoord(item.coords)){pending.push(item);continue}
-  const key=item.coords.join(',');
-  if(!groups.has(key))groups.set(key,{coords:item.coords,items:[]});
+  const anchor=byId.get(aliases[item.id]);const close=validCoord(anchor?.coords)&&Math.hypot((item.coords[0]-anchor.coords[0])*111195,(item.coords[1]-anchor.coords[1])*111195*Math.cos(anchor.coords[0]*Math.PI/180))<=5;
+  const coords=close?anchor.coords:item.coords,key=coords.join(',');
+  if(!groups.has(key))groups.set(key,{coords,items:[]});
   groups.get(key).items.push(item);
  }
  return {groups:[...groups.values()],pending};
@@ -97,7 +99,7 @@ async function mountPhotoRoute(section,routeConfigPath){
  const routeInfo=section.querySelector('[data-wb-route-info]');
  try{
   const {config,items}=await loadPhotographicRoute(routeConfigPath);if(!section.isConnected)return;
-  const {groups,pending}=groupByCoordinate(items);if(!groups.length)throw Error('Sin coordenadas disponibles');
+  const {groups,pending}=groupByCoordinate(items,config.markerAliases||{});if(!groups.length)throw Error('Sin coordenadas disponibles');
   const waypointOrder=new Map(config.waypoints.map((w,i)=>[w.coordinates.join(','),i]));
   groups.sort((a,b)=>(waypointOrder.get(a.coords.join(','))??Infinity)-(waypointOrder.get(b.coords.join(','))??Infinity));
   const map=L.map(target,{maxZoom:19,zoomSnap:.25,zoomDelta:.5,scrollWheelZoom:false});
