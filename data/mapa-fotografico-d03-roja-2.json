@@ -99,7 +99,7 @@
     },
     {
       "id": "millennium",
-      "name": "Millennium Bridge · acceso norte",
+      "name": "Millennium Bridge · referencia del recorrido",
       "coordinates": [
         51.50969314575195,
         -0.09852021932601927
@@ -2122,6 +2122,37 @@
     "Ruta alternativa, sin garantía de parada ni horario del tour.",
     "GPS de referencia, no de cámara. Las dos escenas de Fallout en Canon Alley están a aproximadamente 1,2 m; se agrupan en un marcador manteniendo ambos expedientes y GPS originales. Las dos escenas de Spider-Man comparten el GPS del inventario.",
     "Photo Spots sin GPS de cámara tienen referencias por ubicación; los lugares de paso se geocodifican como referencias, no encuadres.",
-    "Tower of London: interior sujeto a entrada; el trazado es exterior. Escenas móviles o aún no verificadas conservan sus limitaciones."
-  ]
+    "Tower of London: interior sujeto a entrada; el trazado es exterior. Escenas móviles o aún no verificadas conservan sus limitaciones.",
+    "Los Photo Spots sin GPS de cámara se muestran agrupados por ubicación de referencia en los waypoints de este recorrido; no se modifica el GPS del catálogo ni se certifica el encuadre. El marcador de grupo al alejar el mapa representa varias paradas distintas y se expande al acercar."
+  ],
+  "spotWaypointRefs": {
+    "PS-D03-P21-01": "tower",
+    "PS-D03-P21-04": "tower",
+    "PS-D03-P22-04": "DISC-MV-001",
+    "PS-D03-P22-05": "DISC-MV-001",
+    "PS-D03-P22-06": "DISC-MV-001",
+    "PS-D03-P22-01": "shad",
+    "PS-D03-P22-02": "shad",
+    "PS-D03-P22-03": "shad",
+    "PS-D03-P22-07": "shad",
+    "PS-D03-P22-08": "shad",
+    "PS-D03-P22-09": "hays",
+    "PS-D03-P23-01": "millennium",
+    "PS-D03-P23-04": "millennium",
+    "PS-D03-P23-02": "newchange",
+    "PS-D03-P23-03": "newchange",
+    "PS-D03-P23-05": "DISC-DC-004",
+    "PS-D03-P23-06": "DISC-DC-004",
+    "PS-D03-P23-07": "paternoster",
+    "PS-D03-P23-08": "paternoster",
+    "PS-D03-P26-01": "leadenhall",
+    "PS-D03-P26-02": "leadenhall",
+    "PS-D03-P26-03": "leadenhall",
+    "PS-D03-P26-06": "leadenhall",
+    "PS-D03-P26-07": "leadenhall",
+    "PS-D03-P26-08": "leadenhall",
+    "PS-D03-P26-04": "dunstan",
+    "PS-D03-P26-05": "dunstan"
+  },
+  "compactMarkers": true
 }
