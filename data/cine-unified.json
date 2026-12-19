@@ -11281,7 +11281,7 @@
         "walking": false,
         "time": false,
         "temporalLead": true,
-        "A": false,
+        "A": true,
         "B": false,
         "video": false,
         "access": true,
@@ -11303,14 +11303,24 @@
           "precision": "Published award ceremony dialogue at 01:12:20 and Allied briefing dialogue at 01:12:55 bracket a candidate transition to the bunker; MovieMaps confirms street newspaper shot above bunker. Exact shot and ordering within interval not verified.",
           "classification": "lead"
         },
-        "A": false,
+        "A": "Foto aportada por Charlie mediante Instagram; referencias históricas conservadas; validación independiente pendiente.",
         "B": false,
         "video": false,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhHaJt3vlat/",
+            "source": "https://www.instagram.com/p/DhHaJt3vlat/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para King Charles Street en Captain America: The First Avenger; contenido y visualización no verificados de forma independiente."
+          }
+        ],
         "B": [],
         "V": []
       },
@@ -11363,7 +11373,8 @@
       "sourceUrls": [
         "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
         "https://www.moviemaps.org/movies/ke",
-        "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/"
+        "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/",
+        "https://www.instagram.com/p/DhHaJt3vlat/"
       ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-005.json",
@@ -15515,7 +15526,7 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": false,
+        "A": true,
         "B": true,
         "video": false,
         "access": true,
@@ -15538,14 +15549,24 @@
           "precision": "published second",
           "seconds": 2342
         },
-        "A": false,
+        "A": "Foto aportada por Charlie mediante Instagram; referencias históricas conservadas; validación independiente pendiente.",
         "B": true,
         "video": false,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhHciiwPtW8/",
+            "source": "https://www.instagram.com/p/DhHciiwPtW8/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para King Charles Street en Mission: Impossible – The Final Reckoning; contenido y visualización no verificados de forma independiente."
+          }
+        ],
         "B": [
           {
             "id": "B01",
@@ -15607,7 +15628,9 @@
         "note": "Compared against four Mission records in prior closure matrix; exhaustive portal check pending"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DhHciiwPtW8/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/05-Mission-Impossible/DISC-MI-011.json",
         "sha": "9b2750c8215de36be7ddd463d1a9d2d224c72b14"

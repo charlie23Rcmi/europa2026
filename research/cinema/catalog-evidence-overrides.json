@@ -1738,7 +1738,78 @@
       "notes": "Ext.Street and Sceen It list exact scene and timestamp, but both direct images failed retrieval on 2026-12-15; no verified video found. Keep existing contextual photo B and source links.",
       "videoPlaybackVerified": false,
       "portalEmbeddingVerified": false
-    }
+    },
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHciiwPtW8/",
+          "source": "https://www.instagram.com/p/DhHciiwPtW8/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para King Charles Street en Mission: Impossible – The Final Reckoning; contenido y visualización no verificados de forma independiente."
+        }
+      ],
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:King_Charles_Street,_London-geograph-2380566-by-Colin-Smith.jpg",
+          "author": "Colin Smith",
+          "license": "CC BY-SA 2.0",
+          "cameraCoordinates": [
+            51.50238,
+            -0.1262
+          ],
+          "cameraBearing": 270,
+          "verification": "direct image opened and inspected 2026-12-13",
+          "match": "same street; exact cinematic frame not established"
+        }
+      ],
+      "V": []
+    },
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "published street reference; exact film camera not verified",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "00:39:02",
+        "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+        "verification": "Published timestamp and named scene re-read 2026-12-13; edition and independent playback unverified",
+        "precision": "published second",
+        "seconds": 2342
+      },
+      "A": "Foto aportada por Charlie mediante Instagram; referencias históricas conservadas; validación independiente pendiente.",
+      "B": true,
+      "video": false,
+      "access": true,
+      "source": true
+    },
+    "sourceUrls": [
+      "https://www.instagram.com/p/DhHciiwPtW8/"
+    ]
   },
   "DISC-ACT-012": {
     "approval": {
@@ -2848,7 +2919,7 @@
       "walking": false,
       "time": false,
       "temporalLead": true,
-      "A": false,
+      "A": true,
       "B": false,
       "video": false,
       "access": true,
@@ -2870,7 +2941,7 @@
         "precision": "Published award ceremony dialogue at 01:12:20 and Allied briefing dialogue at 01:12:55 bracket a candidate transition to the bunker; MovieMaps confirms street newspaper shot above bunker. Exact shot and ordering within interval not verified.",
         "classification": "lead"
       },
-      "A": false,
+      "A": "Foto aportada por Charlie mediante Instagram; referencias históricas conservadas; validación independiente pendiente.",
       "B": false,
       "video": false,
       "access": true,
@@ -2879,8 +2950,24 @@
     "sourceUrls": [
       "https://clip.cafe/captain-america-the-first-avenger-2011/these-are-the-weapon-factories-we-know-about/",
       "https://www.moviemaps.org/movies/ke",
-      "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/"
-    ]
+      "https://clip.cafe/captain-america-the-first-avenger-2011/i-thought-hed-be-taller-s1/",
+      "https://www.instagram.com/p/DhHaJt3vlat/"
+    ],
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhHaJt3vlat/",
+          "source": "https://www.instagram.com/p/DhHaJt3vlat/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para King Charles Street en Captain America: The First Avenger; contenido y visualización no verificados de forma independiente."
+        }
+      ],
+      "B": [],
+      "V": []
+    }
   },
   "DISC-HP-008": {
     "time": {
