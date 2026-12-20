@@ -12931,7 +12931,7 @@
         "walking": false,
         "time": true,
         "temporalLead": true,
-        "A": false,
+        "A": true,
         "B": false,
         "video": true,
         "access": true,
@@ -12953,14 +12953,24 @@
           "precision": "Ancla publicada de la confrontación inicial entre Ancient One y Kaecilius; revisar la secuencia posterior para el plano exterior de Londres. Segundo de cámara no certificado.",
           "classification": "reference"
         },
-        "A": false,
+        "A": "Fotograma aportado por Charlie mediante Instagram; visualización y validación independiente pendientes.",
         "B": false,
         "video": true,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhKOB9yP0DZ/",
+            "source": "https://www.instagram.com/p/DhKOB9yP0DZ/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para la escena de Doctor Strange en Northumberland Avenue / Great Scotland Yard. Contenido y visualización no verificados de forma independiente."
+          }
+        ],
         "B": [],
         "V": [
           {
@@ -13019,7 +13029,8 @@
       "disposition": "incomplete_pending_technical_certification",
       "sourceUrls": [
         "https://www.azsubtitles.com/doctor-strange/english-1118626",
-        "https://moviemaps.org/movies/39o"
+        "https://moviemaps.org/movies/39o",
+        "https://www.instagram.com/p/DhKOB9yP0DZ/"
       ],
       "sourceDocument": {
         "path": "research/cinema/discovery/04-Marvel/DISC-MV-018.json",
