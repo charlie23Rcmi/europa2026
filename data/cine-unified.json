@@ -2020,7 +2020,7 @@
         "walking": false,
         "time": true,
         "temporalLead": false,
-        "A": false,
+        "A": true,
         "B": true,
         "video": true,
         "access": true,
@@ -2042,14 +2042,24 @@
           "source": "https://mapsofmovies.com/f/the-batman/",
           "verification": "source identifies opening exterior; exact timing not independently played"
         },
-        "A": false,
+        "A": "Fotograma aportado por Charlie mediante Instagram; visualización y validación independiente pendientes.",
         "B": true,
         "video": true,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhKCjpXvmjI/",
+            "source": "https://www.instagram.com/p/DhKCjpXvmjI/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para el exterior de la residencia del alcalde en la apertura de The Batman (2022), Two Temple Place. Contenido y visualización no verificados de forma independiente."
+          }
+        ],
         "B": [
           {
             "id": "B01",
@@ -2110,7 +2120,9 @@
         "note": "Coordinator audit 076 distinguishes DISC-BAT-014 from DISC-BAT-018; exhaustive historical match not certified"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DhKCjpXvmjI/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/01-Batman/DISC-BAT-014.json",
         "sha": "e7cb068c8f6a3d3162c633b6834227ba3b1cef06"

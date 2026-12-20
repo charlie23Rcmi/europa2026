@@ -3651,5 +3651,79 @@
       "https://www.hilondonwest.co.uk/contact-location.php",
       "https://www.instagram.com/reel/DhJ9euMPLvQ/"
     ]
+  },
+  "DISC-BAT-014": {
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhKCjpXvmjI/",
+          "source": "https://www.instagram.com/p/DhKCjpXvmjI/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para el exterior de la residencia del alcalde en la apertura de The Batman (2022), Two Temple Place. Contenido y visualización no verificados de forma independiente."
+        }
+      ],
+      "B": [
+        {
+          "id": "B01",
+          "url": "https://www.movie-locations.com/movies/b/The-Batman-Temple-Place.jpg",
+          "source": "https://www.movie-locations.com/movies/b/The-Batman-2022.php",
+          "verification": "historically reported retrieved; not independently opened this execution",
+          "match": "building reference, exact angle unverified"
+        }
+      ],
+      "V": [
+        {
+          "url": "https://www.youtube.com/watch?v=YrJTClYqPOs",
+          "videoId": "V01",
+          "provider": "Vudu / YouTube",
+          "status": "opening ten minutes listing verified; exact shot offset unverified",
+          "duration": null,
+          "sceneOffset": null
+        }
+      ]
+    },
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "A": true,
+      "B": true,
+      "video": true,
+      "access": true,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "building pin corroborated by coordinator audit 079; not camera position",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": true,
+      "temporalLead": false,
+      "timeDetail": {
+        "value": "00:00–00:01",
+        "precision": "opening minute narrative reference, not edition-specific exact frame",
+        "source": "https://mapsofmovies.com/f/the-batman/",
+        "verification": "source identifies opening exterior; exact timing not independently played"
+      },
+      "A": "Fotograma aportado por Charlie mediante Instagram; visualización y validación independiente pendientes.",
+      "B": true,
+      "video": true,
+      "access": true,
+      "source": true
+    },
+    "sourceUrls": [
+      "https://www.instagram.com/p/DhKCjpXvmjI/"
+    ]
   }
 }
