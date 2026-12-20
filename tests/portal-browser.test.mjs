@@ -37,7 +37,7 @@ async function visit(page,hash,selector,initial=false){
  assert(text.length>30,hash+' empty app');
  assert(!/No se pudo completar la carga de los datos del viaje/.test(text),hash+' bootstrap failed');
  if(hash==='#inicio'){
-  assert.equal(await page.locator('#app .eu-menu-tile').count(),16);
+  assert.equal(await page.locator('#app .eu-menu-tile').count(),17);
   assert.equal(await page.locator('#app .eu-day-chip').count(),13);
   assert.equal(await page.locator('#app .eu-menu-section').count(),4);
   assert.equal(await page.locator('#app .eu-lab-link').getAttribute('href'),'laboratorio/');
@@ -47,7 +47,7 @@ async function visit(page,hash,selector,initial=false){
   await page.locator('.eu-hero-dot').nth(1).click();assert.equal(await page.locator('.eu-hero-dot').nth(1).getAttribute('aria-pressed'),'true');
   await page.locator('.eu-day-toggle').click();assert.equal(await page.locator('#eu-days').getAttribute('open'),'');
   const links=await page.locator('#app .eu-menu-tile').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
-  assert.equal(new Set(links).size,16);assert(links.includes('#cine-gaming'));assert(!links.includes('#cine-accion'));
+  assert.equal(new Set(links).size,17);assert(links.includes('#cine-gaming'));assert(links.includes('#cine-spots'));assert(!links.includes('#cine-accion'));
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Home horizontal overflow');
  }
  if(hash==='#viaje-confirmado'){
@@ -63,9 +63,10 @@ async function visit(page,hash,selector,initial=false){
  if(hash==='#cine-gaming'||hash==='#cine-accion'){await page.waitForFunction(async()=>{const d=await fetch('/data/cine-unified.json').then(r=>r.json());return document.querySelectorAll('#app .cu-chooser option').length===d.records.filter(r=>(r.planningDay??r.day)!==99).length});assert.equal(await page.locator('#app .cu-heading h1').count(),1);assert.equal(await page.locator('#app [data-cine-preference]').count(),1);}
  if(hash==='#panoramica'){await page.locator('html[data-explorer-ready=true]').waitFor();assert.equal(await page.locator('#app .pan-day').count(),1);assert.equal(await page.locator('.explorer-day').count(),10);}
  if(hash==='#photo-spots')await page.locator('.psg[data-gallery-ready=true]').waitFor({timeout:30000});
+ if(hash==='#cine-spots')await page.locator('.cs-page[data-gallery-ready=true]').waitFor({timeout:30000});
  console.log('PASS',hash,selector);
 }
-const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .cu-heading'],['#cine-accion','#app .cu-heading'],['#cine-familia','#app [data-cine-family]'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview']];
+const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .cu-heading'],['#cine-accion','#app .cu-heading'],['#cine-familia','#app [data-cine-family]'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview'],['#cine-spots','#app .cs-page']];
 const failures=[];
 async function check(label,page,fn){
  try{await fn()}catch(e){failures.push(label+': '+e.message);console.error('FAIL',label,e.message);console.error('APP',await page.locator('#app').innerText().catch(()=>'(not available)'))}
@@ -119,6 +120,27 @@ try{
    const decisions=await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.photo-spots.decisions.v1')||'{}'));assert(Object.values(decisions).some(d=>d.status==='approved'&&d.directUrl));
    await page.locator('.psg #close').click();await page.reload();await page.locator('.psg[data-gallery-ready=true]').waitFor();assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('europa2026.photo-spots.decisions.v1'))),decisions);
    page.off('request',track);console.log('PASS integrated Photo Spots');
+  });
+  await check(viewport.width+' integrated Cine Spots',page,async()=>{
+   await page.goto(origin+'/#inicio');await page.locator('html[data-portal-ready=true]').waitFor();
+   await page.locator('a.eu-menu-tile[href="#cine-spots"]').click();await page.locator('.cs-page[data-gallery-ready=true]').waitFor();
+   assert(await page.locator('.cs-card').count()>0);assert(await page.locator('.cs-card').count()<=30);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Cine Spots horizontal overflow');
+   await page.locator('.cs-days button[data-day="3"]').click();
+   await page.getByRole('searchbox',{name:'Buscar película o lugar'}).fill('Doctor Strange');
+   await page.getByRole('combobox',{name:'Tipo de foto'}).selectOption('A');
+   const card=page.locator('.cs-card[data-scene="DISC-MV-018"][data-role="A"]');await card.waitFor();await card.click();
+   const dialog=page.locator('.cs-dialog');assert(await dialog.isVisible());
+   assert.equal(await dialog.locator('iframe').getAttribute('src'),'https://www.instagram.com/p/DhKOB9yP0DZ/embed/');
+   assert(await dialog.getByRole('link',{name:'Abrir en Instagram'}).isVisible());
+   await dialog.getByRole('button',{name:'Abrir ficha de Cine'}).click();
+   await page.locator('.cu-heading h1').waitFor();assert((await page.locator('.cu-heading h1').innerText()).includes('Doctor Strange'));
+   await page.evaluate(()=>location.hash='#cine-spots');await page.locator('.cs-page[data-gallery-ready=true]').waitFor();
+   await page.locator('.cs-days button[data-day="3.5"]').click();
+   assert(await page.locator('.cs-day-section[data-day="3.5"]').count()>0);
+   await page.locator('.cs-days button[data-day="99"]').click();
+   assert(await page.locator('.cs-day-section[data-day="99"]').count()>0);
+   console.log('PASS integrated Cine Spots');
   });
   await check(viewport.width+' hotel cache persistence',page,async()=>{
    // Synthetic selections in the isolated browser only. Firebase requests remain blocked.

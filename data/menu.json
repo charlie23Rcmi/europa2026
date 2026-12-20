@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "V0.7.69-dev",
+  "version": "V0.7.73a",
   "groups": [
     {
       "id": "explorar",
@@ -9,7 +9,8 @@
       "items": [
         "panoramica",
         "photo-spots",
-        "cine-gaming"
+        "cine-gaming",
+        "cine-spots"
       ]
     },
     {
@@ -237,6 +238,18 @@
         "kind": "wikipedia",
         "title": "Tower Bridge",
         "source": "https://en.wikipedia.org/wiki/Tower_Bridge",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "cine-spots",
+      "label": "Cine Spots",
+      "description": "Fotogramas y lugares reales por día",
+      "icon": "M3 4h18v16H3z M7 4v16 M17 4v16 M3 9h4 M3 15h4 M17 9h4 M17 15h4",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Piccadilly Circus",
+        "source": "https://en.wikipedia.org/wiki/Piccadilly_Circus",
         "status": "resolve_at_runtime"
       }
     }

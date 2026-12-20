@@ -60,7 +60,7 @@ test('operational alerts, budget and panorama catalogs',()=>{
 
 test('visual menu catalog covers all existing destinations and calendar',()=>{
  const m=json('data/menu.json'),days=json('data/itinerario.json').days;
- const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots'];
+ const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots','cine-spots'];
  assert.deepEqual(m.modules.map(x=>x.id),expected);
  assert.deepEqual(m.groups.flatMap(g=>g.items).sort(),[...expected].sort());
  assert.equal(days.length,13);assert.equal(days[0].date,'2026-12-20');assert.equal(days.at(-1).date,'2027-01-01');
@@ -69,3 +69,20 @@ test('visual menu catalog covers all existing destinations and calendar',()=>{
 test('photo menu media and fixed navigation contracts',()=>{const m=json('data/menu.json');assert.equal(m.bottomNavigation.length,5);assert.equal(new Set(m.bottomNavigation.map(x=>x.target)).size,5);for(const x of m.modules)assert(['wikipedia','direct','hotel'].includes(x.image.kind),x.id);for(const x of m.hero.slides)assert(x.source.startsWith('https://'));assert(read('css/design-system.css').includes('position:fixed'));});
 
 test('account disclosure preserves existing control and sync contracts',()=>{const s=read('js/hotel-cloud.js');for(const part of ['Iniciar sesión con Google','Cerrar sesión','Publicar hoteles de este dispositivo','Cargar hoteles del viaje confirmado','signInWithPopup(auth,provider)','signOut(auth)','runTransaction(target,update','europa2026.hotels.pre-cloud.v1','europa2026.hotels.cloud-seen.v1'])assert(s.includes(part),part);assert(s.includes("toggle.setAttribute('aria-controls',bar.id)"));assert(s.includes('bar.hidden=true'));});
+
+test('Cine Spots uses the unified catalog and the existing planning days',()=>{
+ const ctx=vm.createContext({URL});vm.runInContext(read('js/cine-unified-model.js'),ctx);vm.runInContext(read('js/cine-spots.js'),ctx);
+ const rows=ctx.europaCineModel.parse(json('data/cine-unified.json'));
+ const previews=new Set(json('data/cine-external-preview.json').urls);
+ const items=ctx.europaCineSpots.entries(rows,previews),match=ctx.europaCineSpots.matches;
+ assert(items.length>=150);assert.equal(new Set(items.map(i=>i.key)).size,items.length);
+ assert(items.every(x=>x.role==='A'||x.role==='B'));
+ assert(items.every((x,i)=>i===0||items[i-1].day<=x.day));
+ assert(items.filter(x=>match(x,{})).every(x=>x.day!==99));
+ assert(items.some(x=>match(x,{day:'99'})));
+ assert(items.some(x=>match(x,{day:'3.5'})));
+ const doctor=items.filter(x=>match(x,{day:'3',search:'Doctor Strange',role:'A'}));
+ assert(doctor.some(x=>x.row.id==='DISC-MV-018'&&x.instagram&&x.asset.url==='https://www.instagram.com/p/DhKOB9yP0DZ/'));
+ assert(!items.some(x=>x.row.withdrawn||x.row.exceptions?.displaySuppression));
+ assert.equal(items.filter(x=>x.row.id==='DISC-MV-018'&&x.instagram).length,1);
+});

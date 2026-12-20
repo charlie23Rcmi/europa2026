@@ -36,7 +36,7 @@ function euMenuHydrate(){
 }
 function euBottomNav(){
  let nav=document.getElementById('eu-bottom-nav');if(!nav){nav=document.createElement('nav');nav.id='eu-bottom-nav';nav.className='eu-bottom-nav';nav.setAttribute('aria-label','Navegación rápida');document.body.append(nav)}
- const hash=location.hash||'#inicio',group=hash.startsWith('#dia-')?'#itinerario':hash==='#cine-gaming'||hash==='#cine-accion'?'#panoramica':hash;
+ const hash=location.hash||'#inicio',group=hash.startsWith('#dia-')?'#itinerario':hash==='#cine-gaming'||hash==='#cine-accion'||hash==='#cine-spots'?'#panoramica':hash;
  nav.innerHTML=menuCatalog.bottomNavigation.map(x=>'<a href="'+euMenuEscape(x.target)+'"'+(group===x.target?' aria-current="page"':'')+'>'+euMenuIcon(x.icon)+'<span>'+euMenuEscape(x.label)+'</span></a>').join('');
  document.body.classList.add('eu-dock-enabled');
 }
