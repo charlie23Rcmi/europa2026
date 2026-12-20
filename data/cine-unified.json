@@ -18418,7 +18418,7 @@
         "walking": false,
         "time": false,
         "temporalLead": false,
-        "A": false,
+        "A": true,
         "B": false,
         "video": false,
         "access": true,
@@ -18435,14 +18435,24 @@
         "time": false,
         "temporalLead": false,
         "timeDetail": null,
-        "A": false,
+        "A": "Fotograma aportado por Charlie mediante Instagram; visualización y validación independiente pendientes.",
         "B": false,
         "video": false,
         "access": true,
         "source": true
       },
       "media": {
-        "A": [],
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhKNOyrPpyJ/",
+            "source": "https://www.instagram.com/p/DhKNOyrPpyJ/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Foto aportada por Charlie para la escena de Kingsman: The Secret Service en Savile Row. Contenido y visualización no verificados de forma independiente."
+          }
+        ],
         "B": [],
         "V": []
       },
@@ -18478,7 +18488,9 @@
         "status": "pending historical check"
       },
       "disposition": "incomplete_pending_technical_certification",
-      "sourceUrls": null,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DhKNOyrPpyJ/"
+      ],
       "sourceDocument": {
         "path": "research/cinema/discovery/07-Action/DISC-ACT-013.json",
         "sha": "7e4825b56a5e328830717e17fe38294f3f4112a1"
