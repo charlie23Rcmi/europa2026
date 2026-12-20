@@ -3091,13 +3091,29 @@
       },
       "A": false,
       "B": false,
-      "video": true,
+      "video": "Reel de Instagram aportado por Charlie; reemplaza el enlace candidato inaccesible en la presentación. Fuente histórica conservada; reproducción independiente pendiente.",
       "access": false,
       "source": true
     },
     "sourceUrls": [
-      "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/"
-    ]
+      "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
+      "https://www.instagram.com/reel/DhKPPZJvOoj/"
+    ],
+    "media": {
+      "A": [],
+      "B": [],
+      "V": [
+        {
+          "videoId": "V-IG01",
+          "url": "https://www.instagram.com/reel/DhKPPZJvOoj/",
+          "source": "https://www.instagram.com/reel/DhKPPZJvOoj/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Referencia aportada por Charlie para Harry Potter — Piccadilly Circus; contenido y visualización no verificados de forma independiente."
+        }
+      ]
+    }
   },
   "CIN-D03-P04-01-S02": {
     "time": {
@@ -3245,7 +3261,7 @@
       "streetView": "Street View exterior del museo; recorrido 360 general y guía oficial de la galería Minerals. No se ha verificado un panorama específico de esa galería.",
       "distance": "contextual pin separation",
       "time": true,
-      "A": "historical behind-the-scenes reference retained, not theatrical still",
+      "A": "Fotograma aportado por Charlie mediante Instagram; referencia histórica conservada; visualización y validación independiente pendientes.",
       "B": "historical unapproved candidate retained",
       "video": "no theatrical clip established in retrieved records",
       "access": "historical free admission and photography policy; visit-day access not rechecked",
@@ -3274,7 +3290,8 @@
       "https://clip.cafe/the-mummy-2017/welcome-a-new-world-of-gods-monsters/",
       "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
       "https://artsandculture.google.com/streetview/the-natural-history-museum/JQF3coVswSVUVw",
-      "https://artsandculture.google.com/partner/natural-history-museum"
+      "https://artsandculture.google.com/partner/natural-history-museum",
+      "https://www.instagram.com/p/DhKPD2wvoGc/"
     ],
     "location": {
       "address": "Minerals Gallery, Natural History Museum, Cromwell Road, London SW7 5BD",
@@ -3303,6 +3320,39 @@
       },
       "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/minerals.html",
       "landmark": "Minerals Gallery first floor, near Vault, per historical museum guide"
+    },
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhKPD2wvoGc/",
+          "source": "https://www.instagram.com/p/DhKPD2wvoGc/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Referencia aportada por Charlie para The Mummy — Galería de minerales; contenido y visualización no verificados de forma independiente."
+        },
+        {
+          "id": "CIN-D03-P04-03-S01-A",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+          "status": "visually_inspected_behind_the_scenes",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "verification": "historical_preserved_not_reopened_this_round"
+        }
+      ],
+      "B": [
+        {
+          "id": "CIN-D03-P04-03-S01-B",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/635bbf9834fe674d2c34b60f/0bd6dcce-80b5-4e49-a9fd-3ffef7b3b61f/minerals-gallery-2025-full-width.jpg.thumb.1920.1920.png",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "V": []
     }
   },
   "CIN-D03-P04-05-S01": {
@@ -3347,7 +3397,7 @@
       "streetView": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. El montaje histórico de Dippy y el encuadre pueden diferir.",
       "distance": "contextual pin separation only",
       "time": true,
-      "A": "historical still retained; separate candidate not substituted",
+      "A": "Fotograma aportado por Charlie mediante Instagram; referencia histórica conservada; visualización y validación independiente pendientes.",
       "B": "shared contextual image retained with historical display suppression",
       "video": "no audiovisual record retrieved in this pass; unresolved",
       "access": "historical admission and photography policy; current conditions not checked",
@@ -3374,7 +3424,8 @@
       "https://clip.cafe/paddington-2014/geographers-turn-backs/",
       "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
       "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
-      "https://artsandculture.google.com/partner/natural-history-museum"
+      "https://artsandculture.google.com/partner/natural-history-museum",
+      "https://www.instagram.com/p/DhKPCl4PP42/"
     ],
     "location": {
       "address": "Hintze Hall, Natural History Museum, Cromwell Road, London SW7 5BD",
@@ -3402,6 +3453,39 @@
         }
       },
       "interiorGuide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html"
+    },
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhKPCl4PP42/",
+          "source": "https://www.instagram.com/p/DhKPCl4PP42/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Referencia aportada por Charlie para Paddington — Hintze Hall; contenido y visualización no verificados de forma independiente."
+        },
+        {
+          "id": "CIN-D03-P04-05-S01-A",
+          "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+          "status": "visually_inspected_film_still",
+          "approvalStatus": "scene_approved_image_not_individually_approved",
+          "noSubstitution": true,
+          "verification": "historical_preserved_not_reopened_this_round"
+        }
+      ],
+      "B": [
+        {
+          "id": "CIN-D03-P04-05-S01-B",
+          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/alfred-waterhouse/museum-main-hall-baby-hero.jpg",
+          "status": "visually_inspected_candidate_not_approved",
+          "approvalStatus": "candidate_not_approved",
+          "verification": "historical_candidate_not_reopened_this_round"
+        }
+      ],
+      "V": []
     }
   },
   "DISC-BAT-020": {

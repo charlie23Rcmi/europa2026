@@ -16689,7 +16689,7 @@
         },
         "A": false,
         "B": false,
-        "video": true,
+        "video": "Reel de Instagram aportado por Charlie; reemplaza el enlace candidato inaccesible en la presentación. Fuente histórica conservada; reproducción independiente pendiente.",
         "access": false,
         "source": true
       },
@@ -16698,8 +16698,13 @@
         "B": [],
         "V": [
           {
-            "url": "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
-            "status": "indexed dialogue matches sequence; direct opening failed; not recovered"
+            "videoId": "V-IG01",
+            "url": "https://www.instagram.com/reel/DhKPPZJvOoj/",
+            "source": "https://www.instagram.com/reel/DhKPPZJvOoj/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Referencia aportada por Charlie para Harry Potter — Piccadilly Circus; contenido y visualización no verificados de forma independiente."
           }
         ]
       },
@@ -16749,7 +16754,8 @@
       },
       "disposition": "incomplete_pending_technical_certification",
       "sourceUrls": [
-        "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/"
+        "https://clip.cafe/harry-potter-the-deathly-hallows-part-1-2010/here-go-sightseeing-tour-leaves-in-15-minutes/",
+        "https://www.instagram.com/reel/DhKPPZJvOoj/"
       ],
       "sourceDocument": {
         "path": "research/cinema/discovery/06-Harry-Potter-Fantastic-Beasts/DISC-HP-008.json",
@@ -28821,7 +28827,7 @@
         "streetView": "Street View exterior del museo; recorrido 360 general y guía oficial de la galería Minerals. No se ha verificado un panorama específico de esa galería.",
         "distance": "contextual pin separation",
         "time": true,
-        "A": "historical behind-the-scenes reference retained, not theatrical still",
+        "A": "Fotograma aportado por Charlie mediante Instagram; referencia histórica conservada; visualización y validación independiente pendientes.",
         "B": "historical unapproved candidate retained",
         "video": "no theatrical clip established in retrieved records",
         "access": "historical free admission and photography policy; visit-day access not rechecked",
@@ -28837,15 +28843,26 @@
         "panoramaVerified": false
       },
       "media": {
-        "A": {
-          "id": "CIN-D03-P04-03-S01-A",
-          "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
-          "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
-          "status": "visually_inspected_behind_the_scenes",
-          "approvalStatus": "scene_approved_image_not_individually_approved",
-          "noSubstitution": true,
-          "verification": "historical_preserved_not_reopened_this_round"
-        },
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhKPD2wvoGc/",
+            "source": "https://www.instagram.com/p/DhKPD2wvoGc/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Referencia aportada por Charlie para The Mummy — Galería de minerales; contenido y visualización no verificados de forma independiente."
+          },
+          {
+            "id": "CIN-D03-P04-03-S01-A",
+            "directUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+            "url": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/museum-at-the-movies/THe%20Mummy%20Behind%20the%20Scenes%20-%20Minerals%20two-column.jpg",
+            "status": "visually_inspected_behind_the_scenes",
+            "approvalStatus": "scene_approved_image_not_individually_approved",
+            "noSubstitution": true,
+            "verification": "historical_preserved_not_reopened_this_round"
+          }
+        ],
         "B": [
           {
             "id": "CIN-D03-P04-03-S01-B",
@@ -28935,7 +28952,8 @@
         "https://clip.cafe/the-mummy-2017/welcome-a-new-world-of-gods-monsters/",
         "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
         "https://artsandculture.google.com/streetview/the-natural-history-museum/JQF3coVswSVUVw",
-        "https://artsandculture.google.com/partner/natural-history-museum"
+        "https://artsandculture.google.com/partner/natural-history-museum",
+        "https://www.instagram.com/p/DhKPD2wvoGc/"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot19-v4.2.json",
@@ -29028,7 +29046,7 @@
         "streetView": "Street View exterior del museo; recorrido Google Arts & Culture de Hintze Hall. El montaje histórico de Dippy y el encuadre pueden diferir.",
         "distance": "contextual pin separation only",
         "time": true,
-        "A": "historical still retained; separate candidate not substituted",
+        "A": "Fotograma aportado por Charlie mediante Instagram; referencia histórica conservada; visualización y validación independiente pendientes.",
         "B": "shared contextual image retained with historical display suppression",
         "video": "no audiovisual record retrieved in this pass; unresolved",
         "access": "historical admission and photography policy; current conditions not checked",
@@ -29044,15 +29062,26 @@
         "panoramaVerified": false
       },
       "media": {
-        "A": {
-          "id": "CIN-D03-P04-05-S01-A",
-          "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
-          "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
-          "status": "visually_inspected_film_still",
-          "approvalStatus": "scene_approved_image_not_individually_approved",
-          "noSubstitution": true,
-          "verification": "historical_preserved_not_reopened_this_round"
-        },
+        "A": [
+          {
+            "id": "A-IG01",
+            "url": "https://www.instagram.com/p/DhKPCl4PP42/",
+            "source": "https://www.instagram.com/p/DhKPCl4PP42/",
+            "provider": "Instagram",
+            "embedType": "instagram",
+            "status": "director supplied reference; independent verification pending",
+            "verification": "Referencia aportada por Charlie para Paddington — Hintze Hall; contenido y visualización no verificados de forma independiente."
+          },
+          {
+            "id": "CIN-D03-P04-05-S01-A",
+            "directUrl": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+            "url": "https://images.squarespace-cdn.com/content/v1/59066a076b8f5b6083962bff/ef7d9bbc-b5d9-4d0d-878c-306263ad8ab3/Screenshot%2B2023-06-14%2Bat%2B5.37.46%2BPM.png",
+            "status": "visually_inspected_film_still",
+            "approvalStatus": "scene_approved_image_not_individually_approved",
+            "noSubstitution": true,
+            "verification": "historical_preserved_not_reopened_this_round"
+          }
+        ],
         "B": [
           {
             "id": "CIN-D03-P04-05-S01-B",
@@ -29150,7 +29179,8 @@
         "https://clip.cafe/paddington-2014/geographers-turn-backs/",
         "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.49611,-0.17639",
         "https://artsandculture.google.com/streetview/the-natural-history-museum-hintze-hall/yQHjHCmSOMKyhQ",
-        "https://artsandculture.google.com/partner/natural-history-museum"
+        "https://artsandculture.google.com/partner/natural-history-museum",
+        "https://www.instagram.com/p/DhKPCl4PP42/"
       ],
       "sourceDocument": {
         "path": "research/cinema/unified/order02-original-lot20-v4.2.json",
