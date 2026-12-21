@@ -3880,5 +3880,57 @@
     "sourceUrls": [
       "https://www.instagram.com/p/DhKCjpXvmjI/"
     ]
+  },
+  "DISC-ACT-007": {
+    "media": {
+      "A": [
+        {
+          "id": "A-IG01",
+          "url": "https://www.instagram.com/p/DhMcqumv516/",
+          "source": "https://www.instagram.com/p/DhMcqumv516/",
+          "provider": "Instagram",
+          "embedType": "instagram",
+          "status": "director supplied reference; independent verification pending",
+          "verification": "Foto aportada por Charlie para la escena de John Wick: Chapter 4 en el Arco del Triunfo. La recreación de la secuencia y las limitaciones previas se conservan; visualización y contenido no verificados de forma independiente."
+        }
+      ],
+      "B": [],
+      "V": []
+    },
+    "components": {
+      "gps": true,
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": false,
+      "temporalLead": false,
+      "A": true,
+      "B": false,
+      "video": false,
+      "access": false,
+      "source": true
+    },
+    "componentDetail": {
+      "gps": true,
+      "gpsPrecision": "published landmark reference, not camera",
+      "maps": true,
+      "streetView": true,
+      "panoramaVerified": false,
+      "distance": true,
+      "walking": false,
+      "time": false,
+      "temporalLead": false,
+      "timeDetail": null,
+      "A": "Referencia cinematográfica aportada por Charlie mediante Instagram; visualización y validación independiente pendientes.",
+      "B": false,
+      "video": false,
+      "access": false,
+      "source": true
+    },
+    "sourceUrls": [
+      "https://www.instagram.com/p/DhMcqumv516/"
+    ]
   }
 }
