@@ -60,7 +60,7 @@ test('operational alerts, budget and panorama catalogs',()=>{
 
 test('visual menu catalog covers all existing destinations and calendar',()=>{
  const m=json('data/menu.json'),days=json('data/itinerario.json').days;
- const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots','cine-spots'];
+ const expected=['viaje-confirmado','itinerario','mapas','vuelos','hoteles','clima','actividades','cine-gaming','alimentacion','presupuesto','alertas','documentos','emergencias','pendientes','panoramica','photo-spots','cine-spots','ruta-cine-spots'];
  assert.deepEqual(m.modules.map(x=>x.id),expected);
  assert.deepEqual(m.groups.flatMap(g=>g.items).sort(),[...expected].sort());
  assert.equal(days.length,13);assert.equal(days[0].date,'2026-12-20');assert.equal(days.at(-1).date,'2027-01-01');
@@ -85,4 +85,21 @@ test('Cine Spots uses the unified catalog and the existing planning days',()=>{
  assert(doctor.some(x=>x.row.id==='DISC-MV-018'&&x.instagram&&x.asset.url==='https://www.instagram.com/p/DhKOB9yP0DZ/'));
  assert(!items.some(x=>x.row.withdrawn||x.row.exceptions?.displaySuppression));
  assert.equal(items.filter(x=>x.row.id==='DISC-MV-018'&&x.instagram).length,1);
+});
+
+test('Ruta Cine Spots: 39 unique canonical scenes, 15 segments, safe ordered Maps links',()=>{
+ const route=json('data/ruta-cine-spots.json'),catalog=json('data/cine-unified.json');
+ const byId=new Map(catalog.records.map(x=>[x.id,x])), references=route.stages.flatMap(s=>s.points.flatMap(p=>p.scenes));
+ assert.equal(references.length,39);assert.equal(new Set(references).size,39);assert(references.every(id=>byId.has(id)));
+ assert.equal(route.stages.length,6);assert.equal(route.stages.flatMap(s=>s.segments).length,15);
+ assert(!references.some(id=>/Fast.*Furious/i.test(byId.get(id).production)));
+ assert(references.includes('DISC-NH-011')&&references.includes('DISC-NH-012')&&references.includes('DISC-BAT-014'));
+ const ctx=vm.createContext({URL,URLSearchParams});vm.runInContext(read('js/ruta-cine-spots.js'),ctx);const api=ctx.europaRutaCine;
+ for(const s of route.stages)for(const seg of s.segments){
+  assert(seg.stops.every(i=>Number.isInteger(i)&&s.points[i]));assert(seg.stops.length<=5);
+  const url=new URL(api.maps(s,seg));assert.equal(url.hostname,'www.google.com');
+  assert.equal(url.searchParams.get('travelmode'),(seg.mode||s.mode)==='metro'?'transit':'walking');
+ }
+ assert.equal(api.embed('https://www.instagram.com/reel/DhJ9euMPLvQ/'),'https://www.instagram.com/reel/DhJ9euMPLvQ/embed/');
+ assert.equal(api.embed('https://evil.example/watch?v=XBIfLtiElR8'),null);
 });

@@ -10,7 +10,8 @@
         "panoramica",
         "photo-spots",
         "cine-gaming",
-        "cine-spots"
+        "cine-spots",
+        "ruta-cine-spots"
       ]
     },
     {
@@ -250,6 +251,18 @@
         "kind": "wikipedia",
         "title": "Piccadilly Circus",
         "source": "https://en.wikipedia.org/wiki/Piccadilly_Circus",
+        "status": "resolve_at_runtime"
+      }
+    },
+    {
+      "id": "ruta-cine-spots",
+      "label": "Ruta Cine Spots",
+      "description": "Mapa, escenas y progreso del recorrido de Londres",
+      "icon": "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15",
+      "image": {
+        "kind": "wikipedia",
+        "title": "Albert Memorial",
+        "source": "https://en.wikipedia.org/wiki/Albert_Memorial",
         "status": "resolve_at_runtime"
       }
     }
