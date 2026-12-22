@@ -37,7 +37,7 @@ async function visit(page,hash,selector,initial=false){
  assert(text.length>30,hash+' empty app');
  assert(!/No se pudo completar la carga de los datos del viaje/.test(text),hash+' bootstrap failed');
  if(hash==='#inicio'){
-  assert.equal(await page.locator('#app .eu-menu-tile').count(),17);
+  assert.equal(await page.locator('#app .eu-menu-tile').count(),18);
   assert.equal(await page.locator('#app .eu-day-chip').count(),13);
   assert.equal(await page.locator('#app .eu-menu-section').count(),4);
   assert.equal(await page.locator('#app .eu-lab-link').getAttribute('href'),'laboratorio/');
@@ -47,7 +47,7 @@ async function visit(page,hash,selector,initial=false){
   await page.locator('.eu-hero-dot').nth(1).click();assert.equal(await page.locator('.eu-hero-dot').nth(1).getAttribute('aria-pressed'),'true');
   await page.locator('.eu-day-toggle').click();assert.equal(await page.locator('#eu-days').getAttribute('open'),'');
   const links=await page.locator('#app .eu-menu-tile').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
-  assert.equal(new Set(links).size,17);assert(links.includes('#cine-gaming'));assert(links.includes('#cine-spots'));assert(!links.includes('#cine-accion'));
+  assert.equal(new Set(links).size,18);assert(links.includes('#cine-gaming'));assert(links.includes('#cine-spots'));assert(links.includes('#ruta-cine-spots'));assert(!links.includes('#cine-accion'));
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Home horizontal overflow');
  }
  if(hash==='#viaje-confirmado'){
@@ -63,10 +63,27 @@ async function visit(page,hash,selector,initial=false){
  if(hash==='#cine-gaming'||hash==='#cine-accion'){await page.waitForFunction(async()=>{const d=await fetch('/data/cine-unified.json').then(r=>r.json());return document.querySelectorAll('#app .cu-chooser option').length===d.records.filter(r=>(r.planningDay??r.day)!==99).length});assert.equal(await page.locator('#app .cu-heading h1').count(),1);assert.equal(await page.locator('#app [data-cine-preference]').count(),1);}
  if(hash==='#panoramica'){await page.locator('html[data-explorer-ready=true]').waitFor();assert.equal(await page.locator('#app .pan-day').count(),1);assert.equal(await page.locator('.explorer-day').count(),10);}
  if(hash==='#photo-spots')await page.locator('.psg[data-gallery-ready=true]').waitFor({timeout:30000});
+ if(hash==='#ruta-cine-spots'){
+  await page.locator('.rc-scene').first().waitFor();assert.equal(await page.locator('.rc-tabs button').count(),6);
+  assert.equal(await page.locator('.rc-scene').count(),4);assert.equal(await page.locator('.rc-map.leaflet-container').count(),1);
+  const scenes=new Set();let segments=0;
+  for(let i=0;i<6;i++){await page.locator('.rc-tabs button').nth(i).click();
+   (await page.locator('.rc-scene').evaluateAll(ns=>ns.map(n=>n.dataset.sceneId))).forEach(id=>scenes.add(id));
+   segments+=await page.locator('.rc-segment').count();
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Ruta horizontal overflow');
+  }
+  assert.equal(scenes.size,39);assert.equal(segments,15);
+  await page.locator('.rc-tabs button').first().click();
+  await page.locator('.rc-scene input').first().check();assert.equal(await page.locator('.rc-stats strong').first().innerText(),'1 / 39 escenas');
+  await page.locator('.rc-segment input').first().check();
+  await page.evaluate(()=>location.hash='#inicio');await page.locator('.eu-home').waitFor();await page.evaluate(()=>location.hash='#ruta-cine-spots');
+  await page.locator('.rc-scene input').first().waitFor();assert(await page.locator('.rc-scene input').first().isChecked());assert(await page.locator('.rc-segment input').first().isChecked());
+  await page.locator('.rc-scene input').first().uncheck();await page.locator('.rc-segment input').first().uncheck();
+ }
  if(hash==='#cine-spots')await page.locator('.cs-page[data-gallery-ready=true]').waitFor({timeout:30000});
  console.log('PASS',hash,selector);
 }
-const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .cu-heading'],['#cine-accion','#app .cu-heading'],['#cine-familia','#app [data-cine-family]'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview'],['#cine-spots','#app .cs-page']];
+const checks=[['#inicio','#app .opstile'],['#viaje-confirmado','#excursiones-paquete tbody tr'],['#itinerario','#app a[href="#dia-01"]'],['#dia-03','#app .leaflet-container'],['#mapas','#app .routebox, #app .leaflet-container'],['#vuelos','#app article.flightcard'],['#hoteles','#app .hotel-quick-pending'],['#clima','#app .alpine'],['#actividades','#app .experience-page'],['#cine-gaming','#app .cu-heading'],['#cine-accion','#app .cu-heading'],['#cine-familia','#app [data-cine-family]'],['#alimentacion','#app .food-page'],['#presupuesto','#app .bud-page'],['#alertas','#app .al-page'],['#documentos','#app .doc-page'],['#emergencias','#app .em-page'],['#pendientes','#app .pending-page'],['#panoramica','#app .pan-day'],['#photo-spots','#app .ps-preview'],['#cine-spots','#app .cs-page'],['#ruta-cine-spots','#app .rc-scene']];
 const failures=[];
 async function check(label,page,fn){
  try{await fn()}catch(e){failures.push(label+': '+e.message);console.error('FAIL',label,e.message);console.error('APP',await page.locator('#app').innerText().catch(()=>'(not available)'))}
